@@ -1,0 +1,8 @@
+| GitHub 项目                                                                                                                                    | 前人做了什么（一句话）                             | 我们应该继承什么             |
+| -------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------- | -------------------- |
+| [EveryDay-Writer / World Builder](https://github.com/Deupaxx/EveryDay-Writer/blob/main/skills/world-builder/SKILL.md?utm_source=chatgpt.com) | 从地点、组织、规则、历史建立世界圣经，还能从现有故事反向提取设定。       | **世界观正向生成＋剧情逆向提取**   |
+| [Story Architect Skill](https://github.com/narrastory/story-architect-skill?utm_source=chatgpt.com)                                          | 通过资源、限制、利益、风险及生活后果构建会影响人物选择的世界。         | **从世界规则推导社会冲突**      |
+| [World Graph Studio](https://github.com/videohead/worldgraphstudio?utm_source=chatgpt.com)                                                   | 把世界、角色、地点、组织、道具、镜头组织成统一关系图。             | **世界对象之间的可追踪关系**     |
+| [Relation Weaver](https://github.com/guilier/relation-weaver?utm_source=chatgpt.com)                                                         | 在 Obsidian 中管理人物、组织、关系变化、时间线及逻辑检查。      | **关系网络、变化历史与一致性审核**  |
+| [Open-Write](https://github.com/Open-Write/Open-Write?utm_source=chatgpt.com)                                                                | 通过 Story Bible、结构审稿、分阶段写作与完成校验构建剧本生产流程。 | **先世界设定，再剧情结构，最后审核** |
+| [NovelForge](https://github.com/20Youssef10/NovelForge?utm_source=chatgpt.com)                                                               | 将世界事实、人物、因果链、后果、伏笔和叙事图谱分开管理。            | **因果证据与世界设定分账**      |

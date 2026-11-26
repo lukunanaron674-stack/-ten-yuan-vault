@@ -1,0 +1,18 @@
+{
+  "project": "二手书店的时间信封",
+  "status": "candidate_not_approved",
+  "engine": "local ComfyUI MiniMax H3 Image",
+  "model": "minimax_h3_image_pruned_w4a8.safetensors",
+  "text_encoder": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+  "vae": "minimax_h3_image_vae_fp16.safetensors",
+  "workflow": "MiniMaxH3ImageConditioning -> KSampler -> VAEDecode -> SaveImage",
+  "prompt_id": "747bd2a5-08cc-4051-b8e1-1e8ef9d1bfd0",
+  "seed": 58112026,
+  "steps": 6,
+  "cfg": 1.0,
+  "width": 1664,
+  "height": 2496,
+  "reference": "新角色_活泼小女孩_全身候选_20261118.png",
+  "output": "C:\\work\\ten-yuan-vault\\10-创作\\二手书店的时间信封\\角色候选\\新角色_活泼小女孩_MiniMaxH3Image_本地候选_20261118.png",
+  "sha256": "280556b614c1d6694e6b52005fed770433426744d89cd8e38ab34378b5c60ff7"
+}

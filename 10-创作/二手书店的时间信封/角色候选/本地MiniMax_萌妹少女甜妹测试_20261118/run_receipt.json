@@ -1,0 +1,34 @@
+{
+  "project": "二手书店的时间信封",
+  "status": "visual_test_candidates_not_approved",
+  "engine": "Local ComfyUI MiniMax H3 Image",
+  "model": "minimax_h3_image_pruned_w4a8.safetensors",
+  "text_encoder": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+  "vae": "minimax_h3_image_vae_fp16.safetensors",
+  "workflow": "MiniMaxH3ImageConditioning (text only) -> KSampler -> VAEDecode -> SaveImage",
+  "prompt_id": "632c5243-978d-47df-9519-7d7bcdc9d5c8",
+  "settings": {
+    "steps": 6,
+    "height": 2496,
+    "cfg": 1.0,
+    "width": 1664,
+    "outputs": [
+      {
+        "seed": 58112028,
+        "name": "萌妹",
+        "file": "萌妹_本地文生图候选.png"
+      },
+      {
+        "seed": 58112029,
+        "name": "少女感",
+        "file": "少女感_本地文生图候选.png"
+      },
+      {
+        "seed": 58112030,
+        "name": "甜妹",
+        "file": "甜妹_本地文生图候选.png"
+      }
+    ],
+    "style_reference": "none; direct text-to-image"
+  }
+}

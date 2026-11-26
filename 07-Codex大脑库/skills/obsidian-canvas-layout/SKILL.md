@@ -1,7 +1,7 @@
 ---
 name: obsidian-canvas-layout
-version: 1.5.1
-description: 将现有 Obsidian JSON Canvas 安全重排为多个互不连线的独立中心、左右双向发散、紧凑子树和森林布局；保留原文本、职位链接、主题底盘色、分支轴色以及所有关系边；原位修改已存在Canvas、验收和安全回滚；禁止自动生成重复版本。
+version: 1.7.0
+description: 将现有 Obsidian JSON Canvas 安全重排为多个互不连线的独立中心、左右双向发散、紧凑子树和森林布局；保留原文本、职位链接、主题底盘色、分支轴色以及所有关系边；原位修改已存在Canvas、验收和安全回滚；禁止自动生成重复版本。含 JSON Canvas 1.0 格式规范校验与 LibTV 画布映射规则（290px 卡宽、text 242/6 行、无 group 用标题列分区）。
 ---
 
 # Obsidian Canvas｜多中心左右双向自动排版
@@ -107,7 +107,113 @@ python "07-Codex大脑库/skills/obsidian-canvas-layout/scripts/layout.py" "AI�
 3. 仅变更目标卡片和必要的相邻几何位置，保持原项目分区锚点、文本、颜色、ID与边；外框按重排后内容收紧。
 4. Obsidian Canvas JSON 不提供节点级字体大小字段；不得伪造字号属性。用户反馈“字看不清”时，使用参照 Canvas 的实际卡片比例和局部阅读截图判断，未在 Obsidian 实屏检查则标记 `WAIT_LOCAL_UI`。
 
-## 来源与限制
+## XN-CANVAS-LIBTV-01｜LibTV 画布映射（2026-11-21 USER 要求「libtv 也学 canvas 排版」）
+
+LibTV（本机 `127.0.0.1:3100`，源码 `C:/work/libtv-studio`）必须与本 Skill 同一套排版标准，但**几何常量完全不同，禁止直接沿用 Obsidian 坐标**。
+
+### 硬事实（读自 `client/components/canvas.css`，不许猜）
+
+| 项 | 值 |
+|---|---|
+| 卡片宽度 | **290px 固定**，所有节点一样 |
+| text 节点高 | 44(head) + 159(body) + 39(foot) = **242px** |
+| text 正文 | `-webkit-line-clamp: 6`，11px/1.95 行高，**约 22 个中文字/行，超出直接裁** |
+| video 节点高 | 44 + 172 + 39 = **255px** |
+| 节点类型 | 只有 `text` / `image` / `video`，**没有 group** |
+
+### 分组怎么表达
+
+LibTV 无 group 类型 → 用**左侧标题列 + 右侧内容区**制造分区：
+- 标题列 `x = -340`（负坐标合法），宽 290，与本组内容块垂直居中
+- 内容区 `x = 0` 起，标题列与内容间距 50
+- 视觉上等价于 Obsidian 的 group 底盘，缩小看是右侧 9 条标题，放大读正文
+
+### 布局常量（全部 10 的倍数）
+
+| 间距 | 值 | 说明 |
+|---|---|---|
+| 视频 ↔ 参数卡 | 50 | 同一镜的配对单元 |
+| 镜 ↔ 镜 | 70 | 单元宽 630，步进 **700** |
+| 行 ↔ 行 | 85 | 步进 **340** |
+| 组 ↔ 组 | 120 | — |
+| 参数卡垂直偏移 | +10 | 相对视频卡 |
+
+`VID_H=255` 是奇数，组起点累加后必须 `y=(y+9)//10*10` 回正，否则冒出 375 这类坐标。
+
+### 文案规则
+
+- LibTV 正文**不解析 Markdown**：`**` `` ` `` `#` `|` 会原样显示。表格必须改写成行文本。
+- **不许把 Obsidian 的 420 宽长文压过来**。参数卡重写为 ≤6 行、每行 ≤24 字：规格 → 帧数/时长/体积 → motion → 亮度 → seed+task → 模板。
+- 卡片头部 title 只有一行，超长 ellipsis，≤26 字。
+
+### 视口（2026-11-21 实测反推，别再靠猜）
+
+LibTV 用 React Flow，`screen_px = 0.652 × (canvas × zoom + v) + c`（c 为固定偏移）。
+两次截图反解出**可视区中心在 v 空间 ≈ (1181, 603)**，可用区约 2200×1080 CSS。
+
+```
+zoom = min(2200 / (内容宽 + 80), 1080 / (内容高 + 80))
+vx   = 1181 − 内容中心x × zoom
+vy   = 603  − 内容中心y × zoom
+```
+
+- 写完画布**最后单独 PUT 一次 viewport**，再刷新验收（前端会回写）。
+- 校准只做一次：设一个值 → 截图 → 量内容四边 → 线性解出换算系数。不要每次重试。
+
+### 验收
+
+`零重叠 / 零非 10 倍数坐标 / 静帧·视频·参数一一配对 / 参数卡 6 行不裁 / 画布比例 ≥1.4`。
+未在 Edge 扩展页实截前标 `WAIT_LOCAL_UI`。
+
+## XN-CANVAS-LIBTV-02｜必须连成树，不许孤岛（2026-11-21 USER：「文字 视频 图都没排好连接好」）
+
+### 铁律：无 group 时，结构只能靠边表达
+
+GitHub `axtonliu/axton-obsidian-visual-skills`（3.7k★）验收清单：
+`Unconnected nodes (unless intentional islands)`。**没有边 = 没有结构**，视觉上就是一堆散卡。
+
+### 边 schema（`server/schema.ts` 实测）
+
+```json
+{"id":"<hex>","source":"<nodeId>","target":"<nodeId>",
+ "sourceHandle":"out","targetHandle":"in"}
+```
+
+前端每个 creative 节点都有 Handle：左 `in` / 右 `out`。校验：id 唯一、两端存在、不能自连、≤2000 条。
+
+### 四级树（左→右），按业务树卡号排
+
+```
+总入口(1) → 集(4) → 卡(n) → 静帧(m) → 视频(m) → 参数(m)
+```
+
+- X 分层：`根 -1140 / 集 -760 / 卡 -380 / 内容 0 起`
+- 一个「镜」= **三连单元**：静帧 → 视频 → 参数，单元宽 `3×290 + 2×50 = 970`，步进 **1040**
+- 卡 = 行；卡内镜横向铺开；卡与卡纵向堆叠（行步进 340），集与集之间空 180
+- 边：`根→集`、`集→卡`、`卡→首静帧`、`静帧→视频`、`视频→参数`
+
+### 视频黑底的解法
+
+LibTV 的 `<video>` 不带 poster，上传的 mp4 一律黑底 + 播放键。**不能改前端就给静帧**：
+ffmpeg 抽 `-ss 0.3 -frames:v 1 -vf scale=480:-2` 的 JPG，作为独立 image 节点放在视频左侧。
+抽帧文件名必须用**画布 file 节点里的路径 basename**，不是原始素材名（两者常有差异）。
+
+### 卡片标题带业务卡号
+
+标题写 `EP2-03 · 03-01c 中景版`，**不要自造 `#33` 这类顺序号**——业务树里没有这个编号，
+看的人对不上卡。集/卡/镜三级都用同一套卡号体系。
+
+
 
 思路借鉴 [Mindvas](https://github.com/mobench/mindvas) 的左右balanced layout与forest packing，参考 [claude-canvas](https://github.com/AgriciDaniel/claude-canvas/tree/main/skills/canvas-layout) 的验证流程；**这里是独立的Python布局实现，不是已经安装并调用的Mindvas原版插件**。
+
+### 格式规范来源（2026-11-21 补，USER 要求持续从 GitHub 学习）
+
+- **JSON Canvas 1.0 官方规范**：<https://jsoncanvas.org/spec/1.0/>；参考实现 `obsidianmd/jsoncanvas`。
+- **官方 Agent Skill**：`obsidianmd/obsidian-skills`（53k★）里的 `plugins/obsidian/skills/json-canvas/SKILL.md`。每次做 Canvas 排版前先看它是否更新，重点核查三条硬约束：
+  1. **节点/边 id 必须是 16 位小写十六进制**。`hdr` / `p06_01` / `tbl06` 这类自定义串不合规（实测 Obsidian 容错能开，但违反规范）。
+  2. **`color` 只接受 `"1"`–`"6"` 或 `#hex`**。`"0"` 非法，出现就删字段。
+  3. **CJK 文字宽度按 ×1.5 估**。规范给的建议宽度是拉丁口径：小块 200-300、中块 300-450、大块 400-600、文件预览 300-500、链接 250-400；中文内容一律乘 1.5，否则必然挤字换行。
+- 生成 Canvas 一律用 JSON 序列化器写，不手拼字符串（引号/换行会破坏解析）。`\n` 是换行，`\\n` 会被渲染成字面反斜杠加 n。
+- 同一 Skill 仓还有 `obsidian-bases` / `obsidian-cli` / `obsidian-markdown` / `defuddle` / `knap` / `obsidian-headless`，涉及 Bases 表格、CLI 批处理、网页转 Markdown 时按需取用。
 

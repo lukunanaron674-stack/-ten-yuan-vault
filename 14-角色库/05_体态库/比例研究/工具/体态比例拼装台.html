@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>体态比例拼装台</title>
+<style>
+:root{--ink:#202428;--muted:#6c757d;--line:#d8dde2;--bg:#edf1f4;--panel:#fff;--accent:#6953d8;--accent2:#eeeaff;--danger:#b84242;--shadow:0 10px 28px #18263412}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:14px/1.45 "Segoe UI","Microsoft YaHei",sans-serif;background:var(--bg)}button,input{font:inherit}button{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:8px;padding:8px 11px;cursor:pointer;transition:.15s}button:hover{border-color:#a69aeb;background:#f8f7ff}button.primary{background:var(--accent);border-color:var(--accent);color:#fff}button.primary:hover{background:#5843c7}button:disabled{opacity:.45;cursor:not-allowed}header{height:64px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:18px;padding:0 18px;box-shadow:0 2px 12px #18263408;position:relative;z-index:5}header h1{font-size:18px;margin:0;font-weight:700;white-space:nowrap}header .sub{color:var(--muted);font-size:12px;margin-left:-10px}.toolbar{display:flex;gap:7px;align-items:center;flex:1;flex-wrap:wrap}.toolbar .spacer{flex:1}.zoom-read{font-variant-numeric:tabular-nums;color:var(--muted);min-width:46px;text-align:center}.app{display:grid;grid-template-columns:220px minmax(500px,1fr) 250px;height:calc(100vh - 64px);min-height:540px}.panel{background:var(--panel);overflow:auto}.left{border-right:1px solid var(--line);padding:16px 12px}.right{border-left:1px solid var(--line);padding:16px 14px}.panel h2{font-size:13px;margin:0 0 10px;text-transform:none}.hint{font-size:12px;color:var(--muted);line-height:1.5;margin:0 0 14px}.section{padding:0 0 15px;margin-bottom:15px;border-bottom:1px solid #edf0f2}.lib-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}.lib-grid button{padding:8px 4px;font-size:12px}.wide{width:100%;margin-bottom:7px}.file-button{position:relative;overflow:hidden}.file-button input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}.center{min-width:0;display:flex;flex-direction:column;overflow:hidden}.stage-tools{height:43px;display:flex;align-items:center;gap:10px;padding:0 14px;border-bottom:1px solid var(--line);background:#f9fafb;color:var(--muted);font-size:12px}.viewport{flex:1;overflow:auto;padding:28px;background-color:#e8edf1;background-image:radial-gradient(#cbd2d9 0.65px,transparent 0.65px);background-size:18px 18px}.frame{position:relative;margin:0 auto;box-shadow:var(--shadow);background:#fff}.board{position:absolute;left:0;top:0;width:1500px;height:920px;transform-origin:top left;overflow:hidden;background-color:#fff;background-image:linear-gradient(#edf0f2 1px,transparent 1px),linear-gradient(90deg,#edf0f2 1px,transparent 1px);background-size:24px 24px;border:1px solid #c8cfd5}.drop-hint{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#9aa3ac;pointer-events:none;font-size:16px}.zone-label{position:absolute;top:16px;color:#a4acb3;font-size:13px;pointer-events:none}.zone-divider{position:absolute;left:520px;top:0;bottom:0;border-left:1px dashed #d4d9de;pointer-events:none}.item{position:absolute;user-select:none;touch-action:none;cursor:move}.item img{display:block;width:100%;height:100%;object-fit:fill;pointer-events:none}.item.selected{outline:1px solid var(--accent);z-index:3}.item .name-tag{position:absolute;top:-21px;left:-1px;font-size:10px;color:#fff;background:var(--accent);padding:1px 5px;border-radius:4px 4px 0 0;white-space:nowrap;max-width:180px;overflow:hidden;text-overflow:ellipsis;pointer-events:none}.handle{position:absolute;width:10px;height:10px;background:white;border:1.5px solid var(--accent);border-radius:50%;z-index:4}.handle.nw{left:-6px;top:-6px;cursor:nwse-resize}.handle.n{left:calc(50% - 5px);top:-6px;cursor:ns-resize}.handle.ne{right:-6px;top:-6px;cursor:nesw-resize}.handle.e{right:-6px;top:calc(50% - 5px);cursor:ew-resize}.handle.se{right:-6px;bottom:-6px;cursor:nwse-resize}.handle.s{left:calc(50% - 5px);bottom:-6px;cursor:ns-resize}.handle.sw{left:-6px;bottom:-6px;cursor:nesw-resize}.handle.w{left:-6px;top:calc(50% - 5px);cursor:ew-resize}.inspector-empty{padding:14px;background:#f7f8fa;border-radius:8px;color:var(--muted);font-size:12px}.field{display:grid;grid-template-columns:54px 1fr;align-items:center;gap:8px;margin:8px 0}.field label{font-size:12px;color:var(--muted)}.field input{width:100%;border:1px solid var(--line);border-radius:6px;padding:6px 7px}.row{display:flex;gap:6px}.row>*{flex:1}.layers{display:flex;flex-direction:column;gap:4px;max-height:34vh;overflow:auto}.layer{width:100%;text-align:left;font-size:12px;padding:7px 8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.layer.active{border-color:var(--accent);background:var(--accent2);color:#4936b2}.footer-note{font-size:11px;color:#77808a;line-height:1.5}.pill{display:inline-block;border-radius:99px;background:#f0eefc;color:#5a47ba;padding:2px 7px;font-size:11px;margin:0 3px 5px 0}.danger{color:var(--danger)}.hidden{display:none!important}@media(max-width:1100px){.app{grid-template-columns:190px minmax(420px,1fr) 220px}.left{padding:12px 9px}.right{padding:12px 10px}header{gap:10px;padding:0 10px}.sub{display:none}}@media(max-width:850px){.app{grid-template-columns:170px minmax(340px,1fr)}.right{display:none}.toolbar{gap:4px}.toolbar button{padding:6px 8px;font-size:12px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>体态比例拼装台</h1><span class="sub">拖图 · 拆件 · 缩放 · 导出</span>
+  <div class="toolbar">
+    <label class="file-button"><button type="button">导入图片</button><input id="fileInput" type="file" accept="image/*,.svg" multiple></label>
+    <button id="addSet" class="primary">放入拆分人偶</button>
+    <button id="undoBtn" title="Ctrl+Z">撤销</button>
+    <span class="spacer"></span>
+    <button id="saveBtn">保存工程</button><label class="file-button"><button type="button">打开工程</button><input id="projectInput" type="file" accept="application/json,.json"></label>
+    <button id="exportBtn" class="primary">导出 PNG</button>
+  </div>
+</header>
+<div class="app">
+  <aside class="panel left">
+    <div class="section">
+      <h2>画布操作</h2>
+      <p class="hint">原图放左侧，比例部件放右侧。可直接把图片拖进画布。</p>
+      <button class="wide" id="clearBtn">清空画布</button>
+      <div class="row"><button id="zoomOut">−</button><button id="fitBtn">适配</button><button id="zoomIn">＋</button></div>
+      <p class="hint" style="margin:8px 0 0">缩放画布：滚轮 / 工具栏。缩放部件：选中后拖角点。</p>
+    </div>
+    <div class="section">
+      <h2>添加独立形体</h2>
+      <p class="hint">每个形体都是独立对象，可移动、拉长、压短、放大或缩小。</p>
+      <div class="lib-grid" id="partsLibrary"></div>
+    </div>
+    <div class="footer-note"><span class="pill">比例待校正</span><span class="pill">无固定测量</span><br>PNG 导出为当前画布；工程文件包含图片数据，可保存后再次打开。</div>
+  </aside>
+  <main class="center">
+    <div class="stage-tools"><span>画布 1500 × 920</span><span>·</span><span>拖动部件移动；拖边角缩放</span><span>·</span><span>Delete 删除选中</span><span class="spacer"></span><span id="status">就绪</span></div>
+    <div class="viewport" id="viewport"><div class="frame" id="frame"><div class="board" id="board"><div class="zone-label" style="left:22px">角色原图区</div><div class="zone-label" style="left:555px">比例部件拼装区</div><div class="zone-divider"></div><div class="drop-hint" id="dropHint">拖入角色原图，或点“放入拆分人偶”开始</div></div></div></div>
+  </main>
+  <aside class="panel right">
+    <div class="section">
+      <h2>选中对象</h2><div id="emptyInspector" class="inspector-empty">点击画布中的图形或图片后，可在这里精确调整位置和大小。</div>
+      <div id="inspector" class="hidden">
+        <div class="field"><label>名称</label><input id="nameField" type="text"></div>
+        <div class="field"><label>X 位置</label><input id="xField" type="number" step="1"></div>
+        <div class="field"><label>Y 位置</label><input id="yField" type="number" step="1"></div>
+        <div class="field"><label>宽度</label><input id="wField" type="number" min="8" step="1"></div>
+        <div class="field"><label>高度</label><input id="hField" type="number" min="8" step="1"></div>
+        <button class="wide danger" id="deleteBtn">删除对象</button>
+        <div class="row"><button id="frontBtn">移到最前</button><button id="backBtn">移到最后</button></div>
+      </div>
+    </div>
+    <div class="section"><h2>对象列表 <span id="layerCount" class="footer-note"></span></h2><div class="layers" id="layers"></div></div>
+    <p class="footer-note">缩放角点可同时改宽高；按住 Shift 拖角点时锁定原始长宽比例。键盘方向键移动所选对象，Shift+方向键移动 10px。</p>
+  </aside>
+</div>
+<script>
+(()=>{
+const W=1500,H=920, board=document.getElementById('board'), frame=document.getElementById('frame'), viewport=document.getElementById('viewport');
+let items=[], selected=null, zoom=.72, dragging=null, history=[]; const els=new Map();
+const defs={
+ '头部':{w:64,h:78,d:'M32 3 C15 3 8 18 9 34 C10 52 20 68 32 75 C44 68 54 52 55 34 C56 18 49 3 32 3 Z'},
+ '颈部':{w:34,h:40,d:'M5 3 Q17 8 29 3 L31 35 Q17 40 3 35 Z'},
+ '躯干':{w:132,h:156,d:'M30 5 C43 0 89 0 102 5 L128 28 L116 64 L108 91 L113 148 Q66 158 19 148 L24 91 L16 64 L4 28 Z'},
+ '骨盆':{w:120,h:76,d:'M12 5 Q60 0 108 5 L116 48 Q60 76 4 48 Z'},
+ '上臂':{w:50,h:106,d:'M13 3 Q25 0 37 4 L44 31 L36 65 L31 102 Q22 108 14 101 L16 67 L7 35 Z'},
+ '前臂':{w:42,h:92,d:'M10 3 Q21 0 32 4 L36 30 L31 56 L29 88 Q20 94 12 88 L14 55 L5 30 Z'},
+ '手掌':{w:38,h:50,d:'M13 5 Q20 0 27 5 L30 22 L35 34 Q35 42 30 43 L28 35 L25 47 Q21 50 19 45 L19 34 L16 47 Q12 49 11 43 L12 33 L9 43 Q5 44 5 37 L9 22 Z'},
+ '大腿':{w:62,h:134,d:'M10 4 Q30 0 52 5 L57 33 L48 68 L43 103 L37 130 Q29 136 20 130 L18 102 L11 68 L5 34 Z'},
+ '小腿':{w:48,h:136,d:'M8 3 Q23 0 39 5 L40 32 L34 63 L31 91 L34 118 L30 132 Q22 137 15 132 L14 112 L17 88 L11 64 L4 34 Z'},
+ '脚掌':{w:78,h:38,d:'M7 7 Q20 4 34 8 L45 19 Q59 22 72 25 Q78 28 75 33 Q73 37 64 36 L13 35 Q5 33 4 27 Z'}
+};
+function svgData(def,flip=false){let shape=`<path d="${def.d}" fill="#dedede" stroke="#252a2e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>`;if(flip)shape=`<g transform="translate(${def.w},0) scale(-1,1)">${shape}</g>`;let svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${def.w}" height="${def.h}" viewBox="0 0 ${def.w} ${def.h}">${shape}</svg>`;return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)}
+function id(){return 'o'+Math.random().toString(36).slice(2,10)}
+function snapshot(){history.push(JSON.stringify(items));if(history.length>40)history.shift();document.getElementById('undoBtn').disabled=!history.length}
+function setZoom(v){zoom=Math.max(.35,Math.min(1.5,v));frame.style.width=(W*zoom)+'px';frame.style.height=(H*zoom)+'px';board.style.transform=`scale(${zoom})`;document.querySelector('.zoom-read')?.remove();document.getElementById('status').textContent=Math.round(zoom*100)+'%'}
+function point(e){const r=board.getBoundingClientRect();return{x:(e.clientX-r.left)/zoom,y:(e.clientY-r.top)/zoom}}
+function addItem(obj,historySave=true){if(historySave)snapshot();const item={id:id(),name:obj.name||'图片',src:obj.src,x:obj.x??80,y:obj.y??80,w:obj.w??200,h:obj.h??200,kind:obj.kind||'image'};items.push(item);selected=item.id;render();return item}
+function render(){board.querySelectorAll('.item').forEach(n=>n.remove());els.clear();items.forEach(it=>{const el=document.createElement('div');el.className='item'+(it.id===selected?' selected':'');el.dataset.id=it.id;Object.assign(el.style,{left:it.x+'px',top:it.y+'px',width:it.w+'px',height:it.h+'px',zIndex:String(2+items.indexOf(it))});const img=document.createElement('img');img.src=it.src;img.alt=it.name;el.appendChild(img);if(it.id===selected){const tag=document.createElement('span');tag.className='name-tag';tag.textContent=it.name;el.appendChild(tag);['nw','n','ne','e','se','s','sw','w'].forEach(k=>{const h=document.createElement('span');h.className='handle '+k;h.dataset.handle=k;el.appendChild(h)})}el.addEventListener('pointerdown',down);board.appendChild(el);els.set(it.id,el)});document.getElementById('dropHint').classList.toggle('hidden',items.length>0);renderInspector();renderLayers()}
+function renderInspector(){const it=items.find(x=>x.id===selected);document.getElementById('emptyInspector').classList.toggle('hidden',!!it);document.getElementById('inspector').classList.toggle('hidden',!it);if(!it)return;for(const [id,val] of [['nameField',it.name],['xField',Math.round(it.x)],['yField',Math.round(it.y)],['wField',Math.round(it.w)],['hField',Math.round(it.h)]])document.getElementById(id).value=val}
+function renderLayers(){const box=document.getElementById('layers');box.innerHTML='';[...items].reverse().forEach(it=>{const b=document.createElement('button');b.className='layer'+(it.id===selected?' active':'');b.textContent=it.name;b.title=it.name;b.onclick=()=>{selected=it.id;render()};box.appendChild(b)});document.getElementById('layerCount').textContent=`${items.length} 个`}
+function down(e){e.stopPropagation();const el=e.currentTarget,it=items.find(x=>x.id===el.dataset.id);selected=it.id;const handle=e.target.dataset.handle;const p=point(e);snapshot();dragging={id:it.id,handle:handle||null,start:p,orig:{x:it.x,y:it.y,w:it.w,h:it.h},ratio:it.w/it.h};render();board.setPointerCapture?.(e.pointerId)}
+function move(e){if(!dragging)return;const it=items.find(x=>x.id===dragging.id);if(!it)return;const p=point(e),dx=p.x-dragging.start.x,dy=p.y-dragging.start.y,h=dragging.handle;if(!h){it.x=dragging.orig.x+dx;it.y=dragging.orig.y+dy}else{let x=dragging.orig.x,y=dragging.orig.y,w=dragging.orig.w,hh=dragging.orig.h;if(h.includes('w')){x+=dx;w-=dx}if(h.includes('e'))w+=dx;if(h.includes('n')){y+=dy;hh-=dy}if(h.includes('s'))hh+=dy;if(w<12){if(h.includes('w'))x=dragging.orig.x+dragging.orig.w-12;w=12}if(hh<12){if(h.includes('n'))y=dragging.orig.y+dragging.orig.h-12;hh=12}if(e.shiftKey&&h.length===2){if(Math.abs(dx)>Math.abs(dy)){hh=w/dragging.ratio;if(h.includes('n'))y=dragging.orig.y+dragging.orig.h-hh}else{w=hh*dragging.ratio;if(h.includes('w'))x=dragging.orig.x+dragging.orig.w-w}}Object.assign(it,{x,y,w,h:hh})}const el=els.get(it.id);if(el)Object.assign(el.style,{left:it.x+'px',top:it.y+'px',width:it.w+'px',height:it.h+'px'})}
+function up(){if(!dragging)return;dragging=null;renderInspector();renderLayers()}
+board.addEventListener('pointermove',move);board.addEventListener('pointerup',up);board.addEventListener('pointercancel',up);board.addEventListener('pointerdown',e=>{if(e.target===board){selected=null;render()}});
+function addPart(name,x,y,flip=false,label){const d=defs[name],src=svgData(d,flip);return {name:label||name,src,x,y,w:d.w,h:d.h,kind:'part'}}
+function addOne(name){const d=defs[name];addItem(addPart(name,760,120,false))}
+const lib=document.getElementById('partsLibrary');Object.keys(defs).forEach(n=>{const b=document.createElement('button');b.textContent=n;b.title='添加一个可独立调整的形体';b.onclick=()=>addOne(n);lib.appendChild(b)});
+document.getElementById('addSet').onclick=()=>{snapshot();const x=1000,y=80;const set=[
+ addPart('头部',x+65,y),addPart('颈部',x+81,y+84),addPart('躯干',x+31,y+130),addPart('骨盆',x+37,y+294),
+ addPart('上臂',x-25,y+145,false,'左上臂'),addPart('上臂',x+165,y+145,true,'右上臂'),addPart('前臂',x-22,y+260,false,'左前臂'),addPart('前臂',x+170,y+260,true,'右前臂'),addPart('手掌',x-19,y+356,false,'左手'),addPart('手掌',x+172,y+356,true,'右手'),
+ addPart('大腿',x+34,y+374,false,'左大腿'),addPart('大腿',x+100,y+374,true,'右大腿'),addPart('小腿',x+39,y+510,false,'左小腿'),addPart('小腿',x+103,y+510,true,'右小腿'),addPart('脚掌',x+26,y+648,false,'左脚'),addPart('脚掌',x+96,y+648,true,'右脚')];set.forEach(p=>{p.id=id();items.push(p)});selected=set[0].id;render()};
+function dataFile(file){return new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(file)})}
+async function importFiles(files,at){let p=at||{x:70,y:70};for(const f of files){if(!f.type.startsWith('image/')&&!f.name.toLowerCase().endsWith('.svg'))continue;const src=await dataFile(f);const im=new Image();await new Promise((res,rej)=>{im.onload=res;im.onerror=rej;im.src=src});let w=im.naturalWidth||240,h=im.naturalHeight||240;const scale=Math.min(1,450/w,700/h);w=Math.max(20,w*scale);h=Math.max(20,h*scale);addItem({name:f.name,src,x:p.x,y:p.y,w,h});p={x:p.x+26,y:p.y+24}}}
+document.getElementById('fileInput').addEventListener('change',e=>importFiles([...e.target.files]));viewport.addEventListener('dragover',e=>{e.preventDefault();viewport.style.outline='2px solid #8a78eb'});viewport.addEventListener('dragleave',()=>viewport.style.outline='');viewport.addEventListener('drop',e=>{e.preventDefault();viewport.style.outline='';const files=[...e.dataTransfer.files];const p=point(e);importFiles(files,p)});
+function bindField(id,key,cast){document.getElementById(id).addEventListener('change',e=>{const it=items.find(x=>x.id===selected);if(!it)return;snapshot();it[key]=cast(e.target.value);render()})}bindField('nameField','name',v=>v);['x','y','w','h'].forEach(k=>bindField(k+'Field',k,v=>Math.max(k==='w'||k==='h'?8:-3000,Number(v)||0)));
+document.getElementById('deleteBtn').onclick=()=>{if(!selected)return;snapshot();items=items.filter(x=>x.id!==selected);selected=null;render()};document.getElementById('clearBtn').onclick=()=>{if(!items.length)return;snapshot();items=[];selected=null;render()};
+document.getElementById('frontBtn').onclick=()=>{const i=items.findIndex(x=>x.id===selected);if(i<0)return;snapshot();const [it]=items.splice(i,1);items.push(it);render()};document.getElementById('backBtn').onclick=()=>{const i=items.findIndex(x=>x.id===selected);if(i<0)return;snapshot();const [it]=items.splice(i,1);items.unshift(it);render()};
+document.getElementById('undoBtn').onclick=()=>{if(!history.length)return;items=JSON.parse(history.pop());if(!items.some(x=>x.id===selected))selected=items.at(-1)?.id||null;render()};
+document.getElementById('zoomIn').onclick=()=>setZoom(zoom+.1);document.getElementById('zoomOut').onclick=()=>setZoom(zoom-.1);document.getElementById('fitBtn').onclick=()=>{const avail=viewport.clientWidth-56;setZoom(Math.min(1.05,avail/W))};viewport.addEventListener('wheel',e=>{if(e.ctrlKey||e.metaKey){e.preventDefault();setZoom(zoom+(e.deltaY<0?.05:-.05))}},{passive:false});
+function download(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+document.getElementById('saveBtn').onclick=()=>{const data={app:'体态比例拼装台',version:1,board:{width:W,height:H},items};download(new Blob([JSON.stringify(data)],{type:'application/json'}),'比例拼装工程.json')};
+document.getElementById('projectInput').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{const d=JSON.parse(await f.text());if(!Array.isArray(d.items))throw Error('无效工程文件');snapshot();items=d.items;selected=items[0]?.id||null;render()}catch(err){alert('无法打开工程：'+err.message)}});
+document.getElementById('exportBtn').onclick=async()=>{const c=document.createElement('canvas');c.width=W*2;c.height=H*2;const ctx=c.getContext('2d');ctx.scale(2,2);ctx.fillStyle='#fff';ctx.fillRect(0,0,W,H);for(const it of items){const im=new Image();im.src=it.src;await new Promise((r,j)=>{im.onload=r;im.onerror=j});ctx.drawImage(im,it.x,it.y,it.w,it.h)}c.toBlob(b=>download(b,'体态比例拼装.png'),'image/png')};
+document.addEventListener('keydown',e=>{const tag=document.activeElement?.tagName;if(tag==='INPUT')return;if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z'){e.preventDefault();document.getElementById('undoBtn').click();return}if(e.key==='Delete'||e.key==='Backspace'){if(selected){document.getElementById('deleteBtn').click();e.preventDefault()}return}const it=items.find(x=>x.id===selected);if(!it)return;const d=e.shiftKey?10:1;if(e.key==='ArrowLeft')it.x-=d;else if(e.key==='ArrowRight')it.x+=d;else if(e.key==='ArrowUp')it.y-=d;else if(e.key==='ArrowDown')it.y+=d;else return;e.preventDefault();const el=els.get(it.id);if(el){el.style.left=it.x+'px';el.style.top=it.y+'px'}renderInspector()});
+setZoom(.72);document.getElementById('undoBtn').disabled=true;render();
+})();
+</script>
+</body>
+</html>
