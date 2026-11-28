@@ -2,7 +2,7 @@ import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
 import {randomUUID} from "node:crypto";
-import {registry,match,makeWorld,enqueue,advance,extractStory,exportVisual} from "./engine.mjs";
+import {registry,match,makeWorld,enqueue,advance,extractStory,exportVisual,registerFeedback} from "./engine.mjs";
 const read=p=>JSON.parse(fs.readFileSync(new URL(p,import.meta.url),"utf8"));
 const data=read("../青山十元数据.json"),rules=read("./rules.json").rules,fixture=read("./fixture.json"),reg=registry(data);
 const token=process.env.QS_AI_LOCAL_TOKEN;
@@ -34,7 +34,8 @@ case "/v1/branch/demo":{const w=makeWorld(reg,b.branch_id,fixture.initial);for(c
 case "/v1/branch/read":out=load(b.branch_id);break;
 case "/v1/relation/match":if(!known(b.source_id)||!known(b.target_id))throw Error("BAD_ENDPOINT");out=match(reg,rules,b.source_id,b.target_id,b.from,b.to);break;
 case "/v1/event/enqueue":{const w=load(b.branch_id);if(b.confirm_sandbox!==true)throw Error("CONFIRM_SANDBOX_REQUIRED");if(!known(b.event?.source_id)||!known(b.event?.target_id)||!known(b.event?.place_id))throw Error("BAD_ENDPOINT");enqueue(reg,rules,w,b.event);save(w);out=w;break}
-case "/v1/clock/advance":{const w=load(b.branch_id);advance(w,b.to);save(w);out=w;break}
+case "/v1/feedback/register":{const w=load(b.branch_id);if(b.confirm_sandbox!==true)throw Error("CONFIRM_SANDBOX_REQUIRED");registerFeedback(reg,rules,w,b.plan);save(w);out=w;break}
+case "/v1/clock/advance":{const w=load(b.branch_id);advance(w,b.to,reg,rules);save(w);out=w;break}
 case "/v1/story/extract":out=extractStory(load(b.branch_id),reg,b.query);break;
 case "/v1/visual/export":{const w=load(b.branch_id);out=exportVisual(extractStory(w,reg,b.query),reg,w);const bindings=w.assets||{};out.assets=out.assets.map(a=>({...a,...(bindings[a.id]||{})}));break}
 case "/v1/asset/bind":{const w=load(b.branch_id);if(!known(b.entity_id)||!["project_id","asset_id"].every(k=>typeof b[k]==="string"&&/^[a-zA-Z0-9_-]{1,128}$/.test(b[k])))throw Error("BAD_ASSET_BINDING");w.assets??={};w.assets[b.entity_id]={project_id:b.project_id,asset_id:b.asset_id,reference_status:"USER_BOUND_WAIT_NATIVE_VERIFY"};save(w);out=w.assets;break}
