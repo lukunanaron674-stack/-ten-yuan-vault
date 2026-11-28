@@ -1,0 +1,163 @@
+{
+  "initial": {
+    "QS21-007": {
+      "location": "QSPLACE-CAND-0001",
+      "resources": {
+        "time": 5
+      },
+      "permissions": [
+        "check"
+      ],
+      "knowledge": [],
+      "variables": {}
+    },
+    "QSP-0001": {
+      "location": "QSPLACE-CAND-0001",
+      "variables": {
+        "reach": 5
+      }
+    },
+    "QS21-063": {
+      "location": "QSPLACE-CAND-0001",
+      "resources": {
+        "time": 5
+      },
+      "permissions": [
+        "check"
+      ],
+      "knowledge": [],
+      "variables": {}
+    },
+    "QSP-0002": {
+      "location": "QSPLACE-CAND-0001",
+      "variables": {
+        "reach": 5
+      }
+    },
+    "QS21-035": {
+      "location": "QSPLACE-CAND-0001",
+      "resources": {
+        "time": 5
+      },
+      "permissions": [
+        "check"
+      ],
+      "knowledge": [],
+      "variables": {}
+    },
+    "QSP-0006": {
+      "location": "QSPLACE-CAND-0001",
+      "variables": {
+        "reach": 5
+      }
+    }
+  },
+  "events": [
+    {
+      "id": "E1",
+      "branch_id": "demo",
+      "source_id": "QS21-007",
+      "target_id": "QSP-0001",
+      "place_id": "QSPLACE-CAND-0001",
+      "rule_id": "XN克ZX",
+      "from": "XN",
+      "to": "ZX",
+      "title": "密谍司核验流程",
+      "mechanism": "沙盒预设：既有记录与多方授权限制即时决定范围",
+      "counterexample": "删除前置授权后，若范围仍下降则不支持关系",
+      "cost_description": "核验耗时一单位",
+      "choice": "执行已有授权核验",
+      "trigger": "目标提出即时决定",
+      "precondition_description": "已有长期流程与可核验记录（沙盒假设）",
+      "review_status": "APPROVED_SANDBOX",
+      "earliest": 0,
+      "deadline": 10,
+      "duration": 2,
+      "depends_on": [],
+      "variable": "reach",
+      "delta": -1,
+      "requires_permissions": [
+        "check"
+      ],
+      "requires_knowledge": [],
+      "cost": {
+        "time": 1
+      },
+      "propagate": [
+        {
+          "target": "QS21-035",
+          "knowledge": "notice",
+          "delay": 3
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "branch_id": "demo",
+      "source_id": "QS21-063",
+      "target_id": "QSP-0002",
+      "place_id": "QSPLACE-CAND-0001",
+      "rule_id": "XN克ZX",
+      "from": "XN",
+      "to": "ZX",
+      "title": "陈家堂议核验",
+      "mechanism": "沙盒预设：既有记录与多方授权限制即时决定范围",
+      "counterexample": "删除前置授权后，若范围仍下降则不支持关系",
+      "cost_description": "核验耗时一单位",
+      "choice": "执行已有授权核验",
+      "trigger": "目标提出即时决定",
+      "precondition_description": "已有长期流程与可核验记录（沙盒假设）",
+      "review_status": "APPROVED_SANDBOX",
+      "earliest": 0,
+      "deadline": 10,
+      "duration": 2,
+      "depends_on": [],
+      "variable": "reach",
+      "delta": -1,
+      "requires_permissions": [
+        "check"
+      ],
+      "requires_knowledge": [],
+      "cost": {
+        "time": 1
+      },
+      "propagate": []
+    },
+    {
+      "id": "E3",
+      "branch_id": "demo",
+      "source_id": "QS21-035",
+      "target_id": "QSP-0006",
+      "place_id": "QSPLACE-CAND-0001",
+      "rule_id": "XN克ZX",
+      "from": "XN",
+      "to": "ZX",
+      "title": "边军联签核验",
+      "mechanism": "沙盒预设：既有记录与多方授权限制即时决定范围",
+      "counterexample": "删除前置授权后，若范围仍下降则不支持关系",
+      "cost_description": "核验耗时一单位",
+      "choice": "执行已有授权核验",
+      "trigger": "目标提出即时决定",
+      "precondition_description": "已有长期流程与可核验记录（沙盒假设）",
+      "review_status": "APPROVED_SANDBOX",
+      "earliest": 0,
+      "deadline": 10,
+      "duration": 2,
+      "depends_on": [],
+      "variable": "reach",
+      "delta": -1,
+      "requires_permissions": [
+        "check"
+      ],
+      "requires_knowledge": [
+        "notice"
+      ],
+      "cost": {
+        "time": 1
+      },
+      "propagate": []
+    }
+  ],
+  "place": "QSPLACE-CAND-0001",
+  "focus": "QSP-0001"
+}
