@@ -99,6 +99,136 @@
       "text": "## 本地执行门 WAIT\nRelation Weaver 独立Vault导入；Hermes/本地模型调用；LibTV文本节点导出\n真实UI、生成及持久化未测试",
       "color": "1",
       "type": "text"
+    },
+    {
+      "id": "qsautohub20261128",
+      "type": "text",
+      "x": 2280,
+      "y": 0,
+      "width": 560,
+      "height": 250,
+      "text": "# 十元自主行为与世界历史｜问题系统\n记忆 × 处境 × 目标 × 十元关系 → 行为候选 → 世界裁决 → 事件 → 历史 → 故事 → 视觉。\n10/10 公开资料初读与转译；源码深读、实验及验收 0/10。研究候选，不改理论正本。",
+      "color": "5"
+    },
+    {
+      "id": "qsautocore20261128",
+      "type": "text",
+      "x": 2280,
+      "y": 320,
+      "width": 560,
+      "height": 410,
+      "text": "## 核心：人物为什么这样行动？\n观察→检索亲历记忆（知情边界）→目标与处境→十元关系候选→选择/行动/代价→世界裁决→状态变化→记忆与关系反馈。\n稳定设定与当下感受分离；十元不是硬编码人格。AI仅API提案，非AI裁决；原历史不改。\n对照：固定三项，逐项替换记忆/处境/目标/十元，记录无效、反例和替代解释。",
+      "color": "2"
+    },
+    {
+      "id": "qsautostatus20261128",
+      "type": "text",
+      "x": 2280,
+      "y": 800,
+      "width": 560,
+      "height": 470,
+      "text": "## 现有工程与研究门\nR01–03 数据/API/规则原型；R04–05 引擎39/39隔离回归；R06 桥接11/11 mock，非全量回归。\nR07–08 真实模型/Relation Weaver/LibTV接口、素材、节点、重启和生产验收待本机。\n研究顺序 A01–04→A05–08→A09–10。每项需源码机制定位、对照实验、失败证据、复验回执才关闭。\n主工单674-354研究，674-342接入。[[青山库_十元版/README]]",
+      "color": "1"
+    },
+    {
+      "id": "qsauto_a01",
+      "type": "text",
+      "x": 1660,
+      "y": 320,
+      "width": 560,
+      "height": 320,
+      "text": "## Q-A01｜记忆与反思\n状态：资料初读完成／源码深读及实验待做\n来源：[Generative Agents](https://github.com/joonspk-research/generative_agents)\n学到：按相关性、时效、重要性检索记忆并反思、规划\n吸收：亲历事件ID、知情边界、当下处境和十元关系共同形成行动候选\n验收：固定处境，换记忆应改变选择；未见事件不可知",
+      "color": "3"
+    },
+    {
+      "id": "qsauto_a02",
+      "type": "text",
+      "x": 1660,
+      "y": 690,
+      "width": 560,
+      "height": 320,
+      "text": "## Q-A02｜目标与行动规划\n状态：资料初读完成／源码深读及实验待做\n来源：[ReGoap](https://github.com/luxkun/ReGoap)\n学到：目标、状态、前置条件、行动效果与路径规划\n吸收：目标、代价、预期状态、失败替代；十元解释不替代资源约束\n验收：同目标改变权限或资源后能重规划",
+      "color": "3"
+    },
+    {
+      "id": "qsauto_a03",
+      "type": "text",
+      "x": 1660,
+      "y": 1060,
+      "width": 560,
+      "height": 320,
+      "text": "## Q-A03｜处境与世界裁决\n状态：资料初读完成／源码深读及实验待做\n来源：[Concordia](https://github.com/google-deepmind/concordia)\n学到：角色提议行动，GM裁决环境及结果\n吸收：AI通过API提案，非AI引擎核验位置、权限、资源、知识与规则\n验收：非法动作拒绝；竞争资源不双重占用",
+      "color": "3"
+    },
+    {
+      "id": "qsauto_a04",
+      "type": "text",
+      "x": 1660,
+      "y": 1430,
+      "width": 560,
+      "height": 320,
+      "text": "## Q-A04｜社会关系与群体\n状态：资料初读完成／源码深读及实验待做\n来源：[AgentSociety](https://github.com/tsinghua-fib-lab/agentsociety)\n学到：LLM代理结合社会环境研究个体与群体\n吸收：人物×人物、人物×物理/社会场景；十元感受候选、组织规则分账\n验收：换组织规则测群体变化；共现不证明生克补",
+      "color": "3"
+    },
+    {
+      "id": "qsauto_a05",
+      "type": "text",
+      "x": 1660,
+      "y": 1800,
+      "width": 560,
+      "height": 320,
+      "text": "## Q-A05｜多代理并行\n状态：资料初读完成／源码深读及实验待做\n来源：[Mesa](https://github.com/mesa/mesa)\n学到：代理集合、空间、调度、数据采集\n吸收：个人/组织/地方/世界分层并行，采集状态变化\n验收：3组织+10人物，比较不同初始条件及随机种子",
+      "color": "3"
+    },
+    {
+      "id": "qsauto_a06",
+      "type": "text",
+      "x": 2900,
+      "y": 320,
+      "width": 560,
+      "height": 320,
+      "text": "## Q-A06｜世界时钟及资源\n状态：资料初读完成／源码深读及实验待做\n来源：[SimPy](https://simpy.readthedocs.io/en/stable/)\n学到：离散事件、共享资源、等待和超时\n吸收：复用JS时钟，吸收队列、锁、资源归还、延迟机制\n验收：竞争、等待、失败与超期可复现",
+      "color": "4"
+    },
+    {
+      "id": "qsauto_a07",
+      "type": "text",
+      "x": 2900,
+      "y": 690,
+      "width": 560,
+      "height": 320,
+      "text": "## Q-A07｜长期历史涌现\n状态：资料初读完成／源码深读及实验待做\n来源：[Living World](https://github.com/mandrille/living-world)\n学到：人口、经济、政治、角色生涯与历史模拟\n吸收：个人目标与组织压力双向反馈，事件体量和影响力分账\n验收：30天沙盒，影响可追溯且无凭空资源",
+      "color": "4"
+    },
+    {
+      "id": "qsauto_a08",
+      "type": "text",
+      "x": 2900,
+      "y": 1060,
+      "width": 560,
+      "height": 320,
+      "text": "## Q-A08｜历史分支与回放\n状态：资料初读完成／源码深读及实验待做\n来源：[Event Sourcing](https://github.com/pyeventsourcing/eventsourcing)\n学到：事件序列重建状态、快照和回放\n吸收：事件ID、前后状态、规则版本、来源、种子、裁决；正史只读\n验收：重播一致、重启幂等、分支无污染",
+      "color": "4"
+    },
+    {
+      "id": "qsauto_a09",
+      "type": "text",
+      "x": 2900,
+      "y": 1430,
+      "width": 560,
+      "height": 320,
+      "text": "## Q-A09｜多视角故事提取\n状态：资料初读完成／源码深读及实验待做\n来源：[DF Storyteller](https://github.com/Been012/df-storyteller)\n学到：人物、地点、组织、事件交叉链接与历史浏览，不是自动故事写作\n吸收：主体/时段/五维主题/体量筛选，区分包含、传播与因果\n验收：小满、陈迹、李玄同史不矛盾；无证据不编造",
+      "color": "4"
+    },
+    {
+      "id": "qsauto_a10",
+      "type": "text",
+      "x": 2900,
+      "y": 1800,
+      "width": 560,
+      "height": 320,
+      "text": "## Q-A10｜叙事分支与视觉交接\n状态：资料初读完成／源码深读及实验待做\n来源：[ink](https://github.com/inkle/ink)\n学到：变量驱动分支叙事、选择和状态\n吸收：动态链→人物/场景/画风描述词→LibTV文/图/视频，保留素材及事件ID\n验收：分支可回放；R07/08真实节点、素材、图视频验收",
+      "color": "4"
     }
   ],
   "edges": [
@@ -185,6 +315,108 @@
       "fromSide": "bottom",
       "toNode": "local",
       "toSide": "top"
+    },
+    {
+      "id": "qsauto_e0",
+      "fromNode": "root",
+      "fromSide": "right",
+      "toNode": "qsautohub20261128",
+      "toSide": "left",
+      "label": "研究升级"
+    },
+    {
+      "id": "qsauto_e1",
+      "fromNode": "qsautohub20261128",
+      "fromSide": "bottom",
+      "toNode": "qsautocore20261128",
+      "toSide": "top"
+    },
+    {
+      "id": "qsauto_e2",
+      "fromNode": "qsautocore20261128",
+      "fromSide": "bottom",
+      "toNode": "qsautostatus20261128",
+      "toSide": "top"
+    },
+    {
+      "id": "qsauto_e3",
+      "fromNode": "qsautocore20261128",
+      "fromSide": "left",
+      "toNode": "qsauto_a01",
+      "toSide": "right",
+      "label": "研究"
+    },
+    {
+      "id": "qsauto_e4",
+      "fromNode": "qsautocore20261128",
+      "fromSide": "left",
+      "toNode": "qsauto_a02",
+      "toSide": "right",
+      "label": "研究"
+    },
+    {
+      "id": "qsauto_e5",
+      "fromNode": "qsautocore20261128",
+      "fromSide": "left",
+      "toNode": "qsauto_a03",
+      "toSide": "right",
+      "label": "研究"
+    },
+    {
+      "id": "qsauto_e6",
+      "fromNode": "qsautocore20261128",
+      "fromSide": "left",
+      "toNode": "qsauto_a04",
+      "toSide": "right",
+      "label": "研究"
+    },
+    {
+      "id": "qsauto_e7",
+      "fromNode": "qsautocore20261128",
+      "fromSide": "left",
+      "toNode": "qsauto_a05",
+      "toSide": "right",
+      "label": "研究"
+    },
+    {
+      "id": "qsauto_e8",
+      "fromNode": "qsautocore20261128",
+      "fromSide": "right",
+      "toNode": "qsauto_a06",
+      "toSide": "left",
+      "label": "研究"
+    },
+    {
+      "id": "qsauto_e9",
+      "fromNode": "qsautocore20261128",
+      "fromSide": "right",
+      "toNode": "qsauto_a07",
+      "toSide": "left",
+      "label": "研究"
+    },
+    {
+      "id": "qsauto_e10",
+      "fromNode": "qsautocore20261128",
+      "fromSide": "right",
+      "toNode": "qsauto_a08",
+      "toSide": "left",
+      "label": "研究"
+    },
+    {
+      "id": "qsauto_e11",
+      "fromNode": "qsautocore20261128",
+      "fromSide": "right",
+      "toNode": "qsauto_a09",
+      "toSide": "left",
+      "label": "研究"
+    },
+    {
+      "id": "qsauto_e12",
+      "fromNode": "qsautocore20261128",
+      "fromSide": "right",
+      "toNode": "qsauto_a10",
+      "toSide": "left",
+      "label": "研究"
     }
   ]
 }
