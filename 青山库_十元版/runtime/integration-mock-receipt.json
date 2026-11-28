@@ -1,0 +1,182 @@
+{
+  "scope": "fetched repository engine/runtime/API core/plugin; simulated Node HTTP handler/fs, Obsidian DOM and model; not actual Node listener or user PC",
+  "checks": [
+    {
+      "name": "health full registry",
+      "pass": true
+    },
+    {
+      "name": "auth rejection",
+      "pass": true
+    },
+    {
+      "name": "create isolated branch",
+      "pass": true
+    },
+    {
+      "name": "duplicate branch rejection",
+      "pass": true
+    },
+    {
+      "name": "three histories and expired",
+      "pass": true
+    },
+    {
+      "name": "story extraction",
+      "pass": true
+    },
+    {
+      "name": "asset association candidate",
+      "pass": true
+    },
+    {
+      "name": "text image video handoff",
+      "pass": true
+    },
+    {
+      "name": "asset association propagated",
+      "pass": true
+    },
+    {
+      "name": "AI candidate no commit",
+      "pass": true
+    },
+    {
+      "name": "fake source rejected",
+      "pass": true
+    },
+    {
+      "name": "restart readback simulated disk",
+      "pass": true
+    },
+    {
+      "name": "plugin reads registry",
+      "pass": true
+    },
+    {
+      "name": "plugin extracts story",
+      "pass": true
+    },
+    {
+      "name": "plugin opens separate LibTV view",
+      "pass": true
+    },
+    {
+      "name": "plugin handoff real IDs",
+      "pass": true
+    },
+    {
+      "name": "no notices",
+      "pass": true
+    }
+  ],
+  "story": {
+    "branch_id": "trial",
+    "focus_id": "QSP-0001",
+    "focus": "陈迹",
+    "theme": "空间",
+    "scale": "个人",
+    "start": 0,
+    "end": 10,
+    "events": [
+      {
+        "id": "E1",
+        "tick": 2,
+        "title": "密谍司核验流程",
+        "source": "密谍司",
+        "target": "陈迹",
+        "place": "都司府门禁",
+        "rule_id": "XN克ZX",
+        "choice": "执行已有授权核验",
+        "cost": "核验耗时一单位",
+        "mechanism": "沙盒预设：既有记录与多方授权限制即时决定范围",
+        "variable": "reach",
+        "before": 5,
+        "after": 4,
+        "depends_on": [],
+        "background": false
+      }
+    ],
+    "story": "D2 密谍司核验流程：密谍司→陈迹，沙盒预设：既有记录与多方授权限制即时决定范围；reach 5→4。",
+    "status": "STRUCTURAL_DRAFT",
+    "authority": "SANDBOX_ONLY",
+    "human_F3": null
+  },
+  "visual": {
+    "schema": "QS_LIBTV_HANDOFF_V1",
+    "branch_id": "trial",
+    "assets": [
+      {
+        "id": "QS21-007",
+        "name": "密谍司",
+        "kind": "social",
+        "asset_id": null,
+        "reference_status": "WAIT_ASSET_BINDING"
+      },
+      {
+        "id": "QSP-0001",
+        "name": "陈迹",
+        "kind": "person",
+        "asset_id": "demo-asset",
+        "reference_status": "USER_BOUND_WAIT_NATIVE_VERIFY",
+        "project_id": "demo-project"
+      },
+      {
+        "id": "QSPLACE-CAND-0001",
+        "name": "都司府门禁",
+        "kind": "place",
+        "asset_id": null,
+        "reference_status": "WAIT_ASSET_BINDING"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "E1-text",
+        "kind": "text",
+        "x": 0,
+        "y": 0,
+        "text": "密谍司核验流程\n沙盒预设：既有记录与多方授权限制即时决定范围\nXN克ZX\nE1",
+        "source_event": "E1",
+        "status": "READY_TEXT"
+      },
+      {
+        "id": "E1-image",
+        "kind": "image",
+        "x": 0,
+        "y": 270,
+        "text": "",
+        "source_event": "E1",
+        "status": "WAIT_NATIVE_GENERATION"
+      },
+      {
+        "id": "E1-video",
+        "kind": "video",
+        "x": 0,
+        "y": 540,
+        "text": "",
+        "source_event": "E1",
+        "status": "WAIT_NATIVE_GENERATION"
+      }
+    ],
+    "edges": [
+      {
+        "from": "E1-text",
+        "to": "E1-image"
+      },
+      {
+        "from": "E1-image",
+        "to": "E1-video"
+      }
+    ],
+    "authority": "HANDOFF_NOT_NATIVE_LIBTV_SCHEMA"
+  },
+  "source_shas": {
+    "runtime/engine.mjs": "83bbd83ab490699ed13dc6a2f7110562e3167b7e",
+    "runtime/server.mjs": "cdc6b91e9bc389cd30edbee382517763c2348b23",
+    "runtime/fixture.json": "8acf60673d4895ebb01335117f0a4a641ce37d6b",
+    "runtime/rules.json": "065f5fb82511fc35301880a9f4a6c6fa1c25e956",
+    "青山十元数据.json": "bb21807e72294264750e47ba859fc4ef7a6b6dcd",
+    "plugin/main.js": "0bd1145c9eb628459792d9db5fd05a0dcff1f3a3",
+    "api/core.mjs": "4b8858117a546eb1849aebc32f9e02131588c950"
+  }
+}
