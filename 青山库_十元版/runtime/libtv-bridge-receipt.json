@@ -1,0 +1,49 @@
+{
+  "scope": "mock adapter only; no native endpoint invoked; no assets imported or renders made",
+  "checks": [
+    {
+      "name": "reject missing adapter",
+      "pass": true
+    },
+    {
+      "name": "reject wrong project",
+      "pass": true
+    },
+    {
+      "name": "reject dangling edge",
+      "pass": true
+    },
+    {
+      "name": "two asset references",
+      "pass": true
+    },
+    {
+      "name": "three node types",
+      "pass": true
+    },
+    {
+      "name": "two verified edges",
+      "pass": true
+    },
+    {
+      "name": "generation disabled",
+      "pass": true
+    },
+    {
+      "name": "asset IDs supplied to image node",
+      "pass": true
+    },
+    {
+      "name": "idempotent repeat",
+      "pass": true
+    },
+    {
+      "name": "cross-project asset rejected",
+      "pass": true
+    },
+    {
+      "name": "missing readback rejected",
+      "pass": true
+    }
+  ]
+}
