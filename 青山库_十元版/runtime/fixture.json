@@ -89,7 +89,12 @@
           "knowledge": "notice",
           "delay": 3
         }
-      ]
+      ],
+      "themes": [
+        "因果",
+        "空间"
+      ],
+      "scale": "组织"
     },
     {
       "id": "E2",
@@ -121,7 +126,11 @@
       "cost": {
         "time": 1
       },
-      "propagate": []
+      "propagate": [],
+      "themes": [
+        "本体"
+      ],
+      "scale": "个人"
     },
     {
       "id": "E3",
@@ -155,7 +164,12 @@
       "cost": {
         "time": 1
       },
-      "propagate": []
+      "propagate": [],
+      "themes": [
+        "因果"
+      ],
+      "scale": "个人",
+      "parent_id": "E1"
     }
   ],
   "place": "QSPLACE-CAND-0001",
