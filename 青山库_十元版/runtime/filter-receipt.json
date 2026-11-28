@@ -1,0 +1,55 @@
+{
+  "scope": "JS isolate exact patched functions; tags are explicit test hypotheses, no independent semantic inference",
+  "checks": [
+    {
+      "name": "theme filter includes matching",
+      "pass": true
+    },
+    {
+      "name": "theme filter excludes wrong",
+      "pass": true
+    },
+    {
+      "name": "scale filter excludes wrong",
+      "pass": true
+    },
+    {
+      "name": "missing tags not fabricated",
+      "pass": true
+    },
+    {
+      "name": "explicit information source survives",
+      "pass": true
+    },
+    {
+      "name": "containment distinct",
+      "pass": true
+    },
+    {
+      "name": "background stays labelled",
+      "pass": true
+    },
+    {
+      "name": "no canonical claim",
+      "pass": true
+    },
+    {
+      "name": "reject same scale parent",
+      "pass": true
+    }
+  ],
+  "links": [
+    {
+      "from": "E1",
+      "to": "E3",
+      "kind": "INFORMATION_RECEIPT_NOT_CAUSAL_PROOF"
+    },
+    {
+      "from": "E1",
+      "to": "E3",
+      "kind": "CONTAINMENT_NOT_CAUSAL"
+    }
+  ],
+  "engine_commit": "986476163110f9b747014e221e2f8b02419e5cdd",
+  "fixture_commit": "2a9839211e8c32e756f66c4ef16dd3be41490ff7"
+}
