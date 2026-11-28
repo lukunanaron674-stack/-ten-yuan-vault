@@ -5,3 +5,16 @@ const read=p=>JSON.parse(fs.readFileSync(new URL(p,import.meta.url),"utf8"));
 const data=read("../青山十元数据.json"),rules=read("./rules.json").rules,fixture=read("./fixture.json"),reg=registry(data);
 const {initial,events,focus}=fixture,w=makeWorld(reg,"demo",initial);events.forEach(e=>enqueue(reg,rules,w,e));enqueue(reg,rules,w,{...events[2],id:"E4",requires_knowledge:["never"],deadline:4});advance(w,10);
 assert.equal(Object.keys(reg).length,269);assert.equal(rules.length,30);assert.equal(match(reg,rules,events[0].source_id,events[0].target_id,"ZN","XN")[0].executable,false);assert.equal(w.history.find(e=>e.id==="E1").start,w.history.find(e=>e.id==="E2").start);assert.equal(w.history.find(e=>e.id==="E3").start,5);assert.equal(w.queue.find(e=>e.id==="E4").status,"EXPIRED");assert.equal(w.history.length,3);assert.equal(w.tick,10);assert.equal(w.states[events[0].target_id].variables.reach,4);assert.equal(w.states[events[0].source_id].resources.time,4);const s=extractStory(w,reg,{focus_id:focus,start:0,end:10});assert.equal(s.events.length,1);assert.equal(s.events[0].id,"E1");assert.equal(exportVisual(s,reg,w).nodes.length,3);assert.deepEqual(JSON.parse(JSON.stringify(w)),w);assert.throws(()=>makeWorld(reg,"canon"));assert.throws(()=>match(reg,rules,"fake",focus,"XN","ZX"));assert.throws(()=>enqueue(reg,rules,makeWorld(reg,"demo",initial),{...events[0],review_status:"AI_PROPOSAL_ONLY"}));assert.throws(()=>enqueue(reg,rules,makeWorld(reg,"demo",initial),{...events[0],delta:1}));assert.throws(()=>enqueue(reg,rules,makeWorld(reg,"demo",initial),{...events[0],rule_id:"ZN克XN",from:"ZN",to:"XN"}));console.log("runtime assertions passed");
+
+const q=(focus_id,theme,scale)=>extractStory(w,reg,{focus_id,theme,scale,start:0,end:10});
+assert.equal(q(focus,"空间","组织").events.length,1);
+assert.equal(q(focus,"本体","组织").events.length,0);
+assert.equal(q(focus,"空间","个人").events.length,0);
+assert.equal(q(focus,"命运","组织").status,"WAIT_MATCHING_HISTORY");
+const chain=q(events[2].target_id,"因果","个人");
+assert.ok(chain.links.some(e=>e.from==="E1"&&e.to==="E3"&&e.kind==="INFORMATION_RECEIPT_NOT_CAUSAL_PROOF"));
+assert.ok(chain.links.some(e=>e.kind==="CONTAINMENT_NOT_CAUSAL"));
+assert.ok(chain.events.some(e=>e.id==="E1"&&e.background));
+assert.equal(chain.authority,"SANDBOX_ONLY");
+const wrong=makeWorld(reg,"demo",initial);enqueue(reg,rules,wrong,events[1]);assert.throws(()=>enqueue(reg,rules,wrong,{...events[2],parent_id:"E2"}),/BAD_PARENT_SCALE/);
+console.log("9 targeted filter/link assertions passed");
