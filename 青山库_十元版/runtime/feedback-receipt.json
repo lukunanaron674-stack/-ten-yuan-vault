@@ -1,0 +1,119 @@
+{
+  "scope": "exact patched JS functions; explicit preapproved sandbox template, not inferred real-world causality; no actual local model",
+  "checks": [
+    {
+      "name": "duplicate template rejected",
+      "pass": true
+    },
+    {
+      "name": "unapproved template rejected",
+      "pass": true
+    },
+    {
+      "name": "armed branch cannot advance without registry",
+      "pass": true
+    },
+    {
+      "name": "downward auto enqueue",
+      "pass": true
+    },
+    {
+      "name": "upward auto enqueue",
+      "pass": true
+    },
+    {
+      "name": "threshold not met",
+      "pass": true
+    },
+    {
+      "name": "ordinary rules still constrain",
+      "pass": true
+    },
+    {
+      "name": "feedback trace",
+      "pass": true
+    },
+    {
+      "name": "no duplicate after same tick replay",
+      "pass": true
+    },
+    {
+      "name": "story preserves explicit feedback link",
+      "pass": true
+    },
+    {
+      "name": "serialized branch does not replay feedback",
+      "pass": true
+    }
+  ],
+  "history": [
+    {
+      "id": "E1",
+      "start": 0,
+      "end": 2,
+      "scale": "组织",
+      "feedback_origin": null
+    },
+    {
+      "id": "E2",
+      "start": 0,
+      "end": 2,
+      "scale": "个人",
+      "feedback_origin": null
+    },
+    {
+      "id": "F1-child",
+      "start": 3,
+      "end": 5,
+      "scale": "个人",
+      "feedback_origin": {
+        "plan_id": "F1",
+        "source_event_id": "E1",
+        "direction": "DOWN",
+        "observed": 4,
+        "op": "lte",
+        "threshold": 4
+      }
+    },
+    {
+      "id": "E3",
+      "start": 5,
+      "end": 7,
+      "scale": "个人",
+      "feedback_origin": null
+    },
+    {
+      "id": "F3-parent",
+      "start": 8,
+      "end": 10,
+      "scale": "组织",
+      "feedback_origin": {
+        "plan_id": "F3",
+        "source_event_id": "E3",
+        "direction": "UP",
+        "observed": 4,
+        "op": "lte",
+        "threshold": 4
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "F1",
+      "status": "ENQUEUED",
+      "direction": "DOWN"
+    },
+    {
+      "id": "F2",
+      "status": "NOT_TRIGGERED",
+      "direction": "DOWN"
+    },
+    {
+      "id": "F3",
+      "status": "ENQUEUED",
+      "direction": "UP"
+    }
+  ],
+  "engine_commit": "9685596c3170cad96ee035fa625c28ec06f50585",
+  "server_commit": "5f462cc5468596ff9d0c750ed2294666440b4765"
+}
