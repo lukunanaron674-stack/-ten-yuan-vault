@@ -1,0 +1,74 @@
+{
+  "nodes": [
+    {
+      "id": "g1",
+      "type": "group",
+      "label": "LibTV 推进｜H3 换脸 LoRA 接入 L2-L3",
+      "x": -40,
+      "y": -100,
+      "width": 700,
+      "height": 2560
+    },
+    {
+      "id": "n1",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 620,
+      "height": 250,
+      "text": "# 目标\n\n在 LibTV 本地 H3 链路里加一层**换脸 LoRA**，让「续接 / 重做」镜头能拿一段引导视频的表演，套上雪绒已验证的脸。\n\n解决的是雪绒短片最贵的老问题：跨镜脸漂移。\n\n映射阶段：**L2 分镜首帧 → L3 视频出片**之间的身份传递环节。"
+    },
+    {
+      "id": "n2",
+      "type": "text",
+      "x": 0,
+      "y": 290,
+      "width": 620,
+      "height": 380,
+      "text": "# 进度\n\n| 环节 | 状态 |\n|---|---|\n| LoRA 选型 | ✅ akatz-ai `MiniMax-H3-Character-Swap-LoRA` v1.5 |\n| 权重落地 | ✅ 155,110,792 B，SHA256 `8f2c3c3e…5218f` 全匹配 |\n| ComfyUI 识别 | ✅ 已出现在 `LoraLoaderModelOnly` 列表 |\n| 代码接线 | ✅ `comfyui.ts` 新增节点 `143`（142→143 串联） |\n| 单图链路实测 | ✅ 480×864 / 39f / 28.1s |\n| 引导视频链路实测 | ✅ 640×1152 / 73f / 45.0s |\n| 生产可用 | ⏸ 待真实异体素材验证 |\n\n路径：`C:\\ComfyUI_portable\\ComfyUI_windows_portable\\ComfyUI\\models\\loras\\h3_character_swap_v1.5.safetensors`"
+    },
+    {
+      "id": "n3",
+      "type": "text",
+      "x": 0,
+      "y": 710,
+      "width": 620,
+      "height": 320,
+      "text": "# 当前唯一 NX\n\n**换脸 LoRA 到底是在「换」，还是只是「守」？**\n\n两轮实测的引导片本身就是雪绒，只能证明身份与表演没崩，**不能证明能把 A 的脸换成 B**。\n\n判定方法：找一段异体真人短片（脸明显不是雪绒）当引导视频，跑同一链路，看输出是否变成雪绒且保留原表演。素材未到位前，本卡不宣称「换脸可用」。"
+    },
+    {
+      "id": "n4",
+      "type": "text",
+      "x": 0,
+      "y": 1070,
+      "width": 620,
+      "height": 560,
+      "text": "# 接线方式\n\n## 触发条件（自动）\n`(续接 || 重做) && 参考图数量 > 0` 才注入换脸 LoRA。\n\n理由：该 LoRA 是 Ref2VA 家族、guide-latent 训练，训练分布就是「引导视频 + 角色图」。纯图生视频强上会偏离分布。\n\n## 三态覆盖\n`settings.videoModel` 写成 `unet|lora|lora2` 三段：\n\n- 第三段不写 → 自动判定\n- 写 `off` / `none` / `0` → 强制关\n- 写文件名 → 强制开\n\n## 强度\n默认 `0.8`（`DEFAULTS.lora2Strength`）。官方建议起手 1.0，0.8 是本机实测更稳的起点，未做扫描。\n\n## 提示词\nLoRA 启用时自动在 prompt 首位注入 `body_swap: subject_definitions: …`，明确「脸/发/肤色/体型听参考图，场景/镜头/姿态/服装听引导视频」。"
+    },
+    {
+      "id": "n5",
+      "type": "text",
+      "x": 0,
+      "y": 1670,
+      "width": 620,
+      "height": 560,
+      "text": "# 坑位清单 · 勿重复踩\n\n1. **lora_name 写不存在 = 全批 400**\n`/prompt` 直接拒绝整个工作流，不是降级运行。所以代码里先查 `object_info` 再注入，查不到就跳过并 warn。\n\n2. **别用 Hailuo 2.3 的换脸 LoRA**\n`character-swap-LoRA-for-MiniMax-Hailuo-2-3` 是另一个底座，H3 上不成立。只认 ref2va / H3 标签的权重。\n\n3. **引导视频必须与目标同画幅**\n引导帧不经过 ImageScale，直接进 `MiniMaxH3AddGuide`。640×1152 的片子配 480×864 的 latent 会变形。\n\n4. **HuggingFace 直连不通**\n本机代理实际监听 `127.0.0.1:7987`（7890 没起）。curl 必须带 `--proxy http://127.0.0.1:7987`，且要跳出沙箱。\n\n5. **LibTV Studio 无热重载**\n守护脚本用 `tsx server/index.ts` 启动，改代码必须重启进程；守护会在 12 秒内自动拉起。\n\n6. **续接提示词与换脸提示词会打架**\n旧文案「服装一律延续上一段视频」与换脸模板「服装听参考图」冲突，已统一为「服装听引导视频」，改 prompt 时别再把两条写反。"
+    },
+    {
+      "id": "n6",
+      "type": "text",
+      "x": 0,
+      "y": 2270,
+      "width": 620,
+      "height": 190,
+      "text": "# 阅读规则\n\n本卡只记**换脸 LoRA 这条支线**的状态、接线与坑位。\n\n上层阶段统筹看 `LibTV推进_正面立绘_L1-L4_20261127.canvas`；ComfyUI 生图/视频的通用问题看 `H3视频生产问题.canvas`。\n\n推进顺序：先补异体引导片 → 再做强度扫描（0.6 / 0.8 / 1.0）→ 通过后回到 L3 批量出片。"
+    }
+  ],
+  "edges": [
+    { "id": "e1", "fromNode": "n1", "fromSide": "bottom", "toNode": "n2", "toSide": "top" },
+    { "id": "e2", "fromNode": "n2", "fromSide": "bottom", "toNode": "n3", "toSide": "top" },
+    { "id": "e3", "fromNode": "n3", "fromSide": "bottom", "toNode": "n4", "toSide": "top" },
+    { "id": "e4", "fromNode": "n4", "fromSide": "bottom", "toNode": "n5", "toSide": "top" },
+    { "id": "e5", "fromNode": "n5", "fromSide": "bottom", "toNode": "n6", "toSide": "top" }
+  ]
+}
