@@ -6,7 +6,7 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
-from layout import layout,validate,within,audit,relationship_audit
+from layout import layout,validate,within,audit,relationship_audit,relationship_plan
 
 
 def fixture():
@@ -104,6 +104,37 @@ def test_relationship_audit():
         staging.write_text('---\nstatus: STAGING\n---\n# Proposal\n\n## 子问题 SUB\n- SUB-01-03 candidate\n',encoding='utf-8')
         proposed=relationship_audit(canvas,[staging])
         assert proposed['relations'][0]['certainty']=='candidate'
+
+    graph={'nodes':[{'id':'g2av','type':'text','x':0,'y':0,'width':500,'height':150,'text':'G2-AV | Avatar goal'},
+                    {'id':'qroot','type':'text','x':0,'y':250,'width':500,'height':150,'text':'Q-CHAR-001 | Avatar identity'},
+                    {'id':'qchild1','type':'text','x':0,'y':500,'width':500,'height':150,'text':'Q-CHAR-001.1 | S10 anchor'},
+                    {'id':'qchild4','type':'text','x':0,'y':750,'width':500,'height':150,'text':'Q-CHAR-001.4 | H04 angles'},
+                    {'id':'main','type':'text','x':700,'y':0,'width':500,'height':150,'text':'MAIN-01 | External dependency'}],
+           'edges':[]}
+    before=copy.deepcopy(graph)
+    with tempfile.TemporaryDirectory() as td:
+        paths=[]
+        for name,qid,parent,status,extra in [
+            ('Q-CHAR-001.md','Q-CHAR-001','G2-AV','OPEN',''),
+            ('Q-CHAR-001.1.md','Q-CHAR-001.1','Q-CHAR-001','DONE',''),
+            ('Q-CHAR-001.4.md','Q-CHAR-001.4','Q-CHAR-001','DONE','depends_on: MAIN-01\n')]:
+            src=Path(td)/name
+            src.write_text(f'---\nq_id: "{qid}"\nparent: "{parent}"\nstatus: "{status}"\n{extra}---\n# {qid} | test\n',encoding='utf-8')
+            paths.append(src)
+        plan=relationship_plan(graph,paths)
+        assert plan['status']=='relationship-plan-only' and plan['writesCanvas'] is False
+        assert [x['state'] for x in plan['relations']]==['PROPOSED','PROPOSED','PROPOSED','PROPOSED']
+        assert plan['relations'][3]['relation_type']=='dependency'
+        assert relationship_audit(graph,paths)['siblings']=={'G2-AV':['Q-CHAR-001'],'Q-CHAR-001':['Q-CHAR-001.1','Q-CHAR-001.4']}
+        assert graph==before
+
+        cycle_a=Path(td)/'Q-CHAR-010.md';cycle_b=Path(td)/'Q-CHAR-011.md'
+        cycle_a.write_text('---\nq_id: Q-CHAR-010\nparent: Q-CHAR-011\n---\n# Q-CHAR-010\n',encoding='utf-8')
+        cycle_b.write_text('---\nq_id: Q-CHAR-011\nparent: Q-CHAR-010\n---\n# Q-CHAR-011\n',encoding='utf-8')
+        cyclic_canvas={'nodes':[{'id':'ca','type':'text','x':0,'y':0,'width':400,'height':150,'text':'Q-CHAR-010'},
+                               {'id':'cb','type':'text','x':500,'y':0,'width':400,'height':150,'text':'Q-CHAR-011'}], 'edges':[]}
+        cyclic=relationship_plan(cyclic_canvas,[cycle_a,cycle_b])
+        assert cyclic['cycleCheck'] and all(x['state']=='CYCLE_BLOCKED' for x in cyclic['relations'])
 
 if __name__=='__main__':
     main()
