@@ -126,7 +126,20 @@ def test_relationship_audit():
         assert [x['state'] for x in plan['relations']]==['PROPOSED','PROPOSED','PROPOSED','PROPOSED']
         assert plan['relations'][3]['relation_type']=='dependency'
         assert relationship_audit(graph,paths)['siblings']=={'G2-AV':['Q-CHAR-001'],'Q-CHAR-001':['Q-CHAR-001.1','Q-CHAR-001.4']}
+        assert relationship_plan(graph,paths)==plan
+        assert plan['manualLayoutPreserved'] and plan['originalEdgesPreserved']
         assert graph==before
+
+        applied=copy.deepcopy(graph)
+        applied['edges'].append({'id':'stable-edge-1','fromNode':'g2av','toNode':'qroot','label':'parent-child'})
+        replay=relationship_plan(applied,paths)
+        assert replay['relations'][0]['state']=='ALREADY_CONNECTED'
+        assert all(x['state']=='PROPOSED' for x in replay['relations'][1:])
+
+        conflict=copy.deepcopy(graph)
+        conflict['edges'].append({'id':'manual-edge','fromNode':'qchild1','toNode':'qroot'})
+        conflict_plan=relationship_plan(conflict,paths)
+        assert conflict_plan['relations'][1]['state']=='EDGE_CONFLICT'
 
         cycle_a=Path(td)/'Q-CHAR-010.md';cycle_b=Path(td)/'Q-CHAR-011.md'
         cycle_a.write_text('---\nq_id: Q-CHAR-010\nparent: Q-CHAR-011\n---\n# Q-CHAR-010\n',encoding='utf-8')
