@@ -1,6 +1,6 @@
 ---
 name: obsidian-canvas-layout
-version: 1.6.0
+version: 1.6.1
 description: 将现有 Obsidian JSON Canvas 安全重排为多个互不连线的独立中心、左右双向发散、紧凑子树和森林布局；保留原文本、职位链接、主题底盘色、分支轴色以及所有关系边；原位修改已存在Canvas、验收和安全回滚；禁止自动生成重复版本。
 ---
 
@@ -112,7 +112,7 @@ python "07-Codex大脑库/skills/obsidian-canvas-layout/scripts/layout.py" "AI�
 思路借鉴 [Mindvas](https://github.com/mobench/mindvas) 的左右balanced layout与forest packing，参考 [claude-canvas](https://github.com/AgriciDaniel/claude-canvas/tree/main/skills/canvas-layout) 的验证流程；**这里是独立的Python布局实现，不是已经安装并调用的Mindvas原版插件**。
 
 
-## XN-PROBLEM-RELATIONS-01｜语义关系驱动的 Canvas 投影（v1.6.0）
+## XN-PROBLEM-RELATIONS-01｜语义关系驱动的 Canvas 投影（v1.6.1）
 
 本节用于现有问题总树/分树。Canvas 是现有 canonical 问题状态的可视投影；不新建第二棵树、不复制事实源、不把布局痕迹升级为语义。
 
@@ -133,10 +133,14 @@ python "07-Codex大脑库/skills/obsidian-canvas-layout/scripts/layout.py" "AI�
 
 ### 只读关系审计
 
-现有 scripts/layout.py 保留 geometry-only 布局入口，并增加只读 --relationship-audit。通过重复 --relation-source <Markdown> 传入 canonical Markdown；审计只读取 frontmatter 的明确 parent / depends_on 字段，以及 ## 子问题 SUB 下列出的稳定问题 ID。状态为 STAGING、DRAFT 或 PROPOSED 的来源只标为 candidate。报告包含来源、关系、同级投影、冲突、循环、Canvas 标题映射与缺失节点；不创建节点、不改边、不写文件。
+现有 scripts/layout.py 保留 geometry-only 布局入口，并提供只读 --relationship-audit 与 --relationship-plan。通过重复 --relation-source <Markdown> 传入 canonical Markdown；工具只读取 frontmatter 的明确 q_id / parent / depends_on 字段，以及 ## 子问题 SUB 下列出的稳定问题 ID。状态为 STAGING、DRAFT 或 PROPOSED 的来源只标为 candidate。审计报告包含来源、关系、同级投影、冲突、循环、Canvas 标题映射与缺失节点；plan 根据精确标题映射生成 proposed edge 清单，并将缺节点、循环、父冲突及候选关系挡在人工门前。两个命令都不创建 Canvas 节点、不改边、不写文件。
 
-示例：
+只读关系审计与边计划示例：
 
-    python scripts/layout.py 黎黎隆项目/00_总览/黎黎隆问题系统.canvas --relationship-audit --relation-source 黎黎隆项目/00_总览/L1-L4问题知识/MAIN-01.md
+    python scripts/layout.py 黎黎隆项目/00_总览/黎黎隆问题系统.canvas --relationship-audit --relation-source 黎黎隆项目/00_总览/Q-CHAR-001_头像怎么稳定扩中全景.md --relation-source 黎黎隆项目/00_总览/Q-CHAR-001.1_头部身份锚是否稳定继承.md
+
+    python scripts/layout.py 黎黎隆项目/00_总览/黎黎隆问题系统.canvas --relationship-plan --relation-source 黎黎隆项目/00_总览/Q-CHAR-001_头像怎么稳定扩中全景.md --relation-source 黎黎隆项目/00_总览/Q-CHAR-001.1_头部身份锚是否稳定继承.md
+
+ 黎黎隆项目/00_总览/黎黎隆问题系统.canvas --relationship-audit --relation-source 黎黎隆项目/00_总览/L1-L4问题知识/MAIN-01.md
 
 只有 R03 明确关系生成门禁通过，且 Canvas 前后 ID/边差异、来源回读、冲突/环/悬空检查均留证后，才可另行提出受控写入计划。关系审计与 --audit-only 一样只读；不得用 --dry-run 或几何排版替代语义关系审计。
