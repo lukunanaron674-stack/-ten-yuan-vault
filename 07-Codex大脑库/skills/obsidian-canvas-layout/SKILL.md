@@ -1,6 +1,6 @@
 ---
 name: obsidian-canvas-layout
-version: 1.6.1
+version: 1.6.2
 description: 将现有 Obsidian JSON Canvas 安全重排为多个互不连线的独立中心、左右双向发散、紧凑子树和森林布局；保留原文本、职位链接、主题底盘色、分支轴色以及所有关系边；原位修改已存在Canvas、验收和安全回滚；禁止自动生成重复版本。
 ---
 
@@ -112,7 +112,7 @@ python "07-Codex大脑库/skills/obsidian-canvas-layout/scripts/layout.py" "AI�
 思路借鉴 [Mindvas](https://github.com/mobench/mindvas) 的左右balanced layout与forest packing，参考 [claude-canvas](https://github.com/AgriciDaniel/claude-canvas/tree/main/skills/canvas-layout) 的验证流程；**这里是独立的Python布局实现，不是已经安装并调用的Mindvas原版插件**。
 
 
-## XN-PROBLEM-RELATIONS-01｜语义关系驱动的 Canvas 投影（v1.6.1）
+## XN-PROBLEM-RELATIONS-01｜语义关系驱动的 Canvas 投影（v1.6.2）
 
 本节用于现有问题总树/分树。Canvas 是现有 canonical 问题状态的可视投影；不新建第二棵树、不复制事实源、不把布局痕迹升级为语义。
 
@@ -133,7 +133,7 @@ python "07-Codex大脑库/skills/obsidian-canvas-layout/scripts/layout.py" "AI�
 
 ### 只读关系审计
 
-现有 scripts/layout.py 保留 geometry-only 布局入口，并提供只读 --relationship-audit 与 --relationship-plan。通过重复 --relation-source <Markdown> 传入 canonical Markdown；工具只读取 frontmatter 的明确 q_id / parent / depends_on 字段，以及 ## 子问题 SUB 下列出的稳定问题 ID。状态为 STAGING、DRAFT 或 PROPOSED 的来源只标为 candidate。审计报告包含来源、关系、同级投影、冲突、循环、Canvas 标题映射与缺失节点；plan 根据精确标题映射生成 proposed edge 清单，并将缺节点、循环、父冲突及候选关系挡在人工门前。两个命令都不创建 Canvas 节点、不改边、不写文件。
+现有 scripts/layout.py 保留 geometry-only 布局入口，并提供只读 --relationship-audit 与 --relationship-plan。通过重复 --relation-source <Markdown> 传入 canonical Markdown；工具只读取 frontmatter 的明确 q_id / parent / depends_on 字段，以及 ## 子问题 SUB 下列出的稳定问题 ID。状态为 STAGING、DRAFT 或 PROPOSED 的来源只标为 candidate。审计报告包含来源、关系、同级投影、冲突、循环、Canvas 标题映射与缺失节点；plan 根据精确标题映射生成 proposed edge 清单，并将缺节点、循环、父冲突及候选关系挡在人工门前。plan 使用稳定 proposal_key；目标关系已存在时返回 ALREADY_CONNECTED，同端点存在未分类/反向边时返回 EDGE_CONFLICT，不会重复叠边。plan 明确报告不写 Canvas、不生成 ID、不移动现有节点、不改原边；每次重复运行结果应幂等。任何后续 Canvas 写入都必须先比对最新源 SHA、备份到 Vault 外，且只触及获准的关系/局部区域；完成回读与回滚验证后保留已解决节点及历史，不删除历史卡。当前两个命令都不创建 Canvas 节点、不改边、不写文件。
 
 只读关系审计与边计划示例：
 
