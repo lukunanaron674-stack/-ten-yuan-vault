@@ -38,7 +38,7 @@
       "width": 940,
       "height": 520,
       "color": "4",
-      "text": "# 当前进度\n\nR00：治理规则、GitHub执行路由、问题总纲与Canvas已更新并回读。\n\nR01–R07：75/75张原始活动工单逐单审计PASS；每张均有独立审计回执。\n\nR08：原生关系全量复核PASS。30条parentId边、45根节点、0悬空、0父子循环；2条blocks/blockedBy硬依赖双向一致；849条relatedTo有向记录；历史duplicateOf承接目标已解析。\n\n当前状态：74张活动（In Progress 46 / Backlog 23 / Todo 5）+ 1张Canceled（674-353用户停止）。归宿：ACTIONABLE 30、USER_REVIEW 6、PARENT 12、RESEARCH 17、DEFERRED 9、CANCELED 1。"
+      "text": "# 当前进度\n\nR00：治理规则、GitHub执行路由、问题总纲与Canvas已更新并回读。\n\nR01–R07：75/75张原始活动工单逐单审计PASS。\nR08：原生关系全量复核PASS（30 parentId、2 hard dependencies、849 relatedTo records、0 parent cycles）。\nR09：执行施工波次已冻结；R09A本机Codex真实ping指令已写入674-77，尚未本机启动。\n\n当前74张活动 + 1张用户取消；67/74活动工单缺正式负责人字段。"
     },
     {
       "id": "nx",
@@ -48,7 +48,7 @@
       "width": 2500,
       "height": 650,
       "color": "5",
-      "text": "# 当前唯一 NX\n\n**项目级唯一 NX：** 75张工单均有审计归宿且R08关系图通过；当前活动74张中67张缺正式Linear assignee/delegate字段。尚未证明真实派发器与每小时巡检上线；执行施工必须逐项取得START/PROGRESS/VERIFY回执。用户审核/DEFERRED不能被强行派发。"
+      "text": "# 当前唯一 NX\n\n**项目级唯一 NX：** R09A尚无本机Codex真实run_id/BRIDGE_RECEIPT，自动派发闭环未上线；当前活动74张中67张缺正式Linear assignee/delegate字段。业务施工必须先真实认领、取得START/PROGRESS/VERIFY回执；用户审核/DEFERRED不得强行派发。"
     },
     {
       "id": "next",
@@ -58,7 +58,7 @@
       "width": 1440,
       "height": 650,
       "color": "3",
-      "text": "# 下一步\n\n**当前游标：R09｜执行施工波次。**\n\n第一波：控制面真实闭环——674-77本机只读ping→674-294工单归宿登记→674-116健康巡检回执→674-276问题树状态回写。\n\n第二波：素材准入——293最新资产事实→296 A_READY；只有296通过后，297感受实验才可恢复。\n\n第三波：生产与UI——342已批准的Relation Weaver非图像垂直切片；286导演包→216 H3执行→289视频仓→173用户审核。\n\n先补结构化责任认领和READY合同；未真实领取不写In Progress，未实机验收不写DONE。"
+      "text": "# 下一步\n\n**当前游标：R09A_WAIT_LOCAL_CODEX。**\n\n请在本机Codex执行674-77最新评论中的CODEX-PING-20261125-01：一次性只读nonce冒烟，回传真实thread_id、turn.completed、exit_code、nonce/event SHA；不改项目、不下载模型、不用GPU、不重启服务、不回传凭据。\n\n执行桥PASS后，R09B把75张审计字段接入294注册表，R09C接入116健康巡检；随后按依赖执行342 UI、293→296素材准入、286/216/289/173生产审核。\n\n未拿到真实BRIDGE_RECEIPT，不宣称自动派发上线。"
     },
     {
       "id": "home",
