@@ -668,6 +668,16 @@
       "y": -1835,
       "width": 550,
       "height": 205
+    },
+    {
+      "id": "l1_avatar_diversity_skill_20261129",
+      "type": "text",
+      "x": 220,
+      "y": 3290,
+      "width": 620,
+      "height": 290,
+      "color": "3",
+      "text": "# L1｜新头像批量发散｜AV-20261008-BOARD-D\n问题｜母图绘画语法 + 六色权重 + L1多样性，能否稳定生成有趣、松动的动画新角色？\nSkill｜avatar-diversity-sheets（提示词模板为重建版；BOARD-D逐字prompt未保存）\n来源｜1000148768.png / SHA cabef420…ccc6dfb；规则 674-259/282/290\n状态｜USER_POSITIVE_FEEDBACK（“很优秀”）；仅指 BOARD-D 附件 12f843ca…，仍待 173 明确 PASS\n闭环｜674-282规则/实验 → 674-293素材与来源 → 674-173用户审核 → 明确失败时回 674-125"
     }
   ],
   "edges": [
@@ -1239,6 +1249,22 @@
       "toNode": "face_ratio_root_20261109",
       "toSide": "top",
       "label": "Ya → FG五官研究"
+    },
+    {
+      "id": "e_zl1_avatar_diversity_skill_20261129",
+      "fromNode": "z_l1",
+      "fromSide": "right",
+      "toNode": "l1_avatar_diversity_skill_20261129",
+      "toSide": "left",
+      "label": "SOURCE-00批量发散"
+    },
+    {
+      "id": "e_avatar_diversity_asset_20261129",
+      "fromNode": "l1_avatar_diversity_skill_20261129",
+      "fromSide": "bottom",
+      "toNode": "asset_154",
+      "toSide": "left",
+      "label": "候选素材入库"
     }
   ]
 }
