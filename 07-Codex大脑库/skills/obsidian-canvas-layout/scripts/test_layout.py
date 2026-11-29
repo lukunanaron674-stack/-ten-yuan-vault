@@ -69,7 +69,7 @@ def test_explicit_child_projection_transaction():
     with tempfile.TemporaryDirectory() as td:
         root=Path(td)
         source=root/'MAIN-01.md'
-        source.write_text('---\\nid: MAIN-01\\nstatus: PARTIAL\\n---\\n# MAIN-01｜parent\\n\\n## 子问题 SUB\\n- SUB-01-01｜first\\n- SUB-01-02｜second\\n',encoding='utf-8')
+        source.write_text('---\nid: MAIN-01\nstatus: PARTIAL\n---\n# MAIN-01｜parent\n\n## 子问题 SUB\n- SUB-01-01｜first\n- SUB-01-02｜second\n',encoding='utf-8')
         graph={'nodes':[{'id':'g','type':'group','x':0,'y':0,'width':2500,'height':1000,'color':'2'},
                         {'id':'p','type':'text','x':100,'y':100,'width':560,'height':320,'text':'# MAIN-01｜parent'}],
                'edges':[]}
