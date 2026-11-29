@@ -82,7 +82,7 @@
     "total": 75,
     "active": 74,
     "canceled": 1,
-    "verified_records": 56
+    "verified_records": 64
   },
   "issues": {
     "674-294": {
@@ -4298,6 +4298,524 @@
         "relatedTo_count": 0,
         "blocks_count": 0,
         "BlockedBy_count": 0,
+        "duplicateOf": null
+      },
+      "needs_user": null
+    },
+    "674-344": {
+      "issue_id": "674-344",
+      "issue_uuid": "79b60a06-784e-49d7-bf6f-0c37df8f1a68",
+      "title": "CODEX｜黄果真人写实｜ChatGPT Image主图×本地成人向局部重绘模型×分成状态树",
+      "domain": "SYSTEM_GOVERNANCE",
+      "object": "CODEX｜黄果真人写实｜ChatGPT Image主图×本地成人向局部重绘模型×分成状态树",
+      "problem_statement": "CODEX｜黄果真人写实｜ChatGPT Image主图×本地成人向局部重绘模型×分成状态树",
+      "problem_statement_source": "Linear title; full Linear description remains authoritative",
+      "canonical_role": "本号唯一负责CODEX｜黄果真人写实｜ChatGPT Image主图×本地成人向局部重绘模型×分成状态树对应的DEFERRED职责；不替代父项或关联工单的职责。",
+      "status": "Backlog",
+      "status_type": "ACTIVE_EXECUTION",
+      "disposition": "DEFERRED",
+      "disposition_detail": "DEFERRED（创作者平台合规与首次实际到账验证）",
+      "parent_issue": null,
+      "parent_issue_uuid": null,
+      "absorbs": [],
+      "absorbed_by": null,
+      "related_canonical": [
+        "674-294",
+        "674-124",
+        "674-345"
+      ],
+      "blocks": [],
+      "blocked_by": [],
+      "input_from": [],
+      "output_to": [],
+      "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
+      "keywords": [
+        "CODEX",
+        "黄果真人写实",
+        "ChatGPT",
+        "Image主图",
+        "本地成人向局部重绘模型",
+        "分成状态树"
+      ],
+      "last_verified": "2026-11-30",
+      "formal_owner": {
+        "assignee": null,
+        "delegate": null,
+        "missing": true
+      },
+      "executor_route": "平台政策/官方规则只读核验；任何实名/KYC、账户绑定、销售与提现均由用户本人操作；不得在聊天上传证件或银行资料。",
+      "next_action": "保持DEFERRED；只保留官方政策来源和风险清单，不要求用户向ChatGPT提供身份/银行信息，不批量生产或宣称收入已实现。",
+      "acceptance": "平台明确允许该类原创AI作品；内容/版权/年龄标记合规；真实首单与平台账单/银行到账相互核验；税务和授权记录保留。",
+      "evidence_summary": "本地SDXL inpaint链路曾以明确成年、全着装非露骨样本完成加载/推理测试，结论仅PASS_PIPELINE/QUALITY_REVIEW_NEEDED；Fanvue等平台规则、AI标记与提现门槛已有来源记录；黄果创作者分成合同规则仍未公开量化。",
+      "gap_summary": "无用户真实KYC/平台准入确认、无真实销售、无Available Balance与首次提现到账凭证；部分平台对写实AI内容限制仍需官方逐项核验；模型/衍生权重商业许可不能仅凭可下载推断。",
+      "status_handling": "保留Backlog；技术推理链PASS不等平台准入、商业销售或首次到账完成。",
+      "canonical_paths": [],
+      "canonical_path_status": "NOT_PRESENT_IN_AUDIT_COMMENT",
+      "audit": {
+        "round": "R05",
+        "comment_id": "78adc285-f42e-426d-9eed-3770382a8fea",
+        "updated_at": "2026-11-29T20:53:38.988Z",
+        "receipt_status": "AUDIT_RECEIPT_VERIFIED"
+      },
+      "current_cycle_execution_stage": "NOT_RUN_BY_R09",
+      "latest_correction": null,
+      "relation_snapshot": {
+        "relatedTo_count": 3,
+        "blocks_count": 0,
+        "blockedBy_count": 0,
+        "duplicateOf": null
+      },
+      "needs_user": null
+    },
+    "674-333": {
+      "issue_id": "674-333",
+      "issue_uuid": "f25aa9c8-5e23-41f0-a05d-1cffb8f04fb7",
+      "title": "AG-17｜材料解构代理：条件→行为→变量→感受→十元候选",
+      "domain": "TENYUAN_RESEARCH",
+      "object": "AG-17｜材料解构代理：条件→行为→变量→感受→十元候选",
+      "problem_statement": "AG-17｜材料解构代理：条件→行为→变量→感受→十元候选",
+      "problem_statement_source": "Linear title; full Linear description remains authoritative",
+      "canonical_role": "本号唯一负责AG-17｜材料解构代理：条件→行为→变量→感受→十元候选对应的RESEARCH职责；不替代父项或关联工单的职责。",
+      "status": "Backlog",
+      "status_type": "ACTIVE_EXECUTION",
+      "disposition": "RESEARCH",
+      "disposition_detail": "RESEARCH（AG-17材料解构代理）",
+      "parent_issue": null,
+      "parent_issue_uuid": null,
+      "absorbs": [],
+      "absorbed_by": null,
+      "related_canonical": [
+        "674-330",
+        "674-324",
+        "674-106",
+        "674-116"
+      ],
+      "blocks": [],
+      "blocked_by": [
+        "674-332"
+      ],
+      "input_from": [],
+      "output_to": [],
+      "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
+      "keywords": [
+        "AG-17",
+        "材料解构代理",
+        "条件→行为→变量→感受→十元候选"
+      ],
+      "last_verified": "2026-11-30",
+      "formal_owner": {
+        "assignee": null,
+        "delegate": null,
+        "missing": true
+      },
+      "executor_route": "GitHub岗位协议与机制卡为研究正本；本地AG-17代理实跑仍WAIT_EXECUTION；先用一份真实材料做人工/代理最小解构。",
+      "next_action": "等待/消费AG-16一条来源可追溯的新材料，做单样本RAW→条件→行为→changed_variable→结果/限制→感受候选→竞争解释→反例；来源不足则明确NEED_MORE_EVIDENCE。",
+      "acceptance": "原始材料来源可定位；观察与推断分开；每条机制有负控/反例；真人感受保持null；不把机制假设升级Canonical。",
+      "evidence_summary": "GitHub岗位协议已建；R3解析36/36条链型（每条7–9阶段）；R4完成3组RAW→DEC示范包但均NEED_MORE_EVIDENCE；R5构造12组同动作不同条件对照假设；R6未取得真人盲测。六轮整合commit de67d34…可回读。",
+      "gap_summary": "尚无基于AG-16新检索实证的正式首轮解构；本地代理未部署/未实跑；30组链型中只有6组深审，其余30组未逐条深审；真人F3=0。",
+      "status_handling": "保留Backlog；协议与结构库存在，不代表AG-17代理已真实运行。",
+      "canonical_paths": [],
+      "canonical_path_status": "NOT_PRESENT_IN_AUDIT_COMMENT",
+      "audit": {
+        "round": "R05",
+        "comment_id": "00a96e7c-29f1-44d1-a6dc-9bfeffe9360c",
+        "updated_at": "2026-11-29T20:53:41.406Z",
+        "receipt_status": "AUDIT_RECEIPT_VERIFIED"
+      },
+      "current_cycle_execution_stage": "NOT_RUN_BY_R09",
+      "latest_correction": null,
+      "relation_snapshot": {
+        "relatedTo_count": 4,
+        "blocks_count": 0,
+        "blockedBy_count": 1,
+        "duplicateOf": null
+      },
+      "needs_user": null
+    },
+    "674-332": {
+      "issue_id": "674-332",
+      "issue_uuid": "f69c10cd-4a5f-4dab-993c-8dfa92c22964",
+      "title": "AG-16｜材料采集代理：跨领域材料发现、溯源与去重",
+      "domain": "OTHER",
+      "object": "AG-16｜材料采集代理：跨领域材料发现、溯源与去重",
+      "problem_statement": "AG-16｜材料采集代理：跨领域材料发现、溯源与去重",
+      "problem_statement_source": "Linear title; full Linear description remains authoritative",
+      "canonical_role": "本号唯一负责AG-16｜材料采集代理：跨领域材料发现、溯源与去重对应的RESEARCH职责；不替代父项或关联工单的职责。",
+      "status": "Backlog",
+      "status_type": "ACTIVE_EXECUTION",
+      "disposition": "RESEARCH",
+      "disposition_detail": "RESEARCH（AG-16跨领域材料采集代理）",
+      "parent_issue": null,
+      "parent_issue_uuid": null,
+      "absorbs": [],
+      "absorbed_by": null,
+      "related_canonical": [
+        "674-330",
+        "674-106",
+        "674-116"
+      ],
+      "blocks": [
+        "674-333"
+      ],
+      "blocked_by": [],
+      "input_from": [],
+      "output_to": [],
+      "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
+      "keywords": [
+        "AG-16",
+        "材料采集代理",
+        "跨领域材料发现",
+        "溯源与去重"
+      ],
+      "last_verified": "2026-11-30",
+      "formal_owner": {
+        "assignee": null,
+        "delegate": null,
+        "missing": true
+      },
+      "executor_route": "GitHub材料库与来源索引；本地Hermes/Codex执行器当前WAIT_EXECUTION；按用户指定缺口进行有界采集。",
+      "next_action": "只选一个当前真实缺口，最多找5个候选；每条必须提供一手/可靠来源、具体可观察事实、去重键和反例边界；不足一条可靠材料则NO_EVIDENCE并停止。",
+      "acceptance": "SOURCE_TRACEABLE、OBSERVATION_INFERENCE_SPLIT、dedup PASS；每条带source_id、作者/作品/年份/具体材料定位、证据等级、缺口；不自动写入角色/十元Canon。",
+      "evidence_summary": "GitHub岗位协议与六轮材料库整合已写入；既有库含120个韩漫行为生产模板、36条行为链、260条研究记录（48部作品）；260个record_id无重复；这些多为历史候选/结构资产，不等同首轮新增独立来源事实。",
+      "gap_summary": "AG-16本地常驻执行器未部署；尚未完成首轮用户指定缺口的SOURCE_TRACEABLE采集；部分材料为候选，不能混作F3或逐页原作验证。",
+      "status_handling": "保留Backlog；协议与旧库整合完成，不代表AG-16已真实采集或常驻运行。",
+      "canonical_paths": [],
+      "canonical_path_status": "NOT_PRESENT_IN_AUDIT_COMMENT",
+      "audit": {
+        "round": "R05",
+        "comment_id": "33b9ba41-2aed-4ebd-8bcc-2267581a15be",
+        "updated_at": "2026-11-29T20:53:43.180Z",
+        "receipt_status": "AUDIT_RECEIPT_VERIFIED"
+      },
+      "current_cycle_execution_stage": "NOT_RUN_BY_R09",
+      "latest_correction": null,
+      "relation_snapshot": {
+        "relatedTo_count": 3,
+        "blocks_count": 1,
+        "blockedBy_count": 0,
+        "duplicateOf": null
+      },
+      "needs_user": null
+    },
+    "674-308": {
+      "issue_id": "674-308",
+      "issue_uuid": "4fcebac0-c27f-4282-ac54-2977ae11aaf0",
+      "title": "CHATGPT｜漫画×电影十元感受 Canvas 生态（C）｜首本《工地恋歌》",
+      "domain": "SYSTEM_GOVERNANCE",
+      "object": "CHATGPT｜漫画×电影十元感受 Canvas 生态（C）｜首本《工地恋歌》",
+      "problem_statement": "CHATGPT｜漫画×电影十元感受 Canvas 生态（C）｜首本《工地恋歌》",
+      "problem_statement_source": "Linear title; full Linear description remains authoritative",
+      "canonical_role": "本号唯一负责CHATGPT｜漫画×电影十元感受 Canvas 生态（C）｜首本《工地恋歌》对应的RESEARCH职责；不替代父项或关联工单的职责。",
+      "status": "Backlog",
+      "status_type": "ACTIVE_EXECUTION",
+      "disposition": "RESEARCH",
+      "disposition_detail": "RESEARCH（漫画×电影十元感受60位置研究与Canvas生态）",
+      "parent_issue": null,
+      "parent_issue_uuid": null,
+      "absorbs": [],
+      "absorbed_by": null,
+      "related_canonical": [
+        "674-116",
+        "674-325",
+        "674-324",
+        "674-286"
+      ],
+      "blocks": [],
+      "blocked_by": [],
+      "input_from": [],
+      "output_to": [],
+      "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
+      "keywords": [
+        "CHATGPT",
+        "漫画",
+        "电影十元感受",
+        "Canvas",
+        "生态",
+        "首本《工地恋歌》"
+      ],
+      "last_verified": "2026-11-30",
+      "formal_owner": {
+        "assignee": null,
+        "delegate": null,
+        "missing": true
+      },
+      "executor_route": "GitHub唯一NX-01材料/矩阵/Canvas正本；原作事件核验与独立观众F3必须分开；不触发H3。",
+      "next_action": "从现有60格选一个最有可核原片事件的格，先锚定原作时码和人物十元/施加方向，再收集该具体事件的独立观众原话；无F3则只保存候选词，不统计频率。",
+      "acceptance": "事件来源/时码、十元方向、角色/作者/观众感受分开；同义词归并有规则；频率分母明确；反例/未知保留；未验证不写普遍规律。",
+      "evidence_summary": "R1–R5桌面研究、R6跨作品9例、R7追加14例等已有来源包；60格固定位置与开放感受词边界已冻结；首格ZX×被克有9条可回查来源记录，但部分是角色描述/分析推测。",
+      "gap_summary": "独立原作关系证据0、合格独立观众报告0、已验证感受词频0格；不能把9条来源当9份观众报告，不能把AI-H/角色台词当F3。",
+      "status_handling": "保留Backlog；桌面研究DONE与感受实证BLOCKED_DATA分账。",
+      "canonical_paths": [],
+      "canonical_path_status": "NOT_PRESENT_IN_AUDIT_COMMENT",
+      "audit": {
+        "round": "R06",
+        "comment_id": "5ab0c319-ff87-4603-82ef-c71b3814a058",
+        "updated_at": "2026-11-29T20:55:50.115Z",
+        "receipt_status": "AUDIT_RECEIPT_VERIFIED"
+      },
+      "current_cycle_execution_stage": "NOT_RUN_BY_R09",
+      "latest_correction": null,
+      "relation_snapshot": {
+        "relatedTo_count": 4,
+        "blocks_count": 0,
+        "blockedBy_count": 0,
+        "duplicateOf": null
+      },
+      "needs_user": null
+    },
+    "674-310": {
+      "issue_id": "674-310",
+      "issue_uuid": "0a5b9f3c-04ee-4a0f-a9e0-55bfcbc539d1",
+      "title": "CODEX｜私用XP单词女友游戏｜Canvas规划×4轮MVP",
+      "domain": "SYSTEM_GOVERNANCE",
+      "object": "CODEX｜私用XP单词女友游戏｜Canvas规划×4轮MVP",
+      "problem_statement": "CODEX｜私用XP单词女友游戏｜Canvas规划×4轮MVP",
+      "problem_statement_source": "Linear title; full Linear description remains authoritative",
+      "canonical_role": "本号唯一负责CODEX｜私用XP单词女友游戏｜Canvas规划×4轮MVP对应的USER_REVIEW职责；不替代父项或关联工单的职责。",
+      "status": "Backlog",
+      "status_type": "ACTIVE_EXECUTION",
+      "disposition": "USER_REVIEW",
+      "disposition_detail": "USER_REVIEW（《单词女友》MVP用户试用与角色方向确认）",
+      "parent_issue": null,
+      "parent_issue_uuid": null,
+      "absorbs": [],
+      "absorbed_by": null,
+      "related_canonical": [],
+      "blocks": [],
+      "blocked_by": [],
+      "input_from": [],
+      "output_to": [],
+      "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
+      "keywords": [
+        "CODEX",
+        "私用XP单词女友游戏",
+        "Canvas规划",
+        "4轮MVP"
+      ],
+      "last_verified": "2026-11-30",
+      "formal_owner": {
+        "assignee": null,
+        "delegate": null,
+        "missing": true
+      },
+      "executor_route": "本地Edge/离线HTML包；用户实际试玩；代理只处理明确反馈与非破坏性修复。",
+      "next_action": "先由用户实际打开v05b，完成一次课程阅读、答题/复习、刷新后恢复存档的试玩，并回报一个主要问题；不在用户试玩前扩展成人主题或第二角色。",
+      "acceptance": "真实Edge本地运行；课程中英显示；词条复习与错词回访；刷新存档恢复；离线可用；用户角色方向确认；Canvas同步路径可回读。",
+      "evidence_summary": "v05b三课中英对照版ZIP 7.2MB已交付；12段中文剧情、三种阅读模式、语法/背词/存档保留；Node语法检查通过，Chromium内存页面15/15组件测试PASS。",
+      "gap_summary": "当前Windows Edge双击打开/刷新存档/课程交互尚未实机验收；Canvas/Obsidian本地同步未证实；5418词官方表尚未全量下载解析；原创角色XP未获用户确认；本地成人文字/图片模型未部署。",
+      "status_handling": "保留Backlog；当前需要用户真实试玩/角色决策，自动化不得伪造USER PASS。",
+      "canonical_paths": [],
+      "canonical_path_status": "NOT_PRESENT_IN_AUDIT_COMMENT",
+      "audit": {
+        "round": "R06",
+        "comment_id": "892e1e94-207b-4026-835b-77bfd188c5cc",
+        "updated_at": "2026-11-29T20:55:53.152Z",
+        "receipt_status": "AUDIT_RECEIPT_VERIFIED"
+      },
+      "current_cycle_execution_stage": "NOT_RUN_BY_R09",
+      "latest_correction": null,
+      "relation_snapshot": {
+        "relatedTo_count": 0,
+        "blocks_count": 0,
+        "blockedBy_count": 0,
+        "duplicateOf": null
+      },
+      "needs_user": true
+    },
+    "674-306": {
+      "issue_id": "674-306",
+      "issue_uuid": "6a2332aa-7923-4ff7-935c-a36e752bbd95",
+      "title": "H3 A端维护异常 2026-10-12 sageattention DLL 被系统策略阻止",
+      "domain": "PRODUCTION",
+      "object": "H3 A端维护异常 2026-10-12 sageattention DLL 被系统策略阻止",
+      "problem_statement": "H3 A端维护异常 2026-10-12 sageattention DLL 被系统策略阻止",
+      "problem_statement_source": "Linear title; full Linear description remains authoritative",
+      "canonical_role": "本号唯一负责H3 A端维护异常 2026-10-12 sageattention DLL 被系统策略阻止对应的ACTIONABLE职责；不替代父项或关联工单的职责。",
+      "status": "Backlog",
+      "status_type": "ACTIVE_EXECUTION",
+      "disposition": "ACTIONABLE",
+      "disposition_detail": "ACTIONABLE（H3 A端维护异常的当前健康复核与结论性收口）",
+      "parent_issue": null,
+      "parent_issue_uuid": null,
+      "absorbs": [],
+      "absorbed_by": null,
+      "related_canonical": [
+        "674-305",
+        "674-116",
+        "674-294"
+      ],
+      "blocks": [],
+      "blocked_by": [],
+      "input_from": [],
+      "output_to": [],
+      "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
+      "keywords": [
+        "H3",
+        "A端维护异常",
+        "2026-10-12",
+        "sageattention",
+        "DLL",
+        "被系统策略阻止"
+      ],
+      "last_verified": "2026-11-30",
+      "formal_owner": {
+        "assignee": null,
+        "delegate": null,
+        "missing": true
+      },
+      "executor_route": "本地4080只读健康检查；单ComfyUI实例；不杀系统进程、不重启已有生产任务。",
+      "next_action": "读取当前机器已有健康快照或本地只读receipt（HTTP200、版本、单实例、队列、模型可见）；若当前健康且无未解决回归，形成DONE候选并与305核对是否同一事件。",
+      "acceptance": "当前版本/端口/进程/队列/模型可见性均有新鲜证据；无重启/无GPU抢占；若无当前故障，旧异常归档为历史已恢复，不继续重复维修。",
+      "evidence_summary": "2026-10-12历史恢复回执称ComfyUI system_stats HTTP200、8188单实例、模型CLIPLoader命中正确、H06任务提交成功，建议标resolved；当时异常源被定位为系统/应用显存占用，不是ComfyUI残留。",
+      "gap_summary": "历史环境为ComfyUI 0.31.0/torch 2.11.0，与当前0.45.3环境不同；当前8188是否健康/模型是否加载/生产队列是否稳定未在本轮实测；Linear仍Backlog。",
+      "status_handling": "保留Backlog；历史恢复证据不等于当前版本已复测，未直接关闭。",
+      "canonical_paths": [],
+      "canonical_path_status": "NOT_PRESENT_IN_AUDIT_COMMENT",
+      "audit": {
+        "round": "R06",
+        "comment_id": "7a775489-068c-474a-a852-bb8839c5828d",
+        "updated_at": "2026-11-29T20:55:55.317Z",
+        "receipt_status": "AUDIT_RECEIPT_VERIFIED"
+      },
+      "current_cycle_execution_stage": "NOT_RUN_BY_R09",
+      "latest_correction": null,
+      "relation_snapshot": {
+        "relatedTo_count": 3,
+        "blocks_count": 0,
+        "blockedBy_count": 0,
+        "duplicateOf": null
+      },
+      "needs_user": null
+    },
+    "674-2": {
+      "issue_id": "674-2",
+      "issue_uuid": "d14b7f77-cd52-4146-905d-62c71b0eb4e8",
+      "title": "CODEX｜AGENT-LEARN-V2｜20代理经验升级｜风格×图视频×世界观跑团",
+      "domain": "SYSTEM_GOVERNANCE",
+      "object": "CODEX｜AGENT-LEARN-V2｜20代理经验升级｜风格×图视频×世界观跑团",
+      "problem_statement": "CODEX｜AGENT-LEARN-V2｜20代理经验升级｜风格×图视频×世界观跑团",
+      "problem_statement_source": "Linear title; full Linear description remains authoritative",
+      "canonical_role": "本号唯一负责CODEX｜AGENT-LEARN-V2｜20代理经验升级｜风格×图视频×世界观跑团对应的RESEARCH职责；不替代父项或关联工单的职责。",
+      "status": "Backlog",
+      "status_type": "ACTIVE_EXECUTION",
+      "disposition": "RESEARCH",
+      "disposition_detail": "RESEARCH（20代理经验学习与可复用Skill升级）",
+      "parent_issue": null,
+      "parent_issue_uuid": null,
+      "absorbs": [],
+      "absorbed_by": null,
+      "related_canonical": [
+        "674-341",
+        "674-357",
+        "674-355",
+        "674-359",
+        "674-356",
+        "674-3",
+        "674-294",
+        "674-77"
+      ],
+      "blocks": [],
+      "blocked_by": [],
+      "input_from": [],
+      "output_to": [],
+      "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
+      "keywords": [
+        "CODEX",
+        "AGENT-LEARN-V2",
+        "20代理经验升级",
+        "风格",
+        "图视频",
+        "世界观跑团"
+      ],
+      "last_verified": "2026-11-30",
+      "formal_owner": {
+        "assignee": null,
+        "delegate": null,
+        "missing": true
+      },
+      "executor_route": "本地Codex/Luna独立会话；先CPU只读资产盘点；视觉/GPU与77/359/355错峰；不得改生产8849/3100/8188。",
+      "next_action": "只读核对R01–04真实素材的路径/SHA/授权范围，先做一个AG06图像失败族复盘和一个AG07视频样本独立观察；缺源则WAIT_SOURCE，不生成新图/视频。",
+      "acceptance": "每岗有source、成功/失败/反例、可执行规则、适用范围、回滚版本；候选经验包与实机岗位PASS分开统计；至少一项独立留出验证。",
+      "evidence_summary": "L-R01–04已有首批来源和路由；11张图、1条视频有历史来源；355构图CLI曾3/3运行，但视觉方向识别FAIL；普通跑团事件0/3；20席位候选经验包与实机岗位验收分账。",
+      "gap_summary": "经验包0/20、岗位实机验证0/20；L-R05–08尚未全部执行；现有代理协议/Skill与实际工作产物的对应关系尚未逐岗证实。",
+      "status_handling": "保留Backlog；GitHub协议与历史材料整理不代表20个代理已学习/升级。",
+      "canonical_paths": [],
+      "canonical_path_status": "NOT_PRESENT_IN_AUDIT_COMMENT",
+      "audit": {
+        "round": "R06",
+        "comment_id": "690b8732-3269-4cdf-b228-859298117b02",
+        "updated_at": "2026-11-29T20:55:57.396Z",
+        "receipt_status": "AUDIT_RECEIPT_VERIFIED"
+      },
+      "current_cycle_execution_stage": "NOT_RUN_BY_R09",
+      "latest_correction": null,
+      "relation_snapshot": {
+        "relatedTo_count": 8,
+        "blocks_count": 0,
+        "blockedBy_count": 0,
+        "duplicateOf": null
+      },
+      "needs_user": null
+    },
+    "674-355": {
+      "issue_id": "674-355",
+      "issue_uuid": "2c1ff731-d157-4cd1-8ddc-e400102e19e3",
+      "title": "TRPG-SHOT-DIRECTOR：文字 → 横/纵/方 构图描述词 skill",
+      "domain": "OTHER",
+      "object": "TRPG-SHOT-DIRECTOR：文字 → 横/纵/方 构图描述词 skill",
+      "problem_statement": "TRPG-SHOT-DIRECTOR：文字 → 横/纵/方 构图描述词 skill",
+      "problem_statement_source": "Linear title; full Linear description remains authoritative",
+      "canonical_role": "本号唯一负责TRPG-SHOT-DIRECTOR：文字 → 横/纵/方 构图描述词 skill对应的ACTIONABLE职责；不替代父项或关联工单的职责。",
+      "status": "Backlog",
+      "status_type": "ACTIVE_EXECUTION",
+      "disposition": "ACTIONABLE",
+      "disposition_detail": "ACTIONABLE（TRPG-SHOT-DIRECTOR横/纵/方构图Skill）",
+      "parent_issue": null,
+      "parent_issue_uuid": null,
+      "absorbs": [],
+      "absorbed_by": null,
+      "related_canonical": [
+        "674-3",
+        "674-2",
+        "674-359"
+      ],
+      "blocks": [],
+      "blocked_by": [],
+      "input_from": [],
+      "output_to": [],
+      "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
+      "keywords": [
+        "TRPG-SHOT-DIRECTOR",
+        "文字",
+        "构图描述词",
+        "skill"
+      ],
+      "last_verified": "2026-11-30",
+      "formal_owner": {
+        "assignee": null,
+        "delegate": null,
+        "missing": true
+      },
+      "executor_route": "本地WorkBuddy Skill脚本/本地Ollama Qwen3-4B；视觉方向测试保持独立会话；不改Terra主工程、不调用8188。",
+      "next_action": "用同一张已授权普通图片建立左右镜像正例/负例和无图负控，冻结输入SHA与预期方向；只修正方向判定一处，再跑CLI与前端接口回归。",
+      "acceptance": "h/v/sq输出方向正确且不混；原图/输出/请求SHA可追溯；API/前端三分支一致；失败族与回滚明确；视觉结果仍待173/用户审核。",
+      "evidence_summary": "shot.py的h/v/sq CLI真实运行3/3、exit0，中文与人名正常；实际图像输入R04 SHA可追溯，但视觉方向结果FAIL_ORIENTATION_MIRROR；前端/api/scene三分支回归尚未执行。",
+      "gap_summary": "左右镜像方向判断失败；前端三分支API和下拉显示未实测；实际图像审美与构图质量未由用户审核；不能把CLI exit0当视觉PASS。",
+      "status_handling": "保留Backlog；CLI结构分支PASS与真实像素方向FAIL必须并列保留。",
+      "canonical_paths": [],
+      "canonical_path_status": "NOT_PRESENT_IN_AUDIT_COMMENT",
+      "audit": {
+        "round": "R06",
+        "comment_id": "dd2ad020-4250-4462-874f-35434ca92399",
+        "updated_at": "2026-11-29T20:56:25.160Z",
+        "receipt_status": "AUDIT_RECEIPT_VERIFIED"
+      },
+      "current_cycle_execution_stage": "NOT_RUN_BY_R09",
+      "latest_correction": null,
+      "relation_snapshot": {
+        "relatedTo_count": 3,
+        "blocks_count": 0,
+        "blockedBy_count": 0,
         "duplicateOf": null
       },
       "needs_user": null
