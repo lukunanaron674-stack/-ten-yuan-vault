@@ -333,8 +333,15 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
-      "output_to": [],
+      "input_from": [
+        "674-173",
+        "674-282"
+      ],
+      "output_to": [
+        "674-296",
+        "674-124",
+        "674-286"
+      ],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
         "POCKET",
@@ -351,13 +358,18 @@
         "delegate": null,
         "missing": true
       },
-      "executor_route": "本地Codex/Obsidian素材仓；173保留唯一USER审核权。",
-      "next_action": "只读对照293原始manifest、视觉候选总表、173 review manifest和测试Vault删除台账，核实实体/关系边/审核状态守恒；不得自动给整张四宫格或未审图标PASS。",
-      "acceptance": "稳定ID映射无冲突；所有图像有asset_id/path/SHA/version/review_scope；缺失和未归属明确；原始资产与USER裁决不变。",
+      "executor_route": "本地Codex/Obsidian素材仓；先只读导出asset_index.jsonl、review_manifest.json、01_视觉候选总表_HNSNPC.json与E_MIRROR manifest；173保留唯一USER审核权。",
+      "next_action": "只读从本机真实Vault导出asset_index.jsonl、review_manifest.json、01_视觉候选总表_HNSNPC.json及E_MIRROR_20261130的文件路径/字节/SHA/记录数；与GitHub 86候选旧索引和173精确review_scope对账，标出279实体/269挂图/10永久缺失的逐项ID映射；不修改或移动任何资产。",
+      "acceptance": "逐项输出asset_id/visual_id/role_id/path/SHA/version/review_scope/provenance；源图存在性可从本机真实字节验证；86旧候选与269本地档案映射无冲突；10个PERMANENTLY_MISSING保留；173原USER裁决不变；未审核图不得标PASS/H3_READY。",
       "evidence_summary": "最新本地消费回执把269个角色档案挂图，86/86视觉槽源文件可达；总库存279实体、269有图、303个唯一SHA；305条引用逐条验存。10个缺图项已被记录为PERMANENTLY_MISSING。",
-      "gap_summary": "仍有身份冲突、未归属素材、审核范围不一致；旧manifest/173状态不能被新图库展示覆盖。近期测试Vault删除了16条记录并影响75条关系边，必须核验其备份与引用后才能进入正式库。",
+      "gap_summary": "GitHub main中的H/N/S候选机器表仍是2026-10-06的86候选快照，明确写明历史图片子目录不在main；asset_index.jsonl与review_manifest.json数据文件均未在GitHub找到。269挂图回执只存在于Linear评论并指向本机C:/work测试Vault，本轮无法读取其二进制/本地manifest。",
       "status_handling": "保留In Progress；269挂图回执是局部交付，不等于素材库全量DONE。",
-      "canonical_paths": [],
+      "canonical_paths": [
+        "黎黎隆项目/03_角色/角色库/00_角色总索引.md",
+        "黎黎隆项目/03_角色/角色库/01_视觉候选总表_HNSNPC.md",
+        "黎黎隆项目/03_角色/角色库/01_视觉候选总表_HNSNPC.json",
+        "黎黎隆项目/20_Agent系统/04_协议/CHARACTER_ASSET_SYNC_PROTOCOL.md"
+      ],
       "canonical_path_status": "NOT_PRESENT_IN_AUDIT_COMMENT",
       "audit": {
         "round": "R01",
@@ -365,7 +377,7 @@
         "updated_at": "2026-11-29T20:36:30.205Z",
         "receipt_status": "AUDIT_RECEIPT_VERIFIED"
       },
-      "current_cycle_execution_stage": "NOT_RUN_BY_R09",
+      "current_cycle_execution_stage": "R09D2_REMOTE_SOURCE_AUDIT_COMPLETE_WAIT_LOCAL_MANIFEST_EXPORT",
       "latest_correction": null,
       "relation_snapshot": {
         "relatedTo_count": 33,
@@ -378,12 +390,12 @@
       "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
       "canonical_path_type": "LINEAR_ISSUE",
       "artifact_paths": [],
-      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "artifact_path_status": "SUPPORTING_GITHUB_INDEXES_VERIFIED; CURRENT_269_ASSET_INDEX_AND_REVIEW_MANIFEST_LOCAL_ONLY_NOT_IN_GITHUB",
       "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "EXPLICIT_FROM_LINEAR_DESCRIPTION; normalized to one-sentence registry form",
+      "canonical_role_status": "EXPLICIT_FROM_LINEAR_DESCRIPTION",
       "linear_url": "https://linear.app/674/issue/674-293/pocket角色素材总仓obsidian-md图像base审核输入",
       "canonical_role_candidates": [
         "管理角色素材正本与中转状态，回答素材在哪里、属于谁、当前状态；不做审美裁决，不把NX自行升级成规则。"
@@ -391,7 +403,88 @@
       "canonical_role_candidate": "唯一职责**：角色素材正本与中转管理层；管理“素材在哪里、属于谁、当前状态”，不做审美裁决，不把 NX 自行升级成规则。",
       "description_path_candidates": [],
       "canonical_path_candidates": [],
-      "description_path_status": "NO_PATH_CANDIDATE_FOUND"
+      "description_path_status": "NO_PATH_CANDIDATE_FOUND",
+      "verified_artifact_paths": [
+        {
+          "path": "黎黎隆项目/03_角色/角色库/00_角色总索引.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "4aaccc84cecd9054d1ca408cbbbd079d2d0637df",
+          "kind": "ROLE_MASTER_INDEX_STAGING",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "黎黎隆项目/03_角色/角色库/01_视觉候选总表_HNSNPC.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "3a34ed69f297017648efc218d90e29a0a96bf7fa",
+          "kind": "VISUAL_CANDIDATE_READABLE_INDEX",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "黎黎隆项目/03_角色/角色库/01_视觉候选总表_HNSNPC.json",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "19cf1277c6637594fded68e2d0f51632d224e394",
+          "kind": "VISUAL_CANDIDATE_MACHINE_INDEX_STALE_20261006",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "黎黎隆项目/20_Agent系统/02_共享状态/PROJECT_STATE.json",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "4d9b43e80fbba17b82aa823089e60e8db525cd4a",
+          "kind": "PROJECT_STATE",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "黎黎隆项目/20_Agent系统/04_协议/CHARACTER_ASSET_SYNC_PROTOCOL.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "dda2110e3f000784f51d70d3017621bc6a9f6b7d",
+          "kind": "ASSET_SYNC_PROTOCOL",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "07-Codex大脑库/Agent系统/01_Agent库/AG-04_素材Agent.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "5692abdab13fb1adc9098f86449fb8bb1f812068",
+          "kind": "AGENT_ROLE",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "黎黎隆项目/20_Agent系统/工具/REVIEW_WEB_01/index.html",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "95e7c88277efd6c7c5d94a10bd858fa0cd800e7d",
+          "kind": "REVIEW_UI_SOURCE",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "黎黎隆项目/03_角色/角色库/L2四宫格候选_20261006/00_缺口核对与生成回执.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "df75ddea9290f503cfc4064c4d8f8eef5ad21129",
+          "kind": "HISTORICAL_REVIEW_RECEIPT",
+          "verified_at": "2026-11-30"
+        }
+      ],
+      "primary_artifact_path": null,
+      "local_asset_source_status": {
+        "github_asset_index_jsonl": "NOT_FOUND_IN_MAIN",
+        "github_review_manifest_json": "NOT_FOUND_AS_DATA_FILE; REVIEW_WEB_01/index.html references local review_store/review_manifest.json",
+        "latest_local_receipt": "269 role profiles mounted in C:/work/rw-test-vault; 86/86 visual slots exist; 10 permanently missing; receipt is a Linear comment, local bytes are not accessible here",
+        "github_visual_candidate_registry": {
+          "path": "黎黎隆项目/03_角色/角色库/01_视觉候选总表_HNSNPC.json",
+          "sha": "19cf1277c6637594fded68e2d0f51632d224e394",
+          "updated_at": "2026-10-06",
+          "count": 86,
+          "four_grid": 41,
+          "caveat": "historical H/N/S image subdirectories absent from current main; not live H3-bindable inventory"
+        },
+        "current_main_evidence": "Current GitHub main supports the old 86 candidate registry only; it does not contain the claimed 269-record asset_index.jsonl or current review_manifest.json."
+      }
     },
     "674-282": {
       "issue_id": "674-282",
@@ -1510,7 +1603,7 @@
       "object": "H3-BATCH-ALL-VIDEO-TEST｜非黎黎隆多角色全量视频测试｜4080 32G",
       "problem_statement": "H3-BATCH-ALL-VIDEO-TEST｜非黎黎隆多角色全量视频测试｜4080 32G",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
-      "canonical_role": "负责H3-BATCH-ALL-VIDEO-TEST｜非黎黎隆多角色全量视频测试｜4080 32G的指定执行范围、交付物与验收；不越过已登记依赖和用户审核门。",
+      "canonical_role": "EXECUTOR_ONLY：只消费286已准备的单个READY DIRECTOR_PACKET并在4080执行H3；不做XN/NX研究、理论判断或审美裁决。",
       "status": "In Progress",
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "ACTIONABLE",
@@ -1551,9 +1644,14 @@
       "blocks": [],
       "blocked_by": [],
       "input_from": [
-        "674-76"
+        "674-286",
+        "674-296"
       ],
-      "output_to": [],
+      "output_to": [
+        "674-289",
+        "674-173",
+        "674-286"
+      ],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
         "H3-BATCH-ALL-VIDEO-TEST",
@@ -1568,8 +1666,8 @@
         "missing": false
       },
       "executor_route": "仅4080本地H3 executor；不做XN/NX研究或审美裁决。",
-      "next_action": "等待并消费296新鲜的4080 ASSET_READY receipt及286 READY packet；逐项核角色、场景、review_scope、真实路径/SHA、machine_id与GPU状态后，才提交单个H06任务。",
-      "acceptance": "真实4080 run_id、prompt/workflow/seed、MP4 SHA、首中尾帧、289登记、286技术回执、173用户裁决分开记录。",
+      "next_action": "等待296新鲜的4080 ASSET_READY receipt及286 READY DIRECTOR_PACKET；逐项核角色、场景、review_scope、真实路径/SHA、machine_id与GPU状态后，才提交单个H06任务。",
+      "acceptance": "真实4080 run_id/prompt_id、MP4 SHA、fps/frame_count/resolution、首中尾帧、289登记、286技术回执、173用户裁决分开记录；无READY不提交GPU。",
       "evidence_summary": "本单明确只消费286的READY DIRECTOR_PACKET；当前H06单任务FEEL-G1-H06-001尚未提交；296最近记录A_READY=0、WAIT_REVIEW=5、BLOCKED_4080=5；历史MP4字节核验发现范围/角色身份与“非黎黎隆”测试标题不一致，不能算正式产片。",
       "gap_summary": "当前无有效READY输入包；4080实际角色/场景路径、SHA、workflow绑定和preflight未通过；旧视频未完成全时序审片/173裁决。",
       "status_handling": "保留In Progress；渲染未提交，不得称生产运行中或已完成。",
@@ -1581,7 +1679,7 @@
         "updated_at": "2026-11-29T20:41:08.569Z",
         "receipt_status": "AUDIT_RECEIPT_VERIFIED"
       },
-      "current_cycle_execution_stage": "NOT_RUN_BY_R09",
+      "current_cycle_execution_stage": "WAIT_ASSET_GATE_NO_SUBMISSION",
       "latest_correction": null,
       "relation_snapshot": {
         "relatedTo_count": 28,
@@ -1599,13 +1697,23 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "FORMAL_OWNER_PRESENT",
-      "canonical_role_status": "NO_EXPLICIT_UNIQUE_ROLE_LINE_FOUND; retain provisional draft",
+      "canonical_role_status": "EXPLICIT_FROM_LINEAR_DESCRIPTION",
       "linear_url": "https://linear.app/674/issue/674-216/h3-batch-all-video-test非黎黎隆多角色全量视频测试4080-32g",
       "canonical_role_candidates": [],
       "canonical_role_candidate": null,
       "description_path_candidates": [],
       "canonical_path_candidates": [],
-      "description_path_status": "NO_PATH_CANDIDATE_FOUND"
+      "description_path_status": "NO_PATH_CANDIDATE_FOUND",
+      "execution_gate_status": "WAIT_ASSET_GATE",
+      "owner_conflict": {
+        "audit_comment_claim": "formal assignee/delegate exists; verify structured value",
+        "current_structured_fields": {
+          "assignee": null,
+          "delegate": null,
+          "missing": false
+        },
+        "classification": "OWNER_FIELD_NOT_PRESENT_IN_CURRENT_GET_ISSUE_RESPONSE"
+      }
     },
     "674-297": {
       "issue_id": "674-297",
@@ -1615,7 +1723,7 @@
       "object": "FEELING-LAB｜全资产感受实验总控台｜角色/NPC×场景×世界观×十元｜Codex多框协同",
       "problem_statement": "FEELING-LAB｜全资产感受实验总控台｜角色/NPC×场景×世界观×十元｜Codex多框协同",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
-      "canonical_role": "负责保留FEELING-LAB｜全资产感受实验总控台｜角色/NPC×场景×世界观×十元｜Codex多框协同及其历史证据；仅在登记的恢复触发条件满足后重新评估。",
+      "canonical_role": "负责高质量素材条件满足后的全资产感受实验；当前外部低质量拼图路线已由用户停止，未获得新素材、审核和运行授权前保持DEFERRED，不触发H3。",
       "status": "In Progress",
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "DEFERRED",
@@ -1653,9 +1761,14 @@
         "674-296"
       ],
       "input_from": [
-        "674-296"
+        "674-296",
+        "674-286",
+        "674-173"
       ],
-      "output_to": [],
+      "output_to": [
+        "674-286",
+        "674-289"
+      ],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
         "FEELING-LAB",
@@ -1687,7 +1800,7 @@
         "updated_at": "2026-11-29T20:41:10.722Z",
         "receipt_status": "AUDIT_RECEIPT_VERIFIED"
       },
-      "current_cycle_execution_stage": "NOT_RUN_BY_R09",
+      "current_cycle_execution_stage": "DEFERRED_STOP_LOW_QUALITY",
       "latest_correction": null,
       "relation_snapshot": {
         "relatedTo_count": 23,
@@ -1705,7 +1818,7 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "NO_EXPLICIT_UNIQUE_ROLE_LINE_FOUND; retain provisional draft",
+      "canonical_role_status": "EXPLICIT_USER_STOP_AND_R02_AUDIT",
       "linear_url": "https://linear.app/674/issue/674-297/feeling-lab全资产感受实验总控台角色npc场景世界观十yuancodex多框协同",
       "canonical_role_candidates": [],
       "canonical_role_candidate": null,
@@ -1727,7 +1840,13 @@
         "CONFLICT_AND_UNKNOWN.md"
       ],
       "canonical_path_candidates": [],
-      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED"
+      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED",
+      "status_disposition_mismatch": {
+        "linear_status": "In Progress",
+        "registry_disposition": "DEFERRED",
+        "execution_state": "STOP_LOW_QUALITY",
+        "note": "Linear status remains In Progress; do not infer an active render or change status without authorized state transition."
+      }
     },
     "674-286": {
       "issue_id": "674-286",
@@ -7218,7 +7337,7 @@
       "object": "WORKER｜A端可用素材切池｜提取图→视觉文字化→十元状态→A_READY",
       "problem_statement": "WORKER｜A端可用素材切池｜提取图→视觉文字化→十元状态→A_READY",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
-      "canonical_role": "负责WORKER｜A端可用素材切池｜提取图→视觉文字化→十元状态→A_READY的指定执行范围、交付物与验收；不越过已登记依赖和用户审核门。",
+      "canonical_role": "负责把293登记素材按真实原图、asset_id/path/SHA/version/review_scope、角色/世界语义与当前镜头景别严格切分为SCENE_POOL_VISIBLE和A_READY；不替代173审核，不重生图填缺口。",
       "status": "Todo",
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "ACTIONABLE",
@@ -7247,9 +7366,14 @@
         "674-297"
       ],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-293",
+        "674-173",
+        "674-282"
+      ],
       "output_to": [
-        "674-297"
+        "674-297",
+        "674-216"
       ],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -7267,7 +7391,7 @@
       "next_action": "只读对照293最新实体/场景manifest、4080真实目录和216当前READY需求，分别输出SCENE_POOL_VISIBLE、H3_WHITELIST_COUNT、A_READY_CHARACTER、A_READY_SCENE、WAIT_REVIEW、REFERENCE_ONLY、MISSING_LOCAL_BYTES、PATH_UNRESOLVED；不重生场景图。",
       "acceptance": "选景代理可见完整合法SCENE_POOL；正式H3输入必须逐镜通过A_READY；所有asset_id/path/SHA/version/review_scope一致；未USER PASS不得进生产。",
       "evidence_summary": "本单已定义A_READY必须具备真实原图、独立asset_id、版本、SHA、4080本地可达路径、173精确review_scope/USER PASS、角色/世界语义和当前镜头景别；293在2026-10-11曾有289张场景、A端whitelist约17张，差额约272，明确是同步/切池问题，不是缺场景图。外部参考图需REFERENCE_ONLY。",
-      "gap_summary": "旧SCENE_POOL/17张whitelist数字已过时；293近期已有279实体/269挂图与305引用的新回执，尚未与本单当前索引合并；216近期仍A_READY=0；未形成新鲜A_ASSET_MANIFEST。",
+      "gap_summary": "R07回执后未见新鲜A_ASSET_MANIFEST；当前A_READY=0、WAIT_REVIEW=5、BLOCKED_4080=5。293最新269挂图/305引用回执尚未与本机4080目录和296逐镜准入对账。",
       "status_handling": "保留Todo；历史严格门禁定义存在，但当前素材池/准入数量尚未完成新鲜核对。",
       "canonical_paths": [],
       "canonical_path_status": "NOT_PRESENT_IN_AUDIT_COMMENT",
@@ -7277,7 +7401,7 @@
         "updated_at": "2026-11-29T20:58:46.940Z",
         "receipt_status": "AUDIT_RECEIPT_VERIFIED"
       },
-      "current_cycle_execution_stage": "NOT_RUN_BY_R09",
+      "current_cycle_execution_stage": "R09D2_WAIT_293_LOCAL_MANIFEST_AND_4080_READONLY_PREFLIGHT",
       "latest_correction": null,
       "relation_snapshot": {
         "relatedTo_count": 15,
@@ -7290,18 +7414,25 @@
       "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
       "canonical_path_type": "LINEAR_ISSUE",
       "artifact_paths": [],
-      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "artifact_path_status": "GATE_SPEC_IN_LINEAR; CURRENT_A_ASSET_MANIFEST_AND_4080_PATHS_NOT_VERIFIED",
       "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "NO_EXPLICIT_UNIQUE_ROLE_LINE_FOUND; retain provisional draft",
+      "canonical_role_status": "NORMALIZED_FROM_FULL_LINEAR_DESCRIPTION_AND_R07_AUDIT; not USER-approved",
       "linear_url": "https://linear.app/674/issue/674-296/workera端可用素材切池提取图视觉文字化十yuan状态a-ready",
       "canonical_role_candidates": [],
       "canonical_role_candidate": null,
       "description_path_candidates": [],
       "canonical_path_candidates": [],
-      "description_path_status": "NO_PATH_CANDIDATE_FOUND"
+      "description_path_status": "NO_PATH_CANDIDATE_FOUND",
+      "current_gate_snapshot": {
+        "A_READY": 0,
+        "WAIT_REVIEW": 5,
+        "BLOCKED_4080": 5,
+        "current_manifest": "NOT_CREATED_OR_NOT_RETURNED",
+        "last_audit": "R07 2026-11-30"
+      }
     },
     "674-309": {
       "issue_id": "674-309",
@@ -7566,7 +7697,8 @@
       "R09B registration does not imply business execution or START/PROGRESS/VERIFY receipts.",
       "674-353 automation was rechecked in R09B: R08's disabled claim was stale/incorrect; the automation was still enabled and has now been paused with a successful update and confirming peek.",
       "R09D1 read full Linear descriptions for all 75 issues. Verified 12 internal issue path sets plus one external plugin source; remaining candidates are not promoted. 13 explicit unique-role candidates found; additional roles normalized from full descriptions/audit and remain unapproved.",
-      "Corrected role evidence count: 9 explicit unique-role statements; 7 additional roles normalized from full descriptions/audit. 173 and 124 have empty role headings, so their generated roles remain provisional."
+      "Corrected role evidence count: 9 explicit unique-role statements; 7 additional roles normalized from full descriptions/audit. 173 and 124 have empty role headings, so their generated roles remain provisional.",
+      "R09D2 source audit: 293's current GitHub machine candidate index is stale (86 candidates, updated 2026-10-06); 269-profile local consumption receipt is only a Linear comment and the referenced asset_index.jsonl/review_manifest.json data files are not present in GitHub. 296 remains A_READY=0 / WAIT_REVIEW=5 / BLOCKED_4080=5; 297 stays STOP_LOW_QUALITY; 216 stays WAIT_ASSET_GATE."
     ],
     "all_have_canonical_role": true,
     "canonical_roles_provisional": true,
@@ -7591,5 +7723,21 @@
     "verified_internal_path_issues": 12,
     "path_candidate_issue_count": 37,
     "canonical_path_candidate_count": 35
+  },
+  "r09d2_progress": {
+    "remote_audit": "COMPLETE",
+    "issues_reviewed": [
+      "674-293",
+      "674-296",
+      "674-297",
+      "674-216"
+    ],
+    "verified_internal_sources_for_293": 8,
+    "local_asset_index": "WAIT_LOCAL_BYTES",
+    "a_ready": 0,
+    "wait_review": 5,
+    "blocked_4080": 5,
+    "render_submission": 0,
+    "next": "Local read-only export of 293 manifests and 4080 asset paths; 296 must re-evaluate A_READY per asset."
   }
 }
