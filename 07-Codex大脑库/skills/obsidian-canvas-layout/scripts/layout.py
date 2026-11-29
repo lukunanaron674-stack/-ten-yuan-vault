@@ -368,7 +368,7 @@ def apply_relationship_plan(data, source_paths):
             'plan':plan,'contentPreserved':True,'geometryPreserved':True}
 
 
-def project_explicit_children(data, source_path):
+def _project_explicit_children_inplace(data, source_path):
     """Project explicitly listed SUB cards for a MAIN source into an existing Canvas.
 
     Only source-defined IDs and statements are used. New statuses stay UNKNOWN;
@@ -493,6 +493,15 @@ def project_explicit_children(data, source_path):
             'addedEdges':len(added_edges),'contentPreserved':True,'unknownStatusesPreserved':True}
 
 
+def project_explicit_children(data, source_path):
+    """Apply child projection transactionally; a refusal leaves input data untouched."""
+    working=copy.deepcopy(data)
+    result=_project_explicit_children_inplace(working,source_path)
+    data.clear()
+    data.update(working)
+    return result
+
+
 def external_backup(path):
     stamp=datetime.now().strftime('%Y%m%d_%H%M%S_%f')
     backup_dir=Path(tempfile.gettempdir())/'obsidian-canvas-layout-backups'
@@ -596,3 +605,4 @@ def main():
         p.exit(1,'FAIL CLOSED: '+str(exc)+'\n')
 
 if __name__=='__main__':main()
+
