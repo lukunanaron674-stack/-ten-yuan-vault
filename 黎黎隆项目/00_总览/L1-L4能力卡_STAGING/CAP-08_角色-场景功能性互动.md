@@ -16,7 +16,7 @@ linear_parent: 674-116
 # CAP-CAP-08｜角色-场景功能性互动
 
 宿主：MAIN-08 ｜ SUB-08-07
-状态：STAGING（待 674 拍板，未进 Canvas 正本）
+状态：STAGING（本地 Canvas 已挂载并接到 G3、G4；宿主 MAIN-08；未晋级、未 PASS）
 
 ## 为什么这是能力而不是问题
 
@@ -47,4 +47,4 @@ linear_parent: 674-116
 
 ## 下一步
 
-待 674 拍板后：把本卡写入 Canvas（stable node_id 增量 patch），并为每个次要能力点建 Linear 子任务。
+本卡已在本地唯一 Canvas 以稳定节点挂载并连接现有 G 分支；挂载只证明结构位置，不证明能力 PASS。后续按本卡判据收集真实 receipt/SHA；不因挂载新建 SUB 或宣布通过。
