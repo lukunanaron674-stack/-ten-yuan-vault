@@ -318,12 +318,18 @@ def relationship_plan(data, source_paths):
             state='AMBIGUOUS_CANVAS_NODE'
         else:
             from_id=relation['canvasNodes'][ends[0]][0];to_id=relation['canvasNodes'][ends[1]][0]
-            if any(e['fromNode']==from_id and e['toNode']==to_id for e in edges):
+            expected_label='parent-child' if relation['type']=='parent-child' else 'depends_on'
+            same_pair=[e for e in edges if (e['fromNode']==from_id and e['toNode']==to_id) or (e['fromNode']==to_id and e['toNode']==from_id)]
+            if any(e['fromNode']==from_id and e['toNode']==to_id and e.get('label')==expected_label for e in same_pair):
                 state='ALREADY_CONNECTED'
+            elif same_pair:
+                state='EDGE_CONFLICT'
             else:
                 state='PROPOSED'
         entry={'relation_type':relation['type'],'semantic_from':ends[0],'semantic_to':ends[1],
-               'certainty':relation['certainty'],'source':relation['sources'],'state':state}
+               'certainty':relation['certainty'],'source':relation['sources'],'state':state,
+               'proposal_key':f"{relation['type']}|{ends[0]}|{ends[1]}",
+               'changesExistingEdges':False,'movesExistingNodes':False}
         if state=='PROPOSED':
             entry['canvas_edge']={'fromNode':relation['canvasNodes'][ends[0]][0],
                                   'toNode':relation['canvasNodes'][ends[1]][0],
@@ -332,6 +338,7 @@ def relationship_plan(data, source_paths):
     return {'status':'relationship-plan-only','relations':proposals,
             'summary':{s:sum(p['state']==s for p in proposals) for s in sorted({p['state'] for p in proposals})},
             'writesCanvas':False,'generatesNodeIDs':False,'cycleCheck':report['cycles'],
+            'manualLayoutPreserved':True,'originalEdgesPreserved':True,
             'parentConflicts':report['parentConflicts'],'danglingSemanticIDs':[p for p in proposals if p['state'] in ('UNKNOWN_ENDPOINT','MISSING_CANVAS_NODE','AMBIGUOUS_CANVAS_NODE')]}
 
 
