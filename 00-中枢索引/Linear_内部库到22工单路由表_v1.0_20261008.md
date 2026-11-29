@@ -1,12 +1,13 @@
 ---
 type: internal-library-linear-router
 status: canonical-current
-version: v1.0
-updated: 2026-10-08
+version: v1.1
+updated: 2026-11-30
 authority_level: L3
 scope: [内部库路由, Linear工单映射, legacy_issue_alias, recover-before-create]
 parent: 00-中枢索引/总入口.md
 linear_registry: "674-294"
+registry_file: "00-中枢索引/LINEAR_ISSUE_REGISTRY.json"
 system_issue: "674-77"
 problem_router: "674-116"
 does_not_override: [AGENTS.md, 理论正本, Canvas知识结构, USER裁决]
@@ -18,6 +19,8 @@ does_not_override: [AGENTS.md, 理论正本, Canvas知识结构, USER裁决]
 > **不搬正文、不重构 Canvas、不复制正本。** 本页只回答：某个内部库/文件被读到后，默认应进入哪个现有工单；它有多大知识权力；允许谁写回。
 
 ## 0｜硬规则
+
+- **机器可读注册索引**：`00-中枢索引/LINEAR_ISSUE_REGISTRY.json`（R01–R07审计队列75条）；用于归宿、责任缺口、执行路径、验收和关系快照。它是674-294的结构化索引，不替代Linear实时状态、描述、评论、附件或业务正本。
 
 ```text
 内部文件/Canvas/素材被发现
