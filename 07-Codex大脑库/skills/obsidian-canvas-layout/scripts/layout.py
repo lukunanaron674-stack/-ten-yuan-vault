@@ -6,6 +6,7 @@ Defaults to dry-run and never creates duplicate Canvas; --in-place modifies the 
 """
 import argparse
 import copy
+import hashlib
 import json
 import math
 import re
@@ -342,6 +343,51 @@ def relationship_plan(data, source_paths):
             'parentConflicts':report['parentConflicts'],'danglingSemanticIDs':[p for p in proposals if p['state'] in ('UNKNOWN_ENDPOINT','MISSING_CANVAS_NODE','AMBIGUOUS_CANVAS_NODE')]}
 
 
+def apply_relationship_plan(data, source_paths):
+    """Apply only fully resolved proposals; caller must separately authorize a write."""
+    original=copy.deepcopy(data)
+    plan=relationship_plan(data,source_paths)
+    blocked=[p for p in plan['relations'] if p['state'] not in ('PROPOSED','ALREADY_CONNECTED')]
+    if blocked:
+        raise ValueError('Relationship plan has unresolved/manual-gate entries; no changes made')
+    additions=[]
+    for proposal in plan['relations']:
+        if proposal['state']!='PROPOSED':continue
+        edge=proposal['canvas_edge']; stable_id='rel_'+hashlib.sha256(proposal['proposal_key'].encode('utf-8')).hexdigest()[:16]
+        if any(e.get('id')==stable_id for e in data['edges']):
+            raise ValueError('Stable edge ID already exists with a different relation: '+stable_id)
+        additions.append({'id':stable_id,'fromNode':edge['fromNode'],'toNode':edge['toNode'],
+                          'label':edge['label'],'fromSide':'right','toSide':'left'})
+    if not additions:
+        return {'status':'no-op','addedEdges':0,'plan':plan,'contentPreserved':True}
+    data['edges'].extend(additions)
+    validate(data)
+    if data['nodes']!=original['nodes'] or data['edges'][:len(original['edges'])]!=original['edges']:
+        raise ValueError('Relationship apply changed existing nodes or edges')
+    return {'status':'written','addedEdges':len(additions),'newEdges':additions,
+            'plan':plan,'contentPreserved':True,'geometryPreserved':True}
+
+
+def external_backup(path):
+    stamp=datetime.now().strftime('%Y%m%d_%H%M%S_%f')
+    backup_dir=Path(tempfile.gettempdir())/'obsidian-canvas-layout-backups'
+    backup_dir.mkdir(parents=True,exist_ok=True)
+    backup=backup_dir/(str(abs(hash(str(path))))+'_'+path.name+'.bak_'+stamp)
+    shutil.copy2(path,backup)
+    return backup
+
+
+def atomic_copy_file(source, target):
+    target.parent.mkdir(parents=True,exist_ok=True)
+    fd,tmp=tempfile.mkstemp(prefix='.canvas-restore-',suffix='.tmp',dir=target.parent)
+    os.close(fd)
+    try:
+        shutil.copy2(source,tmp)
+        os.replace(tmp,target)
+    finally:
+        if os.path.exists(tmp):os.unlink(tmp)
+
+
 def atomic_json_write(path, data):
     path.parent.mkdir(parents=True,exist_ok=True)
     fd,tmp=tempfile.mkstemp(prefix='.canvas-lr-',suffix='.tmp',dir=path.parent)
@@ -361,15 +407,33 @@ def main():
     p.add_argument('--audit-only',action='store_true',help='Read-only audit for existing, grouped or legacy ungrouped Canvas')
     p.add_argument('--relationship-audit',action='store_true',help='Read-only semantic audit from explicit Markdown source relations')
     p.add_argument('--relationship-plan',action='store_true',help='Read-only edge proposal from explicit source relations and Canvas titles')
+    p.add_argument('--apply-relationship-plan',action='store_true',help='Apply a fully resolved relationship plan in place; requires --in-place')
     p.add_argument('--relation-source',type=Path,action='append',default=[],help='Markdown source for --relationship-audit; repeatable')
+    p.add_argument('--restore-backup',type=Path,help='Restore this external backup to the selected Canvas path')
     p.add_argument('--in-place',action='store_true',help='Modify the existing Canvas path after making a backup outside the Vault')
     p.add_argument('--group-gap',type=int,default=160)
     p.add_argument('--forest-gap',type=int,default=300)
     args=p.parse_args()
     if args.in_place and args.output: p.error('--output and --in-place are exclusive')
+    if args.apply_relationship_plan and not args.in_place:p.error('--apply-relationship-plan requires --in-place')
     try:
         inp=args.canvas.resolve(strict=True)
         data=json.loads(inp.read_text(encoding='utf-8'))
+        if args.restore_backup:
+            backup=args.restore_backup.resolve(strict=True)
+            snapshot=json.loads(backup.read_text(encoding='utf-8'));validate(snapshot)
+            rollback_safety=external_backup(inp)
+            atomic_copy_file(backup,inp)
+            print(json.dumps({'status':'restored','path':str(inp),'restoredFrom':str(backup),'rollbackSafetyBackup':str(rollback_safety)},ensure_ascii=False));return
+        if args.apply_relationship_plan:
+            if not args.relation_source:p.error('--apply-relationship-plan requires at least one --relation-source')
+            sources=[x.resolve(strict=True) for x in args.relation_source]
+            result=apply_relationship_plan(data,sources)
+            if result['status']=='no-op':
+                print(json.dumps({'status':'no-op','source':str(inp),**result},ensure_ascii=False));return
+            backup=external_backup(inp)
+            atomic_json_write(inp,data)
+            print(json.dumps({'status':'written','path':str(inp),'backup':str(backup),**result},ensure_ascii=False));return
         if args.relationship_audit or args.relationship_plan:
             if not args.relation_source:p.error('--relationship-audit/--relationship-plan requires at least one --relation-source')
             sources=[x.resolve(strict=True) for x in args.relation_source]
@@ -385,11 +449,7 @@ def main():
         target=inp if args.in_place else (args.output or inp.with_name(inp.stem+'_LR_PREVIEW.canvas'))
         if target.exists() and not args.in_place: raise FileExistsError('Output exists (no overwrite): '+str(target))
         if args.in_place:
-            stamp=datetime.now().strftime('%Y%m%d_%H%M%S_%f')
-            backup_dir=Path(tempfile.gettempdir()) / 'obsidian-canvas-layout-backups'
-            backup_dir.mkdir(parents=True,exist_ok=True)
-            backup=backup_dir / (str(abs(hash(str(inp))))+'_'+inp.name+'.bak_'+stamp)
-            shutil.copy2(inp,backup)
+            backup=external_backup(inp)
             result['backup']=str(backup)
         atomic_json_write(target,data)
         print(json.dumps({'status':'written','path':str(target),**result},ensure_ascii=False))
