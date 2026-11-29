@@ -4,7 +4,7 @@
   "authority": "674-294 owns registration/deduplication; Linear issue body/status/relations remain live execution facts; GitHub file is the normalized registry index, not a second task database.",
   "scope": "Frozen R01-R07 audit cohort of 75 issues; not the full 674 workspace.",
   "snapshot_at": "2026-11-30",
-  "snapshot_status": "BUILDING_R09B",
+  "snapshot_status": "R09B_REGISTERED_75_75_RELATION_COUNT_DELTA_REVIEW",
   "source": {
     "linear_team": "674",
     "audit_rounds": [
@@ -51,38 +51,60 @@
     "root_nodes": 45,
     "orphan_parent_nodes": 0,
     "parent_cycles": 0,
-    "hard_dependency_edges": [
-      {
-        "from": "674-296",
-        "to": "674-297"
-      },
-      {
-        "from": "674-332",
-        "to": "674-333"
-      }
-    ],
-    "relatedTo_directed_records": 849,
-    "duplicateOf_in_scope": 0,
-    "historical_duplicate_targets": [
-      {
-        "from": "674-275",
-        "to": "674-272"
-      },
-      {
-        "from": "674-277",
-        "to": "674-276"
-      },
-      {
-        "from": "674-280",
-        "to": "674-282"
-      }
-    ]
+    "hard_dependency_blocks": 2,
+    "hard_dependency_blockedBy": 2,
+    "relatedTo_directed_records": 853,
+    "previous_R08_reported_relatedTo_records": 849,
+    "relatedTo_count_delta": 4,
+    "relatedTo_count_note": "R09B current per-issue relation snapshots sum to 853, four above the R08 aggregate 849; the four-record difference is not yet localized. Preserve per-issue records and reconcile before treating aggregate count as stable.",
+    "duplicateOf_in_scope": 0
   },
   "cohort_counts": {
     "total": 75,
     "active": 74,
     "canceled": 1,
-    "verified_records": 75
+    "verified_records": 75,
+    "status_counts": {
+      "In Progress": 46,
+      "Canceled": 1,
+      "Backlog": 23,
+      "Todo": 5
+    },
+    "disposition_counts": {
+      "ACTIONABLE": 30,
+      "USER_REVIEW": 6,
+      "PARENT_ROLLUP": 12,
+      "RESEARCH": 17,
+      "DEFERRED": 9,
+      "CANCELED": 1
+    },
+    "audit_round_counts": {
+      "R01": 12,
+      "R02": 12,
+      "R03": 12,
+      "R04": 11,
+      "R05": 12,
+      "R06": 11,
+      "R07": 5
+    },
+    "formal_owner": {
+      "missing": 68,
+      "present": 7
+    },
+    "domain_counts": {
+      "SYSTEM_GOVERNANCE": 33,
+      "VISUAL_ASSET": 7,
+      "PRODUCTION": 14,
+      "ASSET_MANAGEMENT": 1,
+      "TENYUAN_RESEARCH": 8,
+      "WORLD_BUILDING": 6,
+      "EDUCATION_AUTOMATION": 5,
+      "STORY_PRODUCTION": 1
+    },
+    "canonical_path": {
+      "linear_issue_source": 75,
+      "artifact_path_candidates": 0
+    }
   },
   "issues": {
     "674-294": {
@@ -98,8 +120,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（注册与去重服务）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-77",
+      "parent_issue": "674-77",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -168,7 +189,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-77"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -210,7 +233,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-293": {
       "issue_id": "674-293",
@@ -226,7 +258,6 @@
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（素材事实仓）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -306,7 +337,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-282": {
       "issue_id": "674-282",
@@ -322,7 +362,6 @@
       "disposition": "USER_REVIEW",
       "disposition_detail": "USER_REVIEW（当前候选的视觉裁决）＋其余研究保留原状态",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -389,7 +428,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": true
+      "needs_user": true,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-173": {
       "issue_id": "674-173",
@@ -404,8 +452,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "USER_REVIEW",
       "disposition_detail": "USER_REVIEW（视觉裁决唯一入口）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-76",
+      "parent_issue": "674-76",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -440,7 +487,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-76"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -477,7 +526,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": true
+      "needs_user": true,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-313": {
       "issue_id": "674-313",
@@ -493,7 +551,6 @@
       "disposition": "PARENT_ROLLUP",
       "disposition_detail": "PARENT / ROLLUP（《二手书店的时间信封》项目母线）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -548,7 +605,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-276": {
       "issue_id": "674-276",
@@ -563,8 +629,7 @@
       "status_type": "ACTIVE_CANONICAL",
       "disposition": "PARENT_ROLLUP",
       "disposition_detail": "PARENT / ROLLUP（问题系统架构与交付治理母项）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-116",
+      "parent_issue": "674-116",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -595,7 +660,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-116"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -634,13 +701,22 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-298": {
       "issue_id": "674-298",
       "issue_uuid": "a36000fa-0bfc-4c60-be69-24589ba98f63",
       "title": "VAULT-ORG｜黎黎隆项目 Obsidian 仓库整理：结构盘点→受控归位→索引验证",
-      "domain": "OTHER",
+      "domain": "ASSET_MANAGEMENT",
       "object": "VAULT-ORG｜黎黎隆项目 Obsidian 仓库整理：结构盘点→受控归位→索引验证",
       "problem_statement": "VAULT-ORG｜黎黎隆项目 Obsidian 仓库整理：结构盘点→受控归位→索引验证",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
@@ -650,7 +726,6 @@
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（黎黎隆真实资产工作台接入）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -708,7 +783,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-315": {
       "issue_id": "674-315",
@@ -724,7 +808,6 @@
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（双机同步恢复）；子通道BLOCKED_SAFE_REMOTE_SMOKE",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -779,7 +862,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-341": {
       "issue_id": "674-341",
@@ -794,8 +886,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（Obsidian原生Canvas内生成与回填）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-76",
+      "parent_issue": "674-76",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -808,7 +899,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-76"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -847,13 +940,22 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-106": {
       "issue_id": "674-106",
       "issue_uuid": "3fb441b1-c5b7-48d9-ae20-382c66ff1a8c",
       "title": "三元Lina03｜证据、可视化与应用总框",
-      "domain": "OTHER",
+      "domain": "TENYUAN_RESEARCH",
       "object": "三元Lina03｜证据、可视化与应用总框",
       "problem_statement": "三元Lina03｜证据、可视化与应用总框",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
@@ -862,8 +964,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "RESEARCH",
       "disposition_detail": "RESEARCH（证据、可视化与应用框架）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-93",
+      "parent_issue": "674-93",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -900,7 +1001,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-93"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -936,7 +1039,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-105": {
       "issue_id": "674-105",
@@ -951,8 +1063,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "RESEARCH",
       "disposition_detail": "RESEARCH（十元关系与动态链研究总框）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-93",
+      "parent_issue": "674-93",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -983,7 +1094,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-93"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -1021,13 +1134,22 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-326": {
       "issue_id": "674-326",
       "issue_uuid": "a01738c6-e976-4479-b166-55a79ef8fa59",
       "title": "FILM-TAXONOMY｜NEW100新片结构类型缺口、反例与持续扩充",
-      "domain": "OTHER",
+      "domain": "TENYUAN_RESEARCH",
       "object": "FILM-TAXONOMY｜NEW100新片结构类型缺口、反例与持续扩充",
       "problem_statement": "FILM-TAXONOMY｜NEW100新片结构类型缺口、反例与持续扩充",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
@@ -1036,14 +1158,15 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "RESEARCH",
       "disposition_detail": "RESEARCH（NEW100新片类型缺口专项）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-105",
+      "parent_issue": "674-105",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-105"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -1079,7 +1202,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-216": {
       "issue_id": "674-216",
@@ -1094,8 +1226,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（H3执行端）；渲染通道当前WAIT_ASSET_GATE",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-76",
+      "parent_issue": "674-76",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -1130,7 +1261,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-76"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -1167,7 +1300,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "FORMAL_OWNER_PRESENT"
     },
     "674-297": {
       "issue_id": "674-297",
@@ -1183,7 +1325,6 @@
       "disposition": "DEFERRED",
       "disposition_detail": "DEFERRED（高质量素材/感受实验恢复条件未满足）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -1215,7 +1356,9 @@
       "blocked_by": [
         "674-296"
       ],
-      "input_from": [],
+      "input_from": [
+        "674-296"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -1256,7 +1399,16 @@
         "blockedBy_count": 1,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-286": {
       "issue_id": "674-286",
@@ -1272,7 +1424,6 @@
       "disposition": "PARENT_ROLLUP",
       "disposition_detail": "PARENT / ROLLUP（B端导演、路由与反馈控制）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -1340,7 +1491,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-270": {
       "issue_id": "674-270",
@@ -1356,7 +1516,6 @@
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（新电脑执行环境连续性迁移）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -1413,7 +1572,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "FORMAL_OWNER_PRESENT"
     },
     "674-272": {
       "issue_id": "674-272",
@@ -1429,7 +1597,6 @@
       "disposition": "RESEARCH",
       "disposition_detail": "RESEARCH（外部知识吸收与内部验证路由）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -1489,7 +1656,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-301": {
       "issue_id": "674-301",
@@ -1505,7 +1681,6 @@
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（毕业论文与开题PPT最终交付）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -1562,7 +1737,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-302": {
       "issue_id": "674-302",
@@ -1578,7 +1762,6 @@
       "disposition": "PARENT_ROLLUP",
       "disposition_detail": "PARENT / ROLLUP（求职与作品集总控）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -1635,7 +1818,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-303": {
       "issue_id": "674-303",
@@ -1650,8 +1842,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（双项目资产只读归集与镜头/JX索引）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-302",
+      "parent_issue": "674-302",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -1673,7 +1864,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-302"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -1712,7 +1905,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "FORMAL_OWNER_PRESENT"
     },
     "674-104": {
       "issue_id": "674-104",
@@ -1727,8 +1929,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "RESEARCH",
       "disposition_detail": "RESEARCH（十元理论正本与边界）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-93",
+      "parent_issue": "674-93",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -1749,7 +1950,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-93"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -1787,7 +1990,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-304": {
       "issue_id": "674-304",
@@ -1803,7 +2015,6 @@
       "disposition": "DEFERRED",
       "disposition_detail": "DEFERRED（H3 15秒最高MP/分辨率测试）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -1851,7 +2062,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-118": {
       "issue_id": "674-118",
@@ -1867,7 +2087,6 @@
       "disposition": "PARENT_ROLLUP",
       "disposition_detail": "PARENT / ROLLUP（论文3 RQ × 20 P问题系统）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -1919,7 +2138,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-342": {
       "issue_id": "674-342",
@@ -1934,8 +2162,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（Relation Weaver × Obsidian真实工作台试点）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-77",
+      "parent_issue": "674-77",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -1952,7 +2179,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-77"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -1996,7 +2225,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-4": {
       "issue_id": "674-4",
@@ -2012,7 +2250,6 @@
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（本地27B/Hermes推理与工具调用优化）；R04下载子项WAIT_USER",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -2069,7 +2306,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-291": {
       "issue_id": "674-291",
@@ -2085,7 +2331,6 @@
       "disposition": "RESEARCH",
       "disposition_detail": "RESEARCH（黎黎隆世界体量与社会结构设计）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -2138,7 +2383,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "FORMAL_OWNER_PRESENT"
     },
     "674-354": {
       "issue_id": "674-354",
@@ -2153,8 +2407,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "RESEARCH",
       "disposition_detail": "RESEARCH（《青山》人物×场景×事件十元化）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-334",
+      "parent_issue": "674-334",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -2170,7 +2423,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-334"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -2211,7 +2466,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-334": {
       "issue_id": "674-334",
@@ -2227,7 +2491,6 @@
       "disposition": "PARENT_ROLLUP",
       "disposition_detail": "PARENT / ROLLUP（《青山》全组织采集与世界体量树母工单）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -2277,13 +2540,22 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-362": {
       "issue_id": "674-362",
       "issue_uuid": "4512c727-ade3-4b26-ac6d-f74b56b2dc35",
       "title": "学习通章节测验自动化：GitHub 开源方案调研与选型",
-      "domain": "OTHER",
+      "domain": "EDUCATION_AUTOMATION",
       "object": "学习通章节测验自动化：GitHub 开源方案调研与选型",
       "problem_statement": "学习通章节测验自动化：GitHub 开源方案调研与选型",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
@@ -2293,7 +2565,6 @@
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（学习通章节测验辅助工具）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [],
@@ -2335,7 +2606,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "FORMAL_OWNER_PRESENT"
     },
     "674-353": {
       "issue_id": "674-353",
@@ -2345,13 +2625,12 @@
       "object": "QS-CHAR-R25｜Codex《青山》全人物采集×R24组织体量树×关系Canvas",
       "problem_statement": "QS-CHAR-R25｜Codex《青山》全人物采集×R24组织体量树×关系Canvas",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
-      "canonical_role": "本号唯一负责QS-CHAR-R25｜Codex《青山》全人物采集×R24组织体量树×关系Canvas对应的ACTIONABLE职责；不替代父项或关联工单的职责。",
+      "canonical_role": "历史保留；按用户停止指令不再执行《青山》人物/章节新采集，恢复必须由用户明确重新授权。",
       "status": "Canceled",
       "status_type": "CANCELED",
-      "disposition": "ACTIONABLE",
-      "disposition_detail": "ACTIONABLE（《青山》全人物采集与关系分树）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-334",
+      "disposition": "CANCELED",
+      "disposition_detail": "CANCELED（用户明确停止《青山》人物/章节继续采集；历史材料保留）",
+      "parent_issue": "674-334",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -2363,7 +2642,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-334"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -2379,11 +2660,11 @@
         "missing": true
       },
       "executor_route": "复用现有每小时「青山人物全书采集」自动化与GitHub人物分树正本；不重做已完成章节，不另建Canvas。",
-      "next_action": "沿现有自动化当前游标R88，先核对作者311/312编号争议与已有ID/关系去重；只有新可信正文或未审来源才继续入库，无新证据则SOURCE_LIMITED，不重扫已DONE章节。",
+      "next_action": "停止新章节采集；仅按授权范围只读消费既有材料；恢复条件为用户明确重新授权。",
       "acceptance": "人物/关系/组织接口ID唯一、来源章节可定位、人物别名有证据、无悬空边；Canvas原位更新后本地Obsidian实屏另验。",
       "evidence_summary": "R31累计132人物候选、123条有作者章来源的人物关系、62条人物→R24组织接口；R87/R88近期有真实章节证据和GitHub回读；当前累积数据/Canvas均有唯一正本。",
       "gap_summary": "全书人物穷尽未完成；严格原著全文PASS仍0；人物身份别名冲突、作者章号与站点序号冲突、来源缺口仍存在；人物P和十元未评分。",
-      "status_handling": "保留In Progress；152人物/187关系/81接口是当前累计快照，不等全书采集DONE。",
+      "status_handling": "Canceled；用户停止优先于旧R03 NEXT；历史证据与Canvas保留，不删除、不重采。",
       "canonical_paths": [],
       "canonical_path_status": "NOT_PRESENT_IN_AUDIT_COMMENT",
       "audit": {
@@ -2403,7 +2684,17 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": false,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
+      "latest_correction_status": "R08_USER_STOP_OVERRIDE"
     },
     "674-345": {
       "issue_id": "674-345",
@@ -2419,7 +2710,6 @@
       "disposition": "DEFERRED",
       "disposition_detail": "DEFERRED（WorkBuddy Skill加载与文字对话实测）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -2470,7 +2760,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "FORMAL_OWNER_PRESENT"
     },
     "674-343": {
       "issue_id": "674-343",
@@ -2486,7 +2785,6 @@
       "disposition": "USER_REVIEW",
       "disposition_detail": "USER_REVIEW（R1网络验证/PGP工具许可前置）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -2533,7 +2831,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": true
+      "needs_user": true,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "FORMAL_OWNER_PRESENT"
     },
     "674-331": {
       "issue_id": "674-331",
@@ -2548,8 +2855,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "RESEARCH",
       "disposition_detail": "RESEARCH（AG-11五官比例与角色结构测量）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-330",
+      "parent_issue": "674-330",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -2560,7 +2866,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-330"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -2597,7 +2905,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-316": {
       "issue_id": "674-316",
@@ -2613,7 +2930,6 @@
       "disposition": "DEFERRED",
       "disposition_detail": "DEFERRED（手游提莫真实对局验证）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [],
@@ -2657,7 +2973,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-116": {
       "issue_id": "674-116",
@@ -2672,8 +2997,7 @@
       "status_type": "ACTIVE_CANONICAL",
       "disposition": "PARENT_ROLLUP",
       "disposition_detail": "PARENT / ROLLUP（每小时增量问题闭环与全工单健康巡检）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-77",
+      "parent_issue": "674-77",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -2740,7 +3064,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-77"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -2779,7 +3105,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-77": {
       "issue_id": "674-77",
@@ -2795,7 +3130,6 @@
       "disposition": "PARENT_ROLLUP",
       "disposition_detail": "PARENT / ROLLUP（Chat × Linear × Codex跨端交互与派发总控）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -2910,7 +3244,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-356": {
       "issue_id": "674-356",
@@ -2926,7 +3269,6 @@
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（青山跑团GM输出质量与模型/两段调用对照）；下载子项WAIT_USER",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -2978,7 +3320,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-357": {
       "issue_id": "674-357",
@@ -2994,7 +3345,6 @@
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（LibTV图/视频生产与跑团投喂总记录）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -3046,7 +3396,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-359": {
       "issue_id": "674-359",
@@ -3061,8 +3420,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "RESEARCH",
       "disposition_detail": "RESEARCH（本地27B理解能力、GM辅助与关系驱动事件生成验证）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-356",
+      "parent_issue": "674-356",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -3077,7 +3435,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-356"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -3118,7 +3478,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-76": {
       "issue_id": "674-76",
@@ -3134,7 +3503,6 @@
       "disposition": "PARENT_ROLLUP",
       "disposition_detail": "PARENT / ROLLUP（《黎黎隆》AI视觉生产总控流程）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -3190,7 +3558,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-318": {
       "issue_id": "674-318",
@@ -3206,7 +3583,6 @@
       "disposition": "PARENT_ROLLUP",
       "disposition_detail": "PARENT / ROLLUP（《二手书店的时间信封》状态维护与验收台账）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -3259,7 +3635,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-124": {
       "issue_id": "674-124",
@@ -3274,8 +3659,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（固定头像/视觉生产端）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-76",
+      "parent_issue": "674-76",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -3307,7 +3691,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-76"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -3345,7 +3731,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-289": {
       "issue_id": "674-289",
@@ -3361,7 +3756,6 @@
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（H3视频事实仓与版本登记）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -3422,7 +3816,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-93": {
       "issue_id": "674-93",
@@ -3438,7 +3841,6 @@
       "disposition": "PARENT_ROLLUP",
       "disposition_detail": "PARENT / ROLLUP（Lina00十元全域总控与索引）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -3493,7 +3895,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-115": {
       "issue_id": "674-115",
@@ -3508,8 +3919,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "DEFERRED",
       "disposition_detail": "DEFERRED（旧记忆/来源/问题提取固定执行槽）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-77",
+      "parent_issue": "674-77",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -3545,7 +3955,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-77"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -3583,7 +3995,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-314": {
       "issue_id": "674-314",
@@ -3598,8 +4019,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（《方志敏》L1–L4原始会话证据与决策版本恢复）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-77",
+      "parent_issue": "674-77",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -3619,7 +4039,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-77"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -3656,7 +4078,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-278": {
       "issue_id": "674-278",
@@ -3672,7 +4103,6 @@
       "disposition": "RESEARCH",
       "disposition_detail": "RESEARCH（USER→SOCIETY贡献识别与社会价值验证）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -3725,7 +4155,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-3": {
       "issue_id": "674-3",
@@ -3740,8 +4179,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（Hermes动画代理收口；复用77唯一执行框）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-77",
+      "parent_issue": "674-77",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -3757,7 +4195,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-77"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -3800,13 +4240,22 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-327": {
       "issue_id": "674-327",
       "issue_uuid": "d0680c82-2edc-47aa-a5fb-4966991ff6c4",
       "title": "COURSE-REC｜3D 材质课云课堂重录｜OBS 录制流程与黑屏排查",
-      "domain": "OTHER",
+      "domain": "EDUCATION_AUTOMATION",
       "object": "COURSE-REC｜3D 材质课云课堂重录｜OBS 录制流程与黑屏排查",
       "problem_statement": "COURSE-REC｜3D 材质课云课堂重录｜OBS 录制流程与黑屏排查",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
@@ -3816,7 +4265,6 @@
       "disposition": "DEFERRED",
       "disposition_detail": "DEFERRED（3D材质课录屏流程与剩余课程补录）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -3862,7 +4310,16 @@
         "BlockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-317": {
       "issue_id": "674-317",
@@ -3877,8 +4334,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "DEFERRED",
       "disposition_detail": "DEFERRED（SEAVIEW《所见之外》28秒广告H3生产）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-216",
+      "parent_issue": "674-216",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -3890,7 +4346,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-216"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -3927,7 +4385,16 @@
         "BlockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-312": {
       "issue_id": "674-312",
@@ -3943,7 +4410,6 @@
       "disposition": "DEFERRED",
       "disposition_detail": "DEFERRED（历史个人认知档案快照）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [],
@@ -3987,13 +4453,22 @@
         "BlockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-329": {
       "issue_id": "674-329",
       "issue_uuid": "6401bef9-aee9-44e3-8523-032e95ed4cd4",
       "title": "STORY-TRANSFER-001｜《你的名字》骨架迁移→原创《多出来的四分钟》｜代理×知识×三步实验",
-      "domain": "OTHER",
+      "domain": "STORY_PRODUCTION",
       "object": "STORY-TRANSFER-001｜《你的名字》骨架迁移→原创《多出来的四分钟》｜代理×知识×三步实验",
       "problem_statement": "STORY-TRANSFER-001｜《你的名字》骨架迁移→原创《多出来的四分钟》｜代理×知识×三步实验",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
@@ -4003,7 +4478,6 @@
       "disposition": "USER_REVIEW",
       "disposition_detail": "USER_REVIEW（原创故事结构与体量尺标的作者裁决）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -4056,13 +4530,22 @@
         "BlockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": true
+      "needs_user": true,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-348": {
       "issue_id": "674-348",
       "issue_uuid": "e9c2bf16-5f63-4463-8d68-8940b2076acf",
       "title": "EDU｜超星双端跑课｜总控索引 → 351艺术鉴赏 / 352动手学AI",
-      "domain": "OTHER",
+      "domain": "EDUCATION_AUTOMATION",
       "object": "EDU｜超星双端跑课｜总控索引 → 351艺术鉴赏 / 352动手学AI",
       "problem_statement": "EDU｜超星双端跑课｜总控索引 → 351艺术鉴赏 / 352动手学AI",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
@@ -4072,7 +4555,6 @@
       "disposition": "PARENT_ROLLUP",
       "disposition_detail": "PARENT / ROLLUP（超星双端跑课总控）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -4119,13 +4601,22 @@
         "BlockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-352": {
       "issue_id": "674-352",
       "issue_uuid": "488b0bb0-d5cd-4afc-b4c9-99984deac9f8",
       "title": "EDU｜超星跑课②《动手学AI》｜任务点台账",
-      "domain": "OTHER",
+      "domain": "EDUCATION_AUTOMATION",
       "object": "EDU｜超星跑课②《动手学AI》｜任务点台账",
       "problem_statement": "EDU｜超星跑课②《动手学AI》｜任务点台账",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
@@ -4135,7 +4626,6 @@
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（《动手学AI》课程任务点跟进）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -4179,13 +4669,22 @@
         "BlockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-351": {
       "issue_id": "674-351",
       "issue_uuid": "2b51dc11-0e66-49db-8893-6468603a6419",
       "title": "EDU｜超星跑课①《艺术鉴赏》｜任务点台账",
-      "domain": "OTHER",
+      "domain": "EDUCATION_AUTOMATION",
       "object": "EDU｜超星跑课①《艺术鉴赏》｜任务点台账",
       "problem_statement": "EDU｜超星跑课①《艺术鉴赏》｜任务点台账",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
@@ -4195,7 +4694,6 @@
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（《艺术鉴赏》课程任务点跟进）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -4239,7 +4737,16 @@
         "BlockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-347": {
       "issue_id": "674-347",
@@ -4255,7 +4762,6 @@
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（本地模型自然语言→Linear工单登记）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [],
@@ -4300,7 +4806,16 @@
         "BlockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-344": {
       "issue_id": "674-344",
@@ -4316,7 +4831,6 @@
       "disposition": "DEFERRED",
       "disposition_detail": "DEFERRED（创作者平台合规与首次实际到账验证）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -4365,7 +4879,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-333": {
       "issue_id": "674-333",
@@ -4381,7 +4904,6 @@
       "disposition": "RESEARCH",
       "disposition_detail": "RESEARCH（AG-17材料解构代理）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -4394,7 +4916,9 @@
       "blocked_by": [
         "674-332"
       ],
-      "input_from": [],
+      "input_from": [
+        "674-332"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -4430,13 +4954,22 @@
         "blockedBy_count": 1,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-332": {
       "issue_id": "674-332",
       "issue_uuid": "f69c10cd-4a5f-4dab-993c-8dfa92c22964",
       "title": "AG-16｜材料采集代理：跨领域材料发现、溯源与去重",
-      "domain": "OTHER",
+      "domain": "TENYUAN_RESEARCH",
       "object": "AG-16｜材料采集代理：跨领域材料发现、溯源与去重",
       "problem_statement": "AG-16｜材料采集代理：跨领域材料发现、溯源与去重",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
@@ -4446,7 +4979,6 @@
       "disposition": "RESEARCH",
       "disposition_detail": "RESEARCH（AG-16跨领域材料采集代理）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -4459,7 +4991,9 @@
       ],
       "blocked_by": [],
       "input_from": [],
-      "output_to": [],
+      "output_to": [
+        "674-333"
+      ],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
         "AG-16",
@@ -4495,7 +5029,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-308": {
       "issue_id": "674-308",
@@ -4511,7 +5054,6 @@
       "disposition": "RESEARCH",
       "disposition_detail": "RESEARCH（漫画×电影十元感受60位置研究与Canvas生态）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -4561,7 +5103,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-310": {
       "issue_id": "674-310",
@@ -4577,7 +5128,6 @@
       "disposition": "USER_REVIEW",
       "disposition_detail": "USER_REVIEW（《单词女友》MVP用户试用与角色方向确认）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [],
@@ -4620,7 +5170,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": true
+      "needs_user": true,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-306": {
       "issue_id": "674-306",
@@ -4636,7 +5195,6 @@
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（H3 A端维护异常的当前健康复核与结论性收口）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -4685,7 +5243,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-2": {
       "issue_id": "674-2",
@@ -4701,7 +5268,6 @@
       "disposition": "RESEARCH",
       "disposition_detail": "RESEARCH（20代理经验学习与可复用Skill升级）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -4755,13 +5321,22 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-355": {
       "issue_id": "674-355",
       "issue_uuid": "2c1ff731-d157-4cd1-8ddc-e400102e19e3",
       "title": "TRPG-SHOT-DIRECTOR：文字 → 横/纵/方 构图描述词 skill",
-      "domain": "OTHER",
+      "domain": "PRODUCTION",
       "object": "TRPG-SHOT-DIRECTOR：文字 → 横/纵/方 构图描述词 skill",
       "problem_statement": "TRPG-SHOT-DIRECTOR：文字 → 横/纵/方 构图描述词 skill",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
@@ -4771,7 +5346,6 @@
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（TRPG-SHOT-DIRECTOR横/纵/方构图Skill）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -4818,13 +5392,22 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-319": {
       "issue_id": "674-319",
       "issue_uuid": "097507e7-a58f-483b-b11b-53cf5ad9399d",
       "title": "B1-EP3-01｜童年记忆→祖母早知他执拗｜14.3s/4镜｜四锁PENDING",
-      "domain": "OTHER",
+      "domain": "PRODUCTION",
       "object": "B1-EP3-01｜童年记忆→祖母早知他执拗｜14.3s/4镜｜四锁PENDING",
       "problem_statement": "B1-EP3-01｜童年记忆→祖母早知他执拗｜14.3s/4镜｜四锁PENDING",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
@@ -4833,8 +5416,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（EP3镜头卡文字/来源/四锁核验）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-313",
+      "parent_issue": "674-313",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -4844,7 +5426,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-313"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -4882,13 +5466,22 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-323": {
       "issue_id": "674-323",
       "issue_uuid": "07f2305c-6afc-4104-b475-e5f1b39aacf8",
       "title": "B1-EP3-05｜真实入场演奏→结果未宣→Claire发道歉｜12s/3镜｜四锁PENDING",
-      "domain": "OTHER",
+      "domain": "PRODUCTION",
       "object": "B1-EP3-05｜真实入场演奏→结果未宣→Claire发道歉｜12s/3镜｜四锁PENDING",
       "problem_statement": "B1-EP3-05｜真实入场演奏→结果未宣→Claire发道歉｜12s/3镜｜四锁PENDING",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
@@ -4897,8 +5490,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（EP3镜头卡文字/来源/四锁核验）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-313",
+      "parent_issue": "674-313",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -4906,7 +5498,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-313"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -4944,13 +5538,22 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-322": {
       "issue_id": "674-322",
       "issue_uuid": "910d749b-8ed7-4857-88e9-8a97cbba06eb",
       "title": "B1-EP3-04｜读第四五封→先活过今天→自主续C｜14.3s/4镜｜四锁PENDING",
-      "domain": "OTHER",
+      "domain": "PRODUCTION",
       "object": "B1-EP3-04｜读第四五封→先活过今天→自主续C｜14.3s/4镜｜四锁PENDING",
       "problem_statement": "B1-EP3-04｜读第四五封→先活过今天→自主续C｜14.3s/4镜｜四锁PENDING",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
@@ -4959,14 +5562,15 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（EP3镜头卡文字/来源/四锁核验）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-313",
+      "parent_issue": "674-313",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-313"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -5004,13 +5608,22 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-321": {
       "issue_id": "674-321",
       "issue_uuid": "4caa1705-f105-4c54-bb23-a47c4d86a313",
       "title": "B1-EP3-03｜Marcel交还旧书→第三封揭露缺页｜14.3s/4镜｜四锁PENDING",
-      "domain": "OTHER",
+      "domain": "PRODUCTION",
       "object": "B1-EP3-03｜Marcel交还旧书→第三封揭露缺页｜14.3s/4镜｜四锁PENDING",
       "problem_statement": "B1-EP3-03｜Marcel交还旧书→第三封揭露缺页｜14.3s/4镜｜四锁PENDING",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
@@ -5019,14 +5632,15 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（EP3镜头卡文字/来源/四锁核验）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-313",
+      "parent_issue": "674-313",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-313"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -5064,13 +5678,22 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-320": {
       "issue_id": "674-320",
       "issue_uuid": "3cca5b91-f5d6-43ef-b52a-4d2262632219",
       "title": "B1-EP3-02｜祖母已故→信件确有现实来源｜12s/3镜｜四锁PENDING",
-      "domain": "OTHER",
+      "domain": "PRODUCTION",
       "object": "B1-EP3-02｜祖母已故→信件确有现实来源｜12s/3镜｜四锁PENDING",
       "problem_statement": "B1-EP3-02｜祖母已故→信件确有现实来源｜12s/3镜｜四锁PENDING",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
@@ -5079,14 +5702,15 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（EP3镜头卡文字/来源/四锁核验）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-313",
+      "parent_issue": "674-313",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-313"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -5124,7 +5748,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-305": {
       "issue_id": "674-305",
@@ -5140,7 +5773,6 @@
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（H3 A端维护异常历史记录去重/结论核验）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -5192,7 +5824,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-330": {
       "issue_id": "674-330",
@@ -5207,8 +5848,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "RESEARCH",
       "disposition_detail": "RESEARCH（AG-11角色本体×行为×关系×主题认知问题系统）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-93",
+      "parent_issue": "674-93",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -5225,7 +5865,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-93"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -5264,7 +5906,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-296": {
       "issue_id": "674-296",
@@ -5280,7 +5931,6 @@
       "disposition": "ACTIONABLE",
       "disposition_detail": "ACTIONABLE（A端素材池与H3严格A_READY准入）",
       "parent_issue": null,
-      "parent_issue_uuid": null,
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -5305,7 +5955,9 @@
       ],
       "blocked_by": [],
       "input_from": [],
-      "output_to": [],
+      "output_to": [
+        "674-297"
+      ],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
         "WORKER",
@@ -5340,7 +5992,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "ROOT",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-309": {
       "issue_id": "674-309",
@@ -5355,8 +6016,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "USER_REVIEW",
       "disposition_detail": "USER_REVIEW（4080本地GitHub CLI安装/仓库选择授权）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-270",
+      "parent_issue": "674-270",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -5367,7 +6027,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-270"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -5407,7 +6069,16 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": true
+      "needs_user": true,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-299": {
       "issue_id": "674-299",
@@ -5422,8 +6093,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "RESEARCH",
       "disposition_detail": "RESEARCH（AVATAR-L4角色小世界场景发散Agent能力）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-116",
+      "parent_issue": "674-116",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -5433,7 +6103,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-116"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -5470,13 +6142,22 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     },
     "674-295": {
       "issue_id": "674-295",
       "issue_uuid": "b4491fa4-b5db-4bcc-b28f-0fe203bda53f",
       "title": "L2-FOURGRID-RULE-EXTRACT｜已明确四宫格规则提取与受控验证",
-      "domain": "OTHER",
+      "domain": "VISUAL_ASSET",
       "object": "L2-FOURGRID-RULE-EXTRACT｜已明确四宫格规则提取与受控验证",
       "problem_statement": "L2-FOURGRID-RULE-EXTRACT｜已明确四宫格规则提取与受控验证",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
@@ -5485,8 +6166,7 @@
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "RESEARCH",
       "disposition_detail": "RESEARCH（L2四宫格规则提取与受控验证）",
-      "parent_issue": null,
-      "parent_issue_uuid": "674-282",
+      "parent_issue": "674-282",
       "absorbs": [],
       "absorbed_by": null,
       "related_canonical": [
@@ -5497,7 +6177,9 @@
       ],
       "blocks": [],
       "blocked_by": [],
-      "input_from": [],
+      "input_from": [
+        "674-282"
+      ],
       "output_to": [],
       "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
       "keywords": [
@@ -5532,7 +6214,30 @@
         "blockedBy_count": 0,
         "duplicateOf": null
       },
-      "needs_user": null
+      "needs_user": null,
+      "parent_issue_type": "LINEAR_PARENT_ID",
+      "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
+      "canonical_path_type": "LINEAR_ISSUE",
+      "artifact_paths": [],
+      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
+      "audit_receipt_status": "VERIFIED",
+      "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
+      "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment"
     }
+  },
+  "registry_validation": {
+    "unique_issue_ids": true,
+    "all_have_audit_receipt": true,
+    "all_have_next_action": true,
+    "all_have_acceptance": true,
+    "all_have_canonical_path": true,
+    "all_have_disposition": true,
+    "owner_missing": 68,
+    "notes": [
+      "Canonical task/status source is the live Linear issue; artifact paths are separately listed only when extracted from audit comments.",
+      "Domain is a provisional title-keyword classification, not a canonical content judgment.",
+      "R09B registration does not imply business execution or START/PROGRESS/VERIFY receipts."
+    ]
   }
 }
