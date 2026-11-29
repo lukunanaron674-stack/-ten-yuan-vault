@@ -63,6 +63,45 @@ def main():
     print(json.dumps({'pass':True,'fixtureZones':report['zones'],'fixtureNodes':report['nodes'],'fixtureEdges':report['edges'],'previewRefusesOverwrite':True,'inplaceMakesBackup':True},ensure_ascii=False))
 
 
+
+def test_explicit_child_projection_transaction():
+    from layout import project_explicit_children
+    with tempfile.TemporaryDirectory() as td:
+        root=Path(td)
+        source=root/'MAIN-01.md'
+        source.write_text('---\\nid: MAIN-01\\nstatus: PARTIAL\\n---\\n# MAIN-01｜parent\\n\\n## 子问题 SUB\\n- SUB-01-01｜first\\n- SUB-01-02｜second\\n',encoding='utf-8')
+        graph={'nodes':[{'id':'g','type':'group','x':0,'y':0,'width':2500,'height':1000,'color':'2'},
+                        {'id':'p','type':'text','x':100,'y':100,'width':560,'height':320,'text':'# MAIN-01｜parent'}],
+               'edges':[]}
+        first=project_explicit_children(graph,source)
+        assert first['status']=='written' and first['addedNodes']==2 and first['addedEdges']==2
+        assert all('状态：UNKNOWN' in n['text'] for n in graph['nodes'] if n['id'].startswith('SUB-'))
+        edited=copy.deepcopy(graph)
+        next(n for n in edited['nodes'] if n['id']=='SUB-01-01')['x']+=40
+        edited_before=copy.deepcopy(edited)
+        repeated=project_explicit_children(edited,source)
+        assert repeated['status']=='no-op' and edited==edited_before
+
+        conflict={'nodes':copy.deepcopy(graph['nodes'][:2])+[
+                    {'id':'SUB-01-01','type':'text','x':100,'y':500,'width':560,'height':320,'text':'# SUB-01-01｜existing'}],
+                  'edges':[{'id':'candidate','fromNode':'SUB-01-01','toNode':'p','label':'candidate-parent'}]}
+        conflict_before=copy.deepcopy(conflict)
+        try:
+            project_explicit_children(conflict,source)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError('Conflicting edge should refuse projection')
+        assert conflict==conflict_before
+
+        canvas=root/'conflict.canvas'
+        original=json.dumps(conflict,ensure_ascii=False,indent=2).encode('utf-8')
+        canvas.write_bytes(original)
+        script=Path(__file__).with_name('layout.py')
+        refused=subprocess.run([sys.executable,str(script),str(canvas),'--apply-explicit-child-projection','--in-place',
+                                '--relation-source',str(source)],capture_output=True,text=True)
+        assert refused.returncode!=0 and canvas.read_bytes()==original
+
 def test_group_free_radial():
     # Regression: an already grouped, author-arranged radial diagram must not be rejected.
     flat={'nodes':[
@@ -185,4 +224,5 @@ if __name__=='__main__':
     main()
     test_group_free_radial()
     test_relationship_audit()
+    test_explicit_child_projection_transaction()
 
