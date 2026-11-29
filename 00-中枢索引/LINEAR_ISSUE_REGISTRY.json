@@ -7718,7 +7718,8 @@
     "extracted_candidate_role_count": 3,
     "user_stop_role_count": 2,
     "single_responder_policy": true,
-    "formal_assignee_not_auto_filled": true
+    "formal_assignee_not_auto_filled": true,
+    "last_health_check_scope_complete": true
   },
   "r09d1_progress": {
     "batch": "08-75",
@@ -7768,5 +7769,46 @@
     "formal_assignee_separate": true,
     "independent_verification": "Evidence-based verification remains required when applicable; the verifier is not required to post a separate comment.",
     "confirmed_at": "2026-11-30"
+  },
+  "last_health_check": {
+    "cycle": "R09C-02",
+    "verified_on": "2026-11-30",
+    "status": "PARTIAL",
+    "inspected_issue_ids": [
+      "674-356",
+      "674-4",
+      "674-342",
+      "674-216",
+      "674-297",
+      "674-296",
+      "674-293",
+      "674-276",
+      "674-77",
+      "674-353"
+    ],
+    "active_items_checked": 9,
+    "stopped_boundary_checked": 1,
+    "repairs_completed": 0,
+    "findings": {
+      "674-356": "OWNER_MISSING; isolated 64K/MTP evidence only; production unchanged.",
+      "674-4": "OWNER_MISSING; isolated application 64K+MTP4 passed 1/1; production remains 8K.",
+      "674-342": "OWNER_MISSING; P01 PASS, P02-P04 PARTIAL, P05 archived; formal Vault untouched.",
+      "674-216": "OWNER_MISSING; WAIT_ASSET_GATE; 296 A_READY=0; no GPU submission.",
+      "674-297": "OWNER_MISSING; DEFERRED/STOP_LOW_QUALITY; no H3 render.",
+      "674-296": "OWNER_MISSING; A_READY=0; fresh manifest absent.",
+      "674-293": "OWNER_MISSING; 269-image test-Vault receipt not formal source-byte verification.",
+      "674-276": "OWNER_MISSING; problem UI still PARTIAL; single-responder rule applied.",
+      "674-77": "OWNER_MISSING; CODEX-PING LOCAL_RUN=0; bridge receipt absent.",
+      "674-353": "Canceled; user stop preserved; related automation is_enabled=false."
+    },
+    "protected_actions": [
+      "No automatic assignment",
+      "No issue status change or closure",
+      "No GPU/H3 submission",
+      "No asset movement or Canon rewrite",
+      "Do not re-enable 674-353 collection automation"
+    ],
+    "next_action": "Continue with the next READY control-plane or registry-validation slice; do not bypass the 296 A_READY gate or the 297 stop condition.",
+    "comment_policy": "SINGLE_RESPONDER; one consolidated comment only for real evidence deltas."
   }
 }
