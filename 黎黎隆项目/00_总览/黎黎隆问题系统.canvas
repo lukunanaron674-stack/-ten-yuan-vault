@@ -38,7 +38,7 @@
       "width": 940,
       "height": 520,
       "color": "4",
-      "text": "# 当前进度\n\nR00：治理规则、GitHub执行路由、问题总纲与Canvas已更新并回读。\n\nR01：12/12审计PASS。R02：12/12审计PASS。R03：12/12审计PASS。R04：11/11审计PASS。R05：12/12审计PASS。R06：11/11审计PASS。R07：5/5审计PASS。\n\n**75/75张活动工单已逐单审计（100%）。** 归宿累计：ACTIONABLE 31、USER_REVIEW 6、PARENT 12、RESEARCH 17、DEFERRED 9。75张均有独立审计回执。"
+      "text": "# 当前进度\n\nR00：治理规则、GitHub执行路由、问题总纲与Canvas已更新并回读。\n\nR01–R07：75/75张原始活动工单逐单审计PASS；每张均有独立审计回执。\n\nR08：状态/归宿、parentId图、显式工单引用复核完成，但原生依赖关系导出缺失，整体PARTIAL。\n\n当前状态：74张活动（In Progress 46 / Backlog 23 / Todo 5）+ 1张Canceled（674-353用户停止）。归宿：ACTIONABLE 30、USER_REVIEW 6、PARENT 12、RESEARCH 17、DEFERRED 9、CANCELED 1。"
     },
     {
       "id": "nx",
@@ -48,7 +48,7 @@
       "width": 2500,
       "height": 650,
       "color": "5",
-      "text": "# 当前唯一 NX\n\n**项目级唯一 NX：** 逐单审计已覆盖75/75，但仍有68/75张活动工单没有正式Linear assignee/delegate字段；只有7/75存在结构化负责人字段。R08全量父子/依赖/重复/承接与跨系统状态复核尚未完成。审计归宿不等于业务交付完成；真实派发、实机执行和独立验收仍未全链路验证。"
+      "text": "# 当前唯一 NX\n\n**项目级唯一 NX：** 75张逐单审计已完成，但R08原生blocks/depends_on/related/duplicateOf关系尚未读取；当前活动74张中67张缺正式Linear assignee/delegate字段。674-104存在旧Lina01 DONE与现行感受模型canonical v1.2.0的范围冲突；674-305/306疑似重复未证实。审计完成不等于施工完成。"
     },
     {
       "id": "next",
@@ -58,7 +58,7 @@
       "width": 1440,
       "height": 650,
       "color": "3",
-      "text": "# 下一步\n\n**当前游标：R08 / 75。** 对全部75张逐单审计对象核对parent/child、blocks/depends_on、related、DUPLICATE/MERGED承接、Done/Canceled历史和GitHub/Obsidian正本状态冲突。\n\n输出唯一关系图、孤儿/悬空/重复/状态冲突清单及每项唯一修复动作。先只读，不批量改状态、不自动关闭、不覆盖并行资产。\n\nR08通过后，R09按依赖和优先级形成真实施工波次；READY合同与负责人认领仍须真实落地。"
+      "text": "# 下一步\n\n**当前游标：R08b｜原生依赖关系导出。** 由具备Linear原生GraphQL/关系读取权限的本地执行端导出75张工单的blocks/blockedBy/related/duplicateOf，与已核验的30条parentId边、20条文本引用对账。\n\n在真实导出前不补造硬依赖、不合并305/306、不自动关闭277/280、不启动R09施工波次。\n\nR08b通过后，按真实依赖图和优先级生成施工波次；先补齐责任认领与READY合同。"
     },
     {
       "id": "home",
