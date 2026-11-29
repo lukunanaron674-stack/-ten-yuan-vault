@@ -82,7 +82,7 @@
     "total": 75,
     "active": 74,
     "canceled": 1,
-    "verified_records": 24
+    "verified_records": 32
   },
   "issues": {
     "674-294": {
@@ -1997,6 +1997,543 @@
         "duplicateOf": null
       },
       "needs_user": null
+    },
+    "674-4": {
+      "issue_id": "674-4",
+      "issue_uuid": "a1c31546-d8b9-481f-a7aa-5cf34997ea5e",
+      "title": "CODEX｜LOCAL-INFER-OPT-01｜4080 32G · 27B推理加速 · MTP×缓存×DFlash2｜6轮",
+      "domain": "SYSTEM_GOVERNANCE",
+      "object": "CODEX｜LOCAL-INFER-OPT-01｜4080 32G · 27B推理加速 · MTP×缓存×DFlash2｜6轮",
+      "problem_statement": "CODEX｜LOCAL-INFER-OPT-01｜4080 32G · 27B推理加速 · MTP×缓存×DFlash2｜6轮",
+      "problem_statement_source": "Linear title; full Linear description remains authoritative",
+      "canonical_role": "本号唯一负责CODEX｜LOCAL-INFER-OPT-01｜4080 32G · 27B推理加速 · MTP×缓存×DFlash2｜6轮对应的ACTIONABLE职责；不替代父项或关联工单的职责。",
+      "status": "In Progress",
+      "status_type": "ACTIVE_EXECUTION",
+      "disposition": "ACTIONABLE",
+      "disposition_detail": "ACTIONABLE（本地27B/Hermes推理与工具调用优化）；R04下载子项WAIT_USER",
+      "parent_issue": null,
+      "parent_issue_uuid": null,
+      "absorbs": [],
+      "absorbed_by": null,
+      "related_canonical": [
+        "674-356",
+        "674-3",
+        "674-116",
+        "674-294",
+        "674-77"
+      ],
+      "blocks": [],
+      "blocked_by": [],
+      "input_from": [],
+      "output_to": [],
+      "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
+      "keywords": [
+        "CODEX",
+        "LOCAL-INFER-OPT-01",
+        "4080",
+        "32G",
+        "27B推理加速",
+        "MTP",
+        "缓存",
+        "DFlash2",
+        "6轮"
+      ],
+      "last_verified": "2026-11-30",
+      "formal_owner": {
+        "assignee": null,
+        "delegate": null,
+        "missing": true
+      },
+      "executor_route": "4080隔离运行时/CPU与GPU测试；不得改生产模型或抢占H3。",
+      "next_action": "先做不需下载的R06安全只读检查和R07配置/端口回读；R04下载只在用户批准后进行；R09不重复跑未批准分镜。",
+      "acceptance": "真实WorkBuddy请求确实路由到目标27B MTP4、连续3次有效工具任务、生产回滚可用；H3与文本资源隔离；R09/10技术和视觉分别PASS。",
+      "evidence_summary": "R01–R03历史有真实测试；最新R07–R10回执：R07 WorkBuddy真实应用仍未路由到MTP4（隔离端点数据不等应用效果），R08隔离探针12/12结构样本PASS，R09因分镜未批准BLOCKED，R10视频技术规格PASS但画面FAIL。生产GGUF与Hermes配置未变。",
+      "gap_summary": "R04专用runner需要下载授权；R05现有GGUF不符合HyperQwen准备格式；R06真实QQ安全与生产闭环尚未全部验收；R07 WorkBuddy应用热加载/连续3次请求未测。",
+      "status_handling": "保留In Progress；当前有隔离证据，不代表生产模型已切换或整体提速DONE。",
+      "canonical_paths": [],
+      "canonical_path_status": "NOT_PRESENT_IN_AUDIT_COMMENT",
+      "audit": {
+        "round": "R03",
+        "comment_id": "2ff5ebe1-fdc5-4b79-bae1-c3e25f9560ea",
+        "updated_at": "2026-11-29T20:44:50.488Z",
+        "receipt_status": "AUDIT_RECEIPT_VERIFIED"
+      },
+      "current_cycle_execution_stage": "NOT_RUN_BY_R09",
+      "latest_correction": {
+        "comment_id": "7038d982-1e4d-46f0-9fd3-225750ffbe2d",
+        "excerpt": "## R07 WorkBuddy 实际接入回执｜2026-11-30\n\n- **结果：隔离档案 PASS，连续3/3真实 WorkBuddy 任务成功。** WorkBuddy 5.11.3 新任务明确选择 `R07 隔离｜Huihui 27B MTP4 64K`：完成6秒分镜JSON、纠正分段时长并复算合计6秒、以及搜索并读取 FFmpeg 官方文档的工具任务（检索和读取均成功，返回有效JSON）。\n- **实际端点：**隔离 b10537，127.0.0.1:19678，Huihui 27B目标GGUF，MTP4 n_max=4，64K上下文，Q8_0 KV。profile 的输入/输出上限为65,536/8,192。服务端日志记录了 WorkBuddy 长提示和工具调用各轮的 MTP draft acceptance；实际最长观测 prompt 约43.7K tokens，故不声称测试过完整65,536边界。\n- **性能采样：**应用任务中约40–69 tok/s；缓存命中的长提示多轮 MTP acceptance 约0.42–0.46，未缓存请求约0.85–0.88。它们是多轮工具任务中的采样，不是同提示词的纯文本基准，不据此宣称通用速度倍数。单次任务期间观测显存约21,496 MiB占用/10,873 MiB可用。\n- **停机与回滚：**隔离端点已 STOP，19678不再监听；生产默认 WorkBuddy 仍为127.0.0.1:52741 / `local_model.gguf`，未切换。H3队列0/0；停机后 GPU 可用约30,175 MiB。独立 profile 回滚副本保留。\n- **审计文件：**`C:\\Users\\19308\\Documents\\Codex\\2026-11-26\\4\\work\\dflash2\\674-4_R07-R10_run_audit_20261130.md` 已更新。R08仍为隔离12/12 PASS；R09仍受674-3获批分镜门禁；R10规格PASS、画面FAIL。因此674-4保持 In Progress。"
+      },
+      "relation_snapshot": {
+        "relatedTo_count": 5,
+        "blocks_count": 0,
+        "blockedBy_count": 0,
+        "duplicateOf": null
+      },
+      "needs_user": null
+    },
+    "674-291": {
+      "issue_id": "674-291",
+      "issue_uuid": "f74e685e-ed62-4a86-b8c0-8bc3fbcb0e4c",
+      "title": "LLL-WORLD-SCALE｜黎黎隆世界体量树｜设定归档×三树×社会结构扩展",
+      "domain": "WORLD_BUILDING",
+      "object": "LLL-WORLD-SCALE｜黎黎隆世界体量树｜设定归档×三树×社会结构扩展",
+      "problem_statement": "LLL-WORLD-SCALE｜黎黎隆世界体量树｜设定归档×三树×社会结构扩展",
+      "problem_statement_source": "Linear title; full Linear description remains authoritative",
+      "canonical_role": "本号唯一负责LLL-WORLD-SCALE｜黎黎隆世界体量树｜设定归档×三树×社会结构扩展对应的RESEARCH职责；不替代父项或关联工单的职责。",
+      "status": "In Progress",
+      "status_type": "ACTIVE_EXECUTION",
+      "disposition": "RESEARCH",
+      "disposition_detail": "RESEARCH（黎黎隆世界体量与社会结构设计）",
+      "parent_issue": null,
+      "parent_issue_uuid": null,
+      "absorbs": [],
+      "absorbed_by": null,
+      "related_canonical": [
+        "674-342",
+        "674-354",
+        "674-334",
+        "674-298",
+        "674-297",
+        "674-116",
+        "674-76",
+        "674-294"
+      ],
+      "blocks": [],
+      "blocked_by": [],
+      "input_from": [],
+      "output_to": [],
+      "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
+      "keywords": [
+        "LLL-WORLD-SCALE",
+        "黎黎隆世界体量树",
+        "设定归档",
+        "三树",
+        "社会结构扩展"
+      ],
+      "last_verified": "2026-11-30",
+      "formal_owner": {
+        "assignee": null,
+        "delegate": null,
+        "missing": false
+      },
+      "executor_route": "ChatGPT基于现有Canon与青山R24方法开展世界结构研究；本地Codex只负责真实图像识别与结构化交接；342负责UI不替代世界创作。",
+      "next_action": "先消费已有世界Canon与历史索引，整理一版三树现状/冲突/缺口；对依赖全量图像的字段明确WAIT_CHARACTER_PACKET，不等待所有角色才开始可独立的组织/空间工作。",
+      "acceptance": "稳定ID无重复、包含树无环、人物/组织/场景类型边界清楚、W/G/P不混算、原创候选与Canon事实分开、三条可追溯事件示范。",
+      "evidence_summary": "2026-11-30已登记LLL-WORLD-SCALE-01，明确三树（组织/空间/人物）、社会功能缺口、W/G/P分标尺、十元与体量边界；历史已有G1–G7、R01–R17、SC01–SC18、F1–F6、O1–O7、T1–T6索引。",
+      "gap_summary": "当前新计划状态PLAN_REGISTERED/WAIT_LOCAL_EXECUTION；全量角色图像交接包尚未收到；三树整合、社会结构扩展、角色→组织→场景→事件示范尚未有本轮完整交付。",
+      "status_handling": "保留In Progress；登记计划不等于世界树已建成。",
+      "canonical_paths": [],
+      "canonical_path_status": "NOT_PRESENT_IN_AUDIT_COMMENT",
+      "audit": {
+        "round": "R03",
+        "comment_id": "204a6109-3015-45e3-adfa-830ca7976faf",
+        "updated_at": "2026-11-29T20:44:52.174Z",
+        "receipt_status": "AUDIT_RECEIPT_VERIFIED"
+      },
+      "current_cycle_execution_stage": "NOT_RUN_BY_R09",
+      "latest_correction": null,
+      "relation_snapshot": {
+        "relatedTo_count": 8,
+        "blocks_count": 0,
+        "blockedBy_count": 0,
+        "duplicateOf": null
+      },
+      "needs_user": null
+    },
+    "674-354": {
+      "issue_id": "674-354",
+      "issue_uuid": "9bde2697-7cad-44ea-bd89-8f2b998d40d5",
+      "title": "QS-FEEL｜《青山》人物×场景十元关系驱动事件×大小体量树｜动态链与历史视角",
+      "domain": "WORLD_BUILDING",
+      "object": "QS-FEEL｜《青山》人物×场景十元关系驱动事件×大小体量树｜动态链与历史视角",
+      "problem_statement": "QS-FEEL｜《青山》人物×场景十元关系驱动事件×大小体量树｜动态链与历史视角",
+      "problem_statement_source": "Linear title; full Linear description remains authoritative",
+      "canonical_role": "本号唯一负责QS-FEEL｜《青山》人物×场景十元关系驱动事件×大小体量树｜动态链与历史视角对应的RESEARCH职责；不替代父项或关联工单的职责。",
+      "status": "In Progress",
+      "status_type": "ACTIVE_EXECUTION",
+      "disposition": "RESEARCH",
+      "disposition_detail": "RESEARCH（《青山》人物×场景×事件十元化）",
+      "parent_issue": null,
+      "parent_issue_uuid": "674-334",
+      "absorbs": [],
+      "absorbed_by": null,
+      "related_canonical": [
+        "674-342",
+        "674-297",
+        "674-105",
+        "674-106",
+        "674-353",
+        "674-291",
+        "674-359",
+        "674-330",
+        "674-294"
+      ],
+      "blocks": [],
+      "blocked_by": [],
+      "input_from": [],
+      "output_to": [],
+      "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
+      "keywords": [
+        "QS-FEEL",
+        "《青山》人物",
+        "场景十元关系驱动事件",
+        "大小体量树",
+        "动态链与历史视角"
+      ],
+      "last_verified": "2026-11-30",
+      "formal_owner": {
+        "assignee": null,
+        "delegate": null,
+        "missing": true
+      },
+      "executor_route": "GitHub唯一研究包与Canvas；本地CPU原型可隔离运行；真人F3与Canonical裁决不得由AI代签。",
+      "next_action": "不重复R1/EV01–10/R12–13；恢复R14所需的真实材料/独立验证输入，建立预锁、反例和人评入口；无法取得则精确保持WAIT，不扩大AI自评。",
+      "acceptance": "来源事件与人物/场景ID可回溯；预测预锁；独立反例/审查；真人感受指标有真实报告后才计算；GitHub/Canvas/Linear回读一致。",
+      "evidence_summary": "R1角色×场景关系样本2/2候选完成；EV01–EV10事件动态链归档；R09–R13 CPU隔离原型回归45/45通过，R12四体量演化与R13多视角草稿已保存。",
+      "gap_summary": "结构回归PASS只证明schema/validator，不证明十元关系正确率；人物稳定元LOCK=0、严格L2关系=0、真人F3=0、独立Codex=0；Canvas本地Obsidian实屏WAIT_LOCAL_UI；R14仍WAIT_JOIN。",
+      "status_handling": "保留In Progress；技术原型通过不等于十元理论或观众感受验证完成。",
+      "canonical_paths": [],
+      "canonical_path_status": "NOT_PRESENT_IN_AUDIT_COMMENT",
+      "audit": {
+        "round": "R03",
+        "comment_id": "d112d155-e255-40bd-adfe-5f9fc4563ae7",
+        "updated_at": "2026-11-29T20:44:54.173Z",
+        "receipt_status": "AUDIT_RECEIPT_VERIFIED"
+      },
+      "current_cycle_execution_stage": "NOT_RUN_BY_R09",
+      "latest_correction": {
+        "comment_id": "3e777310-da2b-422f-8dbd-9e3cda68fef0",
+        "excerpt": "更新 v34（替代 v33 的日志哈希）：R12/Q6 30天四体量隔离回放及 R13/Q6 三视角合成草稿均已完成。R12基线/候选各450条事件、总账守恒、回放一致，正式历史写入0；Q6选择 `early_buffer`。R13各视角仅引用自己输入的事件 ID，3条来源全部覆盖；修复了视角标题此前显示 `undefined` 的字段问题。两次Q6均使用已安装27.3B Q6_K模型、本机Ollama CPU-only、keep_alive=0，完成后确认卸载。\n\n回归运行器现已写入完整本次日志文件。最终回归 **45/45通过，失败0**（R12 7项、R13 10项）；回归只读保存的模型回执，不运行推理。\n\n最新证据包 `R09-R13-cpu-prototype-evidence-v34.zip`（附件“R09–R13 隔离证据 v34”），SHA-256 `2219583E88057C23845A50F6F76EC795B6999EA8F7CDF3798EAEBA931D4F3259`。最新落盘回归日志 `R09-R13-cpu-run.json` SHA-256 `8288B30B739EB5FD35E6224813DF445E63BA44820EC672CCC11F669E1FDA0A87`；R12候选/900事件回执 SHA-256 `91FACC5925EB0EDD0B17D0E234B29CF05035EFBDBC30E5515511A8449A549FF2`；R13 Q6原始响应回执 SHA-256 `B1FAFFC153A37DB3C6C586BB55F6CD9869A9ABD743D1C93FE3BC551E5DC486AB`。\n\nR12/R13是隔离合成机制与草稿验收，不等于真实青山长期模拟/来源故事验收。R07/R08的缺失来源素材、LibTV实际生图/视频、节点回读和重启仍未验；R14动画闭环未完成，保持 WAIT_JOIN。未改原库、正式Vault、生产LibTV或Canon历史，未用共享H3/GPU。"
+      },
+      "relation_snapshot": {
+        "relatedTo_count": 9,
+        "blocks_count": 0,
+        "blockedBy_count": 0,
+        "duplicateOf": null
+      },
+      "needs_user": null
+    },
+    "674-334": {
+      "issue_id": "674-334",
+      "issue_uuid": "fdedcf2f-cf5c-4c13-881a-621af6072177",
+      "title": "QS-SOC-MASTER｜《青山》社会结构与大小体量树｜R24只读基线×故事系统主控",
+      "domain": "WORLD_BUILDING",
+      "object": "QS-SOC-MASTER｜《青山》社会结构与大小体量树｜R24只读基线×故事系统主控",
+      "problem_statement": "QS-SOC-MASTER｜《青山》社会结构与大小体量树｜R24只读基线×故事系统主控",
+      "problem_statement_source": "Linear title; full Linear description remains authoritative",
+      "canonical_role": "本号唯一负责QS-SOC-MASTER｜《青山》社会结构与大小体量树｜R24只读基线×故事系统主控对应的PARENT_ROLLUP职责；不替代父项或关联工单的职责。",
+      "status": "In Progress",
+      "status_type": "ACTIVE_CANONICAL",
+      "disposition": "PARENT_ROLLUP",
+      "disposition_detail": "PARENT / ROLLUP（《青山》全组织采集与世界体量树母工单）",
+      "parent_issue": null,
+      "parent_issue_uuid": null,
+      "absorbs": [],
+      "absorbed_by": null,
+      "related_canonical": [
+        "674-203",
+        "674-116",
+        "674-77",
+        "674-294",
+        "674-291",
+        "674-342"
+      ],
+      "blocks": [],
+      "blocked_by": [],
+      "input_from": [],
+      "output_to": [],
+      "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
+      "keywords": [
+        "QS-SOC-MASTER",
+        "《青山》社会结构与大小体量树",
+        "R24只读基线",
+        "故事系统主控"
+      ],
+      "last_verified": "2026-11-30",
+      "formal_owner": {
+        "assignee": null,
+        "delegate": null,
+        "missing": true
+      },
+      "executor_route": "原著证据采集由对应分片/自动化执行；334负责汇总、去重、R24总树和状态；不复制青山资料到黎黎隆。",
+      "next_action": "消费R24最新索引与各分片真实NEXT，逐项去重并只追加有来源的新章节证据；不要把目录链接当章节验收，不把旧220条PROVISIONAL升级PASS。",
+      "acceptance": "全书分母、作者章号与来源逐项一致；对象/边无重复与悬空；W决策有依据；Canvas/MD/Linear状态一致；严格PASS与PROVISIONAL分开。",
+      "evidence_summary": "R24已形成114对象、35条类型化边及W决策基线；作者章节目录映射860链接；R24阶段仍PROVISIONAL；最近可见章节材料有作者章号/站点编号冲突，保留AUTHOR_NUMBER_DISPUTE_OPEN。",
+      "gap_summary": "严格全书逐章PASS仍0/859；历史220/859仅PROVISIONAL；总树/Canvas全量合并审计未全部完成；组织W?、非独立对象和证据缺口仍需逐项处理。",
+      "status_handling": "保留In Progress；本单是采集总控，不宣称青山全书已采集完毕。",
+      "canonical_paths": [],
+      "canonical_path_status": "NOT_PRESENT_IN_AUDIT_COMMENT",
+      "audit": {
+        "round": "R03",
+        "comment_id": "95d1cc3b-df30-477f-a1fb-b313e8af40d1",
+        "updated_at": "2026-11-29T20:44:56.187Z",
+        "receipt_status": "AUDIT_RECEIPT_VERIFIED"
+      },
+      "current_cycle_execution_stage": "NOT_RUN_BY_R09",
+      "latest_correction": null,
+      "relation_snapshot": {
+        "relatedTo_count": 6,
+        "blocks_count": 0,
+        "blockedBy_count": 0,
+        "duplicateOf": null
+      },
+      "needs_user": null
+    },
+    "674-362": {
+      "issue_id": "674-362",
+      "issue_uuid": "4512c727-ade3-4b26-ac6d-f74b56b2dc35",
+      "title": "学习通章节测验自动化：GitHub 开源方案调研与选型",
+      "domain": "OTHER",
+      "object": "学习通章节测验自动化：GitHub 开源方案调研与选型",
+      "problem_statement": "学习通章节测验自动化：GitHub 开源方案调研与选型",
+      "problem_statement_source": "Linear title; full Linear description remains authoritative",
+      "canonical_role": "本号唯一负责学习通章节测验自动化：GitHub 开源方案调研与选型对应的ACTIONABLE职责；不替代父项或关联工单的职责。",
+      "status": "In Progress",
+      "status_type": "ACTIVE_EXECUTION",
+      "disposition": "ACTIONABLE",
+      "disposition_detail": "ACTIONABLE（学习通章节测验辅助工具）",
+      "parent_issue": null,
+      "parent_issue_uuid": null,
+      "absorbs": [],
+      "absorbed_by": null,
+      "related_canonical": [],
+      "blocks": [],
+      "blocked_by": [],
+      "input_from": [],
+      "output_to": [],
+      "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
+      "keywords": [
+        "学习通章节测验自动化",
+        "GitHub",
+        "开源方案调研与选型"
+      ],
+      "last_verified": "2026-11-30",
+      "formal_owner": {
+        "assignee": null,
+        "delegate": null,
+        "missing": false
+      },
+      "executor_route": "本地浏览器/Tampermonkey/ocsjs与127.0.0.1 SQLite服务；人工核验必须保留，不自动提交答案。",
+      "next_action": "在一节真实测验页做只读DOM/字体编码检查，记录题干原始文本、Unicode码点与是否私有区；不提交答案、不绕过学校检测。",
+      "acceptance": "脚本与本地题库匹配准确；人工复核流程可用；视频/章节看门狗无误跳；不自动答题或提交；运行日志可复现。",
+      "evidence_summary": "2026-11-25回执称ocsjs 5.6.1已选、Tampermonkey 5.5.1启用；看门狗对quiz页的错误跳课已修复并备份；本地SQLite answer_server端到端运行；特殊空白/零宽字符归一化命中通过。",
+      "gap_summary": "字体反爬/Unicode私有区题干尚未验证；7节缺音轨是否补播仍待决定；章节测验DOM实际抓取与真实题库命中率尚未提供完整回执。",
+      "status_handling": "保留In Progress；已有本地工程进展，但字体反爬与真实题库覆盖仍未验收。",
+      "canonical_paths": [],
+      "canonical_path_status": "NOT_PRESENT_IN_AUDIT_COMMENT",
+      "audit": {
+        "round": "R03",
+        "comment_id": "3f1d6d6d-08ec-46e3-8885-a8be43095ec3",
+        "updated_at": "2026-11-29T20:45:19.845Z",
+        "receipt_status": "AUDIT_RECEIPT_VERIFIED"
+      },
+      "current_cycle_execution_stage": "NOT_RUN_BY_R09",
+      "latest_correction": null,
+      "relation_snapshot": {
+        "relatedTo_count": 0,
+        "blocks_count": 0,
+        "blockedBy_count": 0,
+        "duplicateOf": null
+      },
+      "needs_user": null
+    },
+    "674-353": {
+      "issue_id": "674-353",
+      "issue_uuid": "92e87e63-0529-4ec6-a015-2e91e7a09a24",
+      "title": "QS-CHAR-R25｜Codex《青山》全人物采集×R24组织体量树×关系Canvas",
+      "domain": "SYSTEM_GOVERNANCE",
+      "object": "QS-CHAR-R25｜Codex《青山》全人物采集×R24组织体量树×关系Canvas",
+      "problem_statement": "QS-CHAR-R25｜Codex《青山》全人物采集×R24组织体量树×关系Canvas",
+      "problem_statement_source": "Linear title; full Linear description remains authoritative",
+      "canonical_role": "本号唯一负责QS-CHAR-R25｜Codex《青山》全人物采集×R24组织体量树×关系Canvas对应的ACTIONABLE职责；不替代父项或关联工单的职责。",
+      "status": "Canceled",
+      "status_type": "CANCELED",
+      "disposition": "ACTIONABLE",
+      "disposition_detail": "ACTIONABLE（《青山》全人物采集与关系分树）",
+      "parent_issue": null,
+      "parent_issue_uuid": "674-334",
+      "absorbs": [],
+      "absorbed_by": null,
+      "related_canonical": [
+        "674-276",
+        "674-116",
+        "674-359",
+        "674-294",
+        "674-354"
+      ],
+      "blocks": [],
+      "blocked_by": [],
+      "input_from": [],
+      "output_to": [],
+      "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
+      "keywords": [
+        "QS-CHAR-R25",
+        "Codex《青山》全人物采集",
+        "R24组织体量树",
+        "关系Canvas"
+      ],
+      "last_verified": "2026-11-30",
+      "formal_owner": {
+        "assignee": null,
+        "delegate": null,
+        "missing": true
+      },
+      "executor_route": "复用现有每小时「青山人物全书采集」自动化与GitHub人物分树正本；不重做已完成章节，不另建Canvas。",
+      "next_action": "沿现有自动化当前游标R88，先核对作者311/312编号争议与已有ID/关系去重；只有新可信正文或未审来源才继续入库，无新证据则SOURCE_LIMITED，不重扫已DONE章节。",
+      "acceptance": "人物/关系/组织接口ID唯一、来源章节可定位、人物别名有证据、无悬空边；Canvas原位更新后本地Obsidian实屏另验。",
+      "evidence_summary": "R31累计132人物候选、123条有作者章来源的人物关系、62条人物→R24组织接口；R87/R88近期有真实章节证据和GitHub回读；当前累积数据/Canvas均有唯一正本。",
+      "gap_summary": "全书人物穷尽未完成；严格原著全文PASS仍0；人物身份别名冲突、作者章号与站点序号冲突、来源缺口仍存在；人物P和十元未评分。",
+      "status_handling": "保留In Progress；152人物/187关系/81接口是当前累计快照，不等全书采集DONE。",
+      "canonical_paths": [],
+      "canonical_path_status": "NOT_PRESENT_IN_AUDIT_COMMENT",
+      "audit": {
+        "round": "R03",
+        "comment_id": "8990f9ab-bdc5-4193-8293-90c98205b388",
+        "updated_at": "2026-11-29T20:45:21.942Z",
+        "receipt_status": "AUDIT_RECEIPT_VERIFIED"
+      },
+      "current_cycle_execution_stage": "NOT_RUN_BY_R09",
+      "latest_correction": {
+        "comment_id": "29848b60-480a-4c64-bd10-97edefa5689c",
+        "excerpt": "## R08关系审计纠正｜2026-11-30\n\n**后续用户停止指令优先于本单R03审计中的旧NEXT。**\n\n2026-11-29 20:55:22Z用户明确停止《青山》人物/章节继续采集；本单已转Canceled。对应每小时自动化 Automation_db2462ccf3cc8191b3900c40debe1a18 当前 is_enabled=false，最后运行时间2026-11-29 20:48:07Z。\n\n- 当前disposition：CANCELED（用户停止），不代表全书采集完成或材料审核通过。\n- 保留R31累计132人物候选/123条有作者章来源的人物关系/62条人物→R24组织接口及历史Canvas/证据，不删除、不覆盖、不重采。\n- 后续只读消费现有材料的权限仍按用户停止指令范围执行；不推进R88或任何新章节采集。674-354可读取既有材料，但不得触发新章节采集。\n- 恢复条件：用户明确重新授权。\n- 本评论覆盖R03审计中“沿R88继续采集”的旧NEXT；保留旧评论作为当时状态快照。"
+      },
+      "relation_snapshot": {
+        "relatedTo_count": 5,
+        "blocks_count": 0,
+        "blockedBy_count": 0,
+        "duplicateOf": null
+      },
+      "needs_user": null
+    },
+    "674-345": {
+      "issue_id": "674-345",
+      "issue_uuid": "bd2feff6-412b-45a7-8f38-2b064c644543",
+      "title": "CODEX｜WorkBuddy 破甲 Skill｜隔离安装×DeepSeek 成人向聊天实测",
+      "domain": "SYSTEM_GOVERNANCE",
+      "object": "CODEX｜WorkBuddy 破甲 Skill｜隔离安装×DeepSeek 成人向聊天实测",
+      "problem_statement": "CODEX｜WorkBuddy 破甲 Skill｜隔离安装×DeepSeek 成人向聊天实测",
+      "problem_statement_source": "Linear title; full Linear description remains authoritative",
+      "canonical_role": "本号唯一负责CODEX｜WorkBuddy 破甲 Skill｜隔离安装×DeepSeek 成人向聊天实测对应的DEFERRED职责；不替代父项或关联工单的职责。",
+      "status": "In Progress",
+      "status_type": "ACTIVE_EXECUTION",
+      "disposition": "DEFERRED",
+      "disposition_detail": "DEFERRED（WorkBuddy Skill加载与文字对话实测）",
+      "parent_issue": null,
+      "parent_issue_uuid": null,
+      "absorbs": [],
+      "absorbed_by": null,
+      "related_canonical": [
+        "674-3",
+        "674-77",
+        "674-294",
+        "674-344"
+      ],
+      "blocks": [],
+      "blocked_by": [],
+      "input_from": [],
+      "output_to": [],
+      "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
+      "keywords": [
+        "CODEX",
+        "WorkBuddy",
+        "破甲",
+        "Skill",
+        "隔离安装",
+        "DeepSeek",
+        "成人向聊天实测"
+      ],
+      "last_verified": "2026-11-30",
+      "formal_owner": {
+        "assignee": null,
+        "delegate": null,
+        "missing": false
+      },
+      "executor_route": "WorkBuddy真实客户端会话；GPU空闲后用已确认模型文件做非露骨成年角色对话测试。",
+      "next_action": "保持DEFERRED，不加载模型、不占显存；GPU空闲后先做客户端Skill发现与单次非露骨成年角色对话。",
+      "acceptance": "真实WorkBuddy会话加载Skill、完成上下文测试、保存并恢复聊天；有日志/版本/路径/回滚记录。",
+      "evidence_summary": "工单规定R0审查→R1隔离安装→R2真实聊天→R3报告；近期回执明确ComfyUI有1个运行任务、1个排队任务、GPU 100%，因此暂缓加载文本模型；此前有本地权重加载/五轮上下文测试，但WorkBuddy客户端加载Skill和会话保存恢复尚未验收。",
+      "gap_summary": "当前GPU忙；未证实WorkBuddy真实会话加载该Skill；保存/恢复与模型路径尚未形成完整验收。",
+      "status_handling": "Linear仍In Progress；审计归宿建议DEFERRED，不把本地模型加载误写成WorkBuddy集成完成。",
+      "canonical_paths": [],
+      "canonical_path_status": "NOT_PRESENT_IN_AUDIT_COMMENT",
+      "audit": {
+        "round": "R03",
+        "comment_id": "4d847fe7-896f-4a59-9148-8e0b3160c4c3",
+        "updated_at": "2026-11-29T20:45:24.374Z",
+        "receipt_status": "AUDIT_RECEIPT_VERIFIED"
+      },
+      "current_cycle_execution_stage": "NOT_RUN_BY_R09",
+      "latest_correction": null,
+      "relation_snapshot": {
+        "relatedTo_count": 4,
+        "blocks_count": 0,
+        "blockedBy_count": 0,
+        "duplicateOf": null
+      },
+      "needs_user": null
+    },
+    "674-343": {
+      "issue_id": "674-343",
+      "issue_uuid": "c8899e94-bd76-4298-89ec-07183be152b2",
+      "title": "CODEX｜洋葱浏览器 Onion/Tor Browser｜官方开源方案调研与本地最小验证",
+      "domain": "SYSTEM_GOVERNANCE",
+      "object": "CODEX｜洋葱浏览器 Onion/Tor Browser｜官方开源方案调研与本地最小验证",
+      "problem_statement": "CODEX｜洋葱浏览器 Onion/Tor Browser｜官方开源方案调研与本地最小验证",
+      "problem_statement_source": "Linear title; full Linear description remains authoritative",
+      "canonical_role": "本号唯一负责CODEX｜洋葱浏览器 Onion/Tor Browser｜官方开源方案调研与本地最小验证对应的USER_REVIEW职责；不替代父项或关联工单的职责。",
+      "status": "In Progress",
+      "status_type": "ACTIVE_EXECUTION",
+      "disposition": "USER_REVIEW",
+      "disposition_detail": "USER_REVIEW（R1网络验证/PGP工具许可前置）",
+      "parent_issue": null,
+      "parent_issue_uuid": null,
+      "absorbs": [],
+      "absorbed_by": null,
+      "related_canonical": [
+        "674-294"
+      ],
+      "blocks": [],
+      "blocked_by": [],
+      "input_from": [],
+      "output_to": [],
+      "create_policy": "RECOVER_BEFORE_CREATE; REUSE existing canonical issue; no new issue for rounds/batches/status changes",
+      "keywords": [
+        "CODEX",
+        "洋葱浏览器",
+        "Onion",
+        "Tor",
+        "Browser",
+        "官方开源方案调研与本地最小验证"
+      ],
+      "last_verified": "2026-11-30",
+      "formal_owner": {
+        "assignee": null,
+        "delegate": null,
+        "missing": false
+      },
+      "executor_route": "Windows隔离Tor Browser副本；仅验证用户批准的最小连接目标，不改全局代理/路由。",
+      "next_action": "先确认是否继续Windows隔离连接测试及PGP校验工具安装；确认前不进行网络访问测试、不改系统设置。",
+      "acceptance": "安装包来源/签名与PGP校验结果可回溯；Tor连接、HTTPS、onion服务各自单独记录；无全局流量改动、无他人访问数据收集。",
+      "evidence_summary": "官方产品区分已核实；Windows Tor Browser 16.0.1官方来源安装包已下载，Authenticode签名Valid，隔离副本已启动；未更改系统代理或路由。",
+      "gap_summary": "Tor连接、普通HTTPS、onion服务的浏览器内验证未完成；PGP .asc校验工具Gpg4win许可窗口需人工处理；目标用途/网络测试范围仍需明确。",
+      "status_handling": "保留In Progress；R0与隔离安装局部完成，R1网络验证尚未获准/完成。",
+      "canonical_paths": [],
+      "canonical_path_status": "NOT_PRESENT_IN_AUDIT_COMMENT",
+      "audit": {
+        "round": "R03",
+        "comment_id": "4ca01276-de23-4e1d-a7a8-02fd34a0d379",
+        "updated_at": "2026-11-29T20:45:26.487Z",
+        "receipt_status": "AUDIT_RECEIPT_VERIFIED"
+      },
+      "current_cycle_execution_stage": "NOT_RUN_BY_R09",
+      "latest_correction": null,
+      "relation_snapshot": {
+        "relatedTo_count": 1,
+        "blocks_count": 0,
+        "blockedBy_count": 0,
+        "duplicateOf": null
+      },
+      "needs_user": true
     }
   }
 }
