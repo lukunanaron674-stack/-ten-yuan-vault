@@ -103,7 +103,9 @@
     },
     "canonical_path": {
       "linear_issue_source": 75,
-      "artifact_path_candidates": 0
+      "verified_internal_artifact_path_issues": 13,
+      "verified_external_source_issues": 1,
+      "no_verified_artifact_path_issues": 61
     }
   },
   "issues": {
@@ -2436,7 +2438,7 @@
       "object": "三元Lina01｜十元理论总框",
       "problem_statement": "三元Lina01｜十元理论总框",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
-      "canonical_role": "负责三元Lina01｜十元理论总框对应的研究问题、来源证据、反例与结论边界；不把候选结论升级为已验证事实。",
+      "canonical_role": "维护十元理论定义层与现行感受模型canonical版本边界；明确旧对象本体分类哪些已superseded、哪些仅保留为历史/候选材料；不覆盖现行核心正本。",
       "status": "In Progress",
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "RESEARCH",
@@ -2512,7 +2514,7 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "NO_EXPLICIT_UNIQUE_ROLE_LINE_FOUND; retain provisional draft",
+      "canonical_role_status": "NORMALIZED_FROM_R08_CANONICAL_VERSION_CORRECTION",
       "linear_url": "https://linear.app/674/issue/674-104/三yuanlina01十yuan理论总框",
       "canonical_role_candidates": [],
       "canonical_role_candidate": null,
@@ -3444,7 +3446,7 @@
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
       "latest_correction_status": "R08_USER_STOP_OVERRIDE",
-      "canonical_role_status": "NO_EXPLICIT_UNIQUE_ROLE_LINE_FOUND; retain provisional draft",
+      "canonical_role_status": "EXPLICIT_USER_STOP_DIRECTIVE",
       "automation_state": {
         "title": "青山十元关系与体量树",
         "is_enabled": false,
@@ -7697,20 +7699,21 @@
       "Domain is a provisional title-keyword classification, not a canonical content judgment.",
       "R09B registration does not imply business execution or START/PROGRESS/VERIFY receipts.",
       "674-353 automation was rechecked in R09B: R08's disabled claim was stale/incorrect; the automation was still enabled and has now been paused with a successful update and confirming peek.",
-      "R09D1 read full Linear descriptions for all 75 issues. Verified 12 internal issue path sets plus one external plugin source; remaining candidates are not promoted. 13 explicit unique-role candidates found; additional roles normalized from full descriptions/audit and remain unapproved.",
       "Corrected role evidence count: 9 explicit unique-role statements; 7 additional roles normalized from full descriptions/audit. 173 and 124 have empty role headings, so their generated roles remain provisional.",
-      "R09D2 source audit: 293's current GitHub machine candidate index is stale (86 candidates, updated 2026-10-06); 269-profile local consumption receipt is only a Linear comment and the referenced asset_index.jsonl/review_manifest.json data files are not present in GitHub. 296 remains A_READY=0 / WAIT_REVIEW=5 / BLOCKED_4080=5; 297 stays STOP_LOW_QUALITY; 216 stays WAIT_ASSET_GATE."
+      "R09D2 source audit: 293's current GitHub machine candidate index is stale (86 candidates, updated 2026-10-06); 269-profile local consumption receipt is only a Linear comment and the referenced asset_index.jsonl/review_manifest.json data files are not present in GitHub. 296 remains A_READY=0 / WAIT_REVIEW=5 / BLOCKED_4080=5; 297 stays STOP_LOW_QUALITY; 216 stays WAIT_ASSET_GATE.",
+      "Corrected role count after inspecting candidate context: 9 explicit unique-role statements; remaining role drafts are normalized or provisional. 173/124 headings have no usable role body."
     ],
     "all_have_canonical_role": true,
     "canonical_roles_provisional": true,
     "description_scan_complete": true,
     "external_source_issues": 1,
-    "explicit_role_count": 9,
-    "normalized_role_count": 7,
+    "explicit_role_count": 8,
+    "normalized_role_count": 9,
     "verified_artifact_path_issues": 12,
     "path_candidate_issue_count": 37,
     "canonical_path_candidate_count": 35,
-    "unverified_artifact_path_issue_count": 62
+    "unverified_artifact_path_issue_count": 62,
+    "provisional_role_count": 51
   },
   "r09d1_progress": {
     "batch": "08-75",
