@@ -6,7 +6,7 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
-from layout import layout,validate,within,audit
+from layout import layout,validate,within,audit,relationship_audit
 
 
 def fixture():
@@ -57,7 +57,8 @@ def main():
         assert repeat.returncode!=0 and 'Output exists' in repeat.stderr
         inplace=subprocess.run([sys.executable,str(script),str(src),'--in-place'],capture_output=True,text=True)
         assert inplace.returncode==0,inplace.stderr
-        assert len(list(Path(td).glob('test.canvas.bak_*')))==1
+        backup=Path(json.loads(inplace.stdout)['backup'])
+        assert backup.exists() and backup.parent!=Path(td)
     print(json.dumps({'pass':True,'fixtureZones':report['zones'],'fixtureNodes':report['nodes'],'fixtureEdges':report['edges'],'previewRefusesOverwrite':True,'inplaceMakesBackup':True},ensure_ascii=False))
 
 
@@ -81,6 +82,31 @@ def test_group_free_radial():
     assert result['zones']==2 and all(v['mode']=='preserve_existing_radial' for v in result['zoneInfo'].values())
     assert before=={n['id']:(n['text'],n.get('color')) for n in flat['nodes'] if n['type']=='text'}
 
+
+def test_relationship_audit():
+    canvas={'nodes':[{'id':'main','type':'text','x':0,'y':0,'width':500,'height':200,'text':'MAIN-01 | Parent'},
+                     {'id':'child','type':'text','x':600,'y':0,'width':500,'height':200,'text':'SUB-01-01 | Child'},
+                     {'id':'ref','type':'text','x':1200,'y':0,'width':500,'height':200,'text':'Notes mention MAIN-01 and SUB-01-01'}],
+            'edges':[]}
+    with tempfile.TemporaryDirectory() as td:
+        src=Path(td)/'MAIN-01.md'
+        src.write_text('---\nstatus: PARTIAL\nproblem_level: MAIN\n---\n# MAIN-01 | Parent\n\n## 子问题 SUB\n- SUB-01-01 child\n- SUB-01-02 missing\n',encoding='utf-8')
+        result=relationship_audit(canvas,[src])
+        rels=result['relations']
+        assert [(r['parent'],r['child'],r['certainty']) for r in rels]==[
+            ('MAIN-01','SUB-01-01','explicit'),('MAIN-01','SUB-01-02','explicit')]
+        assert rels[0]['canvasNodes']=={'MAIN-01':['main'],'SUB-01-01':['child']}
+        assert rels[1]['missingCanvasIDs']==['SUB-01-02']
+        assert result['siblings']=={'MAIN-01':['SUB-01-01','SUB-01-02']}
+        assert not result['canvasDuplicateIDs']
+
+        staging=Path(td)/'STAGING.md'
+        staging.write_text('---\nstatus: STAGING\n---\n# Proposal\n\n## 子问题 SUB\n- SUB-01-03 candidate\n',encoding='utf-8')
+        proposed=relationship_audit(canvas,[staging])
+        assert proposed['relations'][0]['certainty']=='candidate'
+
 if __name__=='__main__':
     main()
     test_group_free_radial()
+    test_relationship_audit()
+
