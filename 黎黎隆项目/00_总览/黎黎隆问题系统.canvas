@@ -38,7 +38,7 @@
       "width": 940,
       "height": 520,
       "color": "4",
-      "text": "# 当前进度\n\nR00：治理规则、GitHub执行路由、问题总纲与Canvas已更新并回读。\n\nR01–R07：75/75张原始活动工单逐单审计PASS。\nR08：原生关系全量复核PASS（30 parentId、2 hard dependencies、849 relatedTo records、0 parent cycles）。\nR09：执行施工波次已冻结；R09A本机Codex真实ping指令已写入674-77，尚未本机启动。\n\n当前74张活动 + 1张用户取消；67/74活动工单缺正式负责人字段。"
+      "text": "# 当前进度\n\nR01–R07：75/75逐单审计PASS。\nR08：原生关系图PASS；30 parentId、2条硬依赖、0父子循环。R09B复算relatedTo=853（R08旧汇总849，差4待定位）。\nR09B：75/75结构化注册入库；路由表与权力索引已加入唯一指针并回读。\nR09C：每小时工单健康巡检已创建并启用，首次run receipt待验证。\n当前74张活动+1张用户取消；67/74活动工单缺正式负责人。"
     },
     {
       "id": "nx",
@@ -48,7 +48,7 @@
       "width": 2500,
       "height": 650,
       "color": "5",
-      "text": "# 当前唯一 NX\n\n**项目级唯一 NX：** R09A尚无本机Codex真实run_id/BRIDGE_RECEIPT，自动派发闭环未上线；当前活动74张中67张缺正式Linear assignee/delegate字段。业务施工必须先真实认领、取得START/PROGRESS/VERIFY回执；用户审核/DEFERRED不得强行派发。"
+      "text": "# 当前唯一 NX\n\n注册表结构已建立，但业务执行未闭环：67/74活动工单OWNER_MISSING；75/75 canonical_role仍为草案；外部artifact path候选0/75；业务START/PROGRESS/VERIFY尚未统一归一化；R09A本机Codex ping仍0/1；relatedTo汇总差4待定位。"
     },
     {
       "id": "next",
@@ -58,7 +58,7 @@
       "width": 1440,
       "height": 650,
       "color": "3",
-      "text": "# 下一步\n\n**当前游标：R09A_WAIT_LOCAL_CODEX。**\n\n请在本机Codex执行674-77最新评论中的CODEX-PING-20261125-01：一次性只读nonce冒烟，回传真实thread_id、turn.completed、exit_code、nonce/event SHA；不改项目、不下载模型、不用GPU、不重启服务、不回传凭据。\n\n执行桥PASS后，R09B把75张审计字段接入294注册表，R09C接入116健康巡检；随后按依赖执行342 UI、293→296素材准入、286/216/289/173生产审核。\n\n未拿到真实BRIDGE_RECEIPT，不宣称自动派发上线。"
+      "text": "# 下一步\n\n**R09D1：** 从75张Linear完整描述提取唯一职责、正本路径、输入/输出与执行主体，逐条补证并保留草案/未知边界。\n\n**R09D2：** 对照293素材事实仓与296 A_READY门禁；296通过前不恢复297。\n\n**并行：** R09A本机Codex nonce ping仍待真实执行；R09C等待首次定时巡检回执。两者不阻塞Chat/GitHub/Linear可完成工作。"
     },
     {
       "id": "home",
