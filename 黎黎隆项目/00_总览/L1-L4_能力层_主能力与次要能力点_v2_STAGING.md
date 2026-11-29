@@ -11,7 +11,7 @@ created: 2026-10-05
 supersedes_model: L1-L4_消元验证_目标问题子问题因果_v1_STAGING.md
 ---
 
-> **STAGING**：待 674 拍板后才写入 Canvas 正本 / 下 Linear 正式工单。
+> **STAGING**：本地唯一 Canvas 已包含 4 张原能力卡的稳定节点和宿主边；本次只核验并补齐既有 G 分支映射。仍待 674 拍板正式晋级；挂载不代表能力 PASS 或新增 SUB。
 > 本文件是 v1（目标→主问题→子问题→因果链）的**扩展**，不是替换。v1 的四层全部保留，第五层「能力」为新增。
 
 # 0｜为什么要加「能力」这一层
@@ -61,10 +61,10 @@ L4b CAP-n     次要能力点  主能力的支撑项（可独立验证/降级）
 
 | 能力 ID | 主能力 | 次要能力点 | 宿主 SUB | 状态 |
 |---|---|---|---|---|
-| CAP-01 | 干净复现能力 | CAP-01a 视觉语法可书面化<br>CAP-01b 输入必要性可判定<br>CAP-01c 模板可冻结<br>CAP-01d 跨上下文可复现<br>CAP-01e 漂移可检测<br>CAP-01f 风格基准可冻结 | SUB-01-01 ~ SUB-01-09 | ⏸ 待建 |
-| CAP-05 | 角色从世界机制长出 | CAP-05a 职业由机制派生<br>CAP-05b 能力由机制派生<br>CAP-05c 工具由机制派生<br>CAP-05d 角色目标与世界机制自洽 | SUB-05-06 | ⏸ 待建 |
-| CAP-08 | 角色-场景功能性互动 | CAP-08a 能力在场景产生实际作用<br>CAP-08b 职业与场景产生冲突或协作<br>CAP-08c 工具成为叙事道具 | SUB-08-07 | ⏸ 待建 |
-| CAP-16 | Agent 自主运行能力 | CAP-16a 隐式底层能力不需用户管理<br>CAP-16b 职责边界不抢写<br>CAP-16c one-shot 幂等<br>CAP-16d 外部 scheduler 真触发<br>CAP-16e 不无限递归扩张 | SUB-16-02 / 04 / 11 / 13 / 15 | ⏸ 待建 |
+| CAP-01 | 干净复现能力 | CAP-01a 视觉语法可书面化<br>CAP-01b 输入必要性可判定<br>CAP-01c 模板可冻结<br>CAP-01d 跨上下文可复现<br>CAP-01e 漂移可检测<br>CAP-01f 风格基准可冻结 | SUB-01-01 ~ SUB-01-09 | STAGING；已挂载，未 PASS |
+| CAP-05 | 角色从世界机制长出 | CAP-05a 职业由机制派生<br>CAP-05b 能力由机制派生<br>CAP-05c 工具由机制派生<br>CAP-05d 角色目标与世界机制自洽 | SUB-05-06 | STAGING；已挂载，未 PASS |
+| CAP-08 | 角色-场景功能性互动 | CAP-08a 能力在场景产生实际作用<br>CAP-08b 职业与场景产生冲突或协作<br>CAP-08c 工具成为叙事道具 | SUB-08-07 | STAGING；已挂载，未 PASS |
+| CAP-16 | Agent 自主运行能力 | CAP-16a 隐式底层能力不需用户管理<br>CAP-16b 职责边界不抢写<br>CAP-16c one-shot 幂等<br>CAP-16d 外部 scheduler 真触发<br>CAP-16e 不无限递归扩张 | SUB-16-02 / 04 / 11 / 13 / 15 | STAGING；已挂载，未 PASS |
 
 ## 2.2 待挂载（无 SUB 宿主，需 674 拍板是否新建 SUB）
 
@@ -121,7 +121,7 @@ created: YYYY-MM-DD
 | `L1-L4_消元验证_目标问题子问题因果_v1_STAGING.md` | **保留**，是 CAP-01 的宿主原型；本文件为其扩展 |
 | `L1-L4问题知识/MAIN-01.md` | 不改正本；能力层以独立 CAP 卡旁挂 |
 | `L1-L4问题知识/MAIN-17.md` | SUB-17-09 正好是「拆到多深 / 何时停止下钻」→ 能力层是 D3 之下的合法第四层，需回填此 SUB |
-| `黎黎隆问题系统.canvas` | 待拍板后加 CAP 层节点；**禁止整图重建，只做 stable node_id 增量 patch** |
+| `黎黎隆问题系统.canvas` | 本地正本已有 CAP 节点及 MAIN 宿主边；本次按 stable node_id 增量补 G 分支连接。仍 STAGING，禁止整图重建 |
 
 # 5｜覆盖率对账结果（2026-10-05 实测）
 
@@ -131,15 +131,24 @@ created: YYYY-MM-DD
 | MAIN 卡 | 20 / 20 存在，subproblem_count 与实际 SUB 条数**全部一致** |
 | SUB 总数 | **228 = 索引声明 228** ✅ 无缺口 |
 | 因果链 | 仅 MAIN-01 有（v1 STAGING 第 3 节），其余 19 个 MAIN **缺因果链** |
-| 能力层 | **0**（本文件首次建立） |
+| 能力层 | 4 张原 CAP 卡和 Canvas 节点已存在；仍为 STAGING，主能力 PASS 数为 0 |
 
 ## 缺口清单（按优先级）
 
 1. **P0｜19 个 MAIN 缺因果链** —— 只有 MAIN-01 有。需按 SUB 依赖补齐，否则无法判定施工顺序。
-2. **P0｜能力层为零** —— 本文件提出框架，CAP-01/05/08/16 已挂载待建卡。
+2. **P0｜能力层尚未实证** —— CAP-01/05/08/16 已有卡片、节点与宿主；主能力 PASS 仍为 0。
 3. **P1｜CAP-12/13/18/20 无 SUB 宿主** —— 需 674 拍板是否新建 SUB。
 4. **P1｜SUB-17-09 未回填** —— 能力层作为 D3 之下第四层的合法性依据，应写进 MAIN-17。
 5. **P2｜v1 第 5 节阻塞项未解** —— 两个 session 导出源文件路径仍缺（整理权重最高）。
+
+## 实证｜本地 CAP staging 挂载核验（2026-11-29）
+
+- 正本：`黎黎隆项目/00_总览/黎黎隆问题系统.canvas`。
+- Canvas：`120 nodes / 95 edges → 120 nodes / 101 edges`；JSON 可解析、节点/边 ID 唯一、无悬空边。
+- 原 CAP 稳定节点及 MAIN 宿主边保留；新增 G 映射：CAP-01→G7；CAP-05→G2/G8；CAP-08→G3/G4；CAP-16→G9。
+- 未新建节点、SUB 或 Linear 工单。结果 `STRUCTURE_MOUNT_VERIFIED`；四卡仍 STAGING。结构核验不等于 UI 验收、能力 PASS 或用户晋级。
+- Canvas SHA256：before `a65080a4538e06c32d23253d351d2e888d708d29d1f3506b1f93948565ce753e`；after `f4fbc51baa57d87cdd4aac438816ec490db79a1bc6c976cd1408624a1b198cb3`。
+- GitHub 人类阅读版 Canvas 保持 9 节点 / 4 边；详细映射同步于本文件和 AI 后台。
 
 # 6｜待 674 拍板项
 
