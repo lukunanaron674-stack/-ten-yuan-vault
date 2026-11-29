@@ -1,6 +1,6 @@
 ---
 name: obsidian-canvas-layout
-version: 1.6.3
+version: 1.6.4
 description: 将现有 Obsidian JSON Canvas 安全重排为多个互不连线的独立中心、左右双向发散、紧凑子树和森林布局；保留原文本、职位链接、主题底盘色、分支轴色以及所有关系边；原位修改已存在Canvas、验收和安全回滚；禁止自动生成重复版本。
 ---
 
@@ -112,7 +112,7 @@ python "07-Codex大脑库/skills/obsidian-canvas-layout/scripts/layout.py" "AI�
 思路借鉴 [Mindvas](https://github.com/mobench/mindvas) 的左右balanced layout与forest packing，参考 [claude-canvas](https://github.com/AgriciDaniel/claude-canvas/tree/main/skills/canvas-layout) 的验证流程；**这里是独立的Python布局实现，不是已经安装并调用的Mindvas原版插件**。
 
 
-## XN-PROBLEM-RELATIONS-01｜语义关系驱动的 Canvas 投影（v1.6.3）
+## XN-PROBLEM-RELATIONS-01｜语义关系驱动的 Canvas 投影（v1.6.4）
 
 本节用于现有问题总树/分树。Canvas 是现有 canonical 问题状态的可视投影；不新建第二棵树、不复制事实源、不把布局痕迹升级为语义。
 
@@ -134,6 +134,11 @@ python "07-Codex大脑库/skills/obsidian-canvas-layout/scripts/layout.py" "AI�
 ### 只读关系审计
 
 现有 scripts/layout.py 保留 geometry-only 布局入口，并提供只读 --relationship-audit 与 --relationship-plan。通过重复 --relation-source <Markdown> 传入 canonical Markdown；工具只读取 frontmatter 的明确 q_id / parent / depends_on 字段，以及 ## 子问题 SUB 下列出的稳定问题 ID。状态为 STAGING、DRAFT 或 PROPOSED 的来源只标为 candidate。审计报告包含来源、关系、同级投影、冲突、循环、Canvas 标题映射与缺失节点；plan 根据精确标题映射生成 proposed edge 清单，并将缺节点、循环、父冲突及候选关系挡在人工门前。plan 使用稳定 proposal_key；目标关系已存在时返回 ALREADY_CONNECTED，同端点存在未分类/反向边时返回 EDGE_CONFLICT，不会重复叠边。plan 明确报告不写 Canvas、不生成 ID、不移动现有节点、不改原边；每次重复运行结果应幂等。任何后续 Canvas 写入都必须先比对最新源 SHA、备份到 Vault 外，且只触及获准的关系/局部区域；完成回读与回滚验证后保留已解决节点及历史，不删除历史卡。默认审计/plan 两个命令都不创建 Canvas 节点、不改边、不写文件。显式 --apply-relationship-plan --in-place 只允许所有关系都已精确映射且无任何 unresolved/manual-gate 项时写入；写入前备份到 Vault 外，稳定 edge ID 与已存在同关系检测保证重复调用 NO_OP。--restore-backup 原字节恢复且先为当前文件另存安全副本。不得对正本运行 apply，除非该轮写入门禁全部通过；对 resolved 子问题只同步状态，不删除节点或历史。
+
+对 canonical 明确列出的 MAIN→SUB 子问题，如果 Canvas 中缺少 SUB 节点，可以使用现有 layout.py 的 `--apply-explicit-child-projection --in-place`。该入口只接受一个明确的 Markdown 来源，并拒绝 STAGING/DRAFT/PROPOSED 来源、缺少或重复的父节点、重复 SUB ID、冲突边和越出布局容器的卡片；新卡使用源 ID 和原文摘要，子状态一律 UNKNOWN，绝不从 MAIN 状态推导。只扩展包含父节点的既有 group 高度，不新建 Canvas，不改源文件、已有节点或已有边。写入前生成 Vault 外备份，读回校验；同一输入再次调用应为 NO_OP。该投影只允许在隔离 Vault 先验收；正本仍需来源、冲突/循环检查、实屏可读性和工单写入门全部通过后才可受控执行。命令示例：
+
+    python scripts/layout.py 黎黎隆项目/00_总览/黎黎隆问题系统.canvas --apply-explicit-child-projection --in-place --relation-source 黎黎隆项目/00_总览/L1-L4问题知识/MAIN-01.md
+
 
 只读关系审计与边计划示例：
 
