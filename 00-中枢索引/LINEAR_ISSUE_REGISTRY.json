@@ -2818,7 +2818,53 @@
           "kind": "EXTERNAL_PLUGIN_SOURCE"
         }
       ],
-      "external_source_status": "VERIFIED_IN_UPSTREAM_REPOSITORY; not installed or executed locally"
+      "external_source_status": "VERIFIED_IN_UPSTREAM_REPOSITORY; not installed or executed locally",
+      "latest_execution_evidence": {
+        "verified_on": "2026-11-30",
+        "source": "Linear attachment 1fe9b9af-fe4a-4788-a71e-769ec67ab380 — 674-342 P01-P05 structured receipt (final)",
+        "overall": "PARTIAL",
+        "stages": {
+          "P01": "PASS_WITHIN_SCOPE",
+          "P02": "PARTIAL",
+          "P03": "PARTIAL",
+          "P04": "PARTIAL",
+          "P05": "ARCHIVE_DONE"
+        },
+        "sample": {
+          "characters": 7,
+          "organizations": 3,
+          "scenes": 3,
+          "relations": 10,
+          "entity_ids": 13,
+          "relation_ids": 10,
+          "dangling_edges": 0,
+          "duplicate_ids": 0
+        },
+        "avatar_review": {
+          "candidate_assets": 11,
+          "review_state": "UNKNOWN",
+          "user_decision": "UNKNOWN",
+          "main_reference": "UNKNOWN",
+          "sha_matches_in_current_review_manifest": 0
+        },
+        "relationship_scope": "Four sourced person edges are organization/faction co-membership, not private social or ten-yuan edges; no sourced private-social/ten-yuan edges yet.",
+        "interaction": "Core switching, one-hop/two-hop, candidate filtering, detail/back, S3↔O2 navigation tested in isolated companion; 980px four-way layout checked. New left navigation at 380px not re-tested.",
+        "gaps": [
+          "No controllable screen recording output",
+          "No valid main-avatar approvals",
+          "No sourced private-social or ten-yuan edges",
+          "Original same-name profile drawer remains disabled",
+          "Formal Vault integration not tested"
+        ],
+        "isolation": {
+          "local_commit": "160e6f1f5c64ea690a546cae5622fee99ba13b56",
+          "formal_vault_written": false,
+          "upstream_written": false,
+          "user_image_module_written": false,
+          "full_280_plus_import": false
+        },
+        "next_action": "Obtain current per-asset avatar review decisions and source-backed social/ten-yuan relationships; then retest 380px left navigation, screen recording, and same-name original profile drawer before considering formal integration."
+      }
     },
     "674-4": {
       "issue_id": "674-4",
@@ -7719,7 +7765,8 @@
     "user_stop_role_count": 2,
     "single_responder_policy": true,
     "formal_assignee_not_auto_filled": true,
-    "last_health_check_scope_complete": true
+    "last_health_check_scope_complete": true,
+    "latest_execution_evidence_normalized": true
   },
   "r09d1_progress": {
     "batch": "08-75",
@@ -7771,44 +7818,58 @@
     "confirmed_at": "2026-11-30"
   },
   "last_health_check": {
-    "cycle": "R09C-02",
+    "cycle": "R09C-03",
     "verified_on": "2026-11-30",
     "status": "PARTIAL",
     "inspected_issue_ids": [
-      "674-356",
-      "674-4",
-      "674-342",
-      "674-216",
-      "674-297",
-      "674-296",
-      "674-293",
-      "674-276",
-      "674-77",
-      "674-353"
+      "674-342"
     ],
-    "active_items_checked": 9,
-    "stopped_boundary_checked": 1,
-    "repairs_completed": 0,
-    "findings": {
-      "674-356": "OWNER_MISSING; isolated 64K/MTP evidence only; production unchanged.",
-      "674-4": "OWNER_MISSING; isolated application 64K+MTP4 passed 1/1; production remains 8K.",
-      "674-342": "OWNER_MISSING; P01 PASS, P02-P04 PARTIAL, P05 archived; formal Vault untouched.",
-      "674-216": "OWNER_MISSING; WAIT_ASSET_GATE; 296 A_READY=0; no GPU submission.",
-      "674-297": "OWNER_MISSING; DEFERRED/STOP_LOW_QUALITY; no H3 render.",
-      "674-296": "OWNER_MISSING; A_READY=0; fresh manifest absent.",
-      "674-293": "OWNER_MISSING; 269-image test-Vault receipt not formal source-byte verification.",
-      "674-276": "OWNER_MISSING; problem UI still PARTIAL; single-responder rule applied.",
-      "674-77": "OWNER_MISSING; CODEX-PING LOCAL_RUN=0; bridge receipt absent.",
-      "674-353": "Canceled; user stop preserved; related automation is_enabled=false."
-    },
-    "protected_actions": [
-      "No automatic assignment",
-      "No issue status change or closure",
-      "No GPU/H3 submission",
-      "No asset movement or Canon rewrite",
-      "Do not re-enable 674-353 collection automation"
-    ],
-    "next_action": "Continue with the next READY control-plane or registry-validation slice; do not bypass the 296 A_READY gate or the 297 stop condition.",
-    "comment_policy": "SINGLE_RESPONDER; one consolidated comment only for real evidence deltas."
-  }
+    "delta_reason": "Linear issue updated after R09C-02; the latest final P01-P05 attachment was fetched and read in full.",
+    "result": "New attachment confirms detailed isolated evidence but does not change overall PARTIAL or issue status.",
+    "repairs_completed": [],
+    "next_action": "Continue the 342 isolated non-image vertical slice only when source-backed review/relationship data and controllable recording are available; do not write the formal Vault or user image module."
+  },
+  "health_check_history": [
+    {
+      "cycle": "R09C-02",
+      "verified_on": "2026-11-30",
+      "status": "PARTIAL",
+      "inspected_issue_ids": [
+        "674-356",
+        "674-4",
+        "674-342",
+        "674-216",
+        "674-297",
+        "674-296",
+        "674-293",
+        "674-276",
+        "674-77",
+        "674-353"
+      ],
+      "active_items_checked": 9,
+      "stopped_boundary_checked": 1,
+      "repairs_completed": 0,
+      "findings": {
+        "674-356": "OWNER_MISSING; isolated 64K/MTP evidence only; production unchanged.",
+        "674-4": "OWNER_MISSING; isolated application 64K+MTP4 passed 1/1; production remains 8K.",
+        "674-342": "OWNER_MISSING; P01 PASS, P02-P04 PARTIAL, P05 archived; formal Vault untouched.",
+        "674-216": "OWNER_MISSING; WAIT_ASSET_GATE; 296 A_READY=0; no GPU submission.",
+        "674-297": "OWNER_MISSING; DEFERRED/STOP_LOW_QUALITY; no H3 render.",
+        "674-296": "OWNER_MISSING; A_READY=0; fresh manifest absent.",
+        "674-293": "OWNER_MISSING; 269-image test-Vault receipt not formal source-byte verification.",
+        "674-276": "OWNER_MISSING; problem UI still PARTIAL; single-responder rule applied.",
+        "674-77": "OWNER_MISSING; CODEX-PING LOCAL_RUN=0; bridge receipt absent.",
+        "674-353": "Canceled; user stop preserved; related automation is_enabled=false."
+      },
+      "protected_actions": [
+        "No automatic assignment",
+        "No issue status change or closure",
+        "No GPU/H3 submission",
+        "No asset movement or Canon rewrite",
+        "Do not re-enable 674-353 collection automation"
+      ],
+      "next_action": "Continue with the next READY control-plane or registry-validation slice; do not bypass the 296 A_READY gate or the 297 stop condition.",
+      "comment_policy": "SINGLE_RESPONDER; one consolidated comment only for real evidence deltas."
+    }
+  ]
 }
