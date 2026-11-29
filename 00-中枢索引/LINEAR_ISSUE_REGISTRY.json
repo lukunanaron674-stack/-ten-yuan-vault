@@ -115,7 +115,7 @@
       "object": "ISSUE-REGISTRY｜Linear工单号总注册表｜Recover Before Create×去重建号门禁",
       "problem_statement": "ISSUE-REGISTRY｜Linear工单号总注册表｜Recover Before Create×去重建号门禁",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
-      "canonical_role": "负责ISSUE-REGISTRY｜Linear工单号总注册表｜Recover Before Create×去重建号门禁的指定执行范围、交付物与验收；不越过已登记依赖和用户审核门。",
+      "canonical_role": "管工单编号、正本职责、别名/去重与HOT→HISTORY路由；不代替业务工单，也不冒充作品或本地资产事实。",
       "status": "In Progress",
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "ACTIONABLE",
@@ -238,12 +238,12 @@
       "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
       "canonical_path_type": "LINEAR_ISSUE",
       "artifact_paths": [],
-      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "artifact_path_status": "VERIFIED_GITHUB_PATHS_PRESENT",
       "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "EXTRACTED_FROM_FULL_LINEAR_DESCRIPTION; candidate only, authority/recency review pending",
+      "canonical_role_status": "EXPLICIT_FROM_LINEAR_DESCRIPTION",
       "linear_url": "https://linear.app/674/issue/674-294/issue-registrylinear工单号总注册表recover-before-create去重建号门禁",
       "canonical_role_candidates": [
         "* **新增独立技术验证工单**：[674-342](<https://linear.app/674/issue/674-342>)｜CODEX｜Relation Weaver × Obsidian 关系工作台｜隔离安装×《信封》试点×一致性审核。已查 existing 313/318（故事与验收）、77（协作父任务）、315（双机同步）、291（黎黎隆世界归档）、334（青山社会体量树）、294（注册去重）与关键词 `relation-weaver`，无现成同范围的插件接入执行单。唯一职责是本地 Codex 对外部 GitHub 插件作 R0–R4 受控验证，使用《信封》V4R2 作只读样本，成果回写 342；不得直接修改正式 Vault、Canvas、W/十元 Canon 或 H3 产线。",
@@ -256,7 +256,34 @@
       "canonical_role_candidate": "* **新增独立技术验证工单**：[674-342](<https://linear.app/674/issue/674-342>)｜CODEX｜Relation Weaver × Obsidian 关系工作台｜隔离安装×《信封》试点×一致性审核。已查 existing 313/318（故事与验收）、77（协作父任务）、315（双机同步）、291（黎黎隆世界归档）、334（青山社会体量树）、294（注册去重）与关键词 `relation-weaver`，无现成同范围的插件接入执行单。唯一职责是本地 Codex 对外部 GitHub 插件作 R0–R4 受控验证，使用《信封》V4R2 作只读样本，成果回写 342；不得直接修改正式 Vault、Canvas、W/十元 Canon 或 H3 产线。",
       "description_path_candidates": [],
       "canonical_path_candidates": [],
-      "description_path_status": "NO_PATH_CANDIDATE_FOUND"
+      "description_path_status": "NO_PATH_CANDIDATE_FOUND",
+      "verified_artifact_paths": [
+        {
+          "path": "00-中枢索引/LINEAR_ISSUE_REGISTRY.json",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "4c2567851ef82f77e4347eb0258d5453ce03f8e7",
+          "kind": "INTERNAL_REGISTRY",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "00-中枢索引/Linear_内部库到22工单路由表_v1.0_20261008.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "e948c7310efb35256265a2d09360e417dd448c89",
+          "kind": "ROUTING_INDEX",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "00-中枢索引/AI文件权力与任务总览.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "a7013b28c3832fd459b5174ca3064d698486af8b",
+          "kind": "AUTHORITY_INDEX",
+          "verified_at": "2026-11-30"
+        }
+      ],
+      "primary_artifact_path": "00-中枢索引/LINEAR_ISSUE_REGISTRY.json"
     },
     "674-293": {
       "issue_id": "674-293",
@@ -266,7 +293,7 @@
       "object": "POCKET｜角色素材总仓｜Obsidian MD×图像×Base×审核输入",
       "problem_statement": "POCKET｜角色素材总仓｜Obsidian MD×图像×Base×审核输入",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
-      "canonical_role": "负责POCKET｜角色素材总仓｜Obsidian MD×图像×Base×审核输入的指定执行范围、交付物与验收；不越过已登记依赖和用户审核门。",
+      "canonical_role": "管理角色素材正本与中转状态，回答素材在哪里、属于谁、当前状态；不做审美裁决，不把NX自行升级成规则。",
       "status": "In Progress",
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "ACTIONABLE",
@@ -361,7 +388,7 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "EXTRACTED_FROM_FULL_LINEAR_DESCRIPTION; candidate only, authority/recency review pending",
+      "canonical_role_status": "EXPLICIT_FROM_LINEAR_DESCRIPTION",
       "linear_url": "https://linear.app/674/issue/674-293/pocket角色素材总仓obsidian-md图像base审核输入",
       "canonical_role_candidates": [
         "唯一职责**：角色素材正本与中转管理层；管理“素材在哪里、属于谁、当前状态”，不做审美裁决，不把 NX 自行升级成规则。"
@@ -379,7 +406,7 @@
       "object": "ROLE-XN-LAB｜角色L1/L2/L3规则验证｜NX→XN/SN→生产规则",
       "problem_statement": "ROLE-XN-LAB｜角色L1/L2/L3规则验证｜NX→XN/SN→生产规则",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
-      "canonical_role": "负责ROLE-XN-LAB｜角色L1/L2/L3规则验证｜NX→XN/SN→生产规则对应的用户裁决入口、证据范围与PASS/FAIL记录；不代替用户作出审美或Canon裁决。",
+      "canonical_role": "把173的USER_NX与审核证据转成可验证、可复用、可交生产端的角色L1/L2/L3规则；不直接改世界观Canon。",
       "status": "In Progress",
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "USER_REVIEW",
@@ -461,7 +488,7 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "EXTRACTED_FROM_FULL_LINEAR_DESCRIPTION; candidate only, authority/recency review pending",
+      "canonical_role_status": "EXPLICIT_FROM_LINEAR_DESCRIPTION",
       "linear_url": "https://linear.app/674/issue/674-282/role-xn-lab角色l1l2l3规则验证nxxnsn生产规则",
       "canonical_role_candidates": [
         "唯一职责**：把 <issue id=\"7ac33bfd-ab1c-475d-8c11-033fe555a20e\" label=\"674-173\" href=\"https://linear.app/674/issue/674-173/user视觉审核总入口静态角色视频裁决user-nx\" /> 的 USER_NX / 审核证据转成可验证、可复用、可交生产端的角色 L1/L2/L3 规则。"
@@ -587,7 +614,7 @@
       "object": "USER｜NCDA 9C3《二手书店的时间信封》省赛片花与国赛三集",
       "problem_statement": "USER｜NCDA 9C3《二手书店的时间信封》省赛片花与国赛三集",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
-      "canonical_role": "负责USER｜NCDA 9C3《二手书店的时间信封》省赛片花与国赛三集的整体状态汇总、子项协调和上层验收；不替代子工单执行。",
+      "canonical_role": "负责《二手书店的时间信封》项目母线、剧本/导演审核与三集制作状态汇总；不替代镜头卡和H3执行子工单。",
       "status": "In Progress",
       "status_type": "ACTIVE_CANONICAL",
       "disposition": "PARENT_ROLLUP",
@@ -652,12 +679,12 @@
       "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
       "canonical_path_type": "LINEAR_ISSUE",
       "artifact_paths": [],
-      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "artifact_path_status": "VERIFIED_GITHUB_PATHS_PRESENT",
       "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "NO_EXPLICIT_UNIQUE_ROLE_LINE_FOUND; retain provisional draft",
+      "canonical_role_status": "NORMALIZED_FROM_FULL_DESCRIPTION_AND_AUDIT; not USER-approved",
       "linear_url": "https://linear.app/674/issue/674-313/userncda-9c3二手书店的时间信封省赛片花与国赛三集",
       "canonical_role_candidates": [],
       "canonical_role_candidate": null,
@@ -677,12 +704,16 @@
         {
           "path": "10-创作/二手书店的时间信封/01_任务卡/B1_为目标失序_祖母五封信_三集13卡_新方向_V4_20261031.md",
           "context": "6-11-08｜USER新剧情决策｜双自克×双向架桥｜V4R2【当前故事优先】  **USER原话**：「故事改为，让男主带女主去竞争比赛而不是和同学争XZ；女主让男主不要去比赛而是在女主大学里交际找份工作，NZ找人陪伴；这样才能给两人架桥，不然双自克根本完成不了。」  **已落实于GitHub旧正本原位（不新建Canvas/工单）**：  * 创作主文档 `10-创作/二手书店的时间信封/01_任务卡/B1_为目标失序_祖母五封信_三集13卡_新方向_V4_20261031.md`：commit `25e516e",
-          "verified": false
+          "verified": true,
+          "verified_sha": "88d399eb95b828020d6a9ccdea82f5e80d830f57",
+          "verified_repository": "lukunanaron674-stack/-ten-yuan-vault"
         },
         {
           "path": "10-创作/二手书店的时间信封/00_项目总览.canvas",
           "context": "准魔法改写**：已有「不预知/不操控未来」规则依旧有效，强魔法控制版单列冲突待审；可比较低侵入声桥/旧谱线索的多路径收束版。保持女主决定权、EP1/EP2/EP3各用户锁、五谱信/13卡/原时码及H3禁令；Canvas未动。本轮只登记事件候选，不进入执行分镜。  ---  > **2026-11-06｜主Canvas写入门禁**：已只读审计唯一Canvas `10-创作/二手书店的时间信封/00_项目总览.canvas`（205节点／196边／7组），发现**1条既有跨中心边**（`j_parent_i`）与**6",
-          "verified": false
+          "verified": true,
+          "verified_sha": "092ec5415f63031194dec1111e7e31311cae53de",
+          "verified_repository": "lukunanaron674-stack/-ten-yuan-vault"
         },
         {
           "path": "https://github.com/lukunanaron674-stack/-ten-yuan-vault/blob/main/%E6%96%B9/01_%E4%BB%BB%E5%8A%A1%E5%8D%A1/%E7%AC%AC%E4%B8%80%E5%B9%95_%E4%BB%BB%E5%8A%A1%E5%8D%A1.md",
@@ -690,7 +721,26 @@
           "verified": false
         }
       ],
-      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED"
+      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED",
+      "verified_artifact_paths": [
+        {
+          "path": "10-创作/二手书店的时间信封/01_任务卡/B1_为目标失序_祖母五封信_三集13卡_新方向_V4_20261031.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "88d399eb95b828020d6a9ccdea82f5e80d830f57",
+          "kind": "PROJECT_CANONICAL",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "10-创作/二手书店的时间信封/00_项目总览.canvas",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "092ec5415f63031194dec1111e7e31311cae53de",
+          "kind": "PROJECT_CANVAS",
+          "verified_at": "2026-11-30"
+        }
+      ],
+      "primary_artifact_path": "10-创作/二手书店的时间信封/01_任务卡/B1_为目标失序_祖母五封信_三集13卡_新方向_V4_20261031.md"
     },
     "674-276": {
       "issue_id": "674-276",
@@ -782,7 +832,7 @@
       "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
       "canonical_path_type": "LINEAR_ISSUE",
       "artifact_paths": [],
-      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "artifact_path_status": "VERIFIED_GITHUB_PATHS_PRESENT",
       "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
@@ -802,12 +852,16 @@
         {
           "path": "黎黎隆项目/00_总览/黎黎隆问题系统.canvas",
           "context": "《黎黎隆》现有“问题系统”从问题清单/任务树升级为：  > **74 提出 Z → AI 提出候选 XN → 判断 XN 对 Z 的覆盖等级 → 路由 XN 来源 → 识别 NX 缺口 → 分配 AI 主权 → 匹配现实 PATH / 执行能力 → 真实执行 → 回传结果 → 再校准 XN/NX 的总控制系统。**  Source of truth：  * `黎黎隆项目/00_总览/黎黎隆问题系统.canvas` * `黎黎隆项目/00_总览/黎黎隆问题总纲.md`  不得另建平行问题系统。  ---  # 一｜架",
-          "verified": false
+          "verified": true,
+          "verified_sha": "4876297022086f9327b672c06eebd25c9426da6a",
+          "verified_repository": "lukunanaron674-stack/-ten-yuan-vault"
         },
         {
           "path": "黎黎隆项目/00_总览/黎黎隆问题总纲.md",
           "context": "*74 提出 Z → AI 提出候选 XN → 判断 XN 对 Z 的覆盖等级 → 路由 XN 来源 → 识别 NX 缺口 → 分配 AI 主权 → 匹配现实 PATH / 执行能力 → 真实执行 → 回传结果 → 再校准 XN/NX 的总控制系统。**  Source of truth：  * `黎黎隆项目/00_总览/黎黎隆问题系统.canvas` * `黎黎隆项目/00_总览/黎黎隆问题总纲.md`  不得另建平行问题系统。  ---  # 一｜架构必须回答的 8 个问题  ## A. Z 目标  1. 74",
-          "verified": false
+          "verified": true,
+          "verified_sha": "1cdb5d6c8aae3ae2321e162433b548e9bf964e09",
+          "verified_repository": "lukunanaron674-stack/-ten-yuan-vault"
         },
         {
           "path": "黎黎隆问题系统.canvas",
@@ -820,7 +874,34 @@
           "verified": false
         }
       ],
-      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED"
+      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED",
+      "verified_artifact_paths": [
+        {
+          "path": "黎黎隆项目/00_总览/黎黎隆问题系统.canvas",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "4876297022086f9327b672c06eebd25c9426da6a",
+          "kind": "CANONICAL_CANVAS",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "黎黎隆项目/00_总览/黎黎隆问题总纲.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "1cdb5d6c8aae3ae2321e162433b548e9bf964e09",
+          "kind": "CANONICAL_OUTLINE",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "黎黎隆项目/00_总览/674总览.canvas",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "45692bff3aac8ee4e2a4dd27c88b13b63966d124",
+          "kind": "HUMAN_VIEW",
+          "verified_at": "2026-11-30"
+        }
+      ],
+      "primary_artifact_path": "黎黎隆项目/00_总览/黎黎隆问题系统.canvas"
     },
     "674-298": {
       "issue_id": "674-298",
@@ -830,7 +911,7 @@
       "object": "VAULT-ORG｜黎黎隆项目 Obsidian 仓库整理：结构盘点→受控归位→索引验证",
       "problem_statement": "VAULT-ORG｜黎黎隆项目 Obsidian 仓库整理：结构盘点→受控归位→索引验证",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
-      "canonical_role": "负责VAULT-ORG｜黎黎隆项目 Obsidian 仓库整理：结构盘点→受控归位→索引验证的指定执行范围、交付物与验收；不越过已登记依赖和用户审核门。",
+      "canonical_role": "负责黎黎隆Obsidian仓库结构盘点、受控归位与索引完整性；不重写世界观或角色Canon。",
       "status": "In Progress",
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "ACTIONABLE",
@@ -898,12 +979,12 @@
       "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
       "canonical_path_type": "LINEAR_ISSUE",
       "artifact_paths": [],
-      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "artifact_path_status": "VERIFIED_GITHUB_PATHS_PRESENT",
       "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "NO_EXPLICIT_UNIQUE_ROLE_LINE_FOUND; retain provisional draft",
+      "canonical_role_status": "NORMALIZED_FROM_FULL_DESCRIPTION_AND_AUDIT; not USER-approved",
       "linear_url": "https://linear.app/674/issue/674-298/vault-org黎黎隆项目-obsidian-仓库整理结构盘点受控归位索引验证",
       "canonical_role_candidates": [],
       "canonical_role_candidate": null,
@@ -924,10 +1005,23 @@
         {
           "path": "黎黎隆项目/00_总览/黎黎隆项目_总索引_v1.0.md",
           "context": "项目》目录做一次可追溯的结构整理，让项目入口、正本、工作材料、候选、素材、归档和临时文件各归其位；修复整理造成的链接/索引问题。只整理文件组织与导航，不重写设定或问题结论。  # 范围与当前基线  * 仓库：`C:\\Users\\19308\\Documents\\Obsidian\\ten-yuan-vault` * 唯一施工范围：`黎黎隆项目/` * 项目入口：`黎黎隆项目/00_总览/黎黎隆项目_总索引_v1.0.md`（施工前核对当前实际版本） * 必须遵守仓库根 `AGENTS.md`、`00-中枢索引/AI文件",
-          "verified": false
+          "verified": true,
+          "verified_sha": "7ecbf62be48f59db65e5d0086d7a63706dd59a15",
+          "verified_repository": "lukunanaron674-stack/-ten-yuan-vault"
         }
       ],
-      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED"
+      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED",
+      "verified_artifact_paths": [
+        {
+          "path": "黎黎隆项目/00_总览/黎黎隆项目_总索引_v1.0.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "7ecbf62be48f59db65e5d0086d7a63706dd59a15",
+          "kind": "PROJECT_INDEX",
+          "verified_at": "2026-11-30"
+        }
+      ],
+      "primary_artifact_path": "黎黎隆项目/00_总览/黎黎隆项目_总索引_v1.0.md"
     },
     "674-315": {
       "issue_id": "674-315",
@@ -937,7 +1031,7 @@
       "object": "CODEX｜笔记本↔4080台式机有线双机协作｜共享素材与远程算力验收",
       "problem_statement": "CODEX｜笔记本↔4080台式机有线双机协作｜共享素材与远程算力验收",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
-      "canonical_role": "负责CODEX｜笔记本↔4080台式机有线双机协作｜共享素材与远程算力验收的指定执行范围、交付物与验收；不越过已登记依赖和用户审核门。",
+      "canonical_role": "负责笔电与4080双机共享素材/远程算力链路的安全同步、冲突核对和双端验收；未经授权不应用变更。",
       "status": "In Progress",
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "ACTIONABLE",
@@ -1007,7 +1101,7 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "NO_EXPLICIT_UNIQUE_ROLE_LINE_FOUND; retain provisional draft",
+      "canonical_role_status": "NORMALIZED_FROM_FULL_DESCRIPTION_AND_AUDIT; not USER-approved",
       "linear_url": "https://linear.app/674/issue/674-315/codex笔记本4080台式机有线双机协作共享素材与远程算力验收",
       "canonical_role_candidates": [],
       "canonical_role_candidate": null,
@@ -1036,7 +1130,7 @@
       "object": "CODEX｜LibTV × Obsidian Canvas｜内置生图原位回填＋本地4080 H3视频",
       "problem_statement": "CODEX｜LibTV × Obsidian Canvas｜内置生图原位回填＋本地4080 H3视频",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
-      "canonical_role": "负责CODEX｜LibTV × Obsidian Canvas｜内置生图原位回填＋本地4080 H3视频的指定执行范围、交付物与验收；不越过已登记依赖和用户审核门。",
+      "canonical_role": "负责Obsidian Canvas内生图原位回填与本地4080 H3接口的受控验证；不越过素材、审核和生产门禁。",
       "status": "In Progress",
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "ACTIONABLE",
@@ -1105,7 +1199,7 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "NO_EXPLICIT_UNIQUE_ROLE_LINE_FOUND; retain provisional draft",
+      "canonical_role_status": "NORMALIZED_FROM_FULL_DESCRIPTION_AND_AUDIT; not USER-approved",
       "linear_url": "https://linear.app/674/issue/674-341/codexlibtv-obsidian-canvas内置生图原位回填本地4080-h3视频",
       "canonical_role_candidates": [],
       "canonical_role_candidate": null,
@@ -1123,7 +1217,7 @@
       "object": "三元Lina03｜证据、可视化与应用总框",
       "problem_statement": "三元Lina03｜证据、可视化与应用总框",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
-      "canonical_role": "负责三元Lina03｜证据、可视化与应用总框对应的研究问题、来源证据、反例与结论边界；不把候选结论升级为已验证事实。",
+      "canonical_role": "整理十元/三元的证据、可视化、生成、审核、Benchmark与工程应用，判断哪些能力目前真的可调用。",
       "status": "In Progress",
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "RESEARCH",
@@ -1213,7 +1307,7 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "EXTRACTED_FROM_FULL_LINEAR_DESCRIPTION; candidate only, authority/recency review pending",
+      "canonical_role_status": "EXPLICIT_FROM_LINEAR_DESCRIPTION",
       "linear_url": "https://linear.app/674/issue/674-106/三yuanlina03证据可视化与应用总框",
       "canonical_role_candidates": [
         "唯一职责**：Lina03——整理十元/三元的证据、可视化、生成、审核、Benchmark 与工程应用，判断“什么目前真的可调用”。"
@@ -1640,7 +1734,7 @@
       "object": "B-END｜端B问题系统总控｜Z→XN→PATH→H3生产→反馈",
       "problem_statement": "B-END｜端B问题系统总控｜Z→XN→PATH→H3生产→反馈",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
-      "canonical_role": "负责B-END｜端B问题系统总控｜Z→XN→PATH→H3生产→反馈的整体状态汇总、子项协调和上层验收；不替代子工单执行。",
+      "canonical_role": "负责端B问题系统与H3生产编排，把已审核资产和镜头需求编译成可执行H3包，并吸收执行/USER反馈继续校准。",
       "status": "In Progress",
       "status_type": "ACTIVE_CANONICAL",
       "disposition": "PARENT_ROLLUP",
@@ -1723,7 +1817,7 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "EXTRACTED_FROM_FULL_LINEAR_DESCRIPTION; candidate only, authority/recency review pending",
+      "canonical_role_status": "EXPLICIT_FROM_LINEAR_DESCRIPTION",
       "linear_url": "https://linear.app/674/issue/674-286/b-end端b问题系统总控zxnpathh3生产反馈",
       "canonical_role_candidates": [
         "唯一职责**：端B问题系统 / H3 生产编排总控，把已审核资产和镜头需求编译成可执行 H3 包，并吸收执行/USER反馈继续校准。"
@@ -1835,7 +1929,7 @@
       "object": "CHATGPT｜SOCIAL→US 知识吸收与验证总控",
       "problem_statement": "CHATGPT｜SOCIAL→US 知识吸收与验证总控",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
-      "canonical_role": "负责CHATGPT｜SOCIAL→US 知识吸收与验证总控对应的研究问题、来源证据、反例与结论边界；不把候选结论升级为已验证事实。",
+      "canonical_role": "负责SOCIAL→US外部知识吸收、验证与路由；不与USER→SOCIETY输入线混为一谈。",
       "status": "In Progress",
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "RESEARCH",
@@ -1910,7 +2004,7 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "EXTRACTED_FROM_FULL_LINEAR_DESCRIPTION; candidate only, authority/recency review pending",
+      "canonical_role_status": "EXPLICIT_FROM_LINEAR_DESCRIPTION",
       "linear_url": "https://linear.app/674/issue/674-272/chatgptsocialus-知识吸收与验证总控",
       "canonical_role_candidates": [
         "唯一职责**：SOCIAL→US 外部知识总控；R9 已完成，R1–R4 知识吸收包已建立并完成路由。"
@@ -2016,7 +2110,7 @@
       "object": "USER×CODEX｜求职材料总控｜AI动画作品集V3整理优化×简历×投递",
       "problem_statement": "USER×CODEX｜求职材料总控｜AI动画作品集V3整理优化×简历×投递",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
-      "canonical_role": "负责USER×CODEX｜求职材料总控｜AI动画作品集V3整理优化×简历×投递的整体状态汇总、子项协调和上层验收；不替代子工单执行。",
+      "canonical_role": "负责求职材料总控、作品集定位、简历与岗位筛选；303是唯一CODEX本地实施子工单，不与303并行改同一网页。",
       "status": "In Progress",
       "status_type": "ACTIVE_CANONICAL",
       "disposition": "PARENT_ROLLUP",
@@ -2088,7 +2182,7 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "EXTRACTED_FROM_FULL_LINEAR_DESCRIPTION; candidate only, authority/recency review pending",
+      "canonical_role_status": "NORMALIZED_FROM_FULL_DESCRIPTION_AND_AUDIT; not USER-approved",
       "linear_url": "https://linear.app/674/issue/674-302/usercodex求职材料总控ai动画作品集v3整理优化简历投递",
       "canonical_role_candidates": [
         "* <issue id=\"663f1c26-faf7-4c22-b9ee-02bdef9d147b\" label=\"674-303\" href=\"https://linear.app/674/issue/674-303/codex作品集整理优化v3求职版素材审计浏览器验收\" /> 是本单唯一 CODEX 作品集 V3 本地实施子工单；本单只做求职总控，不与 303 并行实施同一份网页。"
@@ -2575,7 +2669,31 @@
           "verified": false
         }
       ],
-      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED"
+      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED",
+      "external_source_paths": [
+        {
+          "path": "main.js",
+          "repository": "guilier/relation-weaver",
+          "verified": true,
+          "verified_sha": "85636243d76ec892d9a54bd26fcf11b695d6334e",
+          "kind": "EXTERNAL_PLUGIN_SOURCE"
+        },
+        {
+          "path": "manifest.json",
+          "repository": "guilier/relation-weaver",
+          "verified": true,
+          "verified_sha": "56e9ad7cbd9c67dc2ac3478ca471534d26132284",
+          "kind": "EXTERNAL_PLUGIN_SOURCE"
+        },
+        {
+          "path": "styles.css",
+          "repository": "guilier/relation-weaver",
+          "verified": true,
+          "verified_sha": "b4f81471b45b87aedf99e945ca0eba727e582497",
+          "kind": "EXTERNAL_PLUGIN_SOURCE"
+        }
+      ],
+      "external_source_status": "VERIFIED_IN_UPSTREAM_REPOSITORY; not installed or executed locally"
     },
     "674-4": {
       "issue_id": "674-4",
@@ -2829,7 +2947,7 @@
       "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
       "canonical_path_type": "LINEAR_ISSUE",
       "artifact_paths": [],
-      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "artifact_path_status": "VERIFIED_GITHUB_PATHS_PRESENT",
       "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
@@ -2874,25 +2992,92 @@
         {
           "path": "15-总思路/青山_R26_人物组织关系_阶段总图.canvas",
           "context": "状态主索引.md`（最后commit `ea205671aed4dfd0f15e740fd8938b3ec53aa166`）、`青山_QSFE_R01-R03_论证与反例_20261122.md`（`a7ae74d3`）、`青山_QSFE_R01-R03_3卡_20261122.json`（`ea960141`）。 * **Canvas同一正本原位更新** `15-总思路/青山_R26_人物组织关系_阶段总图.canvas`，首轮commit `a50a58091049e3e5a69366aef0b703f0e69",
-          "verified": false
+          "verified": true,
+          "verified_sha": "11f41bb310d7d2a5a4d1c6ece4af6f1e6167b10a",
+          "verified_repository": "lukunanaron674-stack/-ten-yuan-vault"
         },
         {
           "path": "AGENTS.md",
           "context": "受预测≠真实人类体验。旧人物十元只可作为旧卡/待核候选。人物P与组织W、场景叙事作用指标分账。 * 每张卡必须从**真实作者章号+具体出处**开始。目录、旧卡摘要不等于已读原著；小说文字证据不可冒充已经做过影视视听或真实观众实验。  ### Codex前置回读｜强制  1. 仓库 `lukunanaron674-stack/-ten-yuan-vault`：`AGENTS.md`、`01-十元系统/三元十元感受模型_核心正本_v1.0_20261007.md`（当前文件内写v1.2.0，以实际内容为准）、`01-十",
-          "verified": false
+          "verified": true,
+          "verified_sha": "c80a0bb34c85f1795975d08e9e045edf798eaa08",
+          "verified_repository": "lukunanaron674-stack/-ten-yuan-vault"
         },
         {
           "path": "01-十元系统/三元十元感受模型_核心正本_v1.0_20261007.md",
           "context": "人物十元只可作为旧卡/待核候选。人物P与组织W、场景叙事作用指标分账。 * 每张卡必须从**真实作者章号+具体出处**开始。目录、旧卡摘要不等于已读原著；小说文字证据不可冒充已经做过影视视听或真实观众实验。  ### Codex前置回读｜强制  1. 仓库 `lukunanaron674-stack/-ten-yuan-vault`：`AGENTS.md`、`01-十元系统/三元十元感受模型_核心正本_v1.0_20261007.md`（当前文件内写v1.2.0，以实际内容为准）、`01-十元系统/04-十元生克补",
-          "verified": false
+          "verified": true,
+          "verified_sha": "8f43227bfa2b12b853764abc394e159e830c855b",
+          "verified_repository": "lukunanaron674-stack/-ten-yuan-vault"
         },
         {
           "path": "01-十元系统/04-十元生克补卡/README_生克补卡总控_v2.0.md",
           "context": "录、旧卡摘要不等于已读原著；小说文字证据不可冒充已经做过影视视听或真实观众实验。  ### Codex前置回读｜强制  1. 仓库 `lukunanaron674-stack/-ten-yuan-vault`：`AGENTS.md`、`01-十元系统/三元十元感受模型_核心正本_v1.0_20261007.md`（当前文件内写v1.2.0，以实际内容为准）、`01-十元系统/04-十元生克补卡/README_生克补卡总控_v2.0.md`、`07-Codex大脑库/每次任务必读_十元关系防遗忘清单.md`。 2. ",
-          "verified": false
+          "verified": true,
+          "verified_sha": "ef6f5548f6eda75b7d0f065dd11eee8c8e378e89",
+          "verified_repository": "lukunanaron674-stack/-ten-yuan-vault"
         }
       ],
-      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED"
+      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED",
+      "verified_artifact_paths": [
+        {
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_人物场景十元化/青山_QSFE_状态主索引.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "594bc3aaca2d81654f2b461c6ec7fe6f297f3a74",
+          "kind": "HISTORICAL_RESEARCH_INDEX",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_人物场景十元化/青山_QSFE_R01-R03_论证与反例_20261122.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "e3e56158dfdcd5762daf4e9258507276c28871e3",
+          "kind": "HISTORICAL_RESEARCH_EVIDENCE",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_人物场景十元化/青山_QSFE_R01-R03_3卡_20261122.json",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "865418f141486340ae921efb06772ad5d2c983dc",
+          "kind": "HISTORICAL_RESEARCH_DATA",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "15-总思路/青山_R26_人物组织关系_阶段总图.canvas",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "11f41bb310d7d2a5a4d1c6ece4af6f1e6167b10a",
+          "kind": "HISTORICAL_CANVAS",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "AGENTS.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "c80a0bb34c85f1795975d08e9e045edf798eaa08",
+          "kind": "REPOSITORY_GOVERNANCE",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "01-十元系统/三元十元感受模型_核心正本_v1.0_20261007.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "8f43227bfa2b12b853764abc394e159e830c855b",
+          "kind": "TENYUAN_CANON",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "01-十元系统/04-十元生克补卡/README_生克补卡总控_v2.0.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "ef6f5548f6eda75b7d0f065dd11eee8c8e378e89",
+          "kind": "TENYUAN_PROTOCOL",
+          "verified_at": "2026-11-30"
+        }
+      ],
+      "primary_artifact_path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_人物场景十元化/青山_QSFE_状态主索引.md"
     },
     "674-334": {
       "issue_id": "674-334",
@@ -3131,7 +3316,7 @@
       "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
       "canonical_path_type": "LINEAR_ISSUE",
       "artifact_paths": [],
-      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "artifact_path_status": "VERIFIED_GITHUB_PATHS_PRESENT",
       "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
@@ -3163,10 +3348,23 @@
         {
           "path": "15-总思路/青山_R26_人物组织关系_阶段总图.canvas",
           "context": "23条有作者章来源的人物关系／62条人物→R24现有组织ID的关系**。人物P全部未评分、十元全部待判断，原R24的114社会对象/W不动；2026-11-21 GitHub已远端回读机器数据，人物ID唯一、人际与组织关系端点存在。 * **Canvas遵照仓库 obsidian-canvas-layout v1.5.1 单一正本规则，在旧路径原位更新**：`15-总思路/青山_R26_人物组织关系_阶段总图.canvas`，commit `1cedbcc8845f8f118767d3b21e1c13aecba63",
-          "verified": false
+          "verified": true,
+          "verified_sha": "11f41bb310d7d2a5a4d1c6ece4af6f1e6167b10a",
+          "verified_repository": "lukunanaron674-stack/-ten-yuan-vault"
         }
       ],
-      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED"
+      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED",
+      "verified_artifact_paths": [
+        {
+          "path": "15-总思路/青山_R26_人物组织关系_阶段总图.canvas",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "11f41bb310d7d2a5a4d1c6ece4af6f1e6167b10a",
+          "kind": "HISTORICAL_ONLY_CANCELED_SCOPE",
+          "verified_at": "2026-11-30"
+        }
+      ],
+      "primary_artifact_path": "15-总思路/青山_R26_人物组织关系_阶段总图.canvas"
     },
     "674-345": {
       "issue_id": "674-345",
@@ -3396,7 +3594,7 @@
       "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
       "canonical_path_type": "LINEAR_ISSUE",
       "artifact_paths": [],
-      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "artifact_path_status": "VERIFIED_GITHUB_PATHS_PRESENT",
       "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
@@ -3413,15 +3611,38 @@
         {
           "path": "07-Codex大脑库/Agent系统/03_知识库/角色材料论证/FG_颜构问题发散树_v1.md",
           "context": "=\"77c82cf3-6eaf-4b14-b7a7-5e68e16a299c\" label=\"674-331\" href=\"https://linear.app/674/issue/674-331/face-ratio-labag-11角色代理新分支十yuan五官比例映射16岁少女对照实验\" />，不新建工单；研发H/待验证，不改变角色Canon。  正本：`07-Codex大脑库/Agent系统/03_知识库/角色材料论证/FG_颜构问题发散树_v1.md` Canvas：`黎黎隆项目/00_总览/角色代理.ca",
-          "verified": false
+          "verified": true,
+          "verified_sha": "f68d8fbd0ded971f4fa2a57b09b299097be73404",
+          "verified_repository": "lukunanaron674-stack/-ten-yuan-vault"
         },
         {
           "path": "黎黎隆项目/00_总览/角色代理.canvas",
           "context": "=\"https://linear.app/674/issue/674-331/face-ratio-labag-11角色代理新分支十yuan五官比例映射16岁少女对照实验\" />，不新建工单；研发H/待验证，不改变角色Canon。  正本：`07-Codex大脑库/Agent系统/03_知识库/角色材料论证/FG_颜构问题发散树_v1.md` Canvas：`黎黎隆项目/00_总览/角色代理.canvas`  ---  # FACE-RATIO-LAB｜十元五官比例映射（AG-11角色代理独立视觉分支）  归属：A",
-          "verified": false
+          "verified": true,
+          "verified_sha": "fdcffee14772c609bd7f00c56a718a74344ad279",
+          "verified_repository": "lukunanaron674-stack/-ten-yuan-vault"
         }
       ],
-      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED"
+      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED",
+      "verified_artifact_paths": [
+        {
+          "path": "07-Codex大脑库/Agent系统/03_知识库/角色材料论证/FG_颜构问题发散树_v1.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "f68d8fbd0ded971f4fa2a57b09b299097be73404",
+          "kind": "RESEARCH_CANONICAL",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "黎黎隆项目/00_总览/角色代理.canvas",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "fdcffee14772c609bd7f00c56a718a74344ad279",
+          "kind": "PROJECT_CANVAS",
+          "verified_at": "2026-11-30"
+        }
+      ],
+      "primary_artifact_path": "07-Codex大脑库/Agent系统/03_知识库/角色材料论证/FG_颜构问题发散树_v1.md"
     },
     "674-316": {
       "issue_id": "674-316",
@@ -3485,7 +3706,7 @@
       "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
       "canonical_path_type": "LINEAR_ISSUE",
       "artifact_paths": [],
-      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "artifact_path_status": "VERIFIED_GITHUB_PATHS_PRESENT",
       "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
@@ -3505,12 +3726,16 @@
         {
           "path": "09-给674（我）用的库/竞技游戏运营与上分/LOL_高级运营与上分_研究总图.canvas",
           "context": "ER决定，不设沉迷式刷分指标。  ## 工单职责  CHATGPT：知识论证/例子/训练题/版本校验。CODEX：本地Obsidian .canvas/MD同步与回读，检查链接/碰撞/实际截图。USER：确认段位/位置/英雄池、提供局内录像或复盘、评价好用与否。  ## 正本与文件  GitHub Vault（新范围：私人技能学习，不改变十元/动画正本）： `09-给674（我）用的库/竞技游戏运营与上分/LOL_高级运营与上分_研究总图.canvas` `09-给674（我）用的库/竞技游戏运营与上分/LOL_研",
-          "verified": false
+          "verified": true,
+          "verified_sha": "8c71bf5fb64fd50153570542cfd72b98f807ffd1",
+          "verified_repository": "lukunanaron674-stack/-ten-yuan-vault"
         },
         {
           "path": "09-给674（我）用的库/竞技游戏运营与上分/LOL_研究总纲.md",
           "context": "。CODEX：本地Obsidian .canvas/MD同步与回读，检查链接/碰撞/实际截图。USER：确认段位/位置/英雄池、提供局内录像或复盘、评价好用与否。  ## 正本与文件  GitHub Vault（新范围：私人技能学习，不改变十元/动画正本）： `09-给674（我）用的库/竞技游戏运营与上分/LOL_高级运营与上分_研究总图.canvas` `09-给674（我）用的库/竞技游戏运营与上分/LOL_研究总纲.md` `09-给674（我）用的库/竞技游戏运营与上分/R1-R6_*.md` `09-给",
-          "verified": false
+          "verified": true,
+          "verified_sha": "664a590e34d204156b61174203ff05eb3946c10c",
+          "verified_repository": "lukunanaron674-stack/-ten-yuan-vault"
         },
         {
           "path": "09-给674（我）用的库/竞技游戏运营与上分/R1-R6_*.md",
@@ -3520,10 +3745,39 @@
         {
           "path": "09-给674（我）用的库/竞技游戏运营与上分/实战复盘模板.md",
           "context": "价好用与否。  ## 正本与文件  GitHub Vault（新范围：私人技能学习，不改变十元/动画正本）： `09-给674（我）用的库/竞技游戏运营与上分/LOL_高级运营与上分_研究总图.canvas` `09-给674（我）用的库/竞技游戏运营与上分/LOL_研究总纲.md` `09-给674（我）用的库/竞技游戏运营与上分/R1-R6_*.md` `09-给674（我）用的库/竞技游戏运营与上分/实战复盘模板.md`  ## 已核公开来源（2026-10-25）  * Riot 26.21: [https",
-          "verified": false
+          "verified": true,
+          "verified_sha": "ce8efe90c3e56d2d3cadcb8f1b2440522383a20d",
+          "verified_repository": "lukunanaron674-stack/-ten-yuan-vault"
         }
       ],
-      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED"
+      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED",
+      "verified_artifact_paths": [
+        {
+          "path": "09-给674（我）用的库/竞技游戏运营与上分/LOL_高级运营与上分_研究总图.canvas",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "8c71bf5fb64fd50153570542cfd72b98f807ffd1",
+          "kind": "RESEARCH_CANVAS",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "09-给674（我）用的库/竞技游戏运营与上分/LOL_研究总纲.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "664a590e34d204156b61174203ff05eb3946c10c",
+          "kind": "RESEARCH_OUTLINE",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "09-给674（我）用的库/竞技游戏运营与上分/实战复盘模板.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "ce8efe90c3e56d2d3cadcb8f1b2440522383a20d",
+          "kind": "RESEARCH_TEMPLATE",
+          "verified_at": "2026-11-30"
+        }
+      ],
+      "primary_artifact_path": "09-给674（我）用的库/竞技游戏运营与上分/LOL_高级运营与上分_研究总图.canvas"
     },
     "674-116": {
       "issue_id": "674-116",
@@ -3533,7 +3787,7 @@
       "object": "LOOP-L1-L4｜黎黎隆每小时增量问题闭环（固定母工单）",
       "problem_statement": "LOOP-L1-L4｜黎黎隆每小时增量问题闭环（固定母工单）",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
-      "canonical_role": "负责LOOP-L1-L4｜黎黎隆每小时增量问题闭环（固定母工单）的整体状态汇总、子项协调和上层验收；不替代子工单执行。",
+      "canonical_role": "负责发现/判断问题、Problem State编译、去重、调度与Preflight/Postflight巡检；不强迫所有状态变化都绕Linear。",
       "status": "In Progress",
       "status_type": "ACTIVE_CANONICAL",
       "disposition": "PARENT_ROLLUP",
@@ -3656,7 +3910,7 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "EXTRACTED_FROM_FULL_LINEAR_DESCRIPTION; candidate only, authority/recency review pending",
+      "canonical_role_status": "EXPLICIT_FROM_LINEAR_DESCRIPTION",
       "linear_url": "https://linear.app/674/issue/674-116/loop-l1-l4黎黎隆每小时增量问题闭环固定母工单",
       "canonical_role_candidates": [
         "本工单负责“发现/判断问题”，**不强迫所有状态变化都绕 Linear**。"
@@ -3676,7 +3930,7 @@
       "object": "SYSTEM｜Chat × Linear × Codex 长期问题交互系统",
       "problem_statement": "SYSTEM｜Chat × Linear × Codex 长期问题交互系统",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
-      "canonical_role": "负责SYSTEM｜Chat × Linear × Codex 长期问题交互系统的整体状态汇总、子项协调和上层验收；不替代子工单执行。",
+      "canonical_role": "负责Chat×Linear×Codex跨端协作、问题状态交接、执行派发与真实回执；不代替294注册去重或116巡检。",
       "status": "In Progress",
       "status_type": "ACTIVE_CANONICAL",
       "disposition": "PARENT_ROLLUP",
@@ -3806,7 +4060,7 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "NO_EXPLICIT_UNIQUE_ROLE_LINE_FOUND; retain provisional draft",
+      "canonical_role_status": "NORMALIZED_FROM_FULL_DESCRIPTION_AND_AUDIT; not USER-approved",
       "linear_url": "https://linear.app/674/issue/674-77/systemchat-linear-codex-长期问题交互系统",
       "canonical_role_candidates": [],
       "canonical_role_candidate": null,
@@ -4152,7 +4406,7 @@
       "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
       "canonical_path_type": "LINEAR_ISSUE",
       "artifact_paths": [],
-      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "artifact_path_status": "VERIFIED_GITHUB_PATHS_PRESENT",
       "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
@@ -4168,10 +4422,23 @@
         {
           "path": "AI问题解决Canvas/五行十元研究/感受实现研究_20261009/感受营造路径总表_v1.md",
           "context": "制；纵向分析不同路径如何互补/竞争/改变主次，把案例转成H3导演可用语法 | 已在GitHub单一MD提交**15条路径v1**，后续每次增量1–3个代表性案例/可用视听变量，要求可查来源/区分假设与USER体验。 | **297**研究主控、**106**证据边界、**286**消费机制用于H3，GitHub/Obsidian MD正本 | 第一版已提交：`AI问题解决Canvas/五行十元研究/感受实现研究_20261009/感受营造路径总表_v1.md`（commit `163466f92445d2f20c4",
-          "verified": false
+          "verified": true,
+          "verified_sha": "6e7addff3bbe29b2e6d6299f9ec699bc7388307d",
+          "verified_repository": "lukunanaron674-stack/-ten-yuan-vault"
         }
       ],
-      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED"
+      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED",
+      "verified_artifact_paths": [
+        {
+          "path": "AI问题解决Canvas/五行十元研究/感受实现研究_20261009/感受营造路径总表_v1.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "6e7addff3bbe29b2e6d6299f9ec699bc7388307d",
+          "kind": "RESEARCH_TABLE",
+          "verified_at": "2026-11-30"
+        }
+      ],
+      "primary_artifact_path": "AI问题解决Canvas/五行十元研究/感受实现研究_20261009/感受营造路径总表_v1.md"
     },
     "674-318": {
       "issue_id": "674-318",
@@ -4528,7 +4795,7 @@
       "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
       "canonical_path_type": "LINEAR_ISSUE",
       "artifact_paths": [],
-      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "artifact_path_status": "VERIFIED_GITHUB_PATHS_PRESENT",
       "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
@@ -4547,12 +4814,16 @@
         {
           "path": "01-十元系统/00_问题系统/十元问题系统.canvas",
           "context": "62c313819389\" label=\"674-92\" href=\"https://linear.app/674/issue/674-92/problem-map-01把黎黎隆问题系统canvas扩展为完整项目问题体系\" /> 当前《黎黎隆》问题系统的管理结构，建立**独立的十元问题系统**，不并入《黎黎隆》项目问题树。  # 已完成  唯一入口：  * `01-十元系统/00_问题系统/十元问题系统.canvas` * `01-十元系统/00_问题系统/十元问题总纲.md`  结构：  * G0：十元体系稳定、",
-          "verified": false
+          "verified": true,
+          "verified_sha": "56d55383c0923d54addde9fdfcb64ad68fd6e12f",
+          "verified_repository": "lukunanaron674-stack/-ten-yuan-vault"
         },
         {
           "path": "01-十元系统/00_问题系统/十元问题总纲.md",
           "context": "\"https://linear.app/674/issue/674-92/problem-map-01把黎黎隆问题系统canvas扩展为完整项目问题体系\" /> 当前《黎黎隆》问题系统的管理结构，建立**独立的十元问题系统**，不并入《黎黎隆》项目问题树。  # 已完成  唯一入口：  * `01-十元系统/00_问题系统/十元问题系统.canvas` * `01-十元系统/00_问题系统/十元问题总纲.md`  结构：  * G0：十元体系稳定、可验证、可生成 * G1：十元端点与正本一致 * G2：五轴被正确调",
-          "verified": false
+          "verified": true,
+          "verified_sha": "a00642141da8fb93a77b632cdb593073a9839967",
+          "verified_repository": "lukunanaron674-stack/-ten-yuan-vault"
         },
         {
           "path": "README_十元四框总控_v1.0_20261004.md",
@@ -4562,10 +4833,39 @@
         {
           "path": "00-中枢索引/总入口.md",
           "context": "03 正文 DONE 与 Linear In Progress 状态不同步。  ## Lina00 最终状态｜2026-10-04  **DONE｜PASS_WITH_OPEN_RESEARCH**  三轮总控整理已完成：R1 索引、R2 合并/冲突、R3 唯一入口/版本树/验收。仓库已新增 `README_十元四框总控_v1.0_20261004.md`，`00-中枢索引/总入口.md` 已升级至 v3.4，十元问题总纲已升级至 v1.1 并加入四框路由。  Lina03 与底层实验继续保持真实 In Progr",
-          "verified": false
+          "verified": true,
+          "verified_sha": "8341dfa6d939959b70cbdd844ff61c367ef259e6",
+          "verified_repository": "lukunanaron674-stack/-ten-yuan-vault"
         }
       ],
-      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED"
+      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED",
+      "verified_artifact_paths": [
+        {
+          "path": "01-十元系统/00_问题系统/十元问题系统.canvas",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "56d55383c0923d54addde9fdfcb64ad68fd6e12f",
+          "kind": "CANONICAL_CANVAS",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "01-十元系统/00_问题系统/十元问题总纲.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "a00642141da8fb93a77b632cdb593073a9839967",
+          "kind": "CANONICAL_OUTLINE",
+          "verified_at": "2026-11-30"
+        },
+        {
+          "path": "00-中枢索引/总入口.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "8341dfa6d939959b70cbdd844ff61c367ef259e6",
+          "kind": "INDEX",
+          "verified_at": "2026-11-30"
+        }
+      ],
+      "primary_artifact_path": "01-十元系统/00_问题系统/十元问题系统.canvas"
     },
     "674-115": {
       "issue_id": "674-115",
@@ -4575,7 +4875,7 @@
       "object": "CODEX-MEMORY-HOURLY｜旧记忆 / 来源 / 问题提取（固定工单）",
       "problem_statement": "CODEX-MEMORY-HOURLY｜旧记忆 / 来源 / 问题提取（固定工单）",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
-      "canonical_role": "负责保留CODEX-MEMORY-HOURLY｜旧记忆 / 来源 / 问题提取（固定工单）及其历史证据；仅在登记的恢复触发条件满足后重新评估。",
+      "canonical_role": "只处理旧记忆、历史来源、文件证据、Problem State、Q映射与问题同步。",
       "status": "In Progress",
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "DEFERRED",
@@ -4666,7 +4966,7 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "EXTRACTED_FROM_FULL_LINEAR_DESCRIPTION; candidate only, authority/recency review pending",
+      "canonical_role_status": "EXPLICIT_FROM_LINEAR_DESCRIPTION",
       "linear_url": "https://linear.app/674/issue/674-115/codex-memory-hourly旧记忆-来源-问题提取固定工单",
       "canonical_role_candidates": [
         "## 唯一职责",
@@ -4791,7 +5091,7 @@
       "object": "CHATGPT｜USER→SOCIETY 研究贡献识别与社会价值验证总控",
       "problem_statement": "CHATGPT｜USER→SOCIETY 研究贡献识别与社会价值验证总控",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
-      "canonical_role": "负责CHATGPT｜USER→SOCIETY 研究贡献识别与社会价值验证总控对应的研究问题、来源证据、反例与结论边界；不把候选结论升级为已验证事实。",
+      "canonical_role": "负责识别USER→SOCIETY研究贡献并验证其社会价值；与SOCIAL→US知识吸收线分开。",
       "status": "In Progress",
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "RESEARCH",
@@ -4859,7 +5159,7 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "EXTRACTED_FROM_FULL_LINEAR_DESCRIPTION; candidate only, authority/recency review pending",
+      "canonical_role_status": "NORMALIZED_FROM_FULL_DESCRIPTION_AND_AUDIT; not USER-approved",
       "linear_url": "https://linear.app/674/issue/674-278/chatgptusersociety-研究贡献识别与社会价值验证总控",
       "canonical_role_candidates": [
         "R1 路由确认（2026-10-08）**：USER→SOCIETY 本单负责；SOCIAL→US 当前写入口唯一为 `674-272`。旧 `674-275` 已 Duplicate→272，仅为历史来源，不属于另一条活动知识输入线。"
@@ -5143,7 +5443,7 @@
       "object": "674 认知档案｜个人画像总表（供 chat 排布）",
       "problem_statement": "674 认知档案｜个人画像总表（供 chat 排布）",
       "problem_statement_source": "Linear title; full Linear description remains authoritative",
-      "canonical_role": "负责保留674 认知档案｜个人画像总表（供 chat 排布）及其历史证据；仅在登记的恢复触发条件满足后重新评估。",
+      "canonical_role": "保留个人认知档案历史快照，供聊天排布参考；不作为当前个人事实源。",
       "status": "Backlog",
       "status_type": "ACTIVE_EXECUTION",
       "disposition": "DEFERRED",
@@ -5197,12 +5497,12 @@
       "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
       "canonical_path_type": "LINEAR_ISSUE",
       "artifact_paths": [],
-      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "artifact_path_status": "VERIFIED_GITHUB_PATHS_PRESENT",
       "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "NO_EXPLICIT_UNIQUE_ROLE_LINE_FOUND; retain provisional draft",
+      "canonical_role_status": "NORMALIZED_FROM_FULL_DESCRIPTION_AND_AUDIT; not USER-approved",
       "linear_url": "https://linear.app/674/issue/674-312/674-认知档案个人画像总表供-chat-排布",
       "canonical_role_candidates": [],
       "canonical_role_candidate": null,
@@ -5216,7 +5516,18 @@
           "verified": false
         }
       ],
-      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED"
+      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED",
+      "verified_artifact_paths": [
+        {
+          "path": "15-总思路/BOSS求职方向与岗位线索.canvas",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "7cd7d93550172ea45db9e65866681d4eea331a81",
+          "kind": "HISTORICAL_PROFILE_REFERENCE",
+          "verified_at": "2026-11-30"
+        }
+      ],
+      "primary_artifact_path": "15-总思路/BOSS求职方向与岗位线索.canvas"
     },
     "674-329": {
       "issue_id": "674-329",
@@ -5289,7 +5600,7 @@
       "canonical_path": "Linear issue body + latest issue comments (authoritative task, status, and execution-receipt source)",
       "canonical_path_type": "LINEAR_ISSUE",
       "artifact_paths": [],
-      "artifact_path_status": "NO_ARTIFACT_PATH_EXTRACTED_FROM_AUDIT_COMMENT",
+      "artifact_path_status": "VERIFIED_GITHUB_PATHS_PRESENT",
       "receipt_status": "AUDIT_RECEIPT_VERIFIED; execution receipt status remains task-specific and must be checked in the live issue",
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
@@ -5311,10 +5622,23 @@
         {
           "path": "07-Codex大脑库/Agent系统/03_知识库/故事体量尺标_电影标定_首批14部_v0.1.md",
           "context": "》A=L3+L7、C=L7；《钢琴家》A=L1、B=L6。 * 首批14部应转换成文本分类表而非数字评级。**不更改USER已确认的十元和主题关系**；不要新建平行工单/Canvas/尺标。下一轮若恢复旧分层正本须以回读为先。  ---  ## HOT｜2026-11-08｜故事体量尺标首批14部电影标定（AI-H）  * **GitHub新建研究结果**：`07-Codex大脑库/Agent系统/03_知识库/故事体量尺标_电影标定_首批14部_v0.1.md`；commit `5dcd9422412237ecf",
-          "verified": false
+          "verified": true,
+          "verified_sha": "269595b4fefed826c436f160f0a021625bde9448",
+          "verified_repository": "lukunanaron674-stack/-ten-yuan-vault"
         }
       ],
-      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED"
+      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED",
+      "verified_artifact_paths": [
+        {
+          "path": "07-Codex大脑库/Agent系统/03_知识库/故事体量尺标_电影标定_首批14部_v0.1.md",
+          "repository": "lukunanaron674-stack/-ten-yuan-vault",
+          "verified": true,
+          "verified_sha": "269595b4fefed826c436f160f0a021625bde9448",
+          "kind": "RESEARCH_ARTIFACT",
+          "verified_at": "2026-11-30"
+        }
+      ],
+      "primary_artifact_path": "07-Codex大脑库/Agent系统/03_知识库/故事体量尺标_电影标定_首批14部_v0.1.md"
     },
     "674-348": {
       "issue_id": "674-348",
@@ -7234,16 +7558,24 @@
       "Canonical task/status source is the live Linear issue; artifact paths are separately listed only when extracted from audit comments.",
       "Domain is a provisional title-keyword classification, not a canonical content judgment.",
       "R09B registration does not imply business execution or START/PROGRESS/VERIFY receipts.",
-      "674-353 automation was rechecked in R09B: R08's disabled claim was stale/incorrect; the automation was still enabled and has now been paused with a successful update and confirming peek."
+      "674-353 automation was rechecked in R09B: R08's disabled claim was stale/incorrect; the automation was still enabled and has now been paused with a successful update and confirming peek.",
+      "R09D1 read full Linear descriptions for all 75 issues. Verified 12 internal issue path sets plus one external plugin source; remaining candidates are not promoted. 13 explicit unique-role candidates found; additional roles normalized from full descriptions/audit and remain unapproved."
     ],
     "all_have_canonical_role": true,
-    "canonical_roles_provisional": true
+    "canonical_roles_provisional": true,
+    "description_scan_complete": true,
+    "external_source_issues": 1,
+    "explicit_role_count": 13,
+    "normalized_role_count": 16
   },
   "r09d1_progress": {
     "batch": "08-75",
     "processed": 75,
     "remaining": 0,
-    "status": "EXTRACTION_COMPLETE_PATH_VERIFICATION_PENDING",
-    "rule": "Candidates extracted from full Linear descriptions; do not promote to canonical until path existence/version/authority is verified."
+    "status": "DESCRIPTION_SCAN_COMPLETE_PARTIAL_PATH_VERIFICATION",
+    "explicit_role_count": 13,
+    "normalized_role_count": 16,
+    "external_source_issues": 1,
+    "rule": "Verified paths are confirmed to exist at the recorded SHA; candidates not verified remain candidates and are not promoted."
   }
 }
