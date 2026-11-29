@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Fixtures test: 6-zone job and portfolio trees + safe write policy."""
 import copy
+import hashlib
 import json
 import subprocess
 import sys
@@ -140,6 +141,37 @@ def test_relationship_audit():
         conflict['edges'].append({'id':'manual-edge','fromNode':'qchild1','toNode':'qroot'})
         conflict_plan=relationship_plan(conflict,paths)
         assert conflict_plan['relations'][1]['state']=='EDGE_CONFLICT'
+
+        src=Path(td)/'isolated.canvas'
+        original_bytes=json.dumps(graph,ensure_ascii=False,indent=2).encode('utf-8')
+        src.write_bytes(original_bytes)
+        script=Path(__file__).with_name('layout.py')
+        apply_cmd=[sys.executable,str(script),str(src),'--apply-relationship-plan','--in-place',
+                   '--relation-source',str(paths[1]),'--relation-source',str(paths[2])]
+        applied_run=subprocess.run(apply_cmd,capture_output=True,text=True)
+        assert applied_run.returncode==0,applied_run.stderr
+        applied_report=json.loads(applied_run.stdout)
+        backup=Path(applied_report['backup'])
+        assert backup.exists() and backup.parent!=Path(td)
+        after=json.loads(src.read_text(encoding='utf-8'))
+        assert len(after['edges'])==3 and after['nodes']==graph['nodes']
+        coords_before={n['id']:(n['x'],n['y']) for n in graph['nodes']}
+        assert coords_before=={n['id']:(n['x'],n['y']) for n in after['nodes']}
+        applied_bytes=src.read_bytes()
+        repeat=subprocess.run(apply_cmd,capture_output=True,text=True)
+        assert repeat.returncode==0 and json.loads(repeat.stdout)['status']=='no-op'
+        assert hashlib.sha256(src.read_bytes()).hexdigest()==hashlib.sha256(applied_bytes).hexdigest()
+        rollback=subprocess.run([sys.executable,str(script),str(src),'--restore-backup',str(backup)],capture_output=True,text=True)
+        assert rollback.returncode==0,rollback.stderr
+        assert hashlib.sha256(src.read_bytes()).hexdigest()==hashlib.sha256(original_bytes).hexdigest()
+
+        blocked_src=Path(td)/'blocked.canvas'
+        blocked_graph={'nodes':[n for n in graph['nodes'] if n['id']!='g2av'],'edges':[]}
+        blocked_bytes=json.dumps(blocked_graph,ensure_ascii=False,indent=2).encode('utf-8')
+        blocked_src.write_bytes(blocked_bytes)
+        blocked=subprocess.run([sys.executable,str(script),str(blocked_src),'--apply-relationship-plan','--in-place',
+                               '--relation-source',str(paths[0])],capture_output=True,text=True)
+        assert blocked.returncode!=0 and blocked_src.read_bytes()==blocked_bytes,(blocked.returncode,blocked.stdout,blocked.stderr)
 
         cycle_a=Path(td)/'Q-CHAR-010.md';cycle_b=Path(td)/'Q-CHAR-011.md'
         cycle_a.write_text('---\nq_id: Q-CHAR-010\nparent: Q-CHAR-011\n---\n# Q-CHAR-010\n',encoding='utf-8')
