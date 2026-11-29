@@ -8,6 +8,7 @@ import argparse
 import copy
 import json
 import math
+import re
 import os
 from pathlib import Path
 import shutil
@@ -207,6 +208,93 @@ def audit(data):
             'canRunGeometryOnly':len(zones)>=2 and not cross and not overlap and not group_overlaps and not ungrouped}
 
 
+def relationship_audit(data, source_paths):
+    """Read explicit Markdown relationships without changing Canvas or sources.
+
+    The parser intentionally recognizes only frontmatter parent/depends_on fields
+    and IDs listed under a `## 子问题 SUB` section. STAGING sources stay candidates.
+    """
+    validate(data)
+    nodes=data['nodes']
+    text_nodes=[n for n in nodes if n['type']!='group' and isinstance(n.get('text'),str)]
+    ids_in_canvas={}
+    for n in text_nodes:
+        first=next((line.strip() for line in n['text'].splitlines() if line.strip()),'')
+        token_re=r'(?:Q-CHAR-\d{3}(?:\.\d+)?|MAIN-\d{2}|SUB-\d{2}-\d{2}(?:-\d{2})?|CAP-\d{2})'
+        # A semantic node ID must be its visible title, not a cross-reference in prose.
+        title_match=re.match(r'^\s*(?:#+\s*)?(?:\[\[.*?\|)?('+token_re+r')(?:\]\])?(?:\s|$|[｜|:：])',first)
+        if title_match: ids_in_canvas.setdefault(title_match.group(1),[]).append(n['id'])
+    declarations=[];source_records=[]
+    for path in source_paths:
+        raw=path.read_text(encoding='utf-8-sig')
+        front={}
+        match=re.match(r'\A---\s*\n(.*?)\n---\s*(?:\n|$)',raw,re.S)
+        if match:
+            for line in match.group(1).splitlines():
+                kv=re.match(r'^([A-Za-z0-9_-]+):\s*(.*?)\s*$',line)
+                if kv:front[kv.group(1)]=kv.group(2).strip('"\'')
+        status=front.get('status','').upper()
+        certainty='candidate' if 'STAGING' in status or 'DRAFT' in status or 'PROPOSED' in status else 'explicit'
+        ids=lambda val: re.findall(r'(?:Q-CHAR-\d{3}(?:\.\d+)?|MAIN-\d{2}|SUB-\d{2}-\d{2}(?:-\d{2})?|CAP-\d{2})',val or '')
+        heading=' '.join(re.findall(r'^#\s+(.+)$',raw,re.M)[:1])
+        own=ids(path.stem+' '+heading+' '+front.get('problem_id','')+' '+front.get('id',''))
+        parent=ids(front.get('parent','')+' '+front.get('parent_id',''))
+        child_ids=[]
+        in_children=False
+        for line in raw.splitlines():
+            if re.match(r'^#{1,6}\s+',line):
+                in_children=bool(re.match(r'^#{1,6}\s+子问题\s+SUB\b',line.strip()))
+                continue
+            if in_children and line.lstrip().startswith(('-', '*', '+')):
+                child_ids.extend(ids(line))
+        if own and parent:
+            declarations.append({'type':'parent-child','parent':parent[0],'child':own[0],'certainty':certainty,'source':str(path)})
+        for child in dict.fromkeys(child_ids):
+            declarations.append({'type':'parent-child','parent':own[0] if own else None,'child':child,'certainty':certainty,'source':str(path)})
+        dep_text=front.get('depends_on','')
+        # Accept simple YAML scalar/list values, but no aliases or implicit guesses.
+        dep_text+=' '+ ' '.join(re.findall(r'^\s+-\s*(.+?)\s*$',match.group(1),re.M)) if match and re.search(r'^depends_on:\s*$',match.group(1),re.M) else ''
+        for dep in dict.fromkeys(ids(dep_text)):
+            for child in own[:1]:
+                declarations.append({'type':'dependency','from':dep,'to':child,'certainty':certainty,'source':str(path)})
+        source_records.append({'path':str(path),'status':status or 'UNKNOWN','ids':list(dict.fromkeys(own+parent+child_ids))})
+    # Merge only identical explicit declarations and retain their source list.
+    merged={}
+    for d in declarations:
+        key=(d['type'],d.get('parent'),d.get('child'),d.get('from'),d.get('to'),d['certainty'])
+        if key not in merged: merged[key]={**d,'sources':[]}
+        merged[key]['sources'].append(d['source'])
+    relations=list(merged.values())
+    parent_map={}
+    for r in relations:
+        if r['type']=='parent-child' and r['parent'] and r['certainty']=='explicit':
+            parent_map.setdefault(r['child'],set()).add(r['parent'])
+    conflicts=sorted(k for k,v in parent_map.items() if len(v)>1)
+    # Detect cycles in explicit parent-child + dependency graph.
+    graph={}
+    for r in relations:
+        if r['certainty']!='explicit': continue
+        a,b=(r.get('parent'),r.get('child')) if r['type']=='parent-child' else (r.get('from'),r.get('to'))
+        if a and b: graph.setdefault(a,[]).append(b)
+    visiting=set();visited=set();cycles=[]
+    def walk(node,stack):
+        if node in visiting:
+            cycles.append(stack[stack.index(node):]+[node]);return
+        if node in visited:return
+        visiting.add(node)
+        for child in graph.get(node,[]):walk(child,stack+[child])
+        visiting.remove(node);visited.add(node)
+    for node in graph:walk(node,[node])
+    for r in relations:
+        ends=[r.get('parent'),r.get('child')] if r['type']=='parent-child' else [r.get('from'),r.get('to')]
+        r['canvasNodes']={e:ids_in_canvas.get(e,[]) for e in ends if e}
+        r['missingCanvasIDs']=[e for e in ends if e and not ids_in_canvas.get(e)]
+    return {'status':'relationship-audit-only','sources':source_records,'relations':relations,
+            'siblings':{p:sorted(c for c,parents in parent_map.items() if p in parents) for p in sorted({p for parents in parent_map.values() for p in parents})},
+            'parentConflicts':conflicts,'cycles':cycles,'canvasDuplicateIDs':{k:v for k,v in ids_in_canvas.items() if len(v)>1},
+            'unknownAndMissingAreNotCreated':True}
+
+
 def atomic_json_write(path, data):
     path.parent.mkdir(parents=True,exist_ok=True)
     fd,tmp=tempfile.mkstemp(prefix='.canvas-lr-',suffix='.tmp',dir=path.parent)
@@ -224,6 +312,8 @@ def main():
     p.add_argument('--output',type=Path)
     p.add_argument('--dry-run',action='store_true')
     p.add_argument('--audit-only',action='store_true',help='Read-only audit for existing, grouped or legacy ungrouped Canvas')
+    p.add_argument('--relationship-audit',action='store_true',help='Read-only semantic audit from explicit Markdown source relations')
+    p.add_argument('--relation-source',type=Path,action='append',default=[],help='Markdown source for --relationship-audit; repeatable')
     p.add_argument('--in-place',action='store_true',help='Modify the existing Canvas path after making a backup outside the Vault')
     p.add_argument('--group-gap',type=int,default=160)
     p.add_argument('--forest-gap',type=int,default=300)
@@ -232,6 +322,11 @@ def main():
     try:
         inp=args.canvas.resolve(strict=True)
         data=json.loads(inp.read_text(encoding='utf-8'))
+        if args.relationship_audit:
+            if not args.relation_source:p.error('--relationship-audit requires at least one --relation-source')
+            sources=[x.resolve(strict=True) for x in args.relation_source]
+            print(json.dumps({'source':str(inp),**relationship_audit(data,sources)},ensure_ascii=False))
+            return
         if args.audit_only:
             print(json.dumps({'status':'audit-only','source':str(inp),**audit(data)},ensure_ascii=False))
             return
@@ -253,3 +348,4 @@ def main():
         p.exit(1,'FAIL CLOSED: '+str(exc)+'\n')
 
 if __name__=='__main__':main()
+
