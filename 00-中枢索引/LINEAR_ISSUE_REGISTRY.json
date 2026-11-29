@@ -7701,19 +7701,21 @@
       "674-353 automation was rechecked in R09B: R08's disabled claim was stale/incorrect; the automation was still enabled and has now been paused with a successful update and confirming peek.",
       "Corrected role evidence count: 9 explicit unique-role statements; 7 additional roles normalized from full descriptions/audit. 173 and 124 have empty role headings, so their generated roles remain provisional.",
       "R09D2 source audit: 293's current GitHub machine candidate index is stale (86 candidates, updated 2026-10-06); 269-profile local consumption receipt is only a Linear comment and the referenced asset_index.jsonl/review_manifest.json data files are not present in GitHub. 296 remains A_READY=0 / WAIT_REVIEW=5 / BLOCKED_4080=5; 297 stays STOP_LOW_QUALITY; 216 stays WAIT_ASSET_GATE.",
-      "Corrected role count after inspecting candidate context: 9 explicit unique-role statements; remaining role drafts are normalized or provisional. 173/124 headings have no usable role body."
+      "Corrected R09D1 role distribution: 10 explicit Linear-description roles; 3 extracted-but-unconfirmed candidates; 9 normalized from description/audit; 51 provisional title/disposition drafts; 2 explicit user-stop roles."
     ],
     "all_have_canonical_role": true,
     "canonical_roles_provisional": true,
     "description_scan_complete": true,
     "external_source_issues": 1,
-    "explicit_role_count": 8,
+    "explicit_role_count": 10,
     "normalized_role_count": 9,
     "verified_artifact_path_issues": 12,
     "path_candidate_issue_count": 37,
     "canonical_path_candidate_count": 35,
     "unverified_artifact_path_issue_count": 62,
-    "provisional_role_count": 51
+    "provisional_role_count": 51,
+    "extracted_candidate_role_count": 3,
+    "user_stop_role_count": 2
   },
   "r09d1_progress": {
     "batch": "08-75",
