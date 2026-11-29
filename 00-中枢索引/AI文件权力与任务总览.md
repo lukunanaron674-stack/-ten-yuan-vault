@@ -70,6 +70,7 @@ scope → type → status → version → parent / supersedes → 当前索引�
 4. `07-Codex大脑库/AI可读压缩版_总览.md` — L6，2026-05 历史摘要；不再进入启动链。
 5. `07-Codex大脑库/Codex大脑总入口.md` — L3，AI 工作脑路由。
 6. `00-中枢索引/总入口.md` — L3，人类与全库主导航。
+7. `00-中枢索引/LINEAR_ISSUE_REGISTRY.json` — L4，674-294 的结构化工单归宿/责任/执行路由/验收/关系快照；只作注册索引，Linear 实时状态与回执仍为事实源。
 7. `07-Codex大脑库/仓库文件层级与is-a总表.md` — L3，文件身份、覆盖和读取顺序登记。
 
 ### 十元理论判断
