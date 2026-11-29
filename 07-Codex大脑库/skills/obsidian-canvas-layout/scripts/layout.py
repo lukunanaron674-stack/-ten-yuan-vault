@@ -220,7 +220,7 @@ def relationship_audit(data, source_paths):
     ids_in_canvas={}
     for n in text_nodes:
         first=next((line.strip() for line in n['text'].splitlines() if line.strip()),'')
-        token_re=r'(?:Q-CHAR-\d{3}(?:\.\d+)?|MAIN-\d{2}|SUB-\d{2}-\d{2}(?:-\d{2})?|CAP-\d{2})'
+        token_re=r'(?:Q-CHAR-\d{3}(?:\.\d+)?|MAIN-\d{2}|SUB-\d{2}-\d{2}(?:-\d{2})?|CAP-\d{2}|G\d+(?:-[A-Z]{2,})?)'
         # A semantic node ID must be its visible title, not a cross-reference in prose.
         title_match=re.match(r'^\s*(?:#+\s*)?(?:\[\[.*?\|)?('+token_re+r')(?:\]\])?(?:\s|$|[｜|:：])',first)
         if title_match: ids_in_canvas.setdefault(title_match.group(1),[]).append(n['id'])
@@ -235,9 +235,10 @@ def relationship_audit(data, source_paths):
                 if kv:front[kv.group(1)]=kv.group(2).strip('"\'')
         status=front.get('status','').upper()
         certainty='candidate' if 'STAGING' in status or 'DRAFT' in status or 'PROPOSED' in status else 'explicit'
-        ids=lambda val: re.findall(r'(?:Q-CHAR-\d{3}(?:\.\d+)?|MAIN-\d{2}|SUB-\d{2}-\d{2}(?:-\d{2})?|CAP-\d{2})',val or '')
+        id_pattern=r'(?:Q-CHAR-\d{3}(?:\.\d+)?|MAIN-\d{2}|SUB-\d{2}-\d{2}(?:-\d{2})?|CAP-\d{2}|G\d+(?:-[A-Z]{2,})?)'
+        ids=lambda val: re.findall(id_pattern,val or '')
         heading=' '.join(re.findall(r'^#\s+(.+)$',raw,re.M)[:1])
-        own=ids(path.stem+' '+heading+' '+front.get('problem_id','')+' '+front.get('id',''))
+        own=ids(front.get('q_id','')+' '+front.get('problem_id','')+' '+front.get('id','')+' '+path.stem+' '+heading)
         parent=ids(front.get('parent','')+' '+front.get('parent_id',''))
         child_ids=[]
         in_children=False
@@ -295,6 +296,45 @@ def relationship_audit(data, source_paths):
             'unknownAndMissingAreNotCreated':True}
 
 
+def relationship_plan(data, source_paths):
+    """Build a read-only edge proposal from explicit relationships and exact Canvas titles."""
+    report=relationship_audit(data,source_paths)
+    edges=data['edges']; proposals=[]
+    cycle_nodes={node for cycle in report['cycles'] for node in cycle}
+    conflict_children=set(report['parentConflicts'])
+    for relation in report['relations']:
+        ends=(relation.get('parent'),relation.get('child')) if relation['type']=='parent-child' else (relation.get('from'),relation.get('to'))
+        if relation['certainty']!='explicit':
+            state='MANUAL_CANDIDATE'
+        elif any(e in cycle_nodes for e in ends if e):
+            state='CYCLE_BLOCKED'
+        elif relation['type']=='parent-child' and relation.get('child') in conflict_children:
+            state='PARENT_CONFLICT'
+        elif not ends[0] or not ends[1]:
+            state='UNKNOWN_ENDPOINT'
+        elif relation['missingCanvasIDs']:
+            state='MISSING_CANVAS_NODE'
+        elif any(len(relation['canvasNodes'].get(e,[]))!=1 for e in ends):
+            state='AMBIGUOUS_CANVAS_NODE'
+        else:
+            from_id=relation['canvasNodes'][ends[0]][0];to_id=relation['canvasNodes'][ends[1]][0]
+            if any(e['fromNode']==from_id and e['toNode']==to_id for e in edges):
+                state='ALREADY_CONNECTED'
+            else:
+                state='PROPOSED'
+        entry={'relation_type':relation['type'],'semantic_from':ends[0],'semantic_to':ends[1],
+               'certainty':relation['certainty'],'source':relation['sources'],'state':state}
+        if state=='PROPOSED':
+            entry['canvas_edge']={'fromNode':relation['canvasNodes'][ends[0]][0],
+                                  'toNode':relation['canvasNodes'][ends[1]][0],
+                                  'label':'parent-child' if relation['type']=='parent-child' else 'depends_on'}
+        proposals.append(entry)
+    return {'status':'relationship-plan-only','relations':proposals,
+            'summary':{s:sum(p['state']==s for p in proposals) for s in sorted({p['state'] for p in proposals})},
+            'writesCanvas':False,'generatesNodeIDs':False,'cycleCheck':report['cycles'],
+            'parentConflicts':report['parentConflicts'],'danglingSemanticIDs':[p for p in proposals if p['state'] in ('UNKNOWN_ENDPOINT','MISSING_CANVAS_NODE','AMBIGUOUS_CANVAS_NODE')]}
+
+
 def atomic_json_write(path, data):
     path.parent.mkdir(parents=True,exist_ok=True)
     fd,tmp=tempfile.mkstemp(prefix='.canvas-lr-',suffix='.tmp',dir=path.parent)
@@ -313,6 +353,7 @@ def main():
     p.add_argument('--dry-run',action='store_true')
     p.add_argument('--audit-only',action='store_true',help='Read-only audit for existing, grouped or legacy ungrouped Canvas')
     p.add_argument('--relationship-audit',action='store_true',help='Read-only semantic audit from explicit Markdown source relations')
+    p.add_argument('--relationship-plan',action='store_true',help='Read-only edge proposal from explicit source relations and Canvas titles')
     p.add_argument('--relation-source',type=Path,action='append',default=[],help='Markdown source for --relationship-audit; repeatable')
     p.add_argument('--in-place',action='store_true',help='Modify the existing Canvas path after making a backup outside the Vault')
     p.add_argument('--group-gap',type=int,default=160)
@@ -322,10 +363,11 @@ def main():
     try:
         inp=args.canvas.resolve(strict=True)
         data=json.loads(inp.read_text(encoding='utf-8'))
-        if args.relationship_audit:
-            if not args.relation_source:p.error('--relationship-audit requires at least one --relation-source')
+        if args.relationship_audit or args.relationship_plan:
+            if not args.relation_source:p.error('--relationship-audit/--relationship-plan requires at least one --relation-source')
             sources=[x.resolve(strict=True) for x in args.relation_source]
-            print(json.dumps({'source':str(inp),**relationship_audit(data,sources)},ensure_ascii=False))
+            report=relationship_plan(data,sources) if args.relationship_plan else relationship_audit(data,sources)
+            print(json.dumps({'source':str(inp),**report},ensure_ascii=False))
             return
         if args.audit_only:
             print(json.dumps({'status':'audit-only','source':str(inp),**audit(data)},ensure_ascii=False))
