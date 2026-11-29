@@ -4330,7 +4330,16 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "PROVISIONAL_DRAFT_FROM_TITLE_AND_R01-R07_AUDIT; confirm against full Linear description before treating as final canonical role"
+      "canonical_role_status": "EXTRACTED_FROM_FULL_LINEAR_DESCRIPTION; candidate only, authority/recency review pending",
+      "linear_url": "https://linear.app/674/issue/674-124/image-prod角色视觉每小时生产规则包44四宫格回传",
+      "canonical_role_candidates": [
+        "# 唯一职责",
+        "## R2｜2026-10-08｜125 返工队列迁移边界"
+      ],
+      "canonical_role_candidate": "# 唯一职责",
+      "description_path_candidates": [],
+      "canonical_path_candidates": [],
+      "description_path_status": "NO_PATH_CANDIDATE_FOUND"
     },
     "674-289": {
       "issue_id": "674-289",
@@ -4416,7 +4425,13 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "PROVISIONAL_DRAFT_FROM_TITLE_AND_R01-R07_AUDIT; confirm against full Linear description before treating as final canonical role"
+      "canonical_role_status": "NO_EXPLICIT_UNIQUE_ROLE_LINE_FOUND; retain provisional draft",
+      "linear_url": "https://linear.app/674/issue/674-289/h3vlibh3-视频库视频仓库编号系统-h3v-nnnn-描述词-审核登记",
+      "canonical_role_candidates": [],
+      "canonical_role_candidate": null,
+      "description_path_candidates": [],
+      "canonical_path_candidates": [],
+      "description_path_status": "NO_PATH_CANDIDATE_FOUND"
     },
     "674-93": {
       "issue_id": "674-93",
@@ -4496,7 +4511,39 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "PROVISIONAL_DRAFT_FROM_TITLE_AND_R01-R07_AUDIT; confirm against full Linear description before treating as final canonical role"
+      "canonical_role_status": "NO_EXPLICIT_UNIQUE_ROLE_LINE_FOUND; retain provisional draft",
+      "linear_url": "https://linear.app/674/issue/674-93/三yuanlina00十yuan总控与索引",
+      "canonical_role_candidates": [],
+      "canonical_role_candidate": null,
+      "description_path_candidates": [
+        "01-十元系统/00_问题系统/十元问题系统.canvas",
+        "01-十元系统/00_问题系统/十元问题总纲.md",
+        "README_十元四框总控_v1.0_20261004.md",
+        "00-中枢索引/总入口.md"
+      ],
+      "canonical_path_candidates": [
+        {
+          "path": "01-十元系统/00_问题系统/十元问题系统.canvas",
+          "context": "62c313819389\" label=\"674-92\" href=\"https://linear.app/674/issue/674-92/problem-map-01把黎黎隆问题系统canvas扩展为完整项目问题体系\" /> 当前《黎黎隆》问题系统的管理结构，建立**独立的十元问题系统**，不并入《黎黎隆》项目问题树。  # 已完成  唯一入口：  * `01-十元系统/00_问题系统/十元问题系统.canvas` * `01-十元系统/00_问题系统/十元问题总纲.md`  结构：  * G0：十元体系稳定、",
+          "verified": false
+        },
+        {
+          "path": "01-十元系统/00_问题系统/十元问题总纲.md",
+          "context": "\"https://linear.app/674/issue/674-92/problem-map-01把黎黎隆问题系统canvas扩展为完整项目问题体系\" /> 当前《黎黎隆》问题系统的管理结构，建立**独立的十元问题系统**，不并入《黎黎隆》项目问题树。  # 已完成  唯一入口：  * `01-十元系统/00_问题系统/十元问题系统.canvas` * `01-十元系统/00_问题系统/十元问题总纲.md`  结构：  * G0：十元体系稳定、可验证、可生成 * G1：十元端点与正本一致 * G2：五轴被正确调",
+          "verified": false
+        },
+        {
+          "path": "README_十元四框总控_v1.0_20261004.md",
+          "context": "：Lina01 缺可读结果产物；Lina02 尚缺 R3；Lina03 正文 DONE 与 Linear In Progress 状态不同步。  ## Lina00 最终状态｜2026-10-04  **DONE｜PASS_WITH_OPEN_RESEARCH**  三轮总控整理已完成：R1 索引、R2 合并/冲突、R3 唯一入口/版本树/验收。仓库已新增 `README_十元四框总控_v1.0_20261004.md`，`00-中枢索引/总入口.md` 已升级至 v3.4，十元问题总纲已升级至 v1.1 并加入四",
+          "verified": false
+        },
+        {
+          "path": "00-中枢索引/总入口.md",
+          "context": "03 正文 DONE 与 Linear In Progress 状态不同步。  ## Lina00 最终状态｜2026-10-04  **DONE｜PASS_WITH_OPEN_RESEARCH**  三轮总控整理已完成：R1 索引、R2 合并/冲突、R3 唯一入口/版本树/验收。仓库已新增 `README_十元四框总控_v1.0_20261004.md`，`00-中枢索引/总入口.md` 已升级至 v3.4，十元问题总纲已升级至 v1.1 并加入四框路由。  Lina03 与底层实验继续保持真实 In Progr",
+          "verified": false
+        }
+      ],
+      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED"
     },
     "674-115": {
       "issue_id": "674-115",
@@ -4597,7 +4644,16 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "PROVISIONAL_DRAFT_FROM_TITLE_AND_R01-R07_AUDIT; confirm against full Linear description before treating as final canonical role"
+      "canonical_role_status": "EXTRACTED_FROM_FULL_LINEAR_DESCRIPTION; candidate only, authority/recency review pending",
+      "linear_url": "https://linear.app/674/issue/674-115/codex-memory-hourly旧记忆-来源-问题提取固定工单",
+      "canonical_role_candidates": [
+        "## 唯一职责",
+        "只处理旧记忆、历史来源、文件证据、Problem State、Q 映射、问题同步。"
+      ],
+      "canonical_role_candidate": "## 唯一职责",
+      "description_path_candidates": [],
+      "canonical_path_candidates": [],
+      "description_path_status": "NO_PATH_CANDIDATE_FOUND"
     },
     "674-314": {
       "issue_id": "674-314",
@@ -4681,7 +4737,29 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "PROVISIONAL_DRAFT_FROM_TITLE_AND_R01-R07_AUDIT; confirm against full Linear description before treating as final canonical role"
+      "canonical_role_status": "NO_EXPLICIT_UNIQUE_ROLE_LINE_FOUND; retain provisional draft",
+      "linear_url": "https://linear.app/674/issue/674-314/codex方志敏全会话上下文-l1-l4原始session证据决策版本恢复包",
+      "canonical_role_candidates": [],
+      "canonical_role_candidate": null,
+      "description_path_candidates": [
+        "CODEX_SESSION_LEDGER.json",
+        "FZM_SESSION_LEDGER.json",
+        "FZM_SESSION_LEDGER.md",
+        "FZM_SESSION_ADJUDICATION.md",
+        "FZM_PROBLEM_STATE_CANDIDATES.md",
+        "FZM_REJECTED_CONFLICTS.md",
+        "FZM_CURRENT_CONTEXT.md",
+        "FZM_CONTEXT_INDEX.md",
+        "FZM_MISSING_SOURCES.md",
+        "FZM_EXTRACTION_RECEIPT.md",
+        "FZM_SHOT_CARD_HISTORY.md",
+        "FZM_CONTEXT_MAP.canvas",
+        "FZM_R2_EVIDENCE_PACKET.md",
+        "FZM_R2_CONFLICT_CANDIDATES.md",
+        "FZM_DECISION_TIMELINE.md"
+      ],
+      "canonical_path_candidates": [],
+      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED"
     },
     "674-278": {
       "issue_id": "674-278",
@@ -4759,7 +4837,15 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "PROVISIONAL_DRAFT_FROM_TITLE_AND_R01-R07_AUDIT; confirm against full Linear description before treating as final canonical role"
+      "canonical_role_status": "EXTRACTED_FROM_FULL_LINEAR_DESCRIPTION; candidate only, authority/recency review pending",
+      "linear_url": "https://linear.app/674/issue/674-278/chatgptusersociety-研究贡献识别与社会价值验证总控",
+      "canonical_role_candidates": [
+        "R1 路由确认（2026-10-08）**：USER→SOCIETY 本单负责；SOCIAL→US 当前写入口唯一为 `674-272`。旧 `674-275` 已 Duplicate→272，仅为历史来源，不属于另一条活动知识输入线。"
+      ],
+      "canonical_role_candidate": "R1 路由确认（2026-10-08）**：USER→SOCIETY 本单负责；SOCIAL→US 当前写入口唯一为 `674-272`。旧 `674-275` 已 Duplicate→272，仅为历史来源，不属于另一条活动知识输入线。",
+      "description_path_candidates": [],
+      "canonical_path_candidates": [],
+      "description_path_status": "NO_PATH_CANDIDATE_FOUND"
     },
     "674-3": {
       "issue_id": "674-3",
@@ -4845,7 +4931,13 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "PROVISIONAL_DRAFT_FROM_TITLE_AND_R01-R07_AUDIT; confirm against full Linear description before treating as final canonical role"
+      "canonical_role_status": "NO_EXPLICIT_UNIQUE_ROLE_LINE_FOUND; retain provisional draft",
+      "linear_url": "https://linear.app/674/issue/674-3/codexlocal-agent-close-01hermes动画代理收口视觉视频20岗恢复",
+      "canonical_role_candidates": [],
+      "canonical_role_candidate": null,
+      "description_path_candidates": [],
+      "canonical_path_candidates": [],
+      "description_path_status": "NO_PATH_CANDIDATE_FOUND"
     },
     "674-327": {
       "issue_id": "674-327",
@@ -4916,7 +5008,23 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "PROVISIONAL_DRAFT_FROM_TITLE_AND_R01-R07_AUDIT; confirm against full Linear description before treating as final canonical role"
+      "canonical_role_status": "NO_EXPLICIT_UNIQUE_ROLE_LINE_FOUND; retain provisional draft",
+      "linear_url": "https://linear.app/674/issue/674-327/course-rec3d-材质课云课堂重录obs-录制流程与黑屏排查",
+      "canonical_role_candidates": [],
+      "canonical_role_candidate": null,
+      "description_path_candidates": [
+        "E:\\CourseRecordings\\结束录制.py",
+        "recover_mp4.py",
+        "材质课笔记.md",
+        "3D课程总结.canvas",
+        "recover_audio.py",
+        "结束录制.py",
+        "find_audio_donor.py",
+        "align_0956.py",
+        "drift_0956.py"
+      ],
+      "canonical_path_candidates": [],
+      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED"
     },
     "674-317": {
       "issue_id": "674-317",
@@ -4992,7 +5100,18 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "PROVISIONAL_DRAFT_FROM_TITLE_AND_R01-R07_AUDIT; confirm against full Linear description before treating as final canonical role"
+      "canonical_role_status": "NO_EXPLICIT_UNIQUE_ROLE_LINE_FOUND; retain provisional draft",
+      "linear_url": "https://linear.app/674/issue/674-317/h3seaview所见之外产品广告4段142s中间过渡28s",
+      "canonical_role_candidates": [],
+      "canonical_role_candidate": null,
+      "description_path_candidates": [
+        "SEAVIEW_BEYOND_VISION_H3_R1_素材与导演包.zip",
+        "04_director_packet/DIRECTOR_PACKET.md",
+        "manifest.json",
+        "DIRECTOR_PACKET.md"
+      ],
+      "canonical_path_candidates": [],
+      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED"
     },
     "674-312": {
       "issue_id": "674-312",
@@ -5061,7 +5180,21 @@
       "audit_receipt_status": "VERIFIED",
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
-      "canonical_role_status": "PROVISIONAL_DRAFT_FROM_TITLE_AND_R01-R07_AUDIT; confirm against full Linear description before treating as final canonical role"
+      "canonical_role_status": "NO_EXPLICIT_UNIQUE_ROLE_LINE_FOUND; retain provisional draft",
+      "linear_url": "https://linear.app/674/issue/674-312/674-认知档案个人画像总表供-chat-排布",
+      "canonical_role_candidates": [],
+      "canonical_role_candidate": null,
+      "description_path_candidates": [
+        "BOSS求职方向与岗位线索.canvas"
+      ],
+      "canonical_path_candidates": [
+        {
+          "path": "BOSS求职方向与岗位线索.canvas",
+          "context": "，系统代理 127.0.0.1:7890（kernel mixed-port 实测 7897）。  ---  ## 6. 协作 / 文档习惯（给 chat 排布用）  * **Obsidian vault**：`ten-yuan-vault`（Documents\\\\Obsidian），已推送 GitHub remote。 * **Canvas 唯一正本**：`BOSS求职方向与岗位线索.canvas`（main 分支）；已接入中心六 / 中心七。 * **设定铁律**：原典 read-only，新增用 STAGIN",
+          "verified": false
+        }
+      ],
+      "description_path_status": "EXTRACTED_CANDIDATES_NOT_EXISTENCE_VERIFIED"
     },
     "674-329": {
       "issue_id": "674-329",
@@ -6867,9 +7000,9 @@
     "canonical_roles_provisional": true
   },
   "r09d1_progress": {
-    "batch": "04-38",
-    "processed": 38,
-    "remaining": 37,
+    "batch": "05-48",
+    "processed": 48,
+    "remaining": 27,
     "status": "IN_PROGRESS",
     "rule": "Candidates extracted from full Linear descriptions; do not promote to canonical until path existence/version/authority is verified."
   }
