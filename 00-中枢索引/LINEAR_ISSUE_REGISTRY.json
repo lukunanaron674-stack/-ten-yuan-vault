@@ -44,7 +44,8 @@
     "executor_route",
     "next_action",
     "acceptance",
-    "canonical_paths"
+    "canonical_paths",
+    "comment_policy"
   ],
   "relation_audit_summary": {
     "parentId_edges": 30,
@@ -7715,7 +7716,9 @@
     "unverified_artifact_path_issue_count": 62,
     "provisional_role_count": 51,
     "extracted_candidate_role_count": 3,
-    "user_stop_role_count": 2
+    "user_stop_role_count": 2,
+    "single_responder_policy": true,
+    "formal_assignee_not_auto_filled": true
   },
   "r09d1_progress": {
     "batch": "08-75",
@@ -7752,5 +7755,18 @@
       "674-216": "db6e982e-b74d-4433-a325-d4badf287f30"
     },
     "status": "REMOTE_AUDIT_COMPLETE_WAIT_LOCAL_MANIFEST_EXPORT"
+  },
+  "comment_policy": {
+    "status": "USER_CONFIRMED",
+    "mode": "SINGLE_RESPONDER",
+    "scope": "All 75 records in this frozen R01-R07 cohort and future issues registered by 674-294",
+    "responder_count": 1,
+    "responder_rule": "One designated comment responder consolidates progress, clarifications and receipts in the original issue.",
+    "other_people_required": false,
+    "multi_person_reply_or_comment_handoff": false,
+    "no_change_no_comment": true,
+    "formal_assignee_separate": true,
+    "independent_verification": "Evidence-based verification remains required when applicable; the verifier is not required to post a separate comment.",
+    "confirmed_at": "2026-11-30"
   }
 }
