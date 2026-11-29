@@ -368,6 +368,131 @@ def apply_relationship_plan(data, source_paths):
             'plan':plan,'contentPreserved':True,'geometryPreserved':True}
 
 
+def project_explicit_children(data, source_path):
+    """Project explicitly listed SUB cards for a MAIN source into an existing Canvas.
+
+    Only source-defined IDs and statements are used. New statuses stay UNKNOWN;
+    the containing group is used only as a layout boundary, never as a relation.
+    """
+    validate(data)
+    source_path=Path(source_path)
+    raw=source_path.read_text(encoding='utf-8-sig')
+    fm=re.match(r'\A---\s*\n(.*?)\n---\s*(?:\n|$)',raw,re.S)
+    front={}
+    if fm:
+        for line in fm.group(1).splitlines():
+            kv=re.match(r'^([A-Za-z0-9_-]+):\s*(.*?)\s*$',line)
+            if kv: front[kv.group(1)]=kv.group(2).strip('"\'')
+    status=front.get('status','').upper()
+    if any(x in status for x in ('STAGING','DRAFT','PROPOSED')):
+        raise ValueError('Staging source cannot create Canvas cards')
+    token_re=r'(?:Q-CHAR-\d{3}(?:\.\d+)?|MAIN-\d{2}|SUB-\d{2}-\d{2}(?:-\d{2})?|CAP-\d{2}|G\d+(?:-[A-Z]{2,})?)'
+    heading=re.search(r'^#\s+(.+)$',raw,re.M)
+    parent_ids=re.findall(token_re,' '.join((front.get('problem_id',''),front.get('id',''),source_path.stem,heading.group(1) if heading else '')))
+    parent_id=next((x for x in parent_ids if x.startswith('MAIN-')),None)
+    if not parent_id:
+        raise ValueError('Source has no explicit MAIN ID')
+    children=[]; in_section=False
+    for line in raw.splitlines():
+        if re.match(r'^#{1,6}\s+',line):
+            in_section=bool(re.match(r'^#{1,6}\s+子问题\s+SUB\b',line.strip()))
+            continue
+        if in_section and line.lstrip().startswith(('-', '*', '+')):
+            match=re.match(r'\s*[-*+]\s+(SUB-\d{2}-\d{2}(?:-\d{2})?)\s*[｜|]\s*(.+?)\s*$',line)
+            if match: children.append((match.group(1),match.group(2)))
+    if not children or len({q for q,_ in children})!=len(children):
+        raise ValueError('Source child list is empty or has duplicate IDs')
+
+    def canvas_semantics():
+        result={}
+        for node in data['nodes']:
+            if node['type']=='group' or not isinstance(node.get('text'),str): continue
+            first=next((s.strip() for s in node['text'].splitlines() if s.strip()),'')
+            m=re.match(r'^\s*(?:#+\s*)?('+token_re+r')(?:\s|$|[｜|:：])',first)
+            if m: result.setdefault(m.group(1),[]).append(node)
+        return result
+    sem=canvas_semantics()
+    if len(sem.get(parent_id,[]))!=1:
+        raise ValueError('Expected exactly one existing parent Canvas node: '+parent_id)
+    parent=sem[parent_id][0]
+    groups=[n for n in data['nodes'] if n['type']=='group' and within(n,parent)]
+    if not groups:
+        raise ValueError('Parent has no containing layout group')
+    groups.sort(key=lambda n:(n['width']*n['height'],n['id']))
+    if len(groups)>1 and groups[0]['width']*groups[0]['height']==groups[1]['width']*groups[1]['height']:
+        raise ValueError('Containing layout group is ambiguous')
+    group=groups[0]
+    before=copy.deepcopy(data)
+    added_nodes=[]; added_edges=[]
+    new_children=[(qid,statement) for qid,statement in children if qid not in sem]
+    card_w,card_h,gap_x,gap_y,cols=560,320,80,60,3
+    grid_w=cols*card_w+(cols-1)*gap_x
+    x_start=group['x']+max(40,min(960,(group['width']-grid_w)/2))
+    if x_start+grid_w>group['x']+group['width']-20:
+        raise ValueError('Layout group is too narrow for child card grid')
+    y_start=group['y']+group['height']+100
+    for i,(qid,statement) in enumerate(new_children):
+        col,row=i%cols,i//cols
+        node={'id':qid,'type':'text',
+              'text':f'# {qid}｜{statement}\n\n状态：UNKNOWN（{parent_id} 未提供此 SUB 的独立状态）\n来源：[[{source_path.stem}#子问题 SUB]]',
+              'x':round(x_start+col*(card_w+gap_x)),'y':round(y_start+row*(card_h+gap_y)),
+              'width':card_w,'height':card_h,'color':'2'}
+        if any(rect_overlap(node,n,5) for n in data['nodes'] if n['type']!='group'):
+            raise ValueError('New child card overlaps an existing card: '+qid)
+        if any(rect_overlap(node,n,5) for n in added_nodes):
+            raise ValueError('New child cards overlap near '+qid)
+        data['nodes'].append(node); added_nodes.append(node); sem[qid]=[node]
+
+    for qid,_ in children:
+        if len(sem.get(qid,[]))!=1:
+            raise ValueError('Expected at most one exact child Canvas node: '+qid)
+        child=sem[qid][0]
+        if child not in added_nodes and not within(group,child):
+            raise ValueError('Existing child node is outside the parent layout group: '+qid)
+        pair=[e for e in data['edges'] if {e.get('fromNode'),e.get('toNode')}=={parent['id'],child['id']}]
+        if any(e['fromNode']==parent['id'] and e['toNode']==child['id'] and e.get('label')=='parent-child' for e in pair):
+            continue
+        if pair: raise ValueError('Existing parent-child edge conflicts for '+qid)
+        edge_id='rel_'+hashlib.sha256(f'parent-child|{parent_id}|{qid}'.encode()).hexdigest()[:16]
+        if any(e.get('id')==edge_id for e in data['edges']):
+            raise ValueError('Stable edge ID collision: '+edge_id)
+        edge={'id':edge_id,'fromNode':parent['id'],'toNode':child['id'],'label':'parent-child','fromSide':'right','toSide':'left'}
+        data['edges'].append(edge); added_edges.append(edge)
+
+    if added_nodes:
+        last_y=max(n['y']+n['height'] for n in added_nodes)
+        group['height']=max(group['height'],last_y+40-group['y'])
+    expanded=copy.deepcopy(group)
+    ancestors=[n for n in before['nodes'] if n['type']=='group' and n['id']!=group['id'] and within(n,group)]
+    if ancestors:
+        ancestor=min(ancestors,key=lambda n:(n['width']*n['height'],n['id']))
+        peers=[n for n in before['nodes'] if n['type']=='group' and n['id'] not in (group['id'],ancestor['id'])
+               and within(ancestor,n) and not within(group,n)]
+    else:
+        peers=[n for n in top_zones(before['nodes']) if n['id']!=group['id']]
+    for other in peers:
+        if rect_overlap(expanded,other):
+            raise ValueError('Expanded layout group overlaps another top-level group: '+other['id'])
+    validate(data)
+    if data['edges'][:len(before['edges'])]!=before['edges']:
+        raise ValueError('Existing edges changed during child projection')
+    for old in before['nodes']:
+        current=next(n for n in data['nodes'] if n['id']==old['id'])
+        if old['id']==group['id']:
+            if any(current.get(k)!=v for k,v in old.items() if k!='height'):
+                raise ValueError('Containing group changed beyond its height')
+        elif current!=old:
+            raise ValueError('Existing node changed during child projection: '+old['id'])
+    if added_nodes:
+        cards=[n for n in data['nodes'] if n['type']!='group']
+        for i,a in enumerate(cards):
+            for b in cards[i+1:]:
+                if rect_overlap(a,b,5): raise ValueError('Text/card overlap: '+a['id']+' '+b['id'])
+    return {'status':'written' if added_nodes or added_edges else 'no-op',
+            'parent':parent_id,'sourceChildren':len(children),'addedNodes':len(added_nodes),
+            'addedEdges':len(added_edges),'contentPreserved':True,'unknownStatusesPreserved':True}
+
+
 def external_backup(path):
     stamp=datetime.now().strftime('%Y%m%d_%H%M%S_%f')
     backup_dir=Path(tempfile.gettempdir())/'obsidian-canvas-layout-backups'
@@ -408,6 +533,7 @@ def main():
     p.add_argument('--relationship-audit',action='store_true',help='Read-only semantic audit from explicit Markdown source relations')
     p.add_argument('--relationship-plan',action='store_true',help='Read-only edge proposal from explicit source relations and Canvas titles')
     p.add_argument('--apply-relationship-plan',action='store_true',help='Apply a fully resolved relationship plan in place; requires --in-place')
+    p.add_argument('--apply-explicit-child-projection',action='store_true',help='Create explicitly listed child cards and parent edges in place; requires --in-place and one --relation-source')
     p.add_argument('--relation-source',type=Path,action='append',default=[],help='Markdown source for --relationship-audit; repeatable')
     p.add_argument('--restore-backup',type=Path,help='Restore this external backup to the selected Canvas path')
     p.add_argument('--in-place',action='store_true',help='Modify the existing Canvas path after making a backup outside the Vault')
@@ -416,6 +542,7 @@ def main():
     args=p.parse_args()
     if args.in_place and args.output: p.error('--output and --in-place are exclusive')
     if args.apply_relationship_plan and not args.in_place:p.error('--apply-relationship-plan requires --in-place')
+    if args.apply_explicit_child_projection and not args.in_place:p.error('--apply-explicit-child-projection requires --in-place')
     try:
         inp=args.canvas.resolve(strict=True)
         data=json.loads(inp.read_text(encoding='utf-8'))
@@ -434,6 +561,18 @@ def main():
             backup=external_backup(inp)
             atomic_json_write(inp,data)
             print(json.dumps({'status':'written','path':str(inp),'backup':str(backup),**result},ensure_ascii=False));return
+        if args.apply_explicit_child_projection:
+            if len(args.relation_source)!=1:p.error('--apply-explicit-child-projection requires exactly one --relation-source')
+            source=args.relation_source[0].resolve(strict=True)
+            result=project_explicit_children(data,source)
+            if result['status']=='no-op':
+                print(json.dumps({'source':str(inp),**result},ensure_ascii=False));return
+            backup=external_backup(inp)
+            atomic_json_write(inp,data)
+            reread=json.loads(inp.read_text(encoding='utf-8'))
+            validate(reread)
+            if reread!=data: raise ValueError('Projected Canvas read-back mismatch')
+            print(json.dumps({'path':str(inp),'backup':str(backup),**result},ensure_ascii=False));return
         if args.relationship_audit or args.relationship_plan:
             if not args.relation_source:p.error('--relationship-audit/--relationship-plan requires at least one --relation-source')
             sources=[x.resolve(strict=True) for x in args.relation_source]
@@ -457,4 +596,3 @@ def main():
         p.exit(1,'FAIL CLOSED: '+str(exc)+'\n')
 
 if __name__=='__main__':main()
-
