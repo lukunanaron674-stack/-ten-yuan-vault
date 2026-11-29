@@ -5,7 +5,7 @@
 读取并遵守：
 
 1. `07-Codex大脑库/skills/Canvas灵感墙-image-well/SKILL.md`
-2. `黎黎隆项目/场景视觉参考/补图任务_v1.3_13节点.json`
+2. `黎黎隆项目/04_场景/场景视觉参考/补图任务_v1.3_13节点.json`
 3. 本地输入 Canvas：`黎黎隆_v1.1_ZEROLOGIN/黎黎隆_场景风格视觉化发散树_v1.2_LOCAL.canvas`
 
 执行 13 个失败节点补图。
@@ -32,7 +32,7 @@
 
 并输出一份报告：
 
-`黎黎隆项目/场景视觉参考/v1.3_补图执行报告.md`
+`黎黎隆项目/04_场景/场景视觉参考/v1.3_补图执行报告.md`
 
 报告至少包含：
 
@@ -47,4 +47,4 @@
 
 ## 给 Codex 的一句话命令
 
-> 读取 `07-Codex大脑库/skills/Canvas灵感墙-image-well/SKILL.md` 与 `黎黎隆项目/场景视觉参考/补图任务_v1.3_13节点.json`，只补 `v1.2_LOCAL.canvas` 中 13 个失败参考节点，使用 image-well 的无登录来源搜索并本地化，输出 `v1.3_FULL_LOCAL.canvas`；不要改动已成功 27 节点，不打开任何登录页，失败节点必须依次跑短词扩展和 all-free fallback，并写执行报告。
+> 读取 `07-Codex大脑库/skills/Canvas灵感墙-image-well/SKILL.md` 与 `黎黎隆项目/04_场景/场景视觉参考/补图任务_v1.3_13节点.json`，只补 `v1.2_LOCAL.canvas` 中 13 个失败参考节点，使用 image-well 的无登录来源搜索并本地化，输出 `v1.3_FULL_LOCAL.canvas`；不要改动已成功 27 节点，不打开任何登录页，失败节点必须依次跑短词扩展和 all-free fallback，并写执行报告。

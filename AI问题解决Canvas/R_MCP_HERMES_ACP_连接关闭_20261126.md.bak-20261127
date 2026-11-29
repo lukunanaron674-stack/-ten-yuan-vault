@@ -1,0 +1,63 @@
+---
+type: problem-resolution
+status: RESOLVED_PENDING_UI_RECONNECT
+version: v1.0
+updated: 2026-11-26
+linear: null
+---
+
+# R｜hermes-acp「MCP error -32000: Connection closed」
+
+## 1. 问题树定位
+
+- 一级：`F｜生产与工程`
+- 二级：`F1 Reliability` / `F2 Durability` → `F-RECOVERY`
+- Failure Taxonomy：**环境错误 / 工具启动错误**，不是模型错误、状态错误或资产错误。
+- 结论：这是工程外壳的启动路径问题，不进 A/C/D/E 主干。
+
+## 2. 现象
+
+WorkBuddy 连接器面板中 `hermes-acp` 开关为开、红点，报错：
+
+`MCP error -32000: Connection closed`
+
+`linear` 同面板正常（60/60 工具已启用），排除全局 MCP 故障。
+
+## 3. 证据链
+
+1. `daemon.log` 2026-11-26 10:43:36Z / 10:44:28Z / 10:47:00Z 反复记录：
+   - `stdio-probe-failed id=custom-mcp:hermes-acp command=hermes-acp`
+   - `pidSpawned: null`
+   - `errorCode: -32000`
+   - 子进程 stderr：`'hermes-acp' 不是内部或外部命令，也不是可运行的程序`
+2. `~/.workbuddy/mcp.json` 中 `hermes-acp.command = "hermes-acp"`（裸命令）。
+3. 手动验证：
+   - 绝对路径 `C:\Users\19308\.workbuddy\binaries\python\envs\default\Scripts\hermes-acp.exe --check` → `Hermes ACP check OK`
+   - 同路径带配置 env 启动后 3 秒仍存活，stderr 正常输出 `ACP client connected`
+4. 同期另一会话把 `~/.hermes/config.yaml` 从 DeepSeek 切到本地 Ollama `127.0.0.1:11435`，但端口与模型 `huihui_ai/Qwen3.8-abliterated:27b-q4_K_M` 均实测存在，**不是本次报错根因**。
+
+## 4. 根因
+
+GUI daemon 进程的环境 PATH 里没有 WorkBuddy 托管 Python 的 `Scripts` 目录，裸命令 `hermes-acp` 无法解析，stdio 子进程从未拉起，因此握手前连接关闭。
+
+外部已有答案一致：桌面客户端启动 MCP 子进程时 PATH 与终端不同，Windows 下应写绝对路径或 `cmd /c` 包装（Amazon Devices Builder Tools 故障排除、MCP 官方调试指南综述）。本次采用绝对路径，最小改动。
+
+## 5. 已执行修复
+
+- 备份：`C:\Users\19308\.workbuddy\mcp.json.bak-20261126-185851`
+- 修改：`mcpServers.hermes-acp.command` 改为
+  `C:\Users\19308\.workbuddy\binaries\python\envs\default\Scripts\hermes-acp.exe`
+- `env.HERMES_HOME` 与其他 server（linear / libtv）未动。
+- 验证：用配置文件中的 env 手动拉起绝对路径进程，3 秒存活，stderr 无崩溃。
+
+## 6. 剩余动作 / 验收条件
+
+- 运行中的 WorkBuddy 需重新读取配置：在连接器面板对 `hermes-acp` 点「重连」，或重启 WorkBuddy。
+- 验收：红点消失、工具数从「工具」变为具体数量、再次发起会话不再出现 -32000。
+- 若重连后仍失败：回看 `daemon.log` 的 `stdio-child-stderr`；下一候选是 `cmd /c` 包装或 daemon 配置缓存未刷新。
+
+## 7. 归档状态
+
+- Canvas：`AI问题解决Canvas/F_工业与生产_L2.canvas` 已挂 F2 → 本文件。
+- Linear：未建新工单（本地配置修复，未到需要跨端工单的程度）。
+- 状态：`RESOLVED_PENDING_UI_RECONNECT`，用户确认红点消失后改 `RESOLVED`。

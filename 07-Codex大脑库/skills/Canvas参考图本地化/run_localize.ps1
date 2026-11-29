@@ -2,7 +2,7 @@ param(
   [Parameter(Mandatory=$true)]
   [string]$Canvas,
 
-  [string]$AssetRel = "黎黎隆项目/场景视觉参考/assets/references",
+  [string]$AssetRel = "黎黎隆项目/04_场景/场景视觉参考/assets/references",
 
   [string]$Output = ""
 )

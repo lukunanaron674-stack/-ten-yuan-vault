@@ -53,7 +53,7 @@ git ls-remote --heads origin ch013-canonical-align
 
 ## 2｜兜底方案（所有 push 都失败时）
 
-GitHub 网页手动传：打开仓库 → Add file → Upload files → 新建分支名填 `ch013-canonical-align` → 从本地 `黎黎隆项目/角色交接包_20261001/` 里把 3 个 md 拖上去，**路径按上面 3 条 vault 相对路径在网页里逐级建**（或先建好目录再传）。内容以包内文件为准。
+GitHub 网页手动传：打开仓库 → Add file → Upload files → 新建分支名填 `ch013-canonical-align` → 从本地 `黎黎隆项目/03_角色/角色交接包_20261001/` 里把 3 个 md 拖上去，**路径按上面 3 条 vault 相对路径在网页里逐级建**（或先建好目录再传）。内容以包内文件为准。
 
 ## 3｜红线（Codex 必读）
 

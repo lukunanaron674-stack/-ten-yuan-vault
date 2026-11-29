@@ -1,0 +1,104 @@
+{
+	"nodes": [
+		{
+			"id": "g1",
+			"type": "group",
+			"label": "LibTV 推进｜雪绒正面立绘 L1-L4",
+			"x": -40,
+			"y": -100,
+			"width": 720,
+			"height": 2300
+		},
+		{
+			"id": "n1",
+			"type": "text",
+			"text": "# 目标\n\n雪绒正面标准立绘两张（内衣 / 角色服装），作为 12 镜跑片的身份与服装锚。\n\n达成后解锁咖啡馆 56 秒短片全流程：12 镜首帧 → 12 段 H3 视频 → 成片合成。\n\n## 现状\n⏸ 卡在 L1。三轮实测全部不满足「正面全身」这一条。\n",
+			"x": 0,
+			"y": 0,
+			"width": 640,
+			"height": 210
+		},
+		{
+			"id": "n2",
+			"type": "text",
+			"text": "# L1-L4 推进状态\n\n| 阶段 | 状态 | 说明 |\n|---|---|---|\n| L0 前置素材 | ✅ DONE | 原图 a/b/c、内衣参考、服装参考全部导入，服装锚 A/B 已建节点 |\n| **L1 基准立绘** | **⏸ BLOCKED** | **当前卡点，见下方 NX** |\n| L2 分镜首帧 | ⏸ PENDING | 依赖 L1 定稿 |\n| L3 视频出片 | ⏸ PENDING | 依赖 L2，12 段 × 约 5 秒 |\n| L4 成片合成 | ⏸ PENDING | 依赖 L3，含四句台词与音效 |\n\n## L1 验收标准（四条全过才算 DONE）\n1. 正面站姿，头顶到脚完整入画\n2. 眼睛睁开平视镜头\n3. 脸 / 发型 / 猫耳 / 服装与参考图一致\n4. 画面干净：无文字、无 UI 覆盖、无水印\n",
+			"x": 0,
+			"y": 250,
+			"width": 640,
+			"height": 340
+		},
+		{
+			"id": "n3",
+			"type": "text",
+			"text": "# 当前唯一 NX\n\n**现成图像技能无法同时满足「锁脸 + 锁服装 + 重排姿态」。**\n\n这不是参数没调对，是工具能力边界：\n\n- `img2img` → 设计前提就是「构图不变」，永远给不了重排取景\n- `faceid` → 能改构图，但参考图姿态权重压过 prompt，服装细节也跟参考图漂\n\n## 解法\n路线 C 两步法：先用纯 t2i 排构图服装，再用 faceid 单独换脸。\n每步只做一件事，不互相干扰。⏸ 未验证。\n",
+			"x": 0,
+			"y": 630,
+			"width": 640,
+			"height": 280
+		},
+		{
+			"id": "n4",
+			"type": "text",
+			"text": "# 三条技术路线实测\n\n## A · img2img ❌\ndenoise 0.72\n✅ 服装细节全对，脸和猫耳保住\n❌ 构图完全不变（半身进半身出）\n❌ 参考图顶部 UI 文字与水印被原样保留\n\n## B · faceid ❌\n✅ 构图变了，UI 和水印没了，画面干净\n❌ 姿态压不动：写「睁眼平视」仍低头闭眼\n❌ 服装跑偏：白吊带→灰毛圈，白内裤→黑蕾丝；条纹衫→高领毛衣，牛仔裙→黑皮裙\n❌ 脸换人了\n\n## C · t2i + faceid ⏸ 推荐未验证\n第一步纯文生图排正面全身，第二步 faceid 只换脸。\n",
+			"x": 0,
+			"y": 950,
+			"width": 640,
+			"height": 470
+		},
+		{
+			"id": "n5",
+			"type": "text",
+			"text": "# 坑位清单 · 勿重复踩\n\n1. **imageDenoise 不能设 null** —— optional 只允许字段不存在，null 会让整张画布校验失败，所有任务 failed 且报错埋在 job.error 里。要清就删 key。\n2. **prompt 里的「构图」「画幅」会被服务端删掉** —— update_node 返回 strippedLayoutWords 会列出被删的词。\n3. **MCP 子进程 fetch 连不上 127.0.0.1** —— 系统代理导致，curl 能通。用 `--noproxy \"*\"` 或 urllib + 空 ProxyHandler。\n4. **PUT canvas 在 agent.active 占用时 409** —— 要走 imageSkillId / sourceAssetId 时直接改 `data/studio.sqlite` 的 canvases.document，无内存缓存，改完即时生效，version 列 +1。\n5. **角色图与服装锚不能都标 character** —— 会抢脸跑形。角色图 = character，服装锚 = style / reference。\n6. **H3 以首帧图为主导** —— prompt 里写画风几乎无效，改画风只能换参考图。\n",
+			"x": 0,
+			"y": 1460,
+			"width": 640,
+			"height": 470
+		},
+		{
+			"id": "n6",
+			"type": "text",
+			"text": "# 阅读规则\n\n本卡是 LibTV 这条线的**顶层问题卡**，只记阶段状态与唯一阻塞，不记操作细节。\n\n## 关联\n- LibTV 可视化推进画布：项目 `5cde2ff2-7656-494e-b559-d3b01d74fc42`\n  （画布名「LibTV 推进 · 雪绒正面立绘 L1-L4 20261127」）\n- 主生产画布：项目 `8745d0e5-9c61-4d13-ae8c-e141ef2234de`\n- 工单 STAGING：`工单_STAGING_咖啡馆十二镜_20261127.md`（Linear 免费额度已用尽）\n\n## 更新约定\n每次推进后只改三处：L1-L4 状态表、当前唯一 NX、坑位清单。\n",
+			"x": 0,
+			"y": 1970,
+			"width": 640,
+			"height": 220
+		}
+	],
+	"edges": [
+		{
+			"id": "e1",
+			"fromNode": "n1",
+			"fromSide": "bottom",
+			"toNode": "n2",
+			"toSide": "top"
+		},
+		{
+			"id": "e2",
+			"fromNode": "n2",
+			"fromSide": "bottom",
+			"toNode": "n3",
+			"toSide": "top"
+		},
+		{
+			"id": "e3",
+			"fromNode": "n3",
+			"fromSide": "bottom",
+			"toNode": "n4",
+			"toSide": "top"
+		},
+		{
+			"id": "e4",
+			"fromNode": "n4",
+			"fromSide": "bottom",
+			"toNode": "n5",
+			"toSide": "top"
+		},
+		{
+			"id": "e5",
+			"fromNode": "n5",
+			"fromSide": "bottom",
+			"toNode": "n6",
+			"toSide": "top"
+		}
+	]
+}

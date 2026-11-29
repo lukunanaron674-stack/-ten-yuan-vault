@@ -1,0 +1,122 @@
+{
+ "nodes": [
+  {
+   "id": "7700000000000001",
+   "type": "text",
+   "x": 0,
+   "y": 0,
+   "width": 420,
+   "height": 190,
+   "text": "# G-SYS-001｜长期问题协作闭环\n\nLinear：674-77\n状态：IN PROGRESS\n运行模式：HUMAN_OUT_OF_LOOP（异常升级）\n目标：Chat 提出问题后，自动形成可追溯状态、执行与回写。"
+  },
+  {
+   "id": "7700000000000002",
+   "type": "file",
+   "x": 540,
+   "y": 0,
+   "width": 500,
+   "height": 300,
+   "file": "问题系统/Q-SYSTEM-001_Chat-Linear-Codex长期问题闭环.md"
+  },
+  {
+   "id": "7700000000000003",
+   "type": "file",
+   "x": 1120,
+   "y": -420,
+   "width": 500,
+   "height": 260,
+   "file": "黎黎隆项目/00_总览/Q-CHAR-001_头像怎么稳定扩中全景.md"
+  },
+  {
+   "id": "7700000000000004",
+   "type": "file",
+   "x": 1120,
+   "y": 0,
+   "width": 500,
+   "height": 260,
+   "file": "黎黎隆项目/00_总览/Q-ASSET-001_旧角色设定和新设定谁优先.md"
+  },
+  {
+   "id": "7700000000000005",
+   "type": "file",
+   "x": 1120,
+   "y": 420,
+   "width": 500,
+   "height": 260,
+   "file": "黎黎隆项目/00_总览/Q-PIPE-001_冻结项可发散项禁止项怎么进入生图流程.md"
+  },
+  {
+   "id": "7700000000000006",
+   "type": "text",
+   "x": 540,
+   "y": 360,
+   "width": 520,
+   "height": 320,
+   "color": "1",
+   "text": "# Q-PIPE-002｜AG-00 已完成但没有内容\n\n状态：根因已定位，代码已修复；像素读取/工具链实测通过，端到端回读受生产 H3 占满 GPU 拖慢，超时已从 240s→600s→1200s，待队列空闲重跑（2026-11-26）\n\n定位：隔离沙盒 3112 / TR04，run fd339286、6d848f5a 均 succeeded + 65536 ctx，但 MCP 调用只有 get_canvas/create/connect/update/readback，没有像素读取。AG-00 提示词被硬编码为只写“已复核+引用ID”，工具集未开放 libtv_read_reference_image。用户授权的是狐狸夹具图，不是上传的人物图 283c2e09。\n\n修复：AG-00 开放像素读取；强制输出【画面证据】【角色分析】【15秒分镜】【提示词要素】【未验证项】；验收要求像素调用通过。源码 server/hermes-agent.ts，备份 .bak-20261126-1455-ag00-pixel-fix。\n\n现场补充：工作 Buddy 按上传人物图像素直接补写了结构化文本节点 workbuddy_manual_20261126_1511，明确标注非 Hermes 输出；AG-00 真实重跑待 GPU 空闲。GitHub：santos-1664/libtv-studio upstream issues = 0，无前人记录可接。"
+  },
+  {
+   "id": "7700000000000007",
+   "type": "file",
+   "file": "问题系统/Q-PIPE-003_本地H3整晚无人值守跑批.md",
+   "x": 1660,
+   "y": 0,
+   "width": 420,
+   "height": 520
+  }
+ ],
+ "edges": [
+  {
+   "id": "77e0000000000001",
+   "fromNode": "7700000000000001",
+   "fromSide": "right",
+   "toNode": "7700000000000002",
+   "toSide": "left",
+   "label": "被问题阻塞"
+  },
+  {
+   "id": "77e0000000000002",
+   "fromNode": "7700000000000002",
+   "fromSide": "right",
+   "toNode": "7700000000000003",
+   "toSide": "left",
+   "label": "项目样例｜角色视觉"
+  },
+  {
+   "id": "77e0000000000003",
+   "fromNode": "7700000000000002",
+   "fromSide": "right",
+   "toNode": "7700000000000004",
+   "toSide": "left",
+   "label": "项目样例｜资产来源"
+  },
+  {
+   "id": "77e0000000000004",
+   "fromNode": "7700000000000002",
+   "fromSide": "right",
+   "toNode": "7700000000000005",
+   "toSide": "left",
+   "label": "项目样例｜流程输入"
+  },
+  {
+   "id": "77e0000000000005",
+   "fromNode": "7700000000000001",
+   "fromSide": "right",
+   "toNode": "7700000000000006",
+   "toSide": "left",
+   "label": "本次定位｜AG-00 空输出"
+  },
+  {
+   "id": "e-qpipe003",
+   "fromNode": "7700000000000001",
+   "fromSide": "right",
+   "toNode": "7700000000000007",
+   "toSide": "left",
+   "label": "Q-PIPE-003 夜间跑批"
+  }
+ ],
+ "metadata": {
+  "version": "1.0-1.0",
+  "frontmatter": {}
+ }
+}

@@ -186,6 +186,6 @@ uv run .tmp/minoan/skills/design-media/image-well/scripts/well.py ...
 
 读取：
 
-`黎黎隆项目/场景视觉参考/补图任务_v1.3_13节点.json`
+`黎黎隆项目/04_场景/场景视觉参考/补图任务_v1.3_13节点.json`
 
 按其中顺序执行。

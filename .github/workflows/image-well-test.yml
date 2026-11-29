@@ -30,7 +30,7 @@ jobs:
 
       - name: Search and download refs
         run: |
-          OUT='黎黎隆项目/场景视觉参考/image-well-test/I04_骨骼空港'
+          OUT='黎黎隆项目/04_场景/场景视觉参考/image-well-test/I04_骨骼空港'
           rm -rf "$OUT"
           mkdir -p "$OUT/q1" "$OUT/q2" "$OUT/q3"
 
@@ -52,7 +52,7 @@ jobs:
           import json
           from pathlib import Path
 
-          root = Path('黎黎隆项目/场景视觉参考/image-well-test/I04_骨骼空港')
+          root = Path('黎黎隆项目/04_场景/场景视觉参考/image-well-test/I04_骨骼空港')
           imgs = sorted([p for p in root.rglob('*') if p.is_file() and p.suffix.lower() in {'.jpg','.jpeg','.png','.webp','.gif'}])[:6]
           if not imgs:
               raise SystemExit('no images downloaded')
@@ -85,7 +85,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A '黎黎隆项目/场景视觉参考/image-well-test/I04_骨骼空港'
+          git add -A '黎黎隆项目/04_场景/场景视觉参考/image-well-test/I04_骨骼空港'
           git commit -m '[skip ci] image-well I04 broader-query proof'
           git push
 
@@ -93,4 +93,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: image-well-I04-test
-          path: '黎黎隆项目/场景视觉参考/image-well-test/I04_骨骼空港'
+          path: '黎黎隆项目/04_场景/场景视觉参考/image-well-test/I04_骨骼空港'

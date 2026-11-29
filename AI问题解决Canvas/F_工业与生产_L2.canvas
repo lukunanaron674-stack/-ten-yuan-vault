@@ -149,6 +149,16 @@
       "height": 350,
       "color": "2",
       "text": "# RESEARCH｜开放缺口\n\n核心：24h 创意生产可靠性\n\n成熟工程外壳 + 非确定性模型\n→ 是否能长期连续生产？\n→ 错误是否累积 / 扩散？\n→ 恢复后是否保持创作状态？\n\n证据：MAP 2026 将 reliability 列为生产 Agent 首要挑战；Datadog 2026 仍观察到明显生产调用失败与容量瓶颈。"
+    },
+    {
+      "id": "c2822faf9f4c4f54",
+      "type": "file",
+      "file": "AI问题解决Canvas/R_MCP_HERMES_ACP_连接关闭_20261126.md",
+      "x": 1100,
+      "y": -290,
+      "width": 440,
+      "height": 220,
+      "color": "4"
     }
   ],
   "edges": [
@@ -263,6 +273,14 @@
       "label": "RESEARCH",
       "fromSide": "bottom",
       "toSide": "top"
+    },
+    {
+      "id": "fbf8c489d31348bd",
+      "fromNode": "f2",
+      "toNode": "c2822faf9f4c4f54",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "ENV ERROR / FIXED"
     }
   ],
   "metadata": {

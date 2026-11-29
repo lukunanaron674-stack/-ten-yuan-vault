@@ -26,7 +26,7 @@ python scripts/localize_canvas_refs.py ... --dry-run
 
 ```text
 黎黎隆/
-└─ 场景视觉参考/
+└─ 04_场景/场景视觉参考/
    └─ assets/
       └─ references/
 ```
@@ -36,7 +36,7 @@ Canvas 里的参考图最终统一写成：
 ```json
 {
   "type": "file",
-  "file": "黎黎隆/场景视觉参考/assets/references/ref_xxx.jpg"
+  "file": "黎黎隆/04_场景/场景视觉参考/assets/references/ref_xxx.jpg"
 }
 ```
 
