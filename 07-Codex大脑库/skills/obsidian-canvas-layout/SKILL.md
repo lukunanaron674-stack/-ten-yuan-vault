@@ -1,6 +1,6 @@
 ---
 name: obsidian-canvas-layout
-version: 1.5.1
+version: 1.6.0
 description: 将现有 Obsidian JSON Canvas 安全重排为多个互不连线的独立中心、左右双向发散、紧凑子树和森林布局；保留原文本、职位链接、主题底盘色、分支轴色以及所有关系边；原位修改已存在Canvas、验收和安全回滚；禁止自动生成重复版本。
 ---
 
@@ -111,3 +111,32 @@ python "07-Codex大脑库/skills/obsidian-canvas-layout/scripts/layout.py" "AI�
 
 思路借鉴 [Mindvas](https://github.com/mobench/mindvas) 的左右balanced layout与forest packing，参考 [claude-canvas](https://github.com/AgriciDaniel/claude-canvas/tree/main/skills/canvas-layout) 的验证流程；**这里是独立的Python布局实现，不是已经安装并调用的Mindvas原版插件**。
 
+
+## XN-PROBLEM-RELATIONS-01｜语义关系驱动的 Canvas 投影（v1.6.0）
+
+本节用于现有问题总树/分树。Canvas 是现有 canonical 问题状态的可视投影；不新建第二棵树、不复制事实源、不把布局痕迹升级为语义。
+
+### 关系类型
+
+- **父子**：只从 canonical 的显式 parent ID、问题级别字段或父问题文档的明确子问题列表读取。原 ID 与原层级照录；未知父节点标 UNKNOWN_PARENT，不得按坐标、文件夹、Canvas group 包含、缩进或相邻位置推断。
+- **同级**：只由两个问题共享同一条已确认父关系推导；同级用于对齐展示，不新增同级事实边。
+- **依赖**：从 canonical 明示的 depends_on / 依赖字段读取，作为与父子树分开的关系类型展示；允许跨树，但必须标来源、方向与状态。依赖不得隐式改变 parent。
+- **布局分组**：只控制几何容器和视觉底色，不代表语义父子或依赖。保留用户已有 group 与手工布局；禁止因 group 包含推导关系。
+
+### 标题、投影与图面
+
+1. 保留本 Skill 已有的左右双向、多中心、标题优先和总览/详图双层阅读。总览只投影已有问题 ID、标题、状态与关系摘要；细节仍回链 canonical 源。
+2. 语义树层级先由来源字段确定，再交给布局算法安排坐标；布局不得反向写入语义关系。父子层级分层、同级对齐、跨树依赖用不同的关系样式或清晰图例表现。
+3. 卡片不重叠，依赖线与节点/标题不相交；无法避让时只重排受影响区域，仍无法安全呈现则 WAIT_LOCAL_UI，不删边、不压缩隐藏关系。
+4. 遇到缺来源、重复 ID、多个父节点冲突、循环、悬空端点或状态冲突时 fail closed。缺失关系只进入候选/人工门，不自动写入 Canvas。
+5. 每条可投影关系都保存 relation_type、source ID/path、来源字段、状态和证据引用。计划/候选与实际状态分开；没有真实回执不得显示为已执行或 PASS。
+
+### 只读关系审计
+
+现有 scripts/layout.py 保留 geometry-only 布局入口，并增加只读 --relationship-audit。通过重复 --relation-source <Markdown> 传入 canonical Markdown；审计只读取 frontmatter 的明确 parent / depends_on 字段，以及 ## 子问题 SUB 下列出的稳定问题 ID。状态为 STAGING、DRAFT 或 PROPOSED 的来源只标为 candidate。报告包含来源、关系、同级投影、冲突、循环、Canvas 标题映射与缺失节点；不创建节点、不改边、不写文件。
+
+示例：
+
+    python scripts/layout.py 黎黎隆项目/00_总览/黎黎隆问题系统.canvas --relationship-audit --relation-source 黎黎隆项目/00_总览/L1-L4问题知识/MAIN-01.md
+
+只有 R03 明确关系生成门禁通过，且 Canvas 前后 ID/边差异、来源回读、冲突/环/悬空检查均留证后，才可另行提出受控写入计划。关系审计与 --audit-only 一样只读；不得用 --dry-run 或几何排版替代语义关系审计。
