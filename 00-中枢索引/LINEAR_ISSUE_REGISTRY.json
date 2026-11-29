@@ -2704,8 +2704,8 @@
       },
       "current_cycle_execution_stage": "NOT_RUN_BY_R09",
       "latest_correction": {
-        "comment_id": "29848b60-480a-4c64-bd10-97edefa5689c",
-        "excerpt": "## R08关系审计纠正｜2026-11-30\n\n**后续用户停止指令优先于本单R03审计中的旧NEXT。**\n\n2026-11-29 20:55:22Z用户明确停止《青山》人物/章节继续采集；本单已转Canceled。对应每小时自动化 Automation_db2462ccf3cc8191b3900c40debe1a18 当前 is_enabled=false，最后运行时间2026-11-29 20:48:07Z。\n\n- 当前disposition：CANCELED（用户停止），不代表全书采集完成或材料审核通过。\n- 保留R31累计132人物候选/123条有作者章来源的人物关系/62条人物→R24组织接口及历史Canvas/证据，不删除、不覆盖、不重采。\n- 后续只读消费现有材料的权限仍按用户停止指令范围执行；不推进R88或任何新章节采集。674-354可读取既有材料，但不得触发新章节采集。\n- 恢复条件：用户明确重新授权。\n- 本评论覆盖R03审计中“沿R88继续采集”的旧NEXT；保留旧评论作为当时状态快照。"
+        "comment_id": "12d12642-02d5-4f0f-abfd-ccea81b992da",
+        "excerpt": "R09B重新读取发现Automation原先仍enabled=true；已暂停并再次确认is_enabled=false。last_run_time=2026-11-29T20:48:07.788005Z。用户停止指令继续有效，恢复需用户明确重新授权。"
       },
       "relation_snapshot": {
         "relatedTo_count": 5,
@@ -2724,7 +2724,14 @@
       "execution_receipt_status": "NOT_NORMALIZED_IN_THIS_REGISTRY",
       "executor_claim_status": "OWNER_MISSING; executor_route is a route, not an assignment",
       "latest_correction_status": "R08_USER_STOP_OVERRIDE",
-      "canonical_role_status": "PROVISIONAL_DRAFT_FROM_TITLE_AND_R01-R07_AUDIT; confirm against full Linear description before treating as final canonical role"
+      "canonical_role_status": "PROVISIONAL_DRAFT_FROM_TITLE_AND_R01-R07_AUDIT; confirm against full Linear description before treating as final canonical role",
+      "automation_state": {
+        "title": "青山十元关系与体量树",
+        "is_enabled": false,
+        "last_run_time": "2026-11-29T20:48:07.788005Z",
+        "verified_at": "2026-11-30",
+        "verification": "update success + peek readback"
+      }
     },
     "674-345": {
       "issue_id": "674-345",
@@ -6312,7 +6319,8 @@
     "notes": [
       "Canonical task/status source is the live Linear issue; artifact paths are separately listed only when extracted from audit comments.",
       "Domain is a provisional title-keyword classification, not a canonical content judgment.",
-      "R09B registration does not imply business execution or START/PROGRESS/VERIFY receipts."
+      "R09B registration does not imply business execution or START/PROGRESS/VERIFY receipts.",
+      "674-353 automation was rechecked in R09B: R08's disabled claim was stale/incorrect; the automation was still enabled and has now been paused with a successful update and confirming peek."
     ],
     "all_have_canonical_role": true,
     "canonical_roles_provisional": true
