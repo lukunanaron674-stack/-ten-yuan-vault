@@ -2737,7 +2737,7 @@
         "missing": true
       },
       "executor_route": "本地Codex在隔离Vault执行；用户图像模块为SCOPE_LOCK，Codex只读接口，不覆盖用户并行修改。",
-      "next_action": "只读检查用户正在修改的图像模块与接口，建立SCOPE_LOCK清单；在不触碰该模块的前提下，先完成五角色/两组织/三场景只读数据适配和世界层级/关系布局垂直切片。",
+      "next_action": "先只读核验用户当前图像模块的路径、Git diff、SHA、备份、schema和接口；在独立 relation-weaver-pilot companion 实现293资产只读适配与角色图库/已审核主头像显示。不得修改 qingshan-tenyuan-companion/main.js，不复制/移动/生成原图；先用5个真实角色验收。",
       "acceptance": "至少5角色/2组织/3场景真实数据；切换核心角色自动重排；关系过滤/下钻返回/跨层跳转/详情联动；ID/关系守恒；真实Obsidian截图/录屏；原版建档/校验/跑团回归通过；可回滚。",
       "evidence_summary": "最新P01–P05回执整体PARTIAL；P01原版插件隔离加载PASS，真实界面可打开；试点有8人物/15事件/11关系/7阵营基线；原版渲染入口为打包main.js私有函数，companion路线已验证。2026-11-30用户明确确认Relation Weaver为唯一优先UI底座，并认可角色/场景节点、多轨时间线及层级世界画布方向。",
       "gap_summary": "P02–P04数据/交互验收不完整；隔离Vault无Git commit SHA；Obsidian运行窗口版本标识不一致；用户图像模块仍在并行修改，尚未完成合并；五角色/两组织/三场景的ID与关系守恒、布局重排、下钻返回、历史回看、重开回读仍需真实实测。",
@@ -2750,7 +2750,7 @@
         "updated_at": "2026-11-29T20:42:34.813Z",
         "receipt_status": "AUDIT_RECEIPT_VERIFIED"
       },
-      "current_cycle_execution_stage": "NOT_RUN_BY_R09",
+      "current_cycle_execution_stage": "IMAGE_MODULE_PRIORITY_SELECTED; WAIT_CODEX_LOCAL_READONLY_AUDIT_AND_ISOLATED_IMPLEMENTATION",
       "latest_correction": {
         "comment_id": "d79fba59-dd87-4f79-be9f-ad18001cec6d",
         "excerpt": "## V16｜R07b 设计卡已补齐；R08 仍等待隔离视觉权重\n\n**R07b**\n- 保留兰溪既有绑定（源图 SHA-256：88A87F2D…6312B71）。\n- 新增密谍司 QS21-007、固原都司府 QS21-029 两张“原著文字衍生设计”卡；含本地 27B 起草、人工来源校正、图像正负描述词、空间事实/推演边界和十元候选。素材 ID 与 LibTV 场景绑定尚未产生，未虚构。\n- 来源锚点：[《青山》第16章](https://www.webnovel.com/book/22444590709113204/16%E3%80%81%E4%BA%A4%E6%98%93_79760564515032294)、[第49章](https://www.webnovel.com/book/22444590709113204/49%E3%80%81%E4%B8%8A%E4%B8%89%E4%BD%8D_80217575878877552)、[第249章](https://www.webnovel.com/book/22444590709113204/85580804905821202)。都司府门禁结构仍为概念推演；白虎节堂、火盆、拼桌舆图等按第249章区分为文本事实。\n\n**R08a**\n- 本轮 8189 无监听；/system_stats、/object_info、/queue 均连接拒绝。\n- 索引现有 Qwen-Image-Edit/Flux 权重不完整，视频模型权重清单为 0。停止重复扫描/下载；不接触共享 8188/H3。\n- 对照 ComfyUI 官方隔离目录/显存参数与 GitHub 多后端队列方案，细节和候选风险见回执附件。\n\n**R08b**\n- 旧生图 job 9ea0a2bf-6ccc-4398-9fea-40456beee177 虽 succeeded，但视觉 QA 失败：提示说明文字被画进图，人物造型偏离。失败样本保留在附件。\n- 新卡已把事实/ID/元数据从短图像提示中分离并屏蔽可读字样；未能在模型端验证。没有独立后端，因此本轮没有图片/视频任务、场景 asset ID、LibTV 场景节点绑定或重启回读。R08 不通过。\n- 最小解锁项：完整且获准在本地使用的图像模型与视频模型权重/所需节点依赖，以及独立 8189 的 GPU 运行窗口。禁止下载模型；收到资源后沿已验收 LibTV 桥接继续闭环。\n\n沿用 v14 本地 27B Canvas 记忆组实测、R07a 临时 Vault 页面和原生桥接/重启证据，不重复开发。v16 证据 ZIP 已附本工单 Resources（含两卡、27B 草稿、8189 预检、旧失败图及 Canvas 截图/SSE/API回读/回归日志）。本地路径：outputs/674-342-R07-R08-V16-evidence.zip。"
@@ -2864,6 +2864,15 @@
           "full_280_plus_import": false
         },
         "next_action": "Obtain current per-asset avatar review decisions and source-backed social/ten-yuan relationships; then retest 380px left navigation, screen recording, and same-name original profile drawer before considering formal integration."
+      },
+      "user_decision_2026_11_30": "优先执行342图像模块；层级画布扩展和档案抽屉完整联动暂缓",
+      "scope_lock": {
+        "user_owned_image_module": "qingshan-tenyuan-companion/main.js and any user-uncommitted image-module files",
+        "allowed": "read-only inspection; isolated relation-weaver-pilot companion adapter/gallery implementation",
+        "forbidden": "overwrite, reformat, merge, delete or reset user-owned changes; copy/move/regenerate original images; write formal 293/298/173 sources",
+        "image_truth": "298 character_id ↔ 293 asset_id/path/version; 173 remains authoritative for review and user decision",
+        "main_avatar_rule": "only explicitly approved PASS/user-approved/main_reference asset may be used as graph-node main avatar; UNKNOWN/CANDIDATE/NORMAL_USABLE alone are not approval",
+        "fallback": "explicit placeholder when no approved main avatar exists"
       }
     },
     "674-4": {
