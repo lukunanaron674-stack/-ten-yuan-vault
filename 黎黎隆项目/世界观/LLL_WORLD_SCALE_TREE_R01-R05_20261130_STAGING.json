@@ -73,11 +73,12 @@
           "reason": "Body maintenance, interfaces, trade, mobility, ecology, memory, magic, justice, education and exploration exist at mixed maturity."
         }
       },
-      "scoring_note": "Analyst baseline only; component ratings are judgments, not an objective formula. Re-score after role/scene evidence and story tests.",
+      "scoring_note": "Analyst baseline only; component ratings are judgments, not an objective formula. Re-score after role/scene evidence and story tests. Current 31-system inventory is now explicit; keep 460 as the prior conservative baseline until region/geography/org/occupation mapping is audited.",
       "story_exposure_value": null,
       "method_source": "15-总思路/世界观体量G与世界影响W_双标尺_跨作品比较_20261116.md",
       "reference_band": "G301-500: city-level multi-organization society; G501-700: multi-city regional social network",
-      "band_interpretation": "460 is a design-coverage candidate in the city-level multi-organization band; it is not a story-exposure score or frozen Canon."
+      "band_interpretation": "460 is a design-coverage candidate in the city-level multi-organization band; it is not a story-exposure score or frozen Canon.",
+      "reassess_after_social_inventory": true
     },
     "W": {
       "scale": "1-1000",
@@ -871,6 +872,703 @@
       "asset_status": "NOT_AUDITED_IN_THIS_TURN",
       "source_ref": "黎黎隆项目/01_世界观/07_三色组织与人物关系发散/O1_钢铁教派_组织十元与H3表达_20261009_STAGING.md",
       "warning": "H06角色十元与O1组织十元严格分离；H06不得映射或覆盖LLL-CHAR稳定主ID。"
+    },
+    {
+      "id": "cyan",
+      "type": "world_region",
+      "name": "青色世界",
+      "status": "ACTIVE_REGION_CANON",
+      "core": "Z × X并Z；X并Z → 生Z"
+    },
+    {
+      "id": "red",
+      "type": "world_region",
+      "name": "红色世界",
+      "status": "ACTIVE_REGION_CANON",
+      "core": "Z + ZN"
+    },
+    {
+      "id": "pink",
+      "type": "world_region",
+      "name": "粉色世界",
+      "status": "ACTIVE_REGION_CANON",
+      "core": "NZ主 / X并Z次"
+    },
+    {
+      "id": "CY-KEEP-01",
+      "type": "world_system",
+      "name": "原境供养网",
+      "status": "CANON_KEEP",
+      "region": "cyan",
+      "social_layers": [
+        "RESOURCE",
+        "INFRASTRUCTURE",
+        "INDUSTRY"
+      ],
+      "summary": "异质生命材料离开原生态后仍依赖湿度、菌群、矿物、气压、周期或共生关系；文明把依赖标准化为可运输、可计量、可维护的城市公共供养。",
+      "tenyuan_refs": [
+        "X并Z→生Z"
+      ],
+      "legacy_impact_1_10": 8,
+      "W": null,
+      "P": null,
+      "coverage_notes": "原境管网、运输容器、配额、维护职业、断供风险。",
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "CY-KEEP-02",
+      "type": "world_system",
+      "name": "功能配方库",
+      "status": "CANON_KEEP",
+      "region": "cyan",
+      "social_layers": [
+        "KNOWLEDGE_SYSTEM",
+        "INDUSTRY",
+        "OCCUPATION"
+      ],
+      "summary": "功能不属于单一器官或材料，而由普通对象按特定顺序、比例和环境建立关系；文明记录可重复关系组合为功能配方。",
+      "tenyuan_refs": [
+        "X并Z→生Z"
+      ],
+      "legacy_impact_1_10": 9,
+      "W": null,
+      "P": null,
+      "coverage_notes": "功能配方审定所、复验师、失配调查员、关系维护师。",
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "CY-KEEP-03",
+      "type": "world_system",
+      "name": "关系工程学",
+      "status": "CANON_KEEP",
+      "region": "cyan",
+      "social_layers": [
+        "INDUSTRY",
+        "INFRASTRUCTURE",
+        "LAW_RULE"
+      ],
+      "summary": "在建筑、农田、身体、交通和街区尺度设计对象相遇的时序、距离、环境与退出条件，使功能从关系中出现。",
+      "tenyuan_refs": [
+        "X并Z→生Z",
+        "N补X并Z",
+        "X克Z"
+      ],
+      "legacy_impact_1_10": 10,
+      "W": null,
+      "P": null,
+      "coverage_notes": "关系工程审定、现场复验、事故追溯、退出管理。",
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "CY-KEEP-04",
+      "type": "world_system",
+      "name": "关系缓冲带",
+      "status": "CANON_KEEP",
+      "region": "cyan",
+      "social_layers": [
+        "GEOGRAPHY",
+        "INFRASTRUCTURE",
+        "LIFESTYLE"
+      ],
+      "summary": "城市保留无固定用途的生态空带，让陌生身体、未知共生和新关系先在可隔离、可退出条件下发生与观察。",
+      "tenyuan_refs": [
+        "N补X并Z",
+        "X并Z→生Z"
+      ],
+      "legacy_impact_1_10": 9,
+      "W": null,
+      "P": null,
+      "coverage_notes": "缓冲等级、独立排放、退出条件、空带与临时生态槽。",
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "CY-KEEP-05",
+      "type": "world_system",
+      "name": "最高正确工程",
+      "status": "CANON_KEEP",
+      "region": "cyan",
+      "social_layers": [
+        "GOVERNANCE",
+        "LAW_RULE",
+        "RESOURCE_ALLOCATION"
+      ],
+      "summary": "把局部个体损耗换取整体系统生存率、通过率、功能上限或可复现性的做法测量、论证并标准化；可能以全局正确持续压榨个体。",
+      "tenyuan_refs": [
+        "X并Z×Z"
+      ],
+      "legacy_impact_1_10": 10,
+      "W": null,
+      "P": null,
+      "coverage_notes": "全局最优、损耗记录、个体牺牲制度化与自主决定权冲突。",
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "CY-KEEP-06",
+      "type": "world_system",
+      "name": "未定形地域与试路者",
+      "status": "CANON_KEEP",
+      "region": "cyan",
+      "social_layers": [
+        "GEOGRAPHY",
+        "EXPLORATION",
+        "OCCUPATION",
+        "LAW_RULE"
+      ],
+      "summary": "真实的人进入尚未被文明稳定理解的地域，以身体、关系和生存代价测试未知，再把幸存、伤亡、异变和失败转成路线、技术与公共标准。",
+      "tenyuan_refs": [],
+      "legacy_impact_1_10": 10,
+      "W": null,
+      "P": null,
+      "coverage_notes": "普通人试路、路线标准化、牺牲制度化与个体是否有权拒绝之间的青红冲突。",
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "RED-01",
+      "type": "world_system",
+      "name": "自决契约",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "red",
+      "social_layers": [
+        "LAW_RULE",
+        "RELATIONSHIP_RULE",
+        "MEMBERSHIP"
+      ],
+      "summary": "重要关系与长期契约必须保留周期性的退出、改投与重议权；还能重新选择本身是权利。",
+      "tenyuan_refs": [
+        "Z"
+      ],
+      "legacy_impact_1_10": 8,
+      "W": null,
+      "P": null,
+      "coverage_notes": "劳动、合作、师徒、组织归属与长期社会关系。",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "RED-02",
+      "type": "world_system",
+      "name": "公共宣意场",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "red",
+      "social_layers": [
+        "PUBLIC_SPACE",
+        "INSTITUTION",
+        "RITUAL"
+      ],
+      "summary": "城市公开表达个人选择、退出、改志与新承诺，并通过群体见证使选择获得社会效力。",
+      "tenyuan_refs": [
+        "ZN的Z"
+      ],
+      "legacy_impact_1_10": 7,
+      "W": null,
+      "P": null,
+      "coverage_notes": "城市空间、仪式、纠纷处理与公共生活。",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "RED-03",
+      "type": "world_system",
+      "name": "临时旗团",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "red",
+      "social_layers": [
+        "COOPERATIVE_GROUP",
+        "ORGANIZATION"
+      ],
+      "summary": "人们围绕短期目标自发结成旗团，任务完成后默认解散、改组或重新选择去向。",
+      "tenyuan_refs": [
+        "Z的ZN"
+      ],
+      "legacy_impact_1_10": 6,
+      "W": null,
+      "P": null,
+      "coverage_notes": "救援、运输、节庆、冒险与临时协作组织。",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "RED-04",
+      "type": "world_system",
+      "name": "身体签名",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "red",
+      "social_layers": [
+        "LIFESTYLE",
+        "IDENTITY_CULTURE"
+      ],
+      "summary": "服装、发型、纹样与可逆身体改造成为公开声明此刻自我选择身份的社会语言。",
+      "tenyuan_refs": [
+        "Z+ZN"
+      ],
+      "legacy_impact_1_10": 5,
+      "W": null,
+      "P": null,
+      "coverage_notes": "服饰、礼仪、身份文化、视觉设计与代际冲突。",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "RED-05",
+      "type": "world_system",
+      "name": "试誓期",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "red",
+      "social_layers": [
+        "LAW_RULE",
+        "MEMBERSHIP",
+        "EDUCATION"
+      ],
+      "summary": "加入长期组织、职业团体或伴侣关系前设明确试誓期；期满必须主动确认，沉默不视作续约。",
+      "tenyuan_refs": [
+        "Z"
+      ],
+      "legacy_impact_1_10": 7,
+      "W": null,
+      "P": null,
+      "coverage_notes": "职业、组织、亲密关系与教育制度。",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "RED-06",
+      "type": "world_system",
+      "name": "领声人",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "red",
+      "social_layers": [
+        "OCCUPATION",
+        "PUBLIC_EXPRESSION"
+      ],
+      "summary": "把分散意见整理成可被群体听见、回应和参与的职业；无权替群体决定方向。",
+      "tenyuan_refs": [
+        "ZN"
+      ],
+      "legacy_impact_1_10": 6,
+      "W": null,
+      "P": null,
+      "coverage_notes": "集会、庆典、灾难动员、公共协商与大型劳动现场。",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "RED-07",
+      "type": "world_system",
+      "name": "改旗市",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "red",
+      "social_layers": [
+        "MARKET",
+        "INDUSTRY",
+        "LIFESTYLE"
+      ],
+      "summary": "市集允许个人与小团体现场重绘旗帜、徽记和服装标识，公开宣布新的目标、关系或阶段身份。",
+      "tenyuan_refs": [
+        "Z的ZN"
+      ],
+      "legacy_impact_1_10": 5,
+      "W": null,
+      "P": null,
+      "coverage_notes": "市集、手工业、服饰、节庆、青年文化与视觉生产。",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "RED-08",
+      "type": "world_system",
+      "name": "回声宴",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "red",
+      "social_layers": [
+        "RITUAL",
+        "LIFESTYLE"
+      ],
+      "summary": "共同事件结束后，人们轮流公开讲述下一步行动；旁人只能回应、见证或加入，不能替发言者决定。",
+      "tenyuan_refs": [
+        "ZN的Z"
+      ],
+      "legacy_impact_1_10": 4,
+      "W": null,
+      "P": null,
+      "coverage_notes": "家庭、街区、临时旗团解散、远行与灾后生活。",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "RED-09",
+      "type": "world_system",
+      "name": "活结建筑",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "red",
+      "social_layers": [
+        "INFRASTRUCTURE",
+        "ARCHITECTURE"
+      ],
+      "summary": "公共建筑使用可拆、可转向、可重新组合的门廊、台阶、旗架与平台，使空间随群体选择改变用途并公开展示。",
+      "tenyuan_refs": [
+        "Z+ZN"
+      ],
+      "legacy_impact_1_10": 6,
+      "W": null,
+      "P": null,
+      "coverage_notes": "城市形态、广场、市场、组织据点、节庆和临时协作。",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "RED-10",
+      "type": "world_system",
+      "name": "自留份",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "red",
+      "social_layers": [
+        "RESOURCE_ALLOCATION",
+        "ECONOMY",
+        "LABOR"
+      ],
+      "summary": "共同生产或远行队伍分配物资时，为成员留下不可被集体临时征用的个人份额，保障退出与另选路径的物质条件。",
+      "tenyuan_refs": [
+        "Z"
+      ],
+      "legacy_impact_1_10": 7,
+      "W": null,
+      "P": null,
+      "coverage_notes": "资源分配、劳动组织、旅行队伍、家庭经济与灾时制度。",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "RED-11",
+      "type": "world_system",
+      "name": "反声席",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "red",
+      "social_layers": [
+        "INSTITUTION",
+        "PUBLIC_DECISION"
+      ],
+      "summary": "大型集会保留固定反声席，让不同意当前共识的人先被完整听见，再决定退出、改案或另组旗团。",
+      "tenyuan_refs": [
+        "ZN的Z"
+      ],
+      "legacy_impact_1_10": 6,
+      "W": null,
+      "P": null,
+      "coverage_notes": "集会、组织决策、公共冲突与城市政治文化。",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "RED-12",
+      "type": "world_system",
+      "name": "拆誓师",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "red",
+      "social_layers": [
+        "OCCUPATION",
+        "IDENTITY_TRANSITION"
+      ],
+      "summary": "帮助个人或小团体退出旧身份，拆除旧徽记、重制旗号并主持公开解除关系的短仪式。",
+      "tenyuan_refs": [
+        "Z的ZN"
+      ],
+      "legacy_impact_1_10": 5,
+      "W": null,
+      "P": null,
+      "coverage_notes": "职业体系、身份转换、组织冲突、服饰与仪式生产。",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "RED-13",
+      "type": "world_system",
+      "name": "双火线",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "red",
+      "social_layers": [
+        "CONFLICT_PROTOCOL",
+        "POLITICAL_CULTURE"
+      ],
+      "summary": "两个红色群体冲突时划出两条公开界线；越线表示自愿加入对方，沉默者不得自动算作支持者。",
+      "tenyuan_refs": [
+        "Z+ZN"
+      ],
+      "legacy_impact_1_10": 6,
+      "W": null,
+      "P": null,
+      "coverage_notes": "街区冲突、工团争议、旗团分裂、谈判与视觉场面设计。",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "PINK-01",
+      "type": "world_system",
+      "name": "祖冠树王城",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "pink",
+      "social_layers": [
+        "GEOGRAPHY",
+        "SETTLEMENT",
+        "ECOLOGY"
+      ],
+      "summary": "王城围绕比城史更古老的祖冠树逐代生长，根系成为地下街、墓园与蓄水道。",
+      "tenyuan_refs": [
+        "NZ"
+      ],
+      "legacy_impact_1_10": 8,
+      "W": null,
+      "P": null,
+      "coverage_notes": "王城地理、世代居住、根系交通与城市生活。",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "PINK-02",
+      "type": "world_system",
+      "name": "借名节",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "pink",
+      "social_layers": [
+        "RITUAL",
+        "IDENTITY_RULE",
+        "LAW_RULE"
+      ],
+      "summary": "居民把真名暂借给陌生人一天；长期保存的花签可能继续承接邀请、债务或婚约，形成身份归属争议。",
+      "tenyuan_refs": [
+        "NZ的X并Z"
+      ],
+      "legacy_impact_1_10": 7,
+      "W": null,
+      "P": null,
+      "coverage_notes": "节日、姓名牌、旧法院、身份归属与关系争议。",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "PINK-03",
+      "type": "world_system",
+      "name": "花背邮兽",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "pink",
+      "social_layers": [
+        "INFRASTRUCTURE",
+        "TRANSPORT",
+        "BIOLOGY"
+      ],
+      "summary": "与街区长期共同生活的邮兽依靠气味、脚步、家门植物和亲属关系送信，而非只依靠地址。",
+      "tenyuan_refs": [
+        "NZ"
+      ],
+      "legacy_impact_1_10": 5,
+      "W": null,
+      "P": null,
+      "coverage_notes": "社区邮路、动物照护、邻里关系。",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "PINK-04",
+      "type": "world_system",
+      "name": "离枝街",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "pink",
+      "social_layers": [
+        "MARKET",
+        "RESOURCE",
+        "INDUSTRY"
+      ],
+      "summary": "匠人短暂剥离原生魔法能力并转接给另一主体，能力短命且保留原生命差异。",
+      "tenyuan_refs": [
+        "X并Z"
+      ],
+      "legacy_impact_1_10": 5,
+      "W": null,
+      "P": null,
+      "coverage_notes": "能力交易、手工技艺、原生生命与资源伦理。",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "PINK-05",
+      "type": "world_system",
+      "name": "雨鳃新族群",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "pink",
+      "social_layers": [
+        "BIOLOGY",
+        "POPULATION",
+        "LIFESTYLE"
+      ],
+      "summary": "早期跨主体嫁接经过世代繁衍，形成拥有完整生活史、婚俗、歌声和河岸聚落的新族群。",
+      "tenyuan_refs": [
+        "X并Z的NZ"
+      ],
+      "legacy_impact_1_10": 7,
+      "W": null,
+      "P": null,
+      "coverage_notes": "族群、身体适应、婚俗、河岸聚落。",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "PINK-06",
+      "type": "world_system",
+      "name": "暮光市",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "pink",
+      "social_layers": [
+        "MARKET",
+        "LIFESTYLE",
+        "TIME_CYCLE"
+      ],
+      "summary": "市场只在祖冠树与城墙形成的特定暮光窗口出现，依赖光线、风、花粉和生物同时到位。",
+      "tenyuan_refs": [
+        "NZ"
+      ],
+      "legacy_impact_1_10": 4,
+      "W": null,
+      "P": null,
+      "coverage_notes": "时段市场、地方生态、居民日常。",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "PINK-07",
+      "type": "world_system",
+      "name": "十二旧家族照料祖冠树",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "pink",
+      "social_layers": [
+        "ORGANIZATION",
+        "GOVERNANCE",
+        "ECOLOGY"
+      ],
+      "summary": "十二个旧家族分别照料祖冠树的一种生命功能；王城权力长在长期照料关系中，而非固定王座。",
+      "tenyuan_refs": [
+        "NZ"
+      ],
+      "legacy_impact_1_10": 8,
+      "W": null,
+      "P": null,
+      "coverage_notes": "家族、公共职责、树体功能与王城治理。",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "PINK-08",
+      "type": "world_system",
+      "name": "回声圣所",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "pink",
+      "social_layers": [
+        "RELIGION",
+        "INSTITUTION",
+        "RELATIONSHIP_CARE"
+      ],
+      "summary": "圣所维护持续数百年的关系不被切断，神圣性来自仍然活着的对象特异关系。",
+      "tenyuan_refs": [
+        "NZ"
+      ],
+      "legacy_impact_1_10": 7,
+      "W": null,
+      "P": null,
+      "coverage_notes": "信仰、关系照护、跨世代记忆。",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "PINK-09",
+      "type": "world_system",
+      "name": "背庭族",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "pink",
+      "social_layers": [
+        "BIOLOGY",
+        "LIFESTYLE",
+        "HOUSEHOLD"
+      ],
+      "summary": "每个人背上天然生长一座只属于自己的微型生态，身体、成长、环境与伴生生态共同形成。",
+      "tenyuan_refs": [
+        "NZ"
+      ],
+      "legacy_impact_1_10": 6,
+      "W": null,
+      "P": null,
+      "coverage_notes": "非人族群、身体生态、家庭生活。",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "PINK-10",
+      "type": "world_system",
+      "name": "驮城",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "pink",
+      "social_layers": [
+        "SETTLEMENT",
+        "TRANSPORT",
+        "ECONOMY"
+      ],
+      "summary": "远离王城的城镇建在一头终生迁徙的巨大甲兽背上，城市周期与迁徙生态耦合。",
+      "tenyuan_refs": [
+        "NZ"
+      ],
+      "legacy_impact_1_10": 7,
+      "W": null,
+      "P": null,
+      "coverage_notes": "移动聚落、交通、经济与迁徙周期。",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "PINK-11",
+      "type": "world_system",
+      "name": "归枝",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "pink",
+      "social_layers": [
+        "NAVIGATION",
+        "TRANSPORT",
+        "OCCUPATION"
+      ],
+      "summary": "旅行者携带归枝寻找熟悉森林；少数归枝发生错误认亲，促成判断归路归属的守路职业。",
+      "tenyuan_refs": [
+        "NZ的X并Z"
+      ],
+      "legacy_impact_1_10": 5,
+      "W": null,
+      "P": null,
+      "coverage_notes": "旅行、导航风险、守路职业。",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "PINK-12",
+      "type": "world_system",
+      "name": "倒悬谷",
+      "status": "APPROVED_IN_REGION_DOC",
+      "region": "pink",
+      "social_layers": [
+        "GEOGRAPHY",
+        "ECOLOGY",
+        "SETTLEMENT"
+      ],
+      "summary": "重力错接事故经过长期适应，长成完整新生态与城镇。",
+      "tenyuan_refs": [
+        "X并Z的NZ"
+      ],
+      "legacy_impact_1_10": 8,
+      "W": null,
+      "P": null,
+      "coverage_notes": "异律地理、新生态、城镇生活。",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
     }
   ],
   "edges": [
@@ -1188,6 +1886,366 @@
       "status": "REGISTRY_REFERENCE",
       "source_ref": "黎黎隆项目/03_角色/角色库/00_角色总索引.md",
       "notes": "H系列编号不等于LLL-CHAR稳定主ID。"
+    },
+    {
+      "id": "E-CY-KEEP-01-REGION",
+      "from": "CY-KEEP-01",
+      "to": "cyan",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-CY-KEEP-02-REGION",
+      "from": "CY-KEEP-02",
+      "to": "cyan",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-CY-KEEP-03-REGION",
+      "from": "CY-KEEP-03",
+      "to": "cyan",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-CY-KEEP-04-REGION",
+      "from": "CY-KEEP-04",
+      "to": "cyan",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-CY-KEEP-05-REGION",
+      "from": "CY-KEEP-05",
+      "to": "cyan",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-CY-KEEP-06-REGION",
+      "from": "CY-KEEP-06",
+      "to": "cyan",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-RED-01-REGION",
+      "from": "RED-01",
+      "to": "red",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-RED-02-REGION",
+      "from": "RED-02",
+      "to": "red",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-RED-03-REGION",
+      "from": "RED-03",
+      "to": "red",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-RED-04-REGION",
+      "from": "RED-04",
+      "to": "red",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-RED-05-REGION",
+      "from": "RED-05",
+      "to": "red",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-RED-06-REGION",
+      "from": "RED-06",
+      "to": "red",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-RED-07-REGION",
+      "from": "RED-07",
+      "to": "red",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-RED-08-REGION",
+      "from": "RED-08",
+      "to": "red",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-RED-09-REGION",
+      "from": "RED-09",
+      "to": "red",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-RED-10-REGION",
+      "from": "RED-10",
+      "to": "red",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-RED-11-REGION",
+      "from": "RED-11",
+      "to": "red",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-RED-12-REGION",
+      "from": "RED-12",
+      "to": "red",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-RED-13-REGION",
+      "from": "RED-13",
+      "to": "red",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-PINK-01-REGION",
+      "from": "PINK-01",
+      "to": "pink",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-PINK-02-REGION",
+      "from": "PINK-02",
+      "to": "pink",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-PINK-03-REGION",
+      "from": "PINK-03",
+      "to": "pink",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-PINK-04-REGION",
+      "from": "PINK-04",
+      "to": "pink",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-PINK-05-REGION",
+      "from": "PINK-05",
+      "to": "pink",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-PINK-06-REGION",
+      "from": "PINK-06",
+      "to": "pink",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-PINK-07-REGION",
+      "from": "PINK-07",
+      "to": "pink",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-PINK-08-REGION",
+      "from": "PINK-08",
+      "to": "pink",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-PINK-09-REGION",
+      "from": "PINK-09",
+      "to": "pink",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-PINK-10-REGION",
+      "from": "PINK-10",
+      "to": "pink",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-PINK-11-REGION",
+      "from": "PINK-11",
+      "to": "pink",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-PINK-12-REGION",
+      "from": "PINK-12",
+      "to": "pink",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_CANON",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "notes": "分类边，不是空间包含或行政隶属。"
+    },
+    {
+      "id": "E-O1-REGION",
+      "from": "O1",
+      "to": "cyan",
+      "type": "classified_in_region",
+      "status": "CANDIDATE_ORGANIZATION_REGION",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+      "notes": "区域分类，不是行政隶属。"
+    },
+    {
+      "id": "E-O2-REGION",
+      "from": "O2",
+      "to": "red",
+      "type": "classified_in_region",
+      "status": "CANDIDATE_ORGANIZATION_REGION",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+      "notes": "区域分类，不是行政隶属。"
+    },
+    {
+      "id": "E-O3-REGION",
+      "from": "O3",
+      "to": "red",
+      "type": "classified_in_region",
+      "status": "CANDIDATE_ORGANIZATION_REGION",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+      "notes": "区域分类，不是行政隶属。"
+    },
+    {
+      "id": "E-O4-REGION",
+      "from": "O4",
+      "to": "red",
+      "type": "classified_in_region",
+      "status": "CANDIDATE_ORGANIZATION_REGION",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+      "notes": "区域分类，不是行政隶属。"
+    },
+    {
+      "id": "E-O5-REGION",
+      "from": "O5",
+      "to": "pink",
+      "type": "classified_in_region",
+      "status": "CANDIDATE_ORGANIZATION_REGION",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+      "notes": "区域分类，不是行政隶属。"
+    },
+    {
+      "id": "E-O6-REGION",
+      "from": "O6",
+      "to": "cyan",
+      "type": "classified_in_region",
+      "status": "CANDIDATE_ORGANIZATION_REGION",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+      "notes": "区域分类，不是行政隶属。"
+    },
+    {
+      "id": "E-O7-REGION",
+      "from": "O7",
+      "to": "pink",
+      "type": "classified_in_region",
+      "status": "CANDIDATE_ORGANIZATION_REGION",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+      "notes": "区域分类，不是行政隶属。"
+    },
+    {
+      "id": "E-H06-REGION",
+      "from": "H06",
+      "to": "cyan",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_REFERENCE",
+      "source_ref": "黎黎隆项目/01_世界观/07_三色组织与人物关系发散/O1_钢铁教派_组织十元与H3表达_20261009_STAGING.md",
+      "notes": "区域标签，不替代地理/组织/机制字段。"
+    },
+    {
+      "id": "E-LLL-CHAR-004-REGION",
+      "from": "LLL-CHAR-004",
+      "to": "cyan",
+      "type": "classified_in_region",
+      "status": "SOURCE_REGION_REFERENCE",
+      "source_ref": "黎黎隆项目/03_角色/角色库/00_角色总索引.md",
+      "notes": "区域标签，不替代地理/组织/机制字段。"
     }
   ],
   "registries": {
@@ -1369,10 +2427,15 @@
       "id": "GAP-291-012",
       "topic": "O1 confirmed organization core and reversibility conflict",
       "detail": "O1组织级十元ZX主/NZ次及对外扩张、对内爱护成员已由用户确认；H06个人ZN/XN不变。旧‘必须可拆卸’与基因层不可逆钢铁化/青色化冲突保持OPEN_CANON_CONFLICT。旧H06接口复核员称谓为历史，不作现行身份。"
+    },
+    {
+      "id": "GAP-291-013",
+      "topic": "Social system-to-organization/geography/occupation mapping",
+      "detail": "已登记31个区域系统条目，但仍需逐项核验其对应G/R/SC、O/F、资源流、职业生态位与实际角色；不能把31个系统当成31个组织。"
     }
   ],
   "next_route": {
-    "291": "继续补资源/产业/生活/职业层与G/R/SC映射；完成来源冲突二审后再回写Canon。",
+    "291": "已补三色区域31个世界系统条目及8个角色种子候选；下一步逐项映射地理G/R/SC、O/F、资源产业与职业生态位，再按证据重评G/W/P。",
     "298": "提供13核心身份/素材对账包，按LLL-CHAR稳定ID，不把视觉候选自动转正。",
     "342": "消费本JSON同一ID/关系源，做组织/场景层级视图；不改世界设定。",
     "354": "只消费经确认的事件关系；四条EVP先保持WORLD_PROPOSAL。"
@@ -1382,5 +2445,98 @@
     "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R23_世界影响体量W1-1000候选评分总表_20261115.md",
     "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R24_全组织世界体量树_终局整合阅读版_20261115.md",
     "黎黎隆项目/20_Agent系统/04_协议/WORLD_GOVERNANCE_PROTOCOL.md"
-  ]
+  ],
+  "social_system_inventory": {
+    "count": 31,
+    "by_region": {
+      "cyan": 6,
+      "red": 13,
+      "pink": 12
+    },
+    "by_status": {
+      "CANON_KEEP": 6,
+      "APPROVED_IN_REGION_DOC": 25
+    },
+    "rule": "这些是三色区域正本/区域文库中已有的世界系统条目，不是31个组织。它们通过 social_layers 映射资源、产业、生活、职业、地理、制度和生物等层；legacy_impact_1_10 原值保留，不换算 W。",
+    "role_seed_candidates": [
+      {
+        "id": "SEED-CYAN-01",
+        "name": "功能配方复验/失配调查/关系维护岗位",
+        "derived_from": [
+          "CY-KEEP-02"
+        ],
+        "status": "WORLD_CHARACTER_SEED_CANDIDATE"
+      },
+      {
+        "id": "SEED-CYAN-02",
+        "name": "关系工程审定/现场复验/事故追溯/退出管理岗位",
+        "derived_from": [
+          "CY-KEEP-03"
+        ],
+        "status": "WORLD_CHARACTER_SEED_CANDIDATE"
+      },
+      {
+        "id": "SEED-CYAN-03",
+        "name": "关系缓冲带维护岗位",
+        "derived_from": [
+          "CY-KEEP-04"
+        ],
+        "status": "WORLD_CHARACTER_SEED_CANDIDATE"
+      },
+      {
+        "id": "SEED-CYAN-04",
+        "name": "未定形地域试路者",
+        "derived_from": [
+          "CY-KEEP-06"
+        ],
+        "status": "WORLD_CHARACTER_SEED_CANDIDATE"
+      },
+      {
+        "id": "SEED-RED-01",
+        "name": "领声人",
+        "derived_from": [
+          "RED-06"
+        ],
+        "status": "EXPLICIT_OCCUPATION_ENTRY"
+      },
+      {
+        "id": "SEED-RED-02",
+        "name": "拆誓师",
+        "derived_from": [
+          "RED-12"
+        ],
+        "status": "EXPLICIT_OCCUPATION_ENTRY"
+      },
+      {
+        "id": "SEED-PINK-01",
+        "name": "守路职业",
+        "derived_from": [
+          "PINK-11"
+        ],
+        "status": "EXPLICIT_OCCUPATION_ENTRY"
+      },
+      {
+        "id": "SEED-PINK-02",
+        "name": "十二旧家族树体照料者",
+        "derived_from": [
+          "PINK-07"
+        ],
+        "status": "WORLD_CHARACTER_SEED_CANDIDATE"
+      }
+    ],
+    "dedup_notes": [
+      {
+        "source": "青色KEEP",
+        "note": "MERGE-01失配事故、MERGE-02潮田轮作不作为独立系统重复计数。"
+      },
+      {
+        "source": "红色R2",
+        "note": "共鸣燃料、全民公投所有日常事务、最响亮者自动成为首领已淘汰，不纳入系统节点。"
+      },
+      {
+        "source": "粉色两轮审核",
+        "note": "已淘汰/合并的季节盒、伴生兽遗留法术、月光装瓶朝圣、祖先记忆冠冕、移动鲸城不纳入系统节点。"
+      }
+    ]
+  }
 }
