@@ -133,7 +133,7 @@
       "map_rule": "Only L1/L2 appear on the map; L3 is not a map region and must be attached to an L2 before use in illustration/storyboard.",
       "formal_L3_slot_count": 9,
       "staging_scene_id_count": 18,
-      "scene_id_conflict": "06 formal territory file defines 9 generic L3 slots; 291 short-name table enumerates SC-01..SC-18 with SC-11 unused. Do not treat all 18 as frozen L3 nodes."
+      "scene_id_conflict": "06正式地域表摘要声称L3×9；正文表格8行/若拆分末行则10个场所；291短名表列SC-01..SC-18共18个编号，其中SC-11空号、17个有名。三套口径未对齐，SC编号全部保持STAGING，不升格。"
     },
     "organization_tree": {
       "levels": [
@@ -815,8 +815,10 @@
       "visual_slots": 86,
       "undetermined_batch": 180,
       "undetermined_with_images": 170,
-      "warning": "不同数字的统计对象不同，不得互相替代或求和",
-      "source_ref": "Linear 674-298 最新回执（2026-11-30）"
+      "warning": "不同数字的统计对象不同；0表示图库记录路径未缺失，不表示279个实体都拥有图片。",
+      "source_ref": "Linear 674-298 最新回执（2026-11-30）",
+      "unresolved_asset_paths": 0,
+      "entities_without_images": 10
     }
   ],
   "edges": [
@@ -1116,15 +1118,6 @@
       "status": "CANDIDATE",
       "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md",
       "notes": ""
-    },
-    {
-      "id": "E-T6-O5",
-      "from": "T6",
-      "to": "O5",
-      "type": "monitored_by_secret_archive",
-      "status": "CANDIDATE",
-      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md",
-      "notes": ""
     }
   ],
   "registries": {
@@ -1144,9 +1137,10 @@
       "different_denominators": true
     },
     "scene_slot_legacy": {
-      "count": 9,
-      "source": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
-      "slots": [
+      "count_claimed_by_file": 9,
+      "table_rows": 8,
+      "named_venues_if_each_final_item_is_separate": 10,
+      "raw_rows": [
         "旧城",
         "学校（魔法/旧式）",
         "医院（维修所性质）",
@@ -1154,9 +1148,9 @@
         "黑市",
         "贫民区",
         "塔顶",
-        "旅馆",
-        "理发店/快递公司"
-      ]
+        "旅馆/理发店/快递公司（各×1）"
+      ],
+      "note": "06文件的摘要写L3×9；正文表格为8行，最后一行含3个各自出现的场所，按单独场所计为10。保持原文冲突，不自行归一。"
     },
     "character_index_snapshot": {
       "indexed_stable_people": 4,
@@ -1289,6 +1283,11 @@
       "id": "GAP-291-009",
       "topic": "Canvas layout gate",
       "detail": "现有00_世界观发散树.canvas为77节点/122边/0 group；布局Skill 1.6.4要求语义分组审计，当前不做自动重排，等待342/UI与本地Obsidian实屏。"
+    },
+    {
+      "id": "GAP-291-010",
+      "topic": "L3 scene slot count mismatch",
+      "detail": "06文件摘要L3×9、正文8行/拆末行10个场所、短名表18编号/17个有名，必须逐条映射后才能冻结。"
     }
   ],
   "next_route": {
