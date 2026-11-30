@@ -465,6 +465,206 @@
    "width": 380,
    "height": 190,
    "text": "## 本轮 NX（唯一）\n**用户本人跑一轮真实会话验收。**\n\n回归只证明「机制通了」，\n没证明「用户体感回来了」。\n\n判据：连续 6 轮，\n每轮 ≥120 字、无跨轮整句复用、\n「她」始终指同一个人。\n\n不通过就说清是哪一条断的。"
+  },
+  {
+   "id": "ctx_t",
+   "type": "text",
+   "text": "## 上下文容量与轮次上限（2026-12-01）\n问题起点：用户问「能跑多少轮次最多」。查下来不是模型不行，是引擎把窗口钉死在 8192、历史按 16 条滑动裁剪 —— 第 9 轮就把开头忘了。",
+   "x": 440,
+   "y": 3720,
+   "width": 1360,
+   "height": 90,
+   "color": "6"
+  },
+  {
+   "id": "ctx_f1",
+   "type": "text",
+   "text": "### 事实 F1 · 改前的真实容量\n- `num_ctx` 硬编码 **8192**（server.py:607），API 参数优先级高于 Modelfile → 模型名里写 64k 也直接失效\n- 历史 `keep = 16` 条 = **8 轮**（free 模式 8 条 = 4 轮）\n- 滑动窗口，第 9 轮丢弃第 1 轮，不报错\n- 8192 其实只用掉 60%：system 2900 + 历史 1500 + 生成 480 ≈ 4900",
+   "x": 440,
+   "y": 3860,
+   "width": 400,
+   "height": 210,
+   "color": "3"
+  },
+  {
+   "id": "ctx_f2",
+   "type": "text",
+   "text": "### 事实 F2 · 64k 为什么不能直接开\nqwen35 实测架构：65 层 / 24 头 / **KV 头只有 4**（GQA）/ k·v 各 256\n\n每 token KV = 65×(256+256)×4×2 = **0.254 MB**\n- 8k → 2.0G ｜ 32k → 8.1G ｜ 64k → **16.2G**\n\n27B 权重 16.5G + 64k KV 16.2G = **32.8G > 32G 卡**，必爆。\n（llama.cpp 按 num_ctx 预分配全部 KV，只跑 3 轮也照占 16.2G）",
+   "x": 880,
+   "y": 3860,
+   "width": 400,
+   "height": 210,
+   "color": "3"
+  },
+  {
+   "id": "ctx_f3",
+   "type": "text",
+   "text": "### 事实 F3 · 比显存更致命的是 prefill\n滑动窗口一动，消息前缀就变，ollama 的 prefix cache 从第一条变动处全部失效：\n\n- 滑动 + 64k → 每轮重算 ~59k token ≈ **150 秒/轮**\n- append-only + 64k → 只算新增 200 余 token ≈ **<1 秒/轮**\n\n所以大 ctx 必须配 append-only，否则等于给自己上刑。",
+   "x": 1320,
+   "y": 3860,
+   "width": 400,
+   "height": 210,
+   "color": "3"
+  },
+  {
+   "id": "ctx_x1",
+   "type": "text",
+   "text": "### 修复 X1 · 32768 + append-only（v1.3.4）\n- `CTX_TOKENS` 默认 32768（`TRPG_NUM_CTX` 可覆盖）\n- normal 不再裁剪，历史全量回灌；free 模式仍压 8 条（防 9B 复读）\n- 超预算才折叠：从最老的往下逐条收，收到原文降到六成停手，其余保留原文（不是一次清空）\n- 折叠 = 玩家原话留 140 字 + 回复首句 70 字，压成前情提要钉进 system，压缩比 5:1，**零推理成本**\n- 两段预算：HIST 0.55 / RECAP 0.18，剩三成给 system 与生成",
+   "x": 440,
+   "y": 4120,
+   "width": 400,
+   "height": 220,
+   "color": "4"
+  },
+  {
+   "id": "ctx_x2",
+   "type": "text",
+   "text": "### 修复 X2 · 显存估算补上 KV\n旧 `model_vram_gb()` 只按参数量估权重（27b→18.4G），完全不算上下文 → 大 ctx 被判定「放得下」丢上 GPU，KV 装不下再静默溢出到 CPU，出字从几秒变几分钟。\n\n改为 **真实文件大小 + KV（按 /api/show 架构算）**，架构查不到兜底 0.254MB/token。",
+   "x": 880,
+   "y": 4120,
+   "width": 400,
+   "height": 220,
+   "color": "4"
+  },
+  {
+   "id": "ctx_e1",
+   "type": "text",
+   "text": "### 实测\n**离线压测**\n- 300 轮：折叠 10 次，每次 150 条 → 93 条，前情可追溯到**第 0 轮**\n- 1000 轮：折叠 94 次，峰值 **63.8% / 32768**，不溢出；前情可追到第 577 轮（更早的被 recap 封顶丢掉）\n\n**真实链路（18848 隔离实例）**\n开局 + 3 轮叙事 + 1 轮说明文 + 5 轮强制折叠，全 200；折叠后 system 含前情、出字正常。\n生产 8848 已切 1.3.4。",
+   "x": 1320,
+   "y": 4120,
+   "width": 400,
+   "height": 220,
+   "color": "2"
+  },
+  {
+   "id": "ctx_nx",
+   "type": "text",
+   "text": "## 本轮 NX（唯一）\n用户本人用 32768 跑一场真实长局（≥50 轮），验收三条：① 第 40 轮仍记得第 5 轮的人名/地点 ② 折叠发生时不出戏、不复读 ③ `/api/state` 的 `ctx.tok` 始终低于 `budget`",
+   "x": 440,
+   "y": 4380,
+   "width": 880,
+   "height": 120,
+   "color": "5"
+  },
+  {
+   "id": "act_t",
+   "type": "text",
+   "text": "## 动作主体反向 · 你说摸她，它写她摸你（2026-12-01）\n问题起点：用户一句「妈的根本用不了」。查下来不是模型笨，是**喂给模型的指令整个反了** —— 引擎把「我伸手去摸兰溪」判成「兰溪对他做摸」，模型只是老实照着错指令执行。",
+   "x": 440,
+   "y": 4560,
+   "width": 1360,
+   "height": 130,
+   "color": "6"
+  },
+  {
+   "id": "act_s1",
+   "type": "text",
+   "text": "**症状一：主体反向**\n玩家写「我伸手去摸兰溪」，正文是「兰溪往你这边侧了半步……按在你肋条上」。\n做动作的变成了承受的一方。1.3.5 之前所有动作轮都中招。",
+   "x": 40,
+   "y": 4730,
+   "width": 500,
+   "height": 175,
+   "color": "3"
+  },
+  {
+   "id": "act_s2",
+   "type": "text",
+   "text": "**症状二：意象循环**\n三轮下来只在那几样东西里换顺序：细银镯磨出一声轻响 / 火星子噗地落进灰堆 / 湿透又干了一回的白棉布 / 水光滑进软底布鞋面。读着像同一段话。",
+   "x": 580,
+   "y": 4730,
+   "width": 500,
+   "height": 175,
+   "color": "3"
+  },
+  {
+   "id": "act_s3",
+   "type": "text",
+   "text": "**症状三：整段不点名**\n玩家点的是兰溪，正文通篇只有「她」，「兰溪」出现 0 次，读者分不清说的是谁。在场板还会冒出「圆脸（女）」这种鬼名字。",
+   "x": 1120,
+   "y": 4730,
+   "width": 500,
+   "height": 175,
+   "color": "3"
+  },
+  {
+   "id": "act_r1",
+   "type": "text",
+   "text": "**根因一：`to_me` 正则太窄**\n`to_me = ('我' in t) and not re.search(r'我\\s*'+verb, t)`\n只认「我」紧跟动词。中间夹了「伸手去」就匹配不到 → 判成「她对你做」。",
+   "x": 40,
+   "y": 4950,
+   "width": 500,
+   "height": 190,
+   "color": "1"
+  },
+  {
+   "id": "act_r2",
+   "type": "text",
+   "text": "**根因二：角色卡被当素材**\n兰溪的角色卡写着「左腕细银镯一只、软底布鞋」。27B 每轮照设定重描一遍 —— 不是它复读，是它以为这些是本轮要写的细节。",
+   "x": 580,
+   "y": 4950,
+   "width": 500,
+   "height": 190,
+   "color": "1"
+  },
+  {
+   "id": "act_r3",
+   "type": "text",
+   "text": "**根因三：烂历史污染**\nappend-only 把 9B 时代写的 3–5 轮烂文本全留在上下文里。27B 接上去只能跟着抄 —— **同一套代码，重开新局就正常**，这是最硬的证据。",
+   "x": 1120,
+   "y": 4950,
+   "width": 500,
+   "height": 190,
+   "color": "1"
+  },
+  {
+   "id": "act_f1",
+   "type": "text",
+   "text": "**改法一：看动词前的施动者**\n取动词位置，往前找最近的「我」和人名，谁近谁动手；前面没人就看宾语（摸兰溪=我动手 / 抱住我=她动手）。\n9 例回归全过。",
+   "x": 40,
+   "y": 5190,
+   "width": 500,
+   "height": 190,
+   "color": "4"
+  },
+  {
+   "id": "act_f2",
+   "type": "text",
+   "text": "**改法二：角色卡降级为底子**\n外貌/衣着后面追加：以上只是底子，不是本轮素材，不要每轮把五官银镯鞋裙逐件描一遍。\n实测新局旧词全 0。",
+   "x": 580,
+   "y": 5190,
+   "width": 500,
+   "height": 190,
+   "color": "4"
+  },
+  {
+   "id": "act_f3",
+   "type": "text",
+   "text": "**改法三：兜底与黑名单**\n① target 兜底加 who → cast[0]（原来只在 1 人时生效，多人场面「抱住我」整轮不写动作）\n② 动作分支要求至少两次写名字\n③ `_CAST_REJECT` 补外貌碎片",
+   "x": 1120,
+   "y": 5190,
+   "width": 500,
+   "height": 190,
+   "color": "4"
+  },
+  {
+   "id": "act_ev",
+   "type": "text",
+   "text": "**实测对照（同一套代码，只差历史干净不干净）**\n\n旧局（含 9B 烂历史）三轮：银镯 3 / 火星 3 / 棉布 4 / 圆脸 3 / 灶膛 3　→ 全中\n\n新局（27B 从零）三轮：银镯 0 / 火星 0 / 棉布 0 / 灶膛 0 / 兰溪每轮 1–2 次\n新意象：烛芯、腰牌、折纸、灯笼、窗框木栓\n耗时 5.5s / 13.8s / 19.9s（GPU 27B）",
+   "x": 40,
+   "y": 5440,
+   "width": 1000,
+   "height": 230,
+   "color": "2"
+  },
+  {
+   "id": "act_nx",
+   "type": "text",
+   "text": "## 本轮 NX（唯一）\n**别在烂局上继续**。旧历史会一直把模型拖回去重排旧意象，修好的代码也救不了。当前生产已重开新局；若还带旧味道，检查是不是又开了存档继续。",
+   "x": 1100,
+   "y": 5440,
+   "width": 700,
+   "height": 230,
+   "color": "5"
   }
  ],
  "edges": [
@@ -837,6 +1037,160 @@
    "toNode": "wq",
    "toSide": "top",
    "label": "不是同一个病"
+  },
+  {
+   "id": "ctxe01",
+   "fromNode": "ctx_t",
+   "fromSide": "bottom",
+   "toNode": "ctx_f1",
+   "toSide": "top"
+  },
+  {
+   "id": "ctxe02",
+   "fromNode": "ctx_t",
+   "fromSide": "bottom",
+   "toNode": "ctx_f2",
+   "toSide": "top"
+  },
+  {
+   "id": "ctxe03",
+   "fromNode": "ctx_t",
+   "fromSide": "bottom",
+   "toNode": "ctx_f3",
+   "toSide": "top"
+  },
+  {
+   "id": "ctxe04",
+   "fromNode": "ctx_f1",
+   "fromSide": "bottom",
+   "toNode": "ctx_x1",
+   "toSide": "top"
+  },
+  {
+   "id": "ctxe05",
+   "fromNode": "ctx_f2",
+   "fromSide": "bottom",
+   "toNode": "ctx_x2",
+   "toSide": "top"
+  },
+  {
+   "id": "ctxe06",
+   "fromNode": "ctx_f3",
+   "fromSide": "bottom",
+   "toNode": "ctx_e1",
+   "toSide": "top"
+  },
+  {
+   "id": "ctxe07",
+   "fromNode": "ctx_x1",
+   "fromSide": "bottom",
+   "toNode": "ctx_nx",
+   "toSide": "top"
+  },
+  {
+   "id": "ctxe08",
+   "fromNode": "ctx_x2",
+   "fromSide": "bottom",
+   "toNode": "ctx_nx",
+   "toSide": "top"
+  },
+  {
+   "id": "ctxe09",
+   "fromNode": "ctx_e1",
+   "fromSide": "bottom",
+   "toNode": "ctx_nx",
+   "toSide": "top"
+  },
+  {
+   "id": "eact01",
+   "fromNode": "act_t",
+   "fromSide": "bottom",
+   "toNode": "act_s1",
+   "toSide": "top"
+  },
+  {
+   "id": "eact02",
+   "fromNode": "act_t",
+   "fromSide": "bottom",
+   "toNode": "act_s2",
+   "toSide": "top"
+  },
+  {
+   "id": "eact03",
+   "fromNode": "act_t",
+   "fromSide": "bottom",
+   "toNode": "act_s3",
+   "toSide": "top"
+  },
+  {
+   "id": "eact04",
+   "fromNode": "act_s1",
+   "fromSide": "bottom",
+   "toNode": "act_r1",
+   "toSide": "top"
+  },
+  {
+   "id": "eact05",
+   "fromNode": "act_s2",
+   "fromSide": "bottom",
+   "toNode": "act_r2",
+   "toSide": "top"
+  },
+  {
+   "id": "eact06",
+   "fromNode": "act_s3",
+   "fromSide": "bottom",
+   "toNode": "act_r3",
+   "toSide": "top"
+  },
+  {
+   "id": "eact07",
+   "fromNode": "act_r1",
+   "fromSide": "bottom",
+   "toNode": "act_f1",
+   "toSide": "top"
+  },
+  {
+   "id": "eact08",
+   "fromNode": "act_r2",
+   "fromSide": "bottom",
+   "toNode": "act_f2",
+   "toSide": "top"
+  },
+  {
+   "id": "eact09",
+   "fromNode": "act_r3",
+   "fromSide": "bottom",
+   "toNode": "act_f3",
+   "toSide": "top"
+  },
+  {
+   "id": "eact10",
+   "fromNode": "act_f1",
+   "fromSide": "bottom",
+   "toNode": "act_ev",
+   "toSide": "top"
+  },
+  {
+   "id": "eact11",
+   "fromNode": "act_f2",
+   "fromSide": "bottom",
+   "toNode": "act_ev",
+   "toSide": "top"
+  },
+  {
+   "id": "eact12",
+   "fromNode": "act_f3",
+   "fromSide": "bottom",
+   "toNode": "act_ev",
+   "toSide": "top"
+  },
+  {
+   "id": "eact13",
+   "fromNode": "act_ev",
+   "fromSide": "bottom",
+   "toNode": "act_nx",
+   "toSide": "top"
   }
  ]
 }
