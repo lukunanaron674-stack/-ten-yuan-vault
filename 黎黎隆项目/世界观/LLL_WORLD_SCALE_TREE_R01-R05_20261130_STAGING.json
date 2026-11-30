@@ -2,13 +2,13 @@
   "schema_version": "LLL_WORLD_SCALE_TREE/0.1",
   "project_id": "LLL",
   "linear_issue": "674-291",
-  "status": "STAGING_R07_DATA_UPDATED",
+  "status": "STAGING_R08_DATA_UPDATED",
   "snapshot": {
     "date": "2026-12-01",
     "github_repo": "lukunanaron674-stack/-ten-yuan-vault",
-    "source_main_commit": "be0dd40a7e7ff1191e0ef5b90fdeb8b0fcc8b6bb",
+    "source_main_commit": "f36d04cacaf185ce88125ebbbbaec7c526c39332",
     "rule": "This is a staging research dataset, not world canon. Existing canon and candidate statuses are preserved.",
-    "update_scope": "R07: add occupation seed nodes, event proposal nodes/actor slots, event impact tiers, social-layer index, and source-backed cyan flow patterns.",
+    "update_scope": "R08: extract red and pink source-backed social flow patterns; no new canon entities or scores.",
     "canvas_status": "WAIT_CANVAS_AUTHORITY_AND_LOCAL_OBSIDIAN_UI"
   },
   "authority": {
@@ -521,6 +521,25 @@
         "event_impact_scope"
       ],
       "rule": "空间包含树、社会分类、人物身份树、组织/势力/威胁并行轴与事件图分开；同一实体使用稳定ID，不用单一树强行容纳所有关系。"
+    },
+    "social_flow_view": {
+      "pattern_refs": [
+        "SF-RED-01",
+        "SF-RED-02",
+        "SF-RED-03",
+        "SF-PINK-01",
+        "SF-PINK-02",
+        "SF-PINK-03",
+        "SF-PINK-04",
+        "SF-PINK-05",
+        "SF-PINK-06"
+      ],
+      "count": 9,
+      "region_coverage": {
+        "red": 3,
+        "pink": 6
+      },
+      "rule": "这些是红/粉正本明确写出的资源、信息、身份、能力、生态和迁徙流动模式；它们是机制索引，不自动创建新组织/资源/角色节点，也不等于事件历史。"
     }
   },
   "nodes": [
@@ -3638,8 +3657,8 @@
     {
       "id": "GAP-291-017",
       "topic": "Resource flow coverage",
-      "status": "OPEN",
-      "detail": "R07仅从青色正本抽取4个资源/功能关系示例；红色与粉色的资源、能力、信息、人口与生态流仍需按来源逐项提取。"
+      "status": "PARTIAL",
+      "detail": "R07从青色正本抽取4条资源/功能模式；R08从红色正本抽取3条资源/信息/身份流、粉色正本抽取6条关系/能力/生态/迁徙流。当前共13条有来源的模式，但尚未覆盖全部31个世界系统，也未将所有输入输出实体化为资源节点。"
     },
     {
       "id": "GAP-291-018",
@@ -3649,7 +3668,7 @@
     }
   ],
   "next_route": {
-    "291": "R07已补8个职业生态位节点、4个事件提案节点、4个事件角色槽位、4个青色正本资源/功能流模式，并建立31系统社会层索引；下一步R08抽取红/粉流动机制并补系统→G/R/SC、O/F、资源链的来源边；R09按青山R24四判据评估有证据的W，补角色交接后再评P；R10等待342确认Canvas唯一正本与本地Obsidian实屏。",
+    "291": "R08已完成青4、红3、粉6共13条有来源的资源/信息/能力/身份/生态/迁徙模式索引；下一步R09逐项核验31系统到G/R/SC、O/F、资源实体与职业岗位的具体证据边，再按青山R24四判据评估有证据的W；298身份交接后再评P。",
     "298": "提供经173审核的稳定人物身份/素材交接包；职业种子不自动转正式人物。",
     "342": "消费本JSON同一ID与类型边；只做UI展示，不改世界设定；Canvas唯一正本路由冲突解决前不在291改写Canvas。",
     "354": "只消费经审核的事件关系；EVP-291-001..004仍为WORLD_PROPOSAL，不当作Canon历史。"
@@ -3938,7 +3957,10 @@
     ],
     "occupation_node_count": 8,
     "resource_flow_pattern_count": 4,
-    "resource_flow_coverage_status": "CYAN_CANON_EXAMPLE_PATTERNS_EXTRACTED; RED_AND_PINK_FLOW_EXTRACTION_PENDING"
+    "resource_flow_coverage_status": "CYAN_CANON_EXAMPLE_PATTERNS_EXTRACTED; RED_AND_PINK_FLOW_EXTRACTION_PENDING",
+    "social_flow_pattern_count": 9,
+    "world_flow_pattern_count": 13,
+    "flow_coverage_status": "CYAN_4 + RED_3 + PINK_6 SOURCE_BACKED_PATTERNS; FULL_31_SYSTEM_FLOW_COVERAGE_PENDING"
   },
   "resource_flow_patterns": [
     {
@@ -4036,6 +4058,190 @@
       ],
       "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md",
       "source_section": "KEEP-04 §最初的X并Z"
+    }
+  ],
+  "social_flow_patterns": [
+    {
+      "id": "SF-RED-01",
+      "system_ref": "RED-10",
+      "flow_type": "RESOURCE_ALLOCATION_AND_EXIT_CAPACITY",
+      "status": "CANON_EXAMPLE_PATTERN",
+      "inputs": [
+        "共同生产或远行队伍的物资"
+      ],
+      "process": "分配共同资源时为每名成员保留不可被集体临时征用的个人份额",
+      "outputs": [
+        "个人物质底座",
+        "可实际执行的退出能力"
+      ],
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "source_section": "R2｜资源与冲突层增量 §10 自留份",
+      "tenyuan_ref": "Z"
+    },
+    {
+      "id": "SF-RED-02",
+      "system_ref": "RED-06",
+      "flow_type": "PUBLIC_VOICE_INFORMATION_FLOW",
+      "status": "CANON_EXAMPLE_PATTERN",
+      "inputs": [
+        "分散的个人意见"
+      ],
+      "process": "领声人整理、放大、组织并传递群体表达",
+      "outputs": [
+        "可被群体听见的意见",
+        "回应与共同参与"
+      ],
+      "constraints": [
+        "领声人无权替群体决定方向"
+      ],
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "source_section": "§6 领声人",
+      "tenyuan_ref": "ZN"
+    },
+    {
+      "id": "SF-RED-03",
+      "system_ref": "RED-12",
+      "flow_type": "IDENTITY_AND_RELATIONSHIP_EXIT_FLOW",
+      "status": "CANON_EXAMPLE_PATTERN",
+      "inputs": [
+        "个人或小团体的旧身份/旧关系"
+      ],
+      "process": "拆除旧徽记、重制旗号并主持公开解除关系仪式",
+      "outputs": [
+        "社会可识别的身份退出",
+        "新身份选择的公开承认"
+      ],
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "source_section": "R2 §12 拆誓师",
+      "tenyuan_ref": "Z+ZN"
+    },
+    {
+      "id": "SF-PINK-01",
+      "system_ref": "PINK-03",
+      "flow_type": "RELATIONAL_INFORMATION_TRANSPORT",
+      "status": "CANON_EXAMPLE_PATTERN",
+      "inputs": [
+        "居民气味",
+        "脚步",
+        "家门植物",
+        "亲属关系"
+      ],
+      "process": "花背邮兽凭与街区长期共同生活形成的对象特异识别来递送信件",
+      "outputs": [
+        "不完全依赖地址的社区邮路",
+        "搬家后的熟人关系追踪"
+      ],
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "source_section": "03｜花背邮兽",
+      "tenyuan_ref": "NZ"
+    },
+    {
+      "id": "SF-PINK-02",
+      "system_ref": "PINK-04",
+      "flow_type": "TEMPORARY_ABILITY_TRANSFER",
+      "status": "CANON_EXAMPLE_PATTERN",
+      "inputs": [
+        "完整生命的原生能力"
+      ],
+      "process": "匠人把能力短暂剥离并转接给另一主体，转移后的能力仍保留原生命差异",
+      "outputs": [
+        "数小时内有效的临时能力",
+        "使用者沾染原主人的习性"
+      ],
+      "constraints": [
+        "短命",
+        "不可视为标准化工业产品"
+      ],
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "source_section": "04｜离枝街",
+      "tenyuan_ref": "X并Z"
+    },
+    {
+      "id": "SF-PINK-03",
+      "system_ref": "PINK-06",
+      "flow_type": "ECOLOGICAL_TIME_WINDOW_MARKET",
+      "status": "CANON_EXAMPLE_PATTERN",
+      "inputs": [
+        "暮光光线",
+        "风",
+        "花粉",
+        "小型生物",
+        "居民习惯"
+      ],
+      "process": "环境条件在固定时间窗内同时到位，市场随之出现",
+      "outputs": [
+        "每日约四十分钟的生态时段市场"
+      ],
+      "constraints": [
+        "错过窗口则摊位活物闭合，次日再开"
+      ],
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "source_section": "06｜暮光市",
+      "tenyuan_ref": "NZ"
+    },
+    {
+      "id": "SF-PINK-04",
+      "system_ref": "PINK-10",
+      "flow_type": "MIGRATORY_SETTLEMENT_CYCLE",
+      "status": "CANON_EXAMPLE_PATTERN",
+      "inputs": [
+        "巨型驮城兽迁徙路线",
+        "居民",
+        "农田",
+        "学校",
+        "墓园",
+        "集市",
+        "神殿"
+      ],
+      "process": "城市生活与巨兽迁徙周期耦合，聚落整体随迁徙移动",
+      "outputs": [
+        "移动城市",
+        "季节性交换节点",
+        "随迁徙调整的教育/经济/生活时间表"
+      ],
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "source_section": "10｜驮城",
+      "tenyuan_ref": "NZ"
+    },
+    {
+      "id": "SF-PINK-05",
+      "system_ref": "PINK-11",
+      "flow_type": "RETURN_ROUTE_AND_HOME_IDENTITY",
+      "status": "CANON_EXAMPLE_PATTERN",
+      "inputs": [
+        "家乡守路树的归枝",
+        "旅人",
+        "森林气味/土壤/旧关系"
+      ],
+      "process": "归枝通常指向熟悉森林；强烈魔法环境可能使其与另一片森林错误认亲",
+      "outputs": [
+        "返乡路线",
+        "错误归属路线",
+        "守路职业需求"
+      ],
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "source_section": "11｜归枝",
+      "tenyuan_ref": "NZ的X并Z"
+    },
+    {
+      "id": "SF-PINK-06",
+      "system_ref": "PINK-12",
+      "flow_type": "ANOMALY_TO_ADAPTED_ECOLOGY",
+      "status": "CANON_EXAMPLE_PATTERN",
+      "inputs": [
+        "天空巨兽浮升性质",
+        "山谷空间",
+        "植物/动物/居民世代适应"
+      ],
+      "process": "重力错接事故经长期适应形成新的生态、道路、屋舍、婚俗与采集方式",
+      "outputs": [
+        "自洽的新生态",
+        "倒悬谷城镇",
+        "居民将异常视为家园常态"
+      ],
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "source_section": "12｜倒悬谷",
+      "tenyuan_ref": "X并Z→NZ"
     }
   ]
 }
