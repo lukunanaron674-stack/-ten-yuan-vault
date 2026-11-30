@@ -357,6 +357,114 @@
    "width": 400,
    "height": 210,
    "text": "### 回归证据（8850 隔离实例）\n**novel 4 轮**：overlap 0.006 / 0.036 / 0.145 / 0.000，平均 199 字，cast 1 人\n\n**doc 5 轮**：overlap 0.000 / 0.000 / 0.000 / 0.015 / 0.000，平均 118 字，重试触发 2 次\n\n脚本：`_regress_20261201.py` / `_regress_doc_20261201.py`\n隔离：`TRPG_PORT=8850 TRPG_SESS=_regress_sess TRPG_VAULT=_regress_vault`\n**用户 8848 会话零触碰。**"
+  },
+  {
+   "id": "wq",
+   "type": "text",
+   "x": 0,
+   "y": 2520,
+   "width": 1360,
+   "height": 170,
+   "text": "## 写作质量塌陷 · 2026-12-01（与复读是两个病）\n用户的判断是「现在完全写的不如之前」，不是「重复」。\n实测数据：11-22/11-25 存档的叙事回合 **152–243 字**；12-01 的说明文回合 **62–88 字**，且答非所问。\n**不是代码回退**——`_versions/v1.3.0` 与当前逐字节一致。是三层独立故障叠在一起。"
+  },
+  {
+   "id": "wq1",
+   "type": "text",
+   "x": 0,
+   "y": 2720,
+   "width": 400,
+   "height": 210,
+   "text": "### 症状 W1 · 问外观，答动作\n用户问「奶头颜色」「逼触觉」「奶子样子」，\n回的全是「月光从瓦缝漏下来…身后那两双布鞋终于动了」。\n\n典型的 **tone=doc 失效**：说明文请求被当成叙事写，\n再被 `tidy_doc` 删掉台词、切碎长句 → 塌成 60 字。"
+  },
+  {
+   "id": "wq2",
+   "type": "text",
+   "x": 440,
+   "y": 2720,
+   "width": 400,
+   "height": 210,
+   "text": "### 症状 W2 · 她长什么样，模型不知道\n概念树从 **1187 B（11-23）** 掉到 **333 B（11-25）**：\n只剩一条「下身已无内裤」的状态记录。\n\n**外貌 / 场所 / 身体**三条硬设定全没了。\n模型每轮只能反复写手里那几个已知细节（月光、旧疤、布鞋）。"
+  },
+  {
+   "id": "wq3",
+   "type": "text",
+   "x": 880,
+   "y": 2720,
+   "width": 400,
+   "height": 210,
+   "text": "### 症状 W3 · 「她」绑到不存在的人\n在场板 `cast` 实测：\n`被摸者 / 身后人 / 卤味汉子 / 官爷`\n\n真正在场的**兰溪一个都没进**。\n于是「她」被绑到「被摸者」，正文写成「红袖」「被摸者」——\n不是同一个人的连续叙事，读起来就散。"
+  },
+  {
+   "id": "wqc1",
+   "type": "text",
+   "x": 0,
+   "y": 2960,
+   "width": 400,
+   "height": 230,
+   "text": "### 根因 C1 · doc 指令只在 free 分支\n```python\nif free_mode():\n    tail = T.free_tail(..., tone=STATE['tone'])\n```\n默认模式（8848）**从不走这里**。\n`tone=doc` 只剩 1471 行一句：\n```python\nif tone=='doc': clean = T.tidy_doc(clean)\n```\n**用叙事 prompt 生成，再暴力剪碎。**\n说明文专属指令写了 1000 行，一次都没用过。"
+  },
+  {
+   "id": "wqc2",
+   "type": "text",
+   "x": 440,
+   "y": 2960,
+   "width": 400,
+   "height": 230,
+   "text": "### 根因 C2 · 换库把记忆清零\n11-25 把 `TRPG_VAULT` 从「青山十元实验库」\n换到「青山关系库」。\n\n新库的 `概念树.md` 是新建的，只有 333 B；\n旧库那份 1187 B 留在原地没人迁。\n`_自由记录.md` 同步从 **95 KB → 12 KB**。\n\n概念树的读取是纯 append，不会删——**是换库换丢了**。"
+  },
+  {
+   "id": "wqc3",
+   "type": "text",
+   "x": 880,
+   "y": 2960,
+   "width": 400,
+   "height": 230,
+   "text": "### 根因 C3 · 抽取模型把人称当人名\n`_CAST_SYS` 只写「name 必须是正文里出现过的称呼」，\n没排除「被摸者」「身后人」这类**临时描述**。\n\n27B 照字面执行，抽出一堆不是名字的名字。\n`cast_merge` 只校验 `2<=len<=8`，全放行。\n\nv1.3.0 精心做的「称谓绑定（她=第一个女性）」\n绑定对象是个虚构条目。"
+  },
+  {
+   "id": "wqx1",
+   "type": "text",
+   "x": 0,
+   "y": 3220,
+   "width": 400,
+   "height": 200,
+   "text": "### 修复 X1 · doc 补上真指令（v1.3.2）\n新增 `_docify_system()`：把 system 里\n「80-160 字 + A/B/C」整段换成单段说明文格式。\n\n新增 `elif tone=='doc'` 分支（非 free）：\n调 `T.free_tail(tone='doc')` 注入焦点+长度+禁用词。\n\n再加一条：**doc 输出 < 60 字就重试**（实测「袖口什么颜色」只回 19 字）。"
+  },
+  {
+   "id": "wqx2",
+   "type": "text",
+   "x": 440,
+   "y": 3220,
+   "width": 400,
+   "height": 200,
+   "text": "### 修复 X2 · 概念树迁回（数据修复）\n从旧库把三条稳定条目并回当前库：\n- 兰溪 · **外貌**（圆脸瓷娃娃、眼距略宽、肩窄腰细）\n- 灰白木桩小屋 · **场所**\n- 兰溪的逼 · **身体**\n\n**333 B → 1377 B**。\n改前备份 `概念树.md.bak-20261201-before-merge`。"
+  },
+  {
+   "id": "wqx3",
+   "type": "text",
+   "x": 880,
+   "y": 3220,
+   "width": 400,
+   "height": 200,
+   "text": "### 修复 X3 · 在场板黑名单（v1.3.3）\n`_CAST_REJECT` 收 30 个词：\n被摸者/身后人/旁观者/说话人/有人/某人/此人/对方/众人…\n官爷/大人/老爷（NPC 对 PC 的称呼）\n\n`cast_merge` 写入时过滤 + `cast_list` 读取时过滤（旧存档不用等覆盖）。\n\n实测：4 个垃圾 → 只剩 `卤味汉子`。"
+  },
+  {
+   "id": "wqev",
+   "type": "text",
+   "x": 0,
+   "y": 3450,
+   "width": 860,
+   "height": 190,
+   "text": "## 验证（8850 隔离实例，用户 8848 会话零触碰）\n\n**修复前**（12-01 真实故障）：问「奶头颜色」→ **74 字**，叙事 + 复读，答非所问\n\n**修复后**（同链路、同模型 27B、tone=doc）：\n| 问 | 字数 | 选项 | 台词 | 情节推进 |\n|---|---|---|---|---|\n| 袖口什么颜色 | 122 | 无 | 无 | 无 |\n| 发式样子 | 154 | 无 | 无 | 无 |\n| 手的触觉 | 193 | 无 | 无 | 无 |\n| 屋里什么气味 | 211 | 无 | 无 | 无 |\n\n**平均 94 → 170 字**，全部为纯说明文。质量样本：「袖口末端缝着一圈暗红色滚边，线脚平整紧密」"
+  },
+  {
+   "id": "wqnx",
+   "type": "text",
+   "x": 900,
+   "y": 3450,
+   "width": 380,
+   "height": 190,
+   "text": "## 本轮 NX（唯一）\n**用户本人跑一轮真实会话验收。**\n\n回归只证明「机制通了」，\n没证明「用户体感回来了」。\n\n判据：连续 6 轮，\n每轮 ≥120 字、无跨轮整句复用、\n「她」始终指同一个人。\n\n不通过就说清是哪一条断的。"
   }
  ],
  "edges": [
@@ -641,6 +749,94 @@
    "toNode": "ev",
    "toSide": "left",
    "label": ""
+  },
+  {
+   "id": "e-wq-wq1",
+   "fromNode": "wq",
+   "fromSide": "bottom",
+   "toNode": "wq1",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-wq-wq2",
+   "fromNode": "wq",
+   "fromSide": "bottom",
+   "toNode": "wq2",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-wq-wq3",
+   "fromNode": "wq",
+   "fromSide": "bottom",
+   "toNode": "wq3",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-wq1-c1",
+   "fromNode": "wq1",
+   "fromSide": "bottom",
+   "toNode": "wqc1",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-wq2-c2",
+   "fromNode": "wq2",
+   "fromSide": "bottom",
+   "toNode": "wqc2",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-wq3-c3",
+   "fromNode": "wq3",
+   "fromSide": "bottom",
+   "toNode": "wqc3",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-x1-ev",
+   "fromNode": "wqx1",
+   "fromSide": "bottom",
+   "toNode": "wqev",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-x2-ev",
+   "fromNode": "wqx2",
+   "fromSide": "bottom",
+   "toNode": "wqev",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-x3-ev",
+   "fromNode": "wqx3",
+   "fromSide": "bottom",
+   "toNode": "wqev",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-ev-nx",
+   "fromNode": "wqev",
+   "fromSide": "right",
+   "toNode": "wqnx",
+   "toSide": "left",
+   "label": ""
+  },
+  {
+   "id": "e-reg-wq",
+   "fromNode": "reg",
+   "fromSide": "bottom",
+   "toNode": "wq",
+   "toSide": "top",
+   "label": "不是同一个病"
   }
  ]
 }
