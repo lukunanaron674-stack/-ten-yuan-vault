@@ -191,6 +191,8 @@ H01–H30、N01–N30、S01–S19、NPC-01–NPC-07 合计 86 个视觉候选；
 | 横向系统丰富度 | 120/200 | 身体维护、接口、贸易、移动、生态、记忆、魔法、司法、教育、探索等系统已出现，成熟度不一 |
 | **合计** | **460/1000** | 设计覆盖基线，不代表故事已经呈现的世界规模 |
 
+参考档位中，G301–500 是“城市级多组织社会”，G501–700 才进入“多城市、区域性社会网络”。因此 460 暂对应一座主城＋周边七带的当前设计覆盖，不把它说成多城市或国家级世界。跨作品校准锚目前只有青山 G880 与《我们一起摇太阳》G260，仍是候选样本，不能拿 W 与 G 互比。
+
 口径：只评主三色世界；G6/G7 隔离线不计入；G5 只作部分候选计入。G 的分项是研究者候选判断，不是客观数学公式；故事实际呈现规模另记，当前为 null。
 
 ### W：组织/社会对象影响力（1–1000）
@@ -274,6 +276,7 @@ P 与 W 分开，未来按个人实际决策影响、关系网络、资源/岗�
 - [正式地域与势力表 v0.1](https://github.com/lukunanaron674-stack/-ten-yuan-vault/blob/main/黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md)
 - [七组织设定 v0.1](https://github.com/lukunanaron674-stack/-ten-yuan-vault/blob/main/黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md)
 - [人物库按桶组织索引](https://github.com/lukunanaron674-stack/-ten-yuan-vault/blob/main/黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md)
+- [G/W 双标尺与跨作品比较（G权重、候选档位与校准锚）](https://github.com/lukunanaron674-stack/-ten-yuan-vault/blob/main/15-总思路/世界观体量G与世界影响W_双标尺_跨作品比较_20261116.md)
 - [青山 R23 世界影响 W 评分](https://github.com/lukunanaron674-stack/-ten-yuan-vault/blob/main/09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R23_世界影响体量W1-1000候选评分总表_20261115.md)
 - [青山 R24 全组织世界体量树](https://github.com/lukunanaron674-stack/-ten-yuan-vault/blob/main/09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R24_全组织世界体量树_终局整合阅读版_20261115.md)
 - [Canvas 排版 Skill v1.6.4](https://github.com/lukunanaron674-stack/-ten-yuan-vault/blob/main/07-Codex大脑库/skills/obsidian-canvas-layout/SKILL.md)
