@@ -135,3 +135,67 @@ H06重新举手示意，队伍开始向外移动。迟疑者已经站在队伍�
 - 173历史裁决口径：H06仅保留青桶0929后版，旧版拒绝；本轮不扩大到其他版本。实际USER review_scope仍须从当前173正本逐条回读，不能仅凭历史评论替代。
 - 旧H06 V4.1是“主教发令、群体/门响应”的旧故事导演设计，当前状态NOT_YET_RENDERED；本次只复用其源图身份与技术镜头经验，不复用其旧故事作为本轮十元关系驱动故事，也不声称旧包已经渲染。
 - **重要边界：** 源图字节一致 ≠ 4080路径已验证 ≠ 本轮A_READY ≠ 新故事已获用户通过 ≠ H3已渲染。四项分别验收。
+
+
+## 8. DIRECTOR_PACKET｜H3提示词草案（单样本、可执行前待296准入）
+
+### 8.1 唯一视觉参考
+
+- H06四宫格源图：SHA-256 `941daa3f513998db578ab7ffdcab6525f56f83a9de9fed610892ee0578d0c729`。
+- 优先使用既有导演正本记录的H06 P3裁切：SHA-256 `7681e903c411d7eea9dd37b70665818fd24accbeb67a238b657581a59326d084`。
+- 当前不把四宫格整板作为视频首帧；由296在4080验证P3文件的真实路径、尺寸、SHA、解码和ref节点接线。
+- 青镜圣堂没有独立审核场景图时，只使用P3内实际可见的门、石地、薄雾、塔影和现有灰袍人物；不补新建筑或新道具。
+
+### 8.2 共用正向约束（每镜都带）
+
+```text
+Animate the exact H06 steel-church bishop from the approved cyan-bucket 2026-09-29 later-version P3 reference. Preserve the same silver mechanical face, cyan eyes, circular-topped staff, layered white/grey/black robe, muted dark-red stole, body proportions, original painterly 2D linework, existing gate, stone floor, distant tower silhouettes and only the followers already visible in the source image. Keep the same identity and costume in every shot. Use the source image as a real connected image reference in the H3 workflow, not as prompt-only inspiration. The event is a quiet but readable pause in a group procession: a command begins, the bishop notices a hesitation, stops the procession, the existing group makes room, one already-visible follower crosses the threshold, and the group proceeds together. Show clear whole-body displacement and visible state change. Keep the scene restrained, cold and solemn; no lip-sync dialogue is needed.
+```
+
+### 8.3 共用负向约束
+
+```text
+No new main character, no new identifiable face, no extra follower, no duplicated people, no changing follower count, no new clothes, no new badge, no invented weapon or prop, no new altar, no new architecture, no new text or subtitles, no logo, no magic circle, no glowing beam, no 3D realism, no costume redesign, no face morph, no staff switching hands, no extra fingers, no floating feet, no rubber gate, no melting stone, no random camera cuts inside a shot, no tiny idle mouth movement as a substitute for action.
+```
+
+### 8.4 单镜提示词
+
+**S01｜门内队伍建立｜成片取2.5秒**
+```text
+Wide establishing view from inside the existing sanctuary gate. The bishop stands at the front with the already-visible grey-robed followers behind him. One follower already present in the source image remains slightly behind the others at the threshold. The procession is poised to move outward but has not started. Hold the composition long enough to read the gate, the group and the gap. Camera stable, only a very subtle safe pull-back. No one speaks.
+```
+
+**S02｜发现迟疑｜成片取3.0秒**
+```text
+Medium-full view of the same bishop and the same existing gate. He begins the established raised-hand command gesture, then notices the follower who has not moved. His head and upper torso turn only slightly toward that existing figure; the raised arm pauses before completing the command. The group behind him stops in place. Make the pause legible through the held arm and halted group movement, not facial lip motion.
+```
+
+**S03｜暂停成为动作｜成片取2.0秒**
+```text
+Low medium action insert using only the visible staff, hand, robe hem and stone floor supported by the P3 reference. The bishop deliberately lowers the staff tip to the stone floor for one clear contact, then stills his body. The sound cue is one dry stone impact. Keep the staff on its original side and preserve correct hand ownership. No energy burst or magic effect.
+```
+
+**S04｜让位与跨越（关键验证镜）｜成片取3.5秒**
+```text
+Wide locked view of the same existing group at the sanctuary threshold. After the bishop's pause, the already-visible followers shift their positions slightly to open a clear passage. One follower already present in the source image takes one deliberate, physically complete step across the visible threshold into the open space. The other followers do not multiply or change identity. The bishop remains still and gives the follower time to move. The audience must clearly see the gap open and the follower's position change from before to after.
+```
+
+**S05｜队伍重新启动｜成片取4.0秒**
+```text
+Medium-wide view on the same gate axis. After the follower has crossed the threshold, the bishop resumes the procession with one grounded full-body step forward. The existing followers begin moving together behind him, preserving their count and relative positions. The gate remains visibly open. End on a stable composition in which the group is farther outward than at the beginning. No dialogue; let foot contact, cloth movement and the quiet space carry the ending.
+```
+
+### 8.5 小样先行与停止条件
+
+**先只渲染S04一个124帧/24fps左右的短块**（最终取用约3.5秒），因为它是本故事最关键的可视化因果点：群体让位→已有成员跨过门槛。它若失败，不立即烧GPU跑完五镜。
+
+S04通过标准：
+1. 画面中能辨认“原有群体”，人数不增不减；
+2. 群体确实让出可见空间；
+3. 至少一名原有成员有完整跨步和位置变化；
+4. 门槛、人物、脚部空间关系没有融化/漂移；
+5. 静音观看仍能读出“有人被等待并进入”。
+
+若源图没有足够清晰的单个信众，或H3无法稳定执行S04，则停止该故事的H3扩展，回291/286改写事件为“整队因H06暂停而共同停步/重新启动”，不允许模型凭空补人来凑剧情。
+
+S04通过后再跑S01/S02/S03/S05，剪辑取用总长15.0秒（360帧@24fps）时，必须标记为多段H3生成后的EDITED_MULTI_SHOT；每条原始短块独立保留，不宣称原生单次15秒生成。
