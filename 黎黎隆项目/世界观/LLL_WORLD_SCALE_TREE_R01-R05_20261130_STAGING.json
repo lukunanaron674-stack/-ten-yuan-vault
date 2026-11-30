@@ -2,13 +2,13 @@
   "schema_version": "LLL_WORLD_SCALE_TREE/0.1",
   "project_id": "LLL",
   "linear_issue": "674-291",
-  "status": "STAGING_R08_DATA_UPDATED",
+  "status": "STAGING_R09_H06_PILOT_GRAPH_UPDATED",
   "snapshot": {
     "date": "2026-12-01",
     "github_repo": "lukunanaron674-stack/-ten-yuan-vault",
-    "source_main_commit": "f36d04cacaf185ce88125ebbbbaec7c526c39332",
+    "source_main_commit": "b612ffedab02012e1921453a29adb1f6f39f85d5",
     "rule": "This is a staging research dataset, not world canon. Existing canon and candidate statuses are preserved.",
-    "update_scope": "R08: extract red and pink source-backed social flow patterns; no new canon entities or scores.",
+    "update_scope": "R09: register one H06-O1-青镜圣堂 candidate relationship sample, one WHAT_IF event node, four-criteria O1 W evidence ledger, and explicit downstream asset/review gate.",
     "canvas_status": "WAIT_CANVAS_AUTHORITY_AND_LOCAL_OBSIDIAN_UI"
   },
   "authority": {
@@ -75,7 +75,7 @@
           "reason": "Body maintenance, interfaces, trade, mobility, ecology, memory, magic, justice, education and exploration exist at mixed maturity."
         }
       },
-      "scoring_note": "Analyst baseline only; component ratings are judgments, not an objective formula. Re-score after role/scene evidence and story tests. Current 31-system inventory is now explicit; keep 460 as the prior conservative baseline until region/geography/org/occupation mapping is audited. R07新增职业种子、事件提案节点与青色正本资源/功能关系示例，但未新增已确认地域、已运行组织范围或正式人物身份，故G=460保持不变。",
+      "scoring_note": "Analyst baseline only; component ratings are judgments, not an objective formula. Re-score after role/scene evidence and story tests. Current 31-system inventory is now explicit; keep 460 as the prior conservative baseline until region/geography/org/occupation mapping is audited. R07新增职业种子、事件提案节点与青色正本资源/功能关系示例，但未新增已确认地域、已运行组织范围或正式人物身份，故G=460保持不变。 R09 adds one L3 scene candidate and one WHAT_IF event proposal only; no confirmed new geography, operating reach or stable person identity, so G=460 remains unchanged.",
       "story_exposure_value": null,
       "method_source": "15-总思路/世界观体量G与世界影响W_双标尺_跨作品比较_20261116.md",
       "reference_band": "G301-500: city-level multi-organization society; G501-700: multi-city regional social network",
@@ -98,10 +98,11 @@
       },
       "interval_note": "These are evidence-sensitivity ranges, not statistical confidence intervals.",
       "no_evidence_value": null,
-      "current_org_scores": "NOT_SCORED: O1-O7 and F1-F6 remain candidates; do not assign numeric W without evidence of operating reach.",
+      "current_org_scores": "NOT_SCORED: O1 remains CANDIDATE; R09 records four evidence dimensions but no verified operational reach. W=null.",
       "method_source": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R23_世界影响体量W1-1000候选评分总表_20261115.md",
       "world_system_scores": "NOT_SCORED; legacy 1-10 values are preserved and cannot be converted to W.",
-      "no_sum_rule": "Do not sum child organization/system W values into parent W; each object is independently assessed against the same-world reference."
+      "no_sum_rule": "Do not sum child organization/system W values into parent W; each object is independently assessed against the same-world reference.",
+      "o1_r09_status": "UNSCORABLE_NO_OPERATIONAL_REACH_EVIDENCE"
     },
     "P": {
       "scale": "1-1000",
@@ -112,7 +113,8 @@
         "resource/role mobilization",
         "duration and consequences"
       ],
-      "rule": "Do not infer from protagonist status, rank/title, visual rarity, SSR label or ten-yuan label. Role seeds and visual candidates are not persons and cannot receive P."
+      "rule": "Do not infer from protagonist status, rank/title, visual rarity, SSR label or ten-yuan label. Role seeds and visual candidates are not persons and cannot receive P.",
+      "h06_r09_status": "NOT_SCORED: H06 remains H-series visual reference, no LLL-CHAR stable identity or longitudinal decision-impact evidence."
     },
     "legacy_world_impact_1_10": {
       "status": "PRESERVE",
@@ -451,7 +453,8 @@
         "EVP-291-001",
         "EVP-291-002",
         "EVP-291-003",
-        "EVP-291-004"
+        "EVP-291-004",
+        "EVP-291-005"
       ],
       "levels": [
         {
@@ -484,7 +487,8 @@
         "EVP-291-001": "E4_SCENE_COMMUNITY",
         "EVP-291-002": "E3_ORGANIZATION",
         "EVP-291-003": "E4_SCENE_COMMUNITY",
-        "EVP-291-004": "E4_SCENE_COMMUNITY"
+        "EVP-291-004": "E4_SCENE_COMMUNITY",
+        "EVP-291-005": "E5_INDIVIDUAL"
       },
       "rule": "E层级表示目前有证据支持的候选影响范围，不是G/W/P分数；事件可以跨层，但不能按角色数量或主角地位定级。事件包含、事件因果、事件影响是三种不同关系；没有证据不建立父事件边。"
     },
@@ -540,6 +544,26 @@
         "pink": 6
       },
       "rule": "这些是红/粉正本明确写出的资源、信息、身份、能力、生态和迁徙流动模式；它们是机制索引，不自动创建新组织/资源/角色节点，也不等于事件历史。"
+    },
+    "scene_candidate_view": {
+      "pilot_scene_refs": [
+        "SC-CAND-H06-001"
+      ],
+      "rule": "173映射中的新场景先以SC-CAND-*候选ID登记；不抢占SC-01..SC-18，不自动进入地图，不凭文字设定推断图片资产或L2区域。"
+    },
+    "pilot_case_view": {
+      "case_id": "LLL-TY-EVENT-PILOT-001",
+      "event_ref": "EVP-291-005",
+      "character_ref": "H06",
+      "organization_ref": "O1",
+      "scene_candidate_ref": "SC-CAND-H06-001",
+      "actor_slot_refs": [
+        "SLOT-EVP-291-005-A"
+      ],
+      "status": "WHAT_IF_STAGING",
+      "graph_state": "R09_RELATION_SAMPLE_REGISTERED",
+      "formal_ten_yuan_relation_status": "NOT_PROVEN",
+      "rule": "一个最小人物×组织×场景样本用于验证关系是否能发动事件；不把工作映射升格为Canon或生克补结论。"
     }
   },
   "nodes": [
@@ -2312,6 +2336,158 @@
       "G": null,
       "W": null,
       "P": null
+    },
+    {
+      "id": "SC-CAND-H06-001",
+      "type": "scene_candidate",
+      "name": "青镜圣堂",
+      "status": "CANDIDATE_PENDING_AUTHOR",
+      "level": "L3_candidate",
+      "formal_SC_id": null,
+      "map_eligible": false,
+      "region_ref": null,
+      "organization_ref": "O1",
+      "scene_definition": "钢铁教派地方圣堂，主教席设双青镜面甲仪轨。",
+      "ten_yuan_primary": "ZN",
+      "ten_yuan_secondary": "XN",
+      "ten_yuan_status": "STAGING_CANDIDATE_ONLY",
+      "scene_role": "教规解释空间与仪轨时间节点；不覆盖H06个人十元或O1组织十元。",
+      "asset_status": "NO_INDEPENDENT_SCENE_ASSET_VERIFIED",
+      "source_refs": [
+        "黎黎隆项目/03_角色/角色库/候选角色/173-02_角色关联区域组织场景_STAGING_20261006.md",
+        "黎黎隆项目/01_世界观/07_三色组织与人物关系发散/O1_钢铁教派_组织十元与H3表达_20261009_STAGING.md"
+      ],
+      "rule": "不分配SC-19，不挂靠R-01/R-04，不进入正式地图；待作者确认和场景资产核验后再评估。"
+    },
+    {
+      "id": "SLOT-EVP-291-005-A",
+      "type": "event_actor_slot",
+      "name": "一名已有信众（匿名事件角色槽位）",
+      "status": "UNIDENTIFIED_EXISTING_MEMBER_SLOT",
+      "level": "event_actor_slot",
+      "parent_event_ref": "EVP-291-005",
+      "role_description": "故事提案中的一名已在场信众；不赋予姓名、稳定人物ID、正式身份或个人十元。",
+      "stable_person_id": null,
+      "character_identity": false,
+      "visual_presence_status": "WAIT_H06_SOURCE_IMAGE_REVIEW",
+      "W": null,
+      "P": null,
+      "note": "只允许使用已审核源图中可确认的既有群体；若无法辨认单一个体，改为群体让位动作，不造新角色。"
+    },
+    {
+      "id": "EVP-291-005",
+      "type": "event_proposal",
+      "name": "门槛上的一人",
+      "status": "WORLD_PROPOSAL",
+      "level": "event_candidate",
+      "event_scale_candidate": "E5_INDIVIDUAL",
+      "event_location_scope": "SINGLE_SCENE",
+      "scope_basis": "主要状态变化落在一名匿名成员是否跨过门槛；群体让位只是即时场景响应，没有证据表明O1长期制度、区域覆盖或跨系统规则发生变化。",
+      "potential_cascade_note": "若后续故事证实O1因此修改组织规程，才重评E3；若跨多个区域/社会系统产生持续后果，才评估E2；当前均无证据。",
+      "event_time": null,
+      "actual_history": false,
+      "event_history_status": "WHAT_IF_STAGING_NOT_CANON_HISTORY",
+      "scale_status": "PROPOSAL_ONLY_NOT_MEASURED",
+      "impact_score": null,
+      "participant_refs": [
+        "H06",
+        "SLOT-EVP-291-005-A"
+      ],
+      "organization_refs": [
+        "O1"
+      ],
+      "scene_refs": [
+        "SC-CAND-H06-001"
+      ],
+      "source_refs": [
+        "黎黎隆项目/05_故事/事件试点/LLL_TY_EVENT_PILOT_001_门槛上的一人_STAGING_20261130.md",
+        "黎黎隆项目/03_角色/角色库/候选角色/173-02_角色关联区域组织场景_STAGING_20261006.md",
+        "黎黎隆项目/01_世界观/07_三色组织与人物关系发散/O1_钢铁教派_组织十元与H3表达_20261009_STAGING.md"
+      ],
+      "ten_yuan_status": "EVENT_LEVEL_WORKING_HYPOTHESIS; NO_FORMAL_SHENG_KE_BU",
+      "ten_yuan_layers": {
+        "character": {
+          "ref": "H06",
+          "primary": "ZN",
+          "secondary": "XN",
+          "status": "CANDIDATE_WORKING_USE",
+          "role": "ZN解释仪式意义；XN组织暂停/重新启动的时序节点"
+        },
+        "organization": {
+          "ref": "O1",
+          "primary": "ZX",
+          "secondary": "NZ",
+          "status": "USER_CONFIRMED_FOR_WORKING_USE",
+          "role": "ZX提供向外推进目标；NZ对内照料形成约束"
+        },
+        "scene": {
+          "ref": "SC-CAND-H06-001",
+          "primary": "ZN",
+          "secondary": "XN",
+          "status": "STAGING_CANDIDATE",
+          "role": "门槛作为物理选择边界；场景十元不锁定"
+        }
+      },
+      "dynamic_chain": [
+        {
+          "stage": "T0",
+          "state": "O1队伍在门内集结，准备向外推进",
+          "ten_yuan_role": "O1-ZX",
+          "observable_change": "队伍朝向门外，尚未跨过门槛"
+        },
+        {
+          "stage": "T1",
+          "state": "一名已有信众停在门槛前",
+          "ten_yuan_role": "ZX与NZ形成事件张力",
+          "observable_change": "队伍出现空位，推进暂停"
+        },
+        {
+          "stage": "T2",
+          "state": "H06注意到迟疑并暂停仪式",
+          "ten_yuan_role": "H06-ZN/XN候选",
+          "observable_change": "发令动作停止，队伍等待"
+        },
+        {
+          "stage": "T3",
+          "state": "既有信众让出位置，迟疑者自行跨过门槛",
+          "ten_yuan_role": "O1-NZ候选",
+          "observable_change": "队形改变，个体位置改变"
+        },
+        {
+          "stage": "T4",
+          "state": "H06重新启动队伍，群体向外移动",
+          "ten_yuan_role": "O1-ZX继续",
+          "observable_change": "群体从静止转为共同移动"
+        },
+        {
+          "stage": "T5",
+          "state": "出发延迟，但成员未被留在门内",
+          "ten_yuan_role": "ZX/NZ并存",
+          "observable_change": "局部代价是时间延迟；无长期制度变化证据"
+        }
+      ],
+      "counterfactual_tests": [
+        {
+          "remove": "O1-ZX",
+          "expected": "失去向外推进目标，故事退化为圣堂内部照料"
+        },
+        {
+          "remove": "O1-NZ",
+          "expected": "失去为迟疑成员让位的内部照料，故事变为单向命令"
+        },
+        {
+          "remove": "H06-ZN/XN",
+          "expected": "暂停缺少意义解释和时序组织，角色不再改变仪式流程"
+        },
+        {
+          "remove": "scene-threshold",
+          "expected": "失去留下/跨出的物理边界，选择变化难以被镜头读出"
+        }
+      ],
+      "counterfactual_status": "STORY_STRUCTURE_TEST_ONLY_NOT_PROOF_OF_FORMAL_RELATION",
+      "G": null,
+      "W": null,
+      "P": null
     }
   ],
   "edges": [
@@ -3400,6 +3576,54 @@
         "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
         "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md"
       ]
+    },
+    {
+      "from": "H06",
+      "to": "SC-CAND-H06-001",
+      "type": "candidate_associated_with_scene",
+      "status": "CANDIDATE_PENDING_AUTHOR",
+      "source_ref": "黎黎隆项目/03_角色/角色库/候选角色/173-02_角色关联区域组织场景_STAGING_20261006.md",
+      "notes": "173-02将H06与青镜圣堂关联；待作者确认。"
+    },
+    {
+      "from": "O1",
+      "to": "SC-CAND-H06-001",
+      "type": "candidate_uses_local_scene",
+      "status": "CANDIDATE_PENDING_AUTHOR",
+      "source_ref": "黎黎隆项目/03_角色/角色库/候选角色/173-02_角色关联区域组织场景_STAGING_20261006.md",
+      "notes": "青镜圣堂被描述为钢铁教派地方圣堂；未证明正式辖区/行政隶属。"
+    },
+    {
+      "from": "EVP-291-005",
+      "to": "H06",
+      "type": "candidate_participant",
+      "status": "WORLD_PROPOSAL",
+      "source_ref": "黎黎隆项目/05_故事/事件试点/LLL_TY_EVENT_PILOT_001_门槛上的一人_STAGING_20261130.md",
+      "notes": "原创WHAT_IF中的主教角色引用，不是历史参与事实。"
+    },
+    {
+      "from": "EVP-291-005",
+      "to": "O1",
+      "type": "involves_organization",
+      "status": "WORLD_PROPOSAL",
+      "source_ref": "黎黎隆项目/05_故事/事件试点/LLL_TY_EVENT_PILOT_001_门槛上的一人_STAGING_20261130.md",
+      "notes": "事件以O1的ZX/NZ双层结构为驱动候选。"
+    },
+    {
+      "from": "EVP-291-005",
+      "to": "SC-CAND-H06-001",
+      "type": "candidate_occurs_at_scene",
+      "status": "WORLD_PROPOSAL",
+      "source_ref": "黎黎隆项目/05_故事/事件试点/LLL_TY_EVENT_PILOT_001_门槛上的一人_STAGING_20261130.md",
+      "notes": "场景尚未作者确认或取得独立场景图。"
+    },
+    {
+      "from": "EVP-291-005",
+      "to": "SLOT-EVP-291-005-A",
+      "type": "requires_actor_slot",
+      "status": "WORLD_PROPOSAL",
+      "source_ref": "黎黎隆项目/05_故事/事件试点/LLL_TY_EVENT_PILOT_001_门槛上的一人_STAGING_20261130.md",
+      "notes": "匿名既有成员槽位，不是正式角色。"
     }
   ],
   "registries": {
@@ -3665,10 +3889,19 @@
       "topic": "Event impact evidence",
       "status": "OPEN",
       "detail": "4条事件提案已建立E1-E5候选影响范围，但均非已发生历史；缺事件时钟、实际受影响群体、持续时间、资源变化与跨系统后果，不能给事件数值体量。"
+    },
+    {
+      "id": "GAP-291-019",
+      "topic": "H06 × O1 × 青镜圣堂 pilot asset/review gate",
+      "status": "PARTIAL_BLOCKED_DOWNSTREAM",
+      "detail": "R09已建立H06→O1→青镜圣堂候选关系和EVP-291-005事件图；但H06四宫格仅能交叉定位到角色实验manifest的MACHINE_PREPASS_ONLY记录，173精确review_scope尚未形成可核的L2 USER PASS；293当前asset_id/path/SHA/version包仍待实证，独立青镜圣堂场景图未识别，296为Todo且未完成4080端A_READY。因此只完成世界关系建模，不放行H3渲染。"
     }
   ],
   "next_route": {
-    "291": "R08已完成青4、红3、粉6共13条有来源的资源/信息/能力/身份/生态/迁徙模式索引；下一步R09逐项核验31系统到G/R/SC、O/F、资源实体与职业岗位的具体证据边，再按青山R24四判据评估有证据的W；298身份交接后再评P。",
+    "173": "H06只允许使用青桶0929后版；用户选定后出版四格不等于整板USER PASS。需精确登记asset_id/SHA/version/review_scope/decision，PASS只作用于实际审核范围。",
+    "291": "R09已完成H06×O1×青镜圣堂最小关系图、EVP-291-005事件动态链和O1 W四判据证据表；O1 W/H06 P均保持null。下一步等待293提供当前H06 asset_id/path/SHA/version包、173核实精确review_scope与L2 USER PASS、296在4080完成A_READY；随后才运行S04关键验证镜。资产门未过前不触碰H3。31系统全量扩展后置，先用首条视频验证关系驱动事件。",
+    "293": "只读交付H06当前源asset_id/path/SHA/version包；将四格角色用途与青镜圣堂场景用途分开；无独立场景图则明确无图，不从角色四宫格自动推导场景资产。",
+    "296": "4080端只读核对H06源路径、解码、SHA、ref绑定与H3输入合规；未完成A_READY前不渲染。",
     "298": "提供经173审核的稳定人物身份/素材交接包；职业种子不自动转正式人物。",
     "342": "消费本JSON同一ID与类型边；只做UI展示，不改世界设定；Canvas唯一正本路由冲突解决前不在291改写Canvas。",
     "354": "只消费经审核的事件关系；EVP-291-001..004仍为WORLD_PROPOSAL，不当作Canon历史。"
@@ -3683,7 +3916,14 @@
     "黎黎隆项目/世界观/粉色世界设定/README.md",
     "https://github.com/guilier/relation-weaver",
     "https://github.com/avorial/CampaignRepo",
-    "https://github.com/Loreum-App/loreum"
+    "https://github.com/Loreum-App/loreum",
+    "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+    "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+    "黎黎隆项目/03_角色/角色库/10_角色仓库/base/H06.md",
+    "黎黎隆项目/03_角色/角色库/候选角色/173-02_角色关联区域组织场景_STAGING_20261006.md",
+    "黎黎隆项目/01_世界观/07_三色组织与人物关系发散/O1_钢铁教派_组织十元与H3表达_20261009_STAGING.md",
+    "黎黎隆项目/05_故事/事件试点/LLL_TY_EVENT_PILOT_001_门槛上的一人_STAGING_20261130.md",
+    "黎黎隆项目/20_Agent系统/07_角色代理/experiments_manifest.json"
   ],
   "social_system_inventory": {
     "count": 31,
@@ -4242,6 +4482,51 @@
       "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
       "source_section": "12｜倒悬谷",
       "tenyuan_ref": "X并Z→NZ"
+    }
+  ],
+  "impact_evidence_ledger": [
+    {
+      "object_ref": "O1",
+      "metric": "W",
+      "score": null,
+      "confidence": null,
+      "assessment_status": "UNSCORABLE_NO_OPERATIONAL_REACH_EVIDENCE",
+      "method_ref": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R23_世界影响体量W1-1000候选评分总表_20261115.md",
+      "criteria": [
+        {
+          "id": "A",
+          "name": "覆盖群体与地域",
+          "evidence_status": "STATED_GOAL_ONLY",
+          "design_evidence": "O1希望把整个世界纳入自身体系。",
+          "operational_evidence": null,
+          "missing": "实际覆盖区域、被影响群体、持续控制范围及可核来源。"
+        },
+        {
+          "id": "B",
+          "name": "实际制度/行为约束",
+          "evidence_status": "RULES_DOCUMENTED_IMPLEMENTATION_UNVERIFIED",
+          "design_evidence": "维护配额按人头发且不得转让；改造登记/可拆卸规则；对黑市永久改造者拒绝维护。",
+          "operational_evidence": null,
+          "missing": "实际执行案例、遵从率、制裁发生、成员/外部主体行为被持续改变的证据。"
+        },
+        {
+          "id": "C",
+          "name": "经济与组织资源调度",
+          "evidence_status": "RESOURCE_RULE_DESIGN_ONLY",
+          "design_evidence": "维护配额、维护定价、与O6争夺接入定价权。",
+          "operational_evidence": null,
+          "missing": "实际资源吞吐、预算、人员调度、跨地区供应和稳定执行记录。"
+        },
+        {
+          "id": "D",
+          "name": "跨系统后果与时间持续性",
+          "evidence_status": "CONFLICT_RELATION_DESIGN_ONLY",
+          "design_evidence": "与O6争夺接入定价权；与O5对活膜可维护性存在根本冲突。",
+          "operational_evidence": null,
+          "missing": "冲突实际发生、跨系统后果、持续时间、规则/资源/生活方式的长期改变。"
+        }
+      ],
+      "decision": "不赋W数字；不把组织扩张愿望当作已实现覆盖，不把规则文本当作已观察到的制度执行。"
     }
   ]
 }
