@@ -2,12 +2,14 @@
   "schema_version": "LLL_WORLD_SCALE_TREE/0.1",
   "project_id": "LLL",
   "linear_issue": "674-291",
-  "status": "STAGING_REMOTE_PARTIAL",
+  "status": "STAGING_R07_DATA_UPDATED",
   "snapshot": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "github_repo": "lukunanaron674-stack/-ten-yuan-vault",
-    "source_main_commit": "d478ebfabb49b6dec0931ead9e602895fc0f1ff0",
-    "rule": "This is a staging research dataset, not world canon. Existing canon and candidate statuses are preserved."
+    "source_main_commit": "be0dd40a7e7ff1191e0ef5b90fdeb8b0fcc8b6bb",
+    "rule": "This is a staging research dataset, not world canon. Existing canon and candidate statuses are preserved.",
+    "update_scope": "R07: add occupation seed nodes, event proposal nodes/actor slots, event impact tiers, social-layer index, and source-backed cyan flow patterns.",
+    "canvas_status": "WAIT_CANVAS_AUTHORITY_AND_LOCAL_OBSIDIAN_UI"
   },
   "authority": {
     "world_region_index": "黎黎隆项目/世界观/00_世界观总索引.md",
@@ -73,7 +75,7 @@
           "reason": "Body maintenance, interfaces, trade, mobility, ecology, memory, magic, justice, education and exploration exist at mixed maturity."
         }
       },
-      "scoring_note": "Analyst baseline only; component ratings are judgments, not an objective formula. Re-score after role/scene evidence and story tests. Current 31-system inventory is now explicit; keep 460 as the prior conservative baseline until region/geography/org/occupation mapping is audited.",
+      "scoring_note": "Analyst baseline only; component ratings are judgments, not an objective formula. Re-score after role/scene evidence and story tests. Current 31-system inventory is now explicit; keep 460 as the prior conservative baseline until region/geography/org/occupation mapping is audited. R07新增职业种子、事件提案节点与青色正本资源/功能关系示例，但未新增已确认地域、已运行组织范围或正式人物身份，故G=460保持不变。",
       "story_exposure_value": null,
       "method_source": "15-总思路/世界观体量G与世界影响W_双标尺_跨作品比较_20261116.md",
       "reference_band": "G301-500: city-level multi-organization society; G501-700: multi-city regional social network",
@@ -97,7 +99,9 @@
       "interval_note": "These are evidence-sensitivity ranges, not statistical confidence intervals.",
       "no_evidence_value": null,
       "current_org_scores": "NOT_SCORED: O1-O7 and F1-F6 remain candidates; do not assign numeric W without evidence of operating reach.",
-      "method_source": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R23_世界影响体量W1-1000候选评分总表_20261115.md"
+      "method_source": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R23_世界影响体量W1-1000候选评分总表_20261115.md",
+      "world_system_scores": "NOT_SCORED; legacy 1-10 values are preserved and cannot be converted to W.",
+      "no_sum_rule": "Do not sum child organization/system W values into parent W; each object is independently assessed against the same-world reference."
     },
     "P": {
       "scale": "1-1000",
@@ -108,7 +112,7 @@
         "resource/role mobilization",
         "duration and consequences"
       ],
-      "rule": "Do not infer from protagonist status, rank/title, visual rarity, SSR label or ten-yuan label."
+      "rule": "Do not infer from protagonist status, rank/title, visual rarity, SSR label or ten-yuan label. Role seeds and visual candidates are not persons and cannot receive P."
     },
     "legacy_world_impact_1_10": {
       "status": "PRESERVE",
@@ -126,6 +130,21 @@
         "mobility_cost"
       ],
       "note": "Physical size is not W or P."
+    },
+    "event_impact_model": {
+      "scale": "E1-E5",
+      "status": "PROVISIONAL_CLASSIFICATION_SCHEMA",
+      "numeric_score": null,
+      "assessment_fields": [
+        "affected_groups",
+        "geographic_span",
+        "organization_or_rule_change",
+        "resource_flow_change",
+        "cross_system_consequences",
+        "duration",
+        "reversibility"
+      ],
+      "rule": "事件影响范围与G/W/P分开；没有实际事件证据时只允许PROPOSAL_ONLY层级候选，不给数值。"
     }
   },
   "tree_views": {
@@ -186,6 +205,322 @@
     "threat_axis": {
       "ids": "T1-T6",
       "rule": "T是独立威胁轴，可跨区域、组织、势力和人物产生影响，不归入O组织树或L空间树。"
+    },
+    "social_system_view": {
+      "root_regions": [
+        "cyan",
+        "red",
+        "pink"
+      ],
+      "system_refs": [
+        "CY-KEEP-01",
+        "CY-KEEP-02",
+        "CY-KEEP-03",
+        "CY-KEEP-04",
+        "CY-KEEP-05",
+        "CY-KEEP-06",
+        "RED-01",
+        "RED-02",
+        "RED-03",
+        "RED-04",
+        "RED-05",
+        "RED-06",
+        "RED-07",
+        "RED-08",
+        "RED-09",
+        "RED-10",
+        "RED-11",
+        "RED-12",
+        "RED-13",
+        "PINK-01",
+        "PINK-02",
+        "PINK-03",
+        "PINK-04",
+        "PINK-05",
+        "PINK-06",
+        "PINK-07",
+        "PINK-08",
+        "PINK-09",
+        "PINK-10",
+        "PINK-11",
+        "PINK-12"
+      ],
+      "system_count": 31,
+      "social_layer_index": {
+        "RESOURCE": [
+          "CY-KEEP-01",
+          "PINK-04"
+        ],
+        "INFRASTRUCTURE": [
+          "CY-KEEP-01",
+          "CY-KEEP-03",
+          "CY-KEEP-04",
+          "PINK-03",
+          "RED-09"
+        ],
+        "INDUSTRY": [
+          "CY-KEEP-01",
+          "CY-KEEP-02",
+          "CY-KEEP-03",
+          "PINK-04",
+          "RED-07"
+        ],
+        "KNOWLEDGE_SYSTEM": [
+          "CY-KEEP-02"
+        ],
+        "OCCUPATION": [
+          "CY-KEEP-02",
+          "CY-KEEP-06",
+          "PINK-11",
+          "RED-06",
+          "RED-12"
+        ],
+        "LAW_RULE": [
+          "CY-KEEP-03",
+          "CY-KEEP-05",
+          "CY-KEEP-06",
+          "PINK-02",
+          "RED-01",
+          "RED-05"
+        ],
+        "GEOGRAPHY": [
+          "CY-KEEP-04",
+          "CY-KEEP-06",
+          "PINK-01",
+          "PINK-12"
+        ],
+        "LIFESTYLE": [
+          "CY-KEEP-04",
+          "PINK-05",
+          "PINK-06",
+          "PINK-09",
+          "RED-04",
+          "RED-07",
+          "RED-08"
+        ],
+        "GOVERNANCE": [
+          "CY-KEEP-05",
+          "PINK-07"
+        ],
+        "RESOURCE_ALLOCATION": [
+          "CY-KEEP-05",
+          "RED-10"
+        ],
+        "EXPLORATION": [
+          "CY-KEEP-06"
+        ],
+        "RELATIONSHIP_RULE": [
+          "RED-01"
+        ],
+        "MEMBERSHIP": [
+          "RED-01",
+          "RED-05"
+        ],
+        "PUBLIC_SPACE": [
+          "RED-02"
+        ],
+        "INSTITUTION": [
+          "PINK-08",
+          "RED-02",
+          "RED-11"
+        ],
+        "RITUAL": [
+          "PINK-02",
+          "RED-02",
+          "RED-08"
+        ],
+        "COOPERATIVE_GROUP": [
+          "RED-03"
+        ],
+        "ORGANIZATION": [
+          "PINK-07",
+          "RED-03"
+        ],
+        "IDENTITY_CULTURE": [
+          "RED-04"
+        ],
+        "EDUCATION": [
+          "RED-05"
+        ],
+        "PUBLIC_EXPRESSION": [
+          "RED-06"
+        ],
+        "MARKET": [
+          "PINK-04",
+          "PINK-06",
+          "RED-07"
+        ],
+        "ARCHITECTURE": [
+          "RED-09"
+        ],
+        "ECONOMY": [
+          "PINK-10",
+          "RED-10"
+        ],
+        "LABOR": [
+          "RED-10"
+        ],
+        "PUBLIC_DECISION": [
+          "RED-11"
+        ],
+        "IDENTITY_TRANSITION": [
+          "RED-12"
+        ],
+        "CONFLICT_PROTOCOL": [
+          "RED-13"
+        ],
+        "POLITICAL_CULTURE": [
+          "RED-13"
+        ],
+        "SETTLEMENT": [
+          "PINK-01",
+          "PINK-10",
+          "PINK-12"
+        ],
+        "ECOLOGY": [
+          "PINK-01",
+          "PINK-07",
+          "PINK-12"
+        ],
+        "IDENTITY_RULE": [
+          "PINK-02"
+        ],
+        "TRANSPORT": [
+          "PINK-03",
+          "PINK-10",
+          "PINK-11"
+        ],
+        "BIOLOGY": [
+          "PINK-03",
+          "PINK-05",
+          "PINK-09"
+        ],
+        "POPULATION": [
+          "PINK-05"
+        ],
+        "TIME_CYCLE": [
+          "PINK-06"
+        ],
+        "RELIGION": [
+          "PINK-08"
+        ],
+        "RELATIONSHIP_CARE": [
+          "PINK-08"
+        ],
+        "HOUSEHOLD": [
+          "PINK-09"
+        ],
+        "NAVIGATION": [
+          "PINK-11"
+        ]
+      },
+      "rule": "世界系统按区域分类并使用多值社会层标签；社会层是横向标签，不是行政父级；世界系统不是组织清单。"
+    },
+    "occupation_view": {
+      "occupation_seed_refs": [
+        "SEED-CYAN-01",
+        "SEED-CYAN-02",
+        "SEED-CYAN-03",
+        "SEED-CYAN-04",
+        "SEED-RED-01",
+        "SEED-RED-02",
+        "SEED-PINK-01",
+        "SEED-PINK-02"
+      ],
+      "count": 8,
+      "source_relation": "derived_from_system",
+      "rule": "职业生态位由已有世界系统推导；职业种子不是人物、不是组织，也不分配LLL-CHAR主ID或P分数。"
+    },
+    "resource_flow_view": {
+      "pattern_refs": [
+        "RF-CYAN-01",
+        "RF-CYAN-02",
+        "RF-CYAN-03",
+        "RF-CYAN-04"
+      ],
+      "count": 4,
+      "region_coverage": {
+        "cyan": 4,
+        "red": 0,
+        "pink": 0
+      },
+      "rule": "流动模式记录对象/资源/能力/环境如何形成供给或功能；模式不是独立资源实体。仅把正本明确写出的示例登记为CANON_EXAMPLE_PATTERN。"
+    },
+    "event_impact_view": {
+      "event_refs": [
+        "EVP-291-001",
+        "EVP-291-002",
+        "EVP-291-003",
+        "EVP-291-004"
+      ],
+      "levels": [
+        {
+          "id": "E1_WORLD_SYSTEM",
+          "rank": 1,
+          "definition": "跨多个世界区域/文明系统并持续改变整体世界运行。"
+        },
+        {
+          "id": "E2_REGION",
+          "rank": 2,
+          "definition": "在一个区域内跨多个地理位置或社会系统产生持续后果。"
+        },
+        {
+          "id": "E3_ORGANIZATION",
+          "rank": 3,
+          "definition": "改变一个组织或多个组织的制度、资源配置或行动规则。"
+        },
+        {
+          "id": "E4_SCENE_COMMUNITY",
+          "rank": 4,
+          "definition": "集中发生于一个场景/社区及其直接参与者。"
+        },
+        {
+          "id": "E5_INDIVIDUAL",
+          "rank": 5,
+          "definition": "主要影响单一个体的选择、身份、身体或关系。"
+        }
+      ],
+      "current_proposal_tiers": {
+        "EVP-291-001": "E4_SCENE_COMMUNITY",
+        "EVP-291-002": "E3_ORGANIZATION",
+        "EVP-291-003": "E4_SCENE_COMMUNITY",
+        "EVP-291-004": "E4_SCENE_COMMUNITY"
+      },
+      "rule": "E层级表示目前有证据支持的候选影响范围，不是G/W/P分数；事件可以跨层，但不能按角色数量或主角地位定级。事件包含、事件因果、事件影响是三种不同关系；没有证据不建立父事件边。"
+    },
+    "world_scale_model": {
+      "root_name": "LLL世界系统工作集合",
+      "root_name_status": "WORKING_LABEL_NOT_CANON_UPPER_NAME",
+      "primary_trees": [
+        "space_tree",
+        "social_system_view",
+        "person_tree"
+      ],
+      "parallel_axes": [
+        "organization_tree",
+        "force_axis",
+        "threat_axis",
+        "event_impact_view"
+      ],
+      "cross_cutting_layers": [
+        "resource",
+        "industry",
+        "lifestyle",
+        "biology",
+        "infrastructure",
+        "law_rule",
+        "history_event",
+        "world_mechanism",
+        "occupation"
+      ],
+      "scale_metrics": [
+        "G",
+        "W",
+        "P",
+        "physical_extent",
+        "event_impact_scope"
+      ],
+      "rule": "空间包含树、社会分类、人物身份树、组织/势力/威胁并行轴与事件图分开；同一实体使用稳定ID，不用单一树强行容纳所有关系。"
     }
   },
   "nodes": [
@@ -1570,6 +1905,394 @@
       "coverage_notes": "异律地理、新生态、城镇生活。",
       "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
       "id_note": "This is a 291 staging cross-reference ID; it does not replace the source document's heading or create a new canon identifier."
+    },
+    {
+      "id": "SEED-CYAN-01",
+      "type": "occupation_seed",
+      "name": "功能配方复验/失配调查/关系维护岗位",
+      "status": "WORLD_CHARACTER_SEED_CANDIDATE",
+      "region": "cyan",
+      "level": "occupation_ecosystem_seed",
+      "derived_from_system_refs": [
+        "CY-KEEP-02"
+      ],
+      "social_layers": [
+        "INDUSTRY",
+        "OCCUPATION"
+      ],
+      "stable_person_id": null,
+      "character_identity": false,
+      "W": null,
+      "P": null,
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md",
+      "source_section": "KEEP-02",
+      "rule": "职业生态位候选/正本明示职业，不是正式人物；不得创建LLL-CHAR ID，不得凭岗位推断具体角色身份。"
+    },
+    {
+      "id": "SEED-CYAN-02",
+      "type": "occupation_seed",
+      "name": "关系工程审定/现场复验/事故追溯/退出管理岗位",
+      "status": "WORLD_CHARACTER_SEED_CANDIDATE",
+      "region": "cyan",
+      "level": "occupation_ecosystem_seed",
+      "derived_from_system_refs": [
+        "CY-KEEP-03"
+      ],
+      "social_layers": [
+        "INDUSTRY",
+        "INFRASTRUCTURE",
+        "OCCUPATION"
+      ],
+      "stable_person_id": null,
+      "character_identity": false,
+      "W": null,
+      "P": null,
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md",
+      "source_section": "KEEP-03",
+      "rule": "职业生态位候选/正本明示职业，不是正式人物；不得创建LLL-CHAR ID，不得凭岗位推断具体角色身份。"
+    },
+    {
+      "id": "SEED-CYAN-03",
+      "type": "occupation_seed",
+      "name": "关系缓冲带维护岗位",
+      "status": "WORLD_CHARACTER_SEED_CANDIDATE",
+      "region": "cyan",
+      "level": "occupation_ecosystem_seed",
+      "derived_from_system_refs": [
+        "CY-KEEP-04"
+      ],
+      "social_layers": [
+        "INFRASTRUCTURE",
+        "LIFESTYLE",
+        "OCCUPATION"
+      ],
+      "stable_person_id": null,
+      "character_identity": false,
+      "W": null,
+      "P": null,
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md",
+      "source_section": "KEEP-04",
+      "rule": "职业生态位候选/正本明示职业，不是正式人物；不得创建LLL-CHAR ID，不得凭岗位推断具体角色身份。"
+    },
+    {
+      "id": "SEED-CYAN-04",
+      "type": "occupation_seed",
+      "name": "未定形地域试路者",
+      "status": "WORLD_CHARACTER_SEED_CANDIDATE",
+      "region": "cyan",
+      "level": "occupation_ecosystem_seed",
+      "derived_from_system_refs": [
+        "CY-KEEP-06"
+      ],
+      "social_layers": [
+        "GEOGRAPHY",
+        "EXPLORATION",
+        "OCCUPATION"
+      ],
+      "stable_person_id": null,
+      "character_identity": false,
+      "W": null,
+      "P": null,
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md",
+      "source_section": "KEEP-06",
+      "rule": "职业生态位候选/正本明示职业，不是正式人物；不得创建LLL-CHAR ID，不得凭岗位推断具体角色身份。"
+    },
+    {
+      "id": "SEED-RED-01",
+      "type": "occupation_seed",
+      "name": "领声人",
+      "status": "EXPLICIT_OCCUPATION_ENTRY",
+      "region": "red",
+      "level": "occupation_ecosystem_seed",
+      "derived_from_system_refs": [
+        "RED-06"
+      ],
+      "social_layers": [
+        "OCCUPATION",
+        "PUBLIC_EXPRESSION"
+      ],
+      "stable_person_id": null,
+      "character_identity": false,
+      "W": null,
+      "P": null,
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "source_section": "领声人",
+      "rule": "职业生态位候选/正本明示职业，不是正式人物；不得创建LLL-CHAR ID，不得凭岗位推断具体角色身份。"
+    },
+    {
+      "id": "SEED-RED-02",
+      "type": "occupation_seed",
+      "name": "拆誓师",
+      "status": "EXPLICIT_OCCUPATION_ENTRY",
+      "region": "red",
+      "level": "occupation_ecosystem_seed",
+      "derived_from_system_refs": [
+        "RED-12"
+      ],
+      "social_layers": [
+        "OCCUPATION",
+        "IDENTITY_TRANSITION"
+      ],
+      "stable_person_id": null,
+      "character_identity": false,
+      "W": null,
+      "P": null,
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md",
+      "source_section": "拆誓师",
+      "rule": "职业生态位候选/正本明示职业，不是正式人物；不得创建LLL-CHAR ID，不得凭岗位推断具体角色身份。"
+    },
+    {
+      "id": "SEED-PINK-01",
+      "type": "occupation_seed",
+      "name": "守路职业",
+      "status": "EXPLICIT_OCCUPATION_ENTRY",
+      "region": "pink",
+      "level": "occupation_ecosystem_seed",
+      "derived_from_system_refs": [
+        "PINK-11"
+      ],
+      "social_layers": [
+        "OCCUPATION",
+        "NAVIGATION",
+        "TRANSPORT"
+      ],
+      "stable_person_id": null,
+      "character_identity": false,
+      "W": null,
+      "P": null,
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "source_section": "归枝",
+      "rule": "职业生态位候选/正本明示职业，不是正式人物；不得创建LLL-CHAR ID，不得凭岗位推断具体角色身份。"
+    },
+    {
+      "id": "SEED-PINK-02",
+      "type": "occupation_seed",
+      "name": "十二旧家族树体照料者",
+      "status": "WORLD_CHARACTER_SEED_CANDIDATE",
+      "region": "pink",
+      "level": "occupation_ecosystem_seed",
+      "derived_from_system_refs": [
+        "PINK-07"
+      ],
+      "social_layers": [
+        "OCCUPATION",
+        "ECOLOGY",
+        "ORGANIZATION"
+      ],
+      "stable_person_id": null,
+      "character_identity": false,
+      "W": null,
+      "P": null,
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md",
+      "source_section": "十二旧家族照料祖冠树",
+      "rule": "职业生态位候选/正本明示职业，不是正式人物；不得创建LLL-CHAR ID，不得凭岗位推断具体角色身份。"
+    },
+    {
+      "id": "EVP-291-001",
+      "type": "event_proposal",
+      "name": "年检季：黑市不可拆接口争议",
+      "status": "WORLD_PROPOSAL",
+      "level": "event_candidate",
+      "event_scale_candidate": "E4_SCENE_COMMUNITY",
+      "impact_scope_candidate": [
+        "ORGANIZATION",
+        "SCENE",
+        "INDIVIDUAL"
+      ],
+      "scope_basis": "触发点是一名成员的接口年检与局部场景；对O1长期制度的影响尚未证实。",
+      "potential_cascade_note": "若事件改变O1组织规程，才可升级为E3_ORGANIZATION。",
+      "actual_history": false,
+      "event_time": null,
+      "impact_score": null,
+      "scale_status": "PROPOSAL_ONLY_NOT_MEASURED",
+      "participant_refs": [
+        "H06钢铁教派主教（H系列角色编号；未映射为LLL-CHAR；具体参与年检事件待核）"
+      ],
+      "organization_refs": [
+        "O1"
+      ],
+      "scene_refs": [
+        "R-01",
+        "SC-05"
+      ],
+      "source_refs": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md",
+        "黎黎隆项目/01_世界观/07_三色组织与人物关系发散/O1_钢铁教派_组织十元与H3表达_20261009_STAGING.md"
+      ],
+      "ten_yuan_status": "RELATION_CHAIN_REQUIRES_EVENT_LEVEL_VERIFICATION",
+      "G": null,
+      "W": null,
+      "P": null
+    },
+    {
+      "id": "SLOT-EVP-291-002-A",
+      "type": "event_actor_slot",
+      "name": "O6契约员（空位）",
+      "status": "UNFILLED_ROLE_SLOT",
+      "level": "unresolved_event_actor_reference",
+      "parent_event_ref": "EVP-291-002",
+      "role_description": "商会契约员",
+      "stable_person_id": null,
+      "character_identity": false,
+      "note": "现有人物库标记为空位；不创建正式角色。",
+      "W": null,
+      "P": null
+    },
+    {
+      "id": "SLOT-EVP-291-002-B",
+      "type": "event_actor_slot",
+      "name": "O3庭判官/书记员（空位）",
+      "status": "UNFILLED_ROLE_SLOT",
+      "level": "unresolved_event_actor_reference",
+      "parent_event_ref": "EVP-291-002",
+      "role_description": "审判之庭庭判官或书记员",
+      "stable_person_id": null,
+      "character_identity": false,
+      "note": "现有人物库标记为空位；不创建正式角色。",
+      "W": null,
+      "P": null
+    },
+    {
+      "id": "EVP-291-002",
+      "type": "event_proposal",
+      "name": "商会断供与身体接入闭决案",
+      "status": "WORLD_PROPOSAL",
+      "level": "event_candidate",
+      "event_scale_candidate": "E3_ORGANIZATION",
+      "impact_scope_candidate": [
+        "ORGANIZATION",
+        "SCENE",
+        "INDIVIDUAL"
+      ],
+      "scope_basis": "事件同时涉及O6商会与O3审判之庭的制度边界，现阶段属于跨组织候选。",
+      "potential_cascade_note": "区域级后果尚无证据，不预设E2。",
+      "actual_history": false,
+      "event_time": null,
+      "impact_score": null,
+      "scale_status": "PROPOSAL_ONLY_NOT_MEASURED",
+      "participant_refs": [],
+      "organization_refs": [
+        "O6",
+        "O3"
+      ],
+      "scene_refs": [
+        "SC-13",
+        "SC-15"
+      ],
+      "source_refs": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md"
+      ],
+      "ten_yuan_status": "RELATION_CHAIN_REQUIRES_EVENT_LEVEL_VERIFICATION",
+      "G": null,
+      "W": null,
+      "P": null
+    },
+    {
+      "id": "SLOT-EVP-291-003-A",
+      "type": "event_actor_slot",
+      "name": "CH-014 晞棠（旧CH引用）",
+      "status": "LEGACY_ID_UNMAPPED",
+      "level": "unresolved_event_actor_reference",
+      "parent_event_ref": "EVP-291-003",
+      "role_description": "旧角色引用",
+      "stable_person_id": null,
+      "character_identity": false,
+      "note": "尚未映射为LLL-CHAR；保留旧引用，不生成新稳定身份。",
+      "W": null,
+      "P": null
+    },
+    {
+      "id": "EVP-291-003",
+      "type": "event_proposal",
+      "name": "记忆寄存廊的死者画面",
+      "status": "WORLD_PROPOSAL",
+      "level": "event_candidate",
+      "event_scale_candidate": "E4_SCENE_COMMUNITY",
+      "impact_scope_candidate": [
+        "ORGANIZATION",
+        "SCENE",
+        "INDIVIDUAL",
+        "BIOLOGY_MEMORY"
+      ],
+      "scope_basis": "争议集中于SC-17记忆寄存廊的单条记忆归属；是否改变O5制度尚未证实。",
+      "potential_cascade_note": "若引发O5记忆托管规则变化，才可升级为E3_ORGANIZATION。",
+      "actual_history": false,
+      "event_time": null,
+      "impact_score": null,
+      "scale_status": "PROPOSAL_ONLY_NOT_MEASURED",
+      "participant_refs": [
+        "CH-014 晞棠（旧CH引用；未映射为LLL-CHAR）"
+      ],
+      "organization_refs": [
+        "O5"
+      ],
+      "scene_refs": [
+        "SC-17"
+      ],
+      "source_refs": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md"
+      ],
+      "ten_yuan_status": "RELATION_CHAIN_REQUIRES_EVENT_LEVEL_VERIFICATION",
+      "G": null,
+      "W": null,
+      "P": null
+    },
+    {
+      "id": "SLOT-EVP-291-004-A",
+      "type": "event_actor_slot",
+      "name": "S09 赤罩主角（S视觉候选）",
+      "status": "VISUAL_CANDIDATE_UNCONFIRMED",
+      "level": "unresolved_event_actor_reference",
+      "parent_event_ref": "EVP-291-004",
+      "role_description": "候选角色引用",
+      "stable_person_id": null,
+      "character_identity": false,
+      "note": "身份待确认；不自动转为正式角色。",
+      "W": null,
+      "P": null
+    },
+    {
+      "id": "EVP-291-004",
+      "type": "event_proposal",
+      "name": "离船后第三次返船请求",
+      "status": "WORLD_PROPOSAL",
+      "level": "event_candidate",
+      "event_scale_candidate": "E4_SCENE_COMMUNITY",
+      "impact_scope_candidate": [
+        "ORGANIZATION",
+        "SCENE",
+        "INDIVIDUAL"
+      ],
+      "scope_basis": "事件发生于船员与O4船队的离船/返船边界，涉及自由锚港与离船权碑两个场景候选。",
+      "potential_cascade_note": "若改变O4全队离返规则，才可升级为E3_ORGANIZATION。",
+      "actual_history": false,
+      "event_time": null,
+      "impact_score": null,
+      "scale_status": "PROPOSAL_ONLY_NOT_MEASURED",
+      "participant_refs": [
+        "S09赤罩主角（S视觉候选，身份待确认）"
+      ],
+      "organization_refs": [
+        "O4"
+      ],
+      "scene_refs": [
+        "SC-02",
+        "SC-14"
+      ],
+      "source_refs": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md"
+      ],
+      "ten_yuan_status": "RELATION_CHAIN_REQUIRES_EVENT_LEVEL_VERIFICATION",
+      "G": null,
+      "W": null,
+      "P": null
     }
   ],
   "edges": [
@@ -2417,6 +3140,247 @@
       "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
       "notes": "F2静默档案诸城属于线A；G6为线A独立世界。",
       "mapping_confidence": "MEDIUM"
+    },
+    {
+      "from": "SEED-CYAN-01",
+      "to": "CY-KEEP-02",
+      "type": "derived_from_system",
+      "status": "WORLD_CHARACTER_SEED_CANDIDATE",
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md"
+    },
+    {
+      "from": "SEED-CYAN-02",
+      "to": "CY-KEEP-03",
+      "type": "derived_from_system",
+      "status": "WORLD_CHARACTER_SEED_CANDIDATE",
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md"
+    },
+    {
+      "from": "SEED-CYAN-03",
+      "to": "CY-KEEP-04",
+      "type": "derived_from_system",
+      "status": "WORLD_CHARACTER_SEED_CANDIDATE",
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md"
+    },
+    {
+      "from": "SEED-CYAN-04",
+      "to": "CY-KEEP-06",
+      "type": "derived_from_system",
+      "status": "WORLD_CHARACTER_SEED_CANDIDATE",
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md"
+    },
+    {
+      "from": "SEED-RED-01",
+      "to": "RED-06",
+      "type": "derived_from_system",
+      "status": "EXPLICIT_OCCUPATION_ENTRY",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md"
+    },
+    {
+      "from": "SEED-RED-02",
+      "to": "RED-12",
+      "type": "derived_from_system",
+      "status": "EXPLICIT_OCCUPATION_ENTRY",
+      "source_ref": "黎黎隆项目/世界观/红色世界观/README.md"
+    },
+    {
+      "from": "SEED-PINK-01",
+      "to": "PINK-11",
+      "type": "derived_from_system",
+      "status": "EXPLICIT_OCCUPATION_ENTRY",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md"
+    },
+    {
+      "from": "SEED-PINK-02",
+      "to": "PINK-07",
+      "type": "derived_from_system",
+      "status": "WORLD_CHARACTER_SEED_CANDIDATE",
+      "source_ref": "黎黎隆项目/世界观/粉色世界设定/README.md"
+    },
+    {
+      "from": "EVP-291-001",
+      "to": "H06",
+      "type": "candidate_role_reference",
+      "status": "WORLD_PROPOSAL",
+      "note": "H06参与仍待核",
+      "source_refs": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md",
+        "黎黎隆项目/01_世界观/07_三色组织与人物关系发散/O1_钢铁教派_组织十元与H3表达_20261009_STAGING.md"
+      ]
+    },
+    {
+      "from": "EVP-291-001",
+      "to": "O1",
+      "type": "involves_organization",
+      "status": "WORLD_PROPOSAL",
+      "note": "组织关系候选",
+      "source_refs": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md",
+        "黎黎隆项目/01_世界观/07_三色组织与人物关系发散/O1_钢铁教派_组织十元与H3表达_20261009_STAGING.md"
+      ]
+    },
+    {
+      "from": "EVP-291-001",
+      "to": "R-01",
+      "type": "candidate_occurs_in_region",
+      "status": "WORLD_PROPOSAL",
+      "note": "区域位置候选",
+      "source_refs": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md",
+        "黎黎隆项目/01_世界观/07_三色组织与人物关系发散/O1_钢铁教派_组织十元与H3表达_20261009_STAGING.md"
+      ]
+    },
+    {
+      "from": "EVP-291-001",
+      "to": "SC-05",
+      "type": "candidate_occurs_at_scene",
+      "status": "WORLD_PROPOSAL",
+      "note": "场景位置候选",
+      "source_refs": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md",
+        "黎黎隆项目/01_世界观/07_三色组织与人物关系发散/O1_钢铁教派_组织十元与H3表达_20261009_STAGING.md"
+      ]
+    },
+    {
+      "from": "EVP-291-002",
+      "to": "SLOT-EVP-291-002-A",
+      "type": "requires_actor_slot",
+      "status": "WORLD_PROPOSAL",
+      "source_ref": "674-291 event proposal"
+    },
+    {
+      "from": "EVP-291-002",
+      "to": "SLOT-EVP-291-002-B",
+      "type": "requires_actor_slot",
+      "status": "WORLD_PROPOSAL",
+      "source_ref": "674-291 event proposal"
+    },
+    {
+      "from": "EVP-291-002",
+      "to": "O6",
+      "type": "involves_organization",
+      "status": "WORLD_PROPOSAL",
+      "note": "商会参与候选",
+      "source_refs": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md"
+      ]
+    },
+    {
+      "from": "EVP-291-002",
+      "to": "O3",
+      "type": "involves_organization",
+      "status": "WORLD_PROPOSAL",
+      "note": "审判之庭参与候选",
+      "source_refs": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md"
+      ]
+    },
+    {
+      "from": "EVP-291-002",
+      "to": "SC-13",
+      "type": "candidate_occurs_at_scene",
+      "status": "WORLD_PROPOSAL",
+      "note": "签约室候选",
+      "source_refs": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md"
+      ]
+    },
+    {
+      "from": "EVP-291-002",
+      "to": "SC-15",
+      "type": "candidate_occurs_at_scene",
+      "status": "WORLD_PROPOSAL",
+      "note": "裁决厅候选",
+      "source_refs": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md"
+      ]
+    },
+    {
+      "from": "EVP-291-003",
+      "to": "SLOT-EVP-291-003-A",
+      "type": "requires_actor_slot",
+      "status": "WORLD_PROPOSAL",
+      "source_ref": "674-291 event proposal"
+    },
+    {
+      "from": "EVP-291-003",
+      "to": "O5",
+      "type": "involves_organization",
+      "status": "WORLD_PROPOSAL",
+      "note": "生态共生组织关联候选",
+      "source_refs": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md"
+      ]
+    },
+    {
+      "from": "EVP-291-003",
+      "to": "SC-17",
+      "type": "candidate_occurs_at_scene",
+      "status": "WORLD_PROPOSAL",
+      "note": "记忆寄存廊候选",
+      "source_refs": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md"
+      ]
+    },
+    {
+      "from": "EVP-291-004",
+      "to": "SLOT-EVP-291-004-A",
+      "type": "requires_actor_slot",
+      "status": "WORLD_PROPOSAL",
+      "source_ref": "674-291 event proposal"
+    },
+    {
+      "from": "EVP-291-004",
+      "to": "O4",
+      "type": "involves_organization",
+      "status": "WORLD_PROPOSAL",
+      "note": "船队参与候选",
+      "source_refs": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md"
+      ]
+    },
+    {
+      "from": "EVP-291-004",
+      "to": "SC-02",
+      "type": "candidate_occurs_at_scene",
+      "status": "WORLD_PROPOSAL",
+      "note": "自由锚港候选",
+      "source_refs": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md"
+      ]
+    },
+    {
+      "from": "EVP-291-004",
+      "to": "SC-14",
+      "type": "candidate_occurs_at_scene",
+      "status": "WORLD_PROPOSAL",
+      "note": "离船权碑候选",
+      "source_refs": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md"
+      ]
     }
   ],
   "registries": {
@@ -2479,7 +3443,19 @@
         "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
         "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md",
         "黎黎隆项目/01_世界观/07_三色组织与人物关系发散/O1_钢铁教派_组织十元与H3表达_20261009_STAGING.md"
-      ]
+      ],
+      "scope_tier_candidate": "E4_SCENE_COMMUNITY",
+      "impact_scope_candidate": [
+        "ORGANIZATION",
+        "SCENE",
+        "INDIVIDUAL"
+      ],
+      "scope_basis": "触发点是一名成员的接口年检与局部场景；对O1长期制度的影响尚未证实。",
+      "potential_cascade_note": "若事件改变O1组织规程，才可升级为E3_ORGANIZATION。",
+      "scale_status": "PROPOSAL_ONLY_NOT_MEASURED",
+      "impact_score": null,
+      "event_time": null,
+      "event_history_status": "WHAT_IF_PROPOSAL_NOT_CANON_HISTORY"
     },
     {
       "id": "EVP-291-002",
@@ -2503,7 +3479,19 @@
         "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
         "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md",
         "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md"
-      ]
+      ],
+      "scope_tier_candidate": "E3_ORGANIZATION",
+      "impact_scope_candidate": [
+        "ORGANIZATION",
+        "SCENE",
+        "INDIVIDUAL"
+      ],
+      "scope_basis": "事件同时涉及O6商会与O3审判之庭的制度边界，现阶段属于跨组织候选。",
+      "potential_cascade_note": "区域级后果尚无证据，不预设E2。",
+      "scale_status": "PROPOSAL_ONLY_NOT_MEASURED",
+      "impact_score": null,
+      "event_time": null,
+      "event_history_status": "WHAT_IF_PROPOSAL_NOT_CANON_HISTORY"
     },
     {
       "id": "EVP-291-003",
@@ -2518,7 +3506,20 @@
         "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
         "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md",
         "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md"
-      ]
+      ],
+      "scope_tier_candidate": "E4_SCENE_COMMUNITY",
+      "impact_scope_candidate": [
+        "ORGANIZATION",
+        "SCENE",
+        "INDIVIDUAL",
+        "BIOLOGY_MEMORY"
+      ],
+      "scope_basis": "争议集中于SC-17记忆寄存廊的单条记忆归属；是否改变O5制度尚未证实。",
+      "potential_cascade_note": "若引发O5记忆托管规则变化，才可升级为E3_ORGANIZATION。",
+      "scale_status": "PROPOSAL_ONLY_NOT_MEASURED",
+      "impact_score": null,
+      "event_time": null,
+      "event_history_status": "WHAT_IF_PROPOSAL_NOT_CANON_HISTORY"
     },
     {
       "id": "EVP-291-004",
@@ -2535,7 +3536,19 @@
       "sources": [
         "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
         "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md"
-      ]
+      ],
+      "scope_tier_candidate": "E4_SCENE_COMMUNITY",
+      "impact_scope_candidate": [
+        "ORGANIZATION",
+        "SCENE",
+        "INDIVIDUAL"
+      ],
+      "scope_basis": "事件发生于船员与O4船队的离船/返船边界，涉及自由锚港与离船权碑两个场景候选。",
+      "potential_cascade_note": "若改变O4全队离返规则，才可升级为E3_ORGANIZATION。",
+      "scale_status": "PROPOSAL_ONLY_NOT_MEASURED",
+      "impact_score": null,
+      "event_time": null,
+      "event_history_status": "WHAT_IF_PROPOSAL_NOT_CANON_HISTORY"
     }
   ],
   "gaps": [
@@ -2602,7 +3615,8 @@
     {
       "id": "GAP-291-013",
       "topic": "Social system-to-organization/geography/occupation mapping",
-      "detail": "已登记31个区域系统条目，但仍需逐项核验其对应G/R/SC、O/F、资源流、职业生态位与实际角色；不能把31个系统当成31个组织。"
+      "detail": "已将8个职业生态位候选作为独立occupation_seed节点登记并链接到来源世界系统；仍需逐项补足系统→G/R/SC、O/F、资源流和实际角色的来源证据边。",
+      "status": "PARTIAL"
     },
     {
       "id": "GAP-291-014",
@@ -2612,25 +3626,45 @@
     {
       "id": "GAP-291-015",
       "topic": "组织/势力到空间场景的挂靠",
-      "detail": "本轮新增O/F到R/SC的候选关系边；除文字直接对应项外均为LOW/MEDIUM，不升级为正式管辖或包含关系。"
+      "detail": "已有17条O/F→R/SC候选边；R07不把候选挂靠升级为管辖或包含。仍需逐边核验真实运营地点与空间范围。",
+      "status": "PARTIAL"
     },
     {
       "id": "GAP-291-016",
       "topic": "三色系统到具体空间与组织的映射",
-      "detail": "31个系统当前只完成区域分类，尚未逐项映射到G/R/SC、O/F、资源流和角色岗位。"
+      "detail": "31个系统已有区域分类与原始social_layers；R07建立横向标签索引并补8个职业种子关联。仍缺逐项挂接具体G/R/SC、O/F与跨区域资源流证据。",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "GAP-291-017",
+      "topic": "Resource flow coverage",
+      "status": "OPEN",
+      "detail": "R07仅从青色正本抽取4个资源/功能关系示例；红色与粉色的资源、能力、信息、人口与生态流仍需按来源逐项提取。"
+    },
+    {
+      "id": "GAP-291-018",
+      "topic": "Event impact evidence",
+      "status": "OPEN",
+      "detail": "4条事件提案已建立E1-E5候选影响范围，但均非已发生历史；缺事件时钟、实际受影响群体、持续时间、资源变化与跨系统后果，不能给事件数值体量。"
     }
   ],
   "next_route": {
-    "291": "已登记31个三色系统，并补入O/F→R/SC候选挂靠；下一步核验O5旧R6冲突，逐项补系统→空间/组织/资源/职业证据边。",
-    "298": "提供13核心身份/素材对账包，按LLL-CHAR稳定ID，不把视觉候选自动转正。",
-    "342": "消费本JSON同一ID/关系源，做组织/场景层级视图；不改世界设定。",
-    "354": "只消费经确认的事件关系；四条EVP先保持WORLD_PROPOSAL。"
+    "291": "R07已补8个职业生态位节点、4个事件提案节点、4个事件角色槽位、4个青色正本资源/功能流模式，并建立31系统社会层索引；下一步R08抽取红/粉流动机制并补系统→G/R/SC、O/F、资源链的来源边；R09按青山R24四判据评估有证据的W，补角色交接后再评P；R10等待342确认Canvas唯一正本与本地Obsidian实屏。",
+    "298": "提供经173审核的稳定人物身份/素材交接包；职业种子不自动转正式人物。",
+    "342": "消费本JSON同一ID与类型边；只做UI展示，不改世界设定；Canvas唯一正本路由冲突解决前不在291改写Canvas。",
+    "354": "只消费经审核的事件关系；EVP-291-001..004仍为WORLD_PROPOSAL，不当作Canon历史。"
   },
   "source_references": [
     "15-总思路/世界观体量G与世界影响W_双标尺_跨作品比较_20261116.md",
     "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R23_世界影响体量W1-1000候选评分总表_20261115.md",
     "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R24_全组织世界体量树_终局整合阅读版_20261115.md",
-    "黎黎隆项目/20_Agent系统/04_协议/WORLD_GOVERNANCE_PROTOCOL.md"
+    "黎黎隆项目/20_Agent系统/04_协议/WORLD_GOVERNANCE_PROTOCOL.md",
+    "黎黎隆项目/世界观/青色世界观/青色世界观正本.md#KEEP-01..KEEP-04",
+    "黎黎隆项目/世界观/红色世界观/README.md",
+    "黎黎隆项目/世界观/粉色世界设定/README.md",
+    "https://github.com/guilier/relation-weaver",
+    "https://github.com/avorial/CampaignRepo",
+    "https://github.com/Loreum-App/loreum"
   ],
   "social_system_inventory": {
     "count": 31,
@@ -2723,6 +3757,285 @@
         "source": "粉色两轮审核",
         "note": "已淘汰/合并的季节盒、伴生兽遗留法术、月光装瓶朝圣、祖先记忆冠冕、移动鲸城不纳入系统节点。"
       }
-    ]
-  }
+    ],
+    "social_layer_index": {
+      "RESOURCE": [
+        "CY-KEEP-01",
+        "PINK-04"
+      ],
+      "INFRASTRUCTURE": [
+        "CY-KEEP-01",
+        "CY-KEEP-03",
+        "CY-KEEP-04",
+        "PINK-03",
+        "RED-09"
+      ],
+      "INDUSTRY": [
+        "CY-KEEP-01",
+        "CY-KEEP-02",
+        "CY-KEEP-03",
+        "PINK-04",
+        "RED-07"
+      ],
+      "KNOWLEDGE_SYSTEM": [
+        "CY-KEEP-02"
+      ],
+      "OCCUPATION": [
+        "CY-KEEP-02",
+        "CY-KEEP-06",
+        "PINK-11",
+        "RED-06",
+        "RED-12"
+      ],
+      "LAW_RULE": [
+        "CY-KEEP-03",
+        "CY-KEEP-05",
+        "CY-KEEP-06",
+        "PINK-02",
+        "RED-01",
+        "RED-05"
+      ],
+      "GEOGRAPHY": [
+        "CY-KEEP-04",
+        "CY-KEEP-06",
+        "PINK-01",
+        "PINK-12"
+      ],
+      "LIFESTYLE": [
+        "CY-KEEP-04",
+        "PINK-05",
+        "PINK-06",
+        "PINK-09",
+        "RED-04",
+        "RED-07",
+        "RED-08"
+      ],
+      "GOVERNANCE": [
+        "CY-KEEP-05",
+        "PINK-07"
+      ],
+      "RESOURCE_ALLOCATION": [
+        "CY-KEEP-05",
+        "RED-10"
+      ],
+      "EXPLORATION": [
+        "CY-KEEP-06"
+      ],
+      "RELATIONSHIP_RULE": [
+        "RED-01"
+      ],
+      "MEMBERSHIP": [
+        "RED-01",
+        "RED-05"
+      ],
+      "PUBLIC_SPACE": [
+        "RED-02"
+      ],
+      "INSTITUTION": [
+        "PINK-08",
+        "RED-02",
+        "RED-11"
+      ],
+      "RITUAL": [
+        "PINK-02",
+        "RED-02",
+        "RED-08"
+      ],
+      "COOPERATIVE_GROUP": [
+        "RED-03"
+      ],
+      "ORGANIZATION": [
+        "PINK-07",
+        "RED-03"
+      ],
+      "IDENTITY_CULTURE": [
+        "RED-04"
+      ],
+      "EDUCATION": [
+        "RED-05"
+      ],
+      "PUBLIC_EXPRESSION": [
+        "RED-06"
+      ],
+      "MARKET": [
+        "PINK-04",
+        "PINK-06",
+        "RED-07"
+      ],
+      "ARCHITECTURE": [
+        "RED-09"
+      ],
+      "ECONOMY": [
+        "PINK-10",
+        "RED-10"
+      ],
+      "LABOR": [
+        "RED-10"
+      ],
+      "PUBLIC_DECISION": [
+        "RED-11"
+      ],
+      "IDENTITY_TRANSITION": [
+        "RED-12"
+      ],
+      "CONFLICT_PROTOCOL": [
+        "RED-13"
+      ],
+      "POLITICAL_CULTURE": [
+        "RED-13"
+      ],
+      "SETTLEMENT": [
+        "PINK-01",
+        "PINK-10",
+        "PINK-12"
+      ],
+      "ECOLOGY": [
+        "PINK-01",
+        "PINK-07",
+        "PINK-12"
+      ],
+      "IDENTITY_RULE": [
+        "PINK-02"
+      ],
+      "TRANSPORT": [
+        "PINK-03",
+        "PINK-10",
+        "PINK-11"
+      ],
+      "BIOLOGY": [
+        "PINK-03",
+        "PINK-05",
+        "PINK-09"
+      ],
+      "POPULATION": [
+        "PINK-05"
+      ],
+      "TIME_CYCLE": [
+        "PINK-06"
+      ],
+      "RELIGION": [
+        "PINK-08"
+      ],
+      "RELATIONSHIP_CARE": [
+        "PINK-08"
+      ],
+      "HOUSEHOLD": [
+        "PINK-09"
+      ],
+      "NAVIGATION": [
+        "PINK-11"
+      ]
+    },
+    "occupation_node_refs": [
+      "SEED-CYAN-01",
+      "SEED-CYAN-02",
+      "SEED-CYAN-03",
+      "SEED-CYAN-04",
+      "SEED-RED-01",
+      "SEED-RED-02",
+      "SEED-PINK-01",
+      "SEED-PINK-02"
+    ],
+    "occupation_node_count": 8,
+    "resource_flow_pattern_count": 4,
+    "resource_flow_coverage_status": "CYAN_CANON_EXAMPLE_PATTERNS_EXTRACTED; RED_AND_PINK_FLOW_EXTRACTION_PENDING"
+  },
+  "resource_flow_patterns": [
+    {
+      "id": "RF-CYAN-01",
+      "system_ref": "CY-KEEP-01",
+      "flow_type": "PUBLIC_SUPPLY_DEPENDENCY",
+      "status": "CANON_EXAMPLE_PATTERN",
+      "inputs": [
+        "湿度",
+        "菌群",
+        "矿物",
+        "气压",
+        "周期",
+        "共生关系"
+      ],
+      "process": "把原生态依赖测量、拆解并标准化为可运输、可计量、可维护的公共供养",
+      "outputs": [
+        "原境管网",
+        "运输容器",
+        "配额",
+        "维护流程"
+      ],
+      "failure_modes": [
+        "断供",
+        "脱离原生态后功能衰减"
+      ],
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md",
+      "source_section": "KEEP-01"
+    },
+    {
+      "id": "RF-CYAN-02",
+      "system_ref": "CY-KEEP-02",
+      "flow_type": "FUNCTION_RECIPE",
+      "status": "CANON_EXAMPLE_PATTERN",
+      "inputs": [
+        "菌膜",
+        "矿物粉末",
+        "软体生命呼吸液",
+        "湿度",
+        "排列关系"
+      ],
+      "process": "普通对象在特定比例、顺序与环境中形成单体不具备的功能",
+      "outputs": [
+        "局部低温功能"
+      ],
+      "failure_modes": [
+        "单独带走任一对象后功能无法成立"
+      ],
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md",
+      "source_section": "KEEP-02 §最初的X并Z"
+    },
+    {
+      "id": "RF-CYAN-03",
+      "system_ref": "CY-KEEP-03",
+      "flow_type": "SEASONAL_ECOLOGY_FUNCTION",
+      "status": "CANON_EXAMPLE_PATTERN",
+      "inputs": [
+        "盐生草",
+        "浅水软体生物",
+        "矿泥",
+        "季节性孢子",
+        "水位"
+      ],
+      "process": "对象按季节、水位与先后顺序共同作用",
+      "outputs": [
+        "雨季净水",
+        "旱季燃料菌毯"
+      ],
+      "failure_modes": [
+        "水位或接入时序偏移导致功能失配"
+      ],
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md",
+      "source_section": "KEEP-03 §最初的X并Z"
+    },
+    {
+      "id": "RF-CYAN-04",
+      "system_ref": "CY-KEEP-04",
+      "flow_type": "BUFFERED_UNKNOWN_COEXISTENCE",
+      "status": "CANON_EXAMPLE_PATTERN",
+      "inputs": [
+        "旅居软体生命",
+        "城市菌膜",
+        "当地矿尘",
+        "共同停留时间"
+      ],
+      "process": "陌生对象在有隔离、距离、排放和退出条件的空间中发生新关系",
+      "outputs": [
+        "吸水组织/功能",
+        "潜在堵塞或生态事故"
+      ],
+      "failure_modes": [
+        "比例失配",
+        "排放不独立",
+        "关系无法按时退出"
+      ],
+      "source_ref": "黎黎隆项目/世界观/青色世界观/青色世界观正本.md",
+      "source_section": "KEEP-04 §最初的X并Z"
+    }
+  ]
 }
