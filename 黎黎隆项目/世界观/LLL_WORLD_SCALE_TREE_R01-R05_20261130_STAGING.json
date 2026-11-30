@@ -1,0 +1,1300 @@
+{
+  "schema_version": "LLL_WORLD_SCALE_TREE/0.1",
+  "project_id": "LLL",
+  "linear_issue": "674-291",
+  "status": "STAGING_REMOTE_PARTIAL",
+  "snapshot": {
+    "date": "2026-11-30",
+    "github_repo": "lukunanaron674-stack/-ten-yuan-vault",
+    "source_main_commit": "d478ebfabb49b6dec0931ead9e602895fc0f1ff0",
+    "rule": "This is a staging research dataset, not world canon. Existing canon and candidate statuses are preserved."
+  },
+  "authority": {
+    "world_region_index": "黎黎隆项目/世界观/00_世界观总索引.md",
+    "current_operational_canvas": "黎黎隆项目/00_世界观发散树.canvas",
+    "route_conflict": {
+      "status": "UNRESOLVED",
+      "current_agent_index_and_knowledge_base_point_to": "黎黎隆项目/00_世界观发散树.canvas",
+      "global_project_index_also_lists": "黎黎隆项目/01_世界观/黎黎隆_世界观总纲_v2.0.canvas",
+      "observed_structures": {
+        "world_map_canvas": {
+          "nodes": 77,
+          "edges": 122,
+          "groups": 0
+        },
+        "v2_canvas": {
+          "nodes": 59,
+          "edges": 98,
+          "groups": 0
+        }
+      },
+      "action": "Read-only comparison only; do not write either Canvas until routing is reconciled."
+    }
+  },
+  "region_model": {
+    "active_regions": [
+      "cyan",
+      "red",
+      "pink"
+    ],
+    "color_semantics": {
+      "cyan": "Z × X并Z；X并Z → 生Z；关系功能标准化与机能化",
+      "red": "Z + ZN；主体自决、表达与群体共振",
+      "pink": "NZ主 / X并Z次；遗蜕生态、共生与奇幻生命"
+    },
+    "warning": "P00五色是视觉系统，不是世界区域；五桶/视觉桶不得替代cyan/red/pink区域归属。"
+  },
+  "metrics": {
+    "G_design_candidate": {
+      "value": 460,
+      "scale": "0-1000",
+      "status": "PROVISIONAL_CANDIDATE",
+      "confidence": "LOW",
+      "scope": "Main three-color world design coverage only; G6 and G7 excluded; G5 counted as partial candidate.",
+      "components": {
+        "geography_and_social_coverage": {
+          "score": 130,
+          "max": 250,
+          "reason": "One modular city, seven outer belts, 17 L2 regions and four main L1 structures; no confirmed multi-city or national map; G5 remains candidate."
+        },
+        "independent_org_and_relationship_network": {
+          "score": 95,
+          "max": 300,
+          "reason": "O1-O7 and F1-F6 exist as candidate sets; several relationship propositions exist but formal membership and hierarchy are not verified."
+        },
+        "hierarchy_depth": {
+          "score": 115,
+          "max": 250,
+          "reason": "Spatial L1-L3 and a seven-stage governance schema exist, but resource/industry/lifestyle/occupation/person layers are not fully populated."
+        },
+        "lateral_social_systems": {
+          "score": 120,
+          "max": 200,
+          "reason": "Body maintenance, interfaces, trade, mobility, ecology, memory, magic, justice, education and exploration exist at mixed maturity."
+        }
+      },
+      "scoring_note": "Analyst baseline only; component ratings are judgments, not an objective formula. Re-score after role/scene evidence and story tests.",
+      "story_exposure_value": null
+    },
+    "W": {
+      "scale": "1-1000",
+      "reference": "Whole social system is the comparison anchor, not a sum of organizations.",
+      "criteria": [
+        "A coverage of affected groups and geography",
+        "B actual institutional/behavioral constraints",
+        "C economic and organizational resource mobilization",
+        "D cross-system consequences and duration"
+      ],
+      "confidence_bands": {
+        "H": "sensitivity ±35",
+        "M": "sensitivity ±80",
+        "L": "sensitivity ±130"
+      },
+      "interval_note": "These are evidence-sensitivity ranges, not statistical confidence intervals.",
+      "no_evidence_value": null,
+      "current_org_scores": "NOT_SCORED: O1-O7 and F1-F6 remain candidates; do not assign numeric W without evidence of operating reach."
+    },
+    "P": {
+      "scale": "1-1000",
+      "status": "NOT_SCORED",
+      "proposed_evidence_axes": [
+        "decision leverage",
+        "network reach",
+        "resource/role mobilization",
+        "duration and consequences"
+      ],
+      "rule": "Do not infer from protagonist status, rank/title, visual rarity, SSR label or ten-yuan label."
+    },
+    "legacy_world_impact_1_10": {
+      "status": "PRESERVE",
+      "source": "Existing green/red/pink world canons and WORLD_GOVERNANCE_PROTOCOL",
+      "conversion_to_W": "NONE",
+      "note": "Old 1-10 impact scale is an ordinal regional scale; do not multiply by 100 or auto-map."
+    },
+    "physical_extent": {
+      "status": "SEPARATE_FIELD",
+      "fields": [
+        "area_or_length",
+        "boundary",
+        "terrain",
+        "service_catchment",
+        "mobility_cost"
+      ],
+      "note": "Physical size is not W or P."
+    }
+  },
+  "tree_views": {
+    "space_tree": {
+      "levels": [
+        "L1 G1-G7",
+        "L2 R-01-R-17",
+        "L3 scene slots"
+      ],
+      "map_rule": "Only L1/L2 appear on the map; L3 is not a map region and must be attached to an L2 before use in illustration/storyboard.",
+      "formal_L3_slot_count": 9,
+      "staging_scene_id_count": 18,
+      "scene_id_conflict": "06 formal territory file defines 9 generic L3 slots; 291 short-name table enumerates SC-01..SC-18 with SC-11 unused. Do not treat all 18 as frozen L3 nodes."
+    },
+    "organization_tree": {
+      "levels": [
+        "active region classification",
+        "O1-O7 organization candidates",
+        "F1-F6 force-system candidates",
+        "resource/industry/lifestyle/occupation layers"
+      ],
+      "rule": "Region-to-organization is social_classification, not territorial containment. O and F are separate registries; do not invent a top-level government or force hierarchy.",
+      "negative_space": [
+        "kingdom/empire/royalty",
+        "cross-national merchant guild",
+        "military group",
+        "religious inquisition"
+      ]
+    },
+    "person_tree": {
+      "stable_id": "LLL-CHAR-###",
+      "required_fields": [
+        "region",
+        "geography_refs",
+        "organization_refs",
+        "world_mechanism_refs",
+        "daily_life_effects",
+        "world_constraints",
+        "asset_status"
+      ],
+      "visual_candidate_pool": "H/N/S/NPC is not a stable person identity and cannot be merged into CH or LLL-CHAR without the registered identity and asset audit."
+    }
+  },
+  "nodes": [
+    {
+      "id": "G1",
+      "type": "world_structure",
+      "name": "模块化异体生活城",
+      "status": "CANON",
+      "level": "L1",
+      "main_world_included": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "G2",
+      "type": "world_structure",
+      "name": "城外七带（北回声林／东北裂风口／东裂隙／东南迁徙带／南栖地／西南水林／西路口带）",
+      "status": "CANON_BASE_WITH_REGION_CANDIDATES",
+      "level": "L1",
+      "main_world_included": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "G3",
+      "type": "world_structure",
+      "name": "断裂带（旧桥残迹）",
+      "status": "CANON",
+      "level": "L1",
+      "main_world_included": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "G4",
+      "type": "world_structure",
+      "name": "雾与未知区",
+      "status": "CANON",
+      "level": "L1",
+      "main_world_included": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "G5",
+      "type": "world_structure",
+      "name": "埋骨之地（白骨营地）",
+      "status": "CANDIDATE_L1",
+      "level": "L1",
+      "main_world_included": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "G6",
+      "type": "world_structure",
+      "name": "见证礼地×静默档案诸城",
+      "status": "ISOLATED_LINE_A",
+      "level": "L1",
+      "main_world_included": false,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "G7",
+      "type": "world_structure",
+      "name": "七色浮陆",
+      "status": "ISOLATED_LINE_C",
+      "level": "L1",
+      "main_world_included": false,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "R-01",
+      "type": "geography_region",
+      "name": "维护街带",
+      "status": "FROZEN_STRUCTURE",
+      "level": "L2",
+      "map_eligible": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "R-02",
+      "type": "geography_region",
+      "name": "排雾渠带",
+      "status": "FROZEN_STRUCTURE",
+      "level": "L2",
+      "map_eligible": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "R-03",
+      "type": "geography_region",
+      "name": "北缘雾路",
+      "status": "FROZEN_STRUCTURE",
+      "level": "L2",
+      "map_eligible": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "R-04",
+      "type": "geography_region",
+      "name": "东门识别站",
+      "status": "FROZEN_STRUCTURE",
+      "level": "L2",
+      "map_eligible": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "R-05",
+      "type": "geography_region",
+      "name": "居住巷",
+      "status": "FROZEN_STRUCTURE",
+      "level": "L2",
+      "map_eligible": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "R-06",
+      "type": "geography_region",
+      "name": "共桌广场",
+      "status": "FROZEN_STRUCTURE",
+      "level": "L2",
+      "map_eligible": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "R-07",
+      "type": "geography_region",
+      "name": "灯影广场",
+      "status": "FROZEN_STRUCTURE",
+      "level": "L2",
+      "map_eligible": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "R-08",
+      "type": "geography_region",
+      "name": "市井雨棚层",
+      "status": "FROZEN_STRUCTURE",
+      "level": "L2",
+      "map_eligible": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "R-09",
+      "type": "geography_region",
+      "name": "共鸣庭",
+      "status": "FROZEN_STRUCTURE",
+      "level": "L2",
+      "map_eligible": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "R-10",
+      "type": "geography_region",
+      "name": "生态边缘活膜带",
+      "status": "FROZEN_STRUCTURE",
+      "level": "L2",
+      "map_eligible": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "R-11",
+      "type": "geography_region",
+      "name": "城市—边境通路",
+      "status": "FROZEN_STRUCTURE",
+      "level": "L2",
+      "map_eligible": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "R-12",
+      "type": "geography_region",
+      "name": "西南高差山路",
+      "status": "FROZEN_STRUCTURE",
+      "level": "L2",
+      "map_eligible": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "R-13",
+      "type": "geography_region",
+      "name": "退潮水道",
+      "status": "FROZEN_STRUCTURE",
+      "level": "L2",
+      "map_eligible": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "R-14",
+      "type": "geography_region",
+      "name": "南栖地（脱壳季）",
+      "status": "FROZEN_STRUCTURE",
+      "level": "L2",
+      "map_eligible": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "R-15",
+      "type": "geography_region",
+      "name": "东南迁徙路",
+      "status": "FROZEN_STRUCTURE",
+      "level": "L2",
+      "map_eligible": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "R-16",
+      "type": "geography_region",
+      "name": "东北裂风口·回声林",
+      "status": "FROZEN_STRUCTURE",
+      "level": "L2",
+      "map_eligible": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "R-17",
+      "type": "geography_region",
+      "name": "东裂隙带·断裂带旧桥",
+      "status": "FROZEN_STRUCTURE",
+      "level": "L2",
+      "map_eligible": true,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "SC-01",
+      "type": "scene_candidate",
+      "name": "白骨营地·骨环广场",
+      "status": "STAGING_CANDIDATE",
+      "level": "L3_candidate",
+      "map_eligible": false,
+      "source_ref": "674-291短名速查表（附件）",
+      "mapping_to_R": "UNVERIFIED"
+    },
+    {
+      "id": "SC-02",
+      "type": "scene_candidate",
+      "name": "自由锚港（离船权码头）",
+      "status": "STAGING_CANDIDATE",
+      "level": "L3_candidate",
+      "map_eligible": false,
+      "source_ref": "674-291短名速查表（附件）",
+      "mapping_to_R": "UNVERIFIED"
+    },
+    {
+      "id": "SC-03",
+      "type": "scene_candidate",
+      "name": "黑金渗口",
+      "status": "STAGING_CANDIDATE",
+      "level": "L3_candidate",
+      "map_eligible": false,
+      "source_ref": "674-291短名速查表（附件）",
+      "mapping_to_R": "UNVERIFIED"
+    },
+    {
+      "id": "SC-04",
+      "type": "scene_candidate",
+      "name": "菌林夜景",
+      "status": "STAGING_CANDIDATE",
+      "level": "L3_candidate",
+      "map_eligible": false,
+      "source_ref": "674-291短名速查表（附件）",
+      "mapping_to_R": "UNVERIFIED"
+    },
+    {
+      "id": "SC-05",
+      "type": "scene_candidate",
+      "name": "维护街带",
+      "status": "STAGING_CANDIDATE",
+      "level": "L3_candidate",
+      "map_eligible": false,
+      "source_ref": "674-291短名速查表（附件）",
+      "mapping_to_R": "UNVERIFIED"
+    },
+    {
+      "id": "SC-06",
+      "type": "scene_candidate",
+      "name": "门站带",
+      "status": "STAGING_CANDIDATE",
+      "level": "L3_candidate",
+      "map_eligible": false,
+      "source_ref": "674-291短名速查表（附件）",
+      "mapping_to_R": "UNVERIFIED"
+    },
+    {
+      "id": "SC-07",
+      "type": "scene_candidate",
+      "name": "共鸣庭",
+      "status": "STAGING_CANDIDATE",
+      "level": "L3_candidate",
+      "map_eligible": false,
+      "source_ref": "674-291短名速查表（附件）",
+      "mapping_to_R": "UNVERIFIED"
+    },
+    {
+      "id": "SC-08",
+      "type": "scene_candidate",
+      "name": "北缘雾路",
+      "status": "STAGING_CANDIDATE",
+      "level": "L3_candidate",
+      "map_eligible": false,
+      "source_ref": "674-291短名速查表（附件）",
+      "mapping_to_R": "UNVERIFIED"
+    },
+    {
+      "id": "SC-09",
+      "type": "scene_candidate",
+      "name": "生态边缘",
+      "status": "STAGING_CANDIDATE",
+      "level": "L3_candidate",
+      "map_eligible": false,
+      "source_ref": "674-291短名速查表（附件）",
+      "mapping_to_R": "UNVERIFIED"
+    },
+    {
+      "id": "SC-10",
+      "type": "scene_candidate",
+      "name": "东裂隙带",
+      "status": "STAGING_CANDIDATE",
+      "level": "L3_candidate",
+      "map_eligible": false,
+      "source_ref": "674-291短名速查表（附件）",
+      "mapping_to_R": "UNVERIFIED"
+    },
+    {
+      "id": "SC-11",
+      "type": "scene_candidate",
+      "name": null,
+      "status": "UNUSED_RESERVED",
+      "level": "L3_candidate",
+      "map_eligible": false,
+      "source_ref": "674-291短名速查表（附件）",
+      "mapping_to_R": "UNVERIFIED"
+    },
+    {
+      "id": "SC-12",
+      "type": "scene_candidate",
+      "name": "塔站登记大厅",
+      "status": "STAGING_CANDIDATE",
+      "level": "L3_candidate",
+      "map_eligible": false,
+      "source_ref": "674-291短名速查表（附件）",
+      "mapping_to_R": "UNVERIFIED"
+    },
+    {
+      "id": "SC-13",
+      "type": "scene_candidate",
+      "name": "青色商会签约室",
+      "status": "STAGING_CANDIDATE",
+      "level": "L3_candidate",
+      "map_eligible": false,
+      "source_ref": "674-291短名速查表（附件）",
+      "mapping_to_R": "UNVERIFIED"
+    },
+    {
+      "id": "SC-14",
+      "type": "scene_candidate",
+      "name": "锚港离船权碑",
+      "status": "STAGING_CANDIDATE",
+      "level": "L3_candidate",
+      "map_eligible": false,
+      "source_ref": "674-291短名速查表（附件）",
+      "mapping_to_R": "UNVERIFIED"
+    },
+    {
+      "id": "SC-15",
+      "type": "scene_candidate",
+      "name": "裁决厅",
+      "status": "STAGING_CANDIDATE",
+      "level": "L3_candidate",
+      "map_eligible": false,
+      "source_ref": "674-291短名速查表（附件）",
+      "mapping_to_R": "UNVERIFIED"
+    },
+    {
+      "id": "SC-16",
+      "type": "scene_candidate",
+      "name": "哑区",
+      "status": "STAGING_CANDIDATE",
+      "level": "L3_candidate",
+      "map_eligible": false,
+      "source_ref": "674-291短名速查表（附件）",
+      "mapping_to_R": "UNVERIFIED"
+    },
+    {
+      "id": "SC-17",
+      "type": "scene_candidate",
+      "name": "记忆寄存廊",
+      "status": "STAGING_CANDIDATE",
+      "level": "L3_candidate",
+      "map_eligible": false,
+      "source_ref": "674-291短名速查表（附件）",
+      "mapping_to_R": "UNVERIFIED"
+    },
+    {
+      "id": "SC-18",
+      "type": "scene_candidate",
+      "name": "巨物迁徙改泊湾",
+      "status": "STAGING_CANDIDATE",
+      "level": "L3_candidate",
+      "map_eligible": false,
+      "source_ref": "674-291短名速查表（附件）",
+      "mapping_to_R": "UNVERIFIED"
+    },
+    {
+      "id": "O1",
+      "type": "organization",
+      "name": "钢铁教派",
+      "status": "CANDIDATE",
+      "region": "cyan",
+      "stance": "维护者：身体是设施，按规程维护即自由",
+      "W": null,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md"
+    },
+    {
+      "id": "O2",
+      "type": "organization",
+      "name": "佛教",
+      "status": "CANDIDATE",
+      "region": "red",
+      "stance": "无人有权：身体完整性是修行前提，僧侣自愿零植入",
+      "W": null,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md"
+    },
+    {
+      "id": "O3",
+      "type": "organization",
+      "name": "审判之庭",
+      "status": "CANDIDATE",
+      "region": "red",
+      "stance": "本人，但越界者受审：只审替别人决定身体",
+      "W": null,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md"
+    },
+    {
+      "id": "O4",
+      "type": "organization",
+      "name": "船队",
+      "status": "CANDIDATE",
+      "region": "red",
+      "stance": "本人：航线与身体一样，只走自己选的",
+      "W": null,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md"
+    },
+    {
+      "id": "O5",
+      "type": "organization",
+      "name": "生态共生",
+      "status": "CANDIDATE",
+      "region": "pink",
+      "stance": "双方：共生须两个生命都同意",
+      "W": null,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md"
+    },
+    {
+      "id": "O6",
+      "type": "organization",
+      "name": "青色商会",
+      "status": "CANDIDATE",
+      "region": "cyan",
+      "stance": "市场：接入权可以买，谁付费谁决定",
+      "W": null,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md"
+    },
+    {
+      "id": "O7",
+      "type": "organization",
+      "name": "塔脊集会",
+      "status": "CANDIDATE",
+      "region": "pink",
+      "stance": "术法与人双方自愿；十三席候选结构",
+      "W": null,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md"
+    },
+    {
+      "id": "F1",
+      "type": "force_system",
+      "name": "共证程序体系",
+      "status": "CANDIDATE",
+      "world_line": "lineA_isolated",
+      "scale": "全尺度",
+      "W": null,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "F2",
+      "type": "force_system",
+      "name": "静默档案诸城",
+      "status": "CANDIDATE",
+      "world_line": "lineA_isolated",
+      "scale": "城际",
+      "W": null,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "F3",
+      "type": "force_system",
+      "name": "调查队系统",
+      "status": "CANDIDATE",
+      "world_line": "unassigned",
+      "scale": "城市→边境",
+      "W": null,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "F4",
+      "type": "force_system",
+      "name": "返身门站管理",
+      "status": "CANDIDATE",
+      "world_line": "unassigned",
+      "scale": "城市制度层",
+      "W": null,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "F5",
+      "type": "force_system",
+      "name": "维护街工坊群（非结盟）",
+      "status": "CANDIDATE",
+      "world_line": "unassigned",
+      "scale": "街区",
+      "W": null,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "F6",
+      "type": "force_system",
+      "name": "城门识别体系",
+      "status": "CANDIDATE",
+      "world_line": "unassigned",
+      "scale": "城市门户",
+      "W": null,
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md"
+    },
+    {
+      "id": "T1",
+      "type": "world_threat",
+      "name": "梦变薄",
+      "status": "ACTIVE_SOURCE_CANDIDATE_TAG_CONFLICT",
+      "scope": "all",
+      "impact": "粉桶守夜人监测，人手不足",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md"
+    },
+    {
+      "id": "T2",
+      "type": "world_threat",
+      "name": "黑金意识化",
+      "status": "ACTIVE_SOURCE_CANDIDATE_TAG_CONFLICT",
+      "scope": "cyan_red",
+      "impact": "开采禁令无法完全阻止黑市",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md"
+    },
+    {
+      "id": "T3",
+      "type": "world_threat",
+      "name": "觉醒潮",
+      "status": "ACTIVE_SOURCE_CANDIDATE_TAG_CONFLICT",
+      "scope": "white",
+      "impact": "身份门站过载与定桶混乱",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md"
+    },
+    {
+      "id": "T4",
+      "type": "world_threat",
+      "name": "O6合同网",
+      "status": "ACTIVE_SOURCE_CANDIDATE_TAG_CONFLICT",
+      "scope": "red_white",
+      "impact": "接入合同网扩大替人决定的社会面积，O3闭决罪应对",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md"
+    },
+    {
+      "id": "T5",
+      "type": "world_threat",
+      "name": "活膜越界",
+      "status": "ACTIVE_SOURCE_CANDIDATE_TAG_CONFLICT",
+      "scope": "cyan_white",
+      "impact": "活膜进入维护街，O1排雾渠治标",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md"
+    },
+    {
+      "id": "T6",
+      "type": "world_threat",
+      "name": "翻身周期缩短",
+      "status": "ACTIVE_SOURCE_CANDIDATE_TAG_CONFLICT",
+      "scope": "pink_all",
+      "impact": "粉桶秘密档案监测",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md"
+    },
+    {
+      "id": "LLL-CHAR-001",
+      "type": "person_identity",
+      "name": "澈",
+      "status": "ROLE_INDEX_STAGING",
+      "region": "unassigned",
+      "world_sync": "UNASSIGNED",
+      "asset_status": "ASSET_UNVERIFIED",
+      "P": null,
+      "source_ref": "黎黎隆项目/03_角色/角色库/00_角色总索引.md"
+    },
+    {
+      "id": "LLL-CHAR-002",
+      "type": "person_identity",
+      "name": "洛维恩（工作名）",
+      "status": "ROLE_INDEX_STAGING",
+      "region": "unassigned",
+      "world_sync": "PARTIAL",
+      "asset_status": "ASSET_UNVERIFIED",
+      "P": null,
+      "source_ref": "黎黎隆项目/03_角色/角色库/00_角色总索引.md"
+    },
+    {
+      "id": "LLL-CHAR-003",
+      "type": "person_identity",
+      "name": "逃票魔法学徒",
+      "status": "ROLE_INDEX_STAGING",
+      "region": "unassigned",
+      "world_sync": "PARTIAL",
+      "asset_status": "ASSET_UNVERIFIED",
+      "P": null,
+      "source_ref": "黎黎隆项目/03_角色/角色库/00_角色总索引.md"
+    },
+    {
+      "id": "LLL-CHAR-004",
+      "type": "person_identity",
+      "name": "青色路域勘察员",
+      "status": "ROLE_INDEX_STAGING",
+      "region": "cyan",
+      "world_sync": "PARTIAL",
+      "asset_status": "ASSET_UNVERIFIED",
+      "P": null,
+      "source_ref": "黎黎隆项目/03_角色/角色库/00_角色总索引.md"
+    },
+    {
+      "id": "VISUAL_POOL_HNSNPC",
+      "type": "visual_candidate_pool",
+      "name": "H/N/S/NPC视觉候选池",
+      "status": "CANDIDATE_REGISTRY",
+      "count": 86,
+      "ids": "H01-H30;N01-N30;S01-S19;NPC-01-NPC-07",
+      "is_person_identity": false,
+      "rule": "视觉候选编号不是LLL-CHAR稳定主ID，不得由头像推断职业/组织/十元"
+    },
+    {
+      "id": "GALLERY_SNAPSHOT_20261130",
+      "type": "asset_inventory_snapshot",
+      "name": "298角色素材图库快照",
+      "status": "EVIDENCE_SNAPSHOT",
+      "gallery_records": 2064,
+      "unique_sha256": 1309,
+      "missing_assets": 0,
+      "gallery_cards": 1388,
+      "pending_attribution": 936,
+      "entity_count": 279,
+      "entities_with_images": 269,
+      "core_entities": 13,
+      "visual_slots": 86,
+      "undetermined_batch": 180,
+      "undetermined_with_images": 170,
+      "warning": "不同数字的统计对象不同，不得互相替代或求和",
+      "source_ref": "Linear 674-298 最新回执（2026-11-30）"
+    }
+  ],
+  "edges": [
+    {
+      "id": "E-G1-R-01",
+      "from": "G1",
+      "to": "R-01",
+      "type": "contains",
+      "status": "FROZEN_STRUCTURE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-G1-R-02",
+      "from": "G1",
+      "to": "R-02",
+      "type": "contains",
+      "status": "FROZEN_STRUCTURE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-G1-R-03",
+      "from": "G1",
+      "to": "R-03",
+      "type": "contains",
+      "status": "FROZEN_STRUCTURE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-G1-R-04",
+      "from": "G1",
+      "to": "R-04",
+      "type": "contains",
+      "status": "FROZEN_STRUCTURE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-G1-R-05",
+      "from": "G1",
+      "to": "R-05",
+      "type": "contains",
+      "status": "FROZEN_STRUCTURE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-G1-R-06",
+      "from": "G1",
+      "to": "R-06",
+      "type": "contains",
+      "status": "FROZEN_STRUCTURE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-G1-R-07",
+      "from": "G1",
+      "to": "R-07",
+      "type": "contains",
+      "status": "FROZEN_STRUCTURE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-G1-R-08",
+      "from": "G1",
+      "to": "R-08",
+      "type": "contains",
+      "status": "FROZEN_STRUCTURE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-G1-R-09",
+      "from": "G1",
+      "to": "R-09",
+      "type": "contains",
+      "status": "FROZEN_STRUCTURE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-G1-R-10",
+      "from": "G1",
+      "to": "R-10",
+      "type": "contains",
+      "status": "FROZEN_STRUCTURE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-G2-R-11",
+      "from": "G2",
+      "to": "R-11",
+      "type": "contains",
+      "status": "FROZEN_STRUCTURE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-G2-R-12",
+      "from": "G2",
+      "to": "R-12",
+      "type": "contains",
+      "status": "FROZEN_STRUCTURE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-G2-R-13",
+      "from": "G2",
+      "to": "R-13",
+      "type": "contains",
+      "status": "FROZEN_STRUCTURE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-G2-R-14",
+      "from": "G2",
+      "to": "R-14",
+      "type": "contains",
+      "status": "FROZEN_STRUCTURE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-G2-R-15",
+      "from": "G2",
+      "to": "R-15",
+      "type": "contains",
+      "status": "FROZEN_STRUCTURE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-G2-R-16",
+      "from": "G2",
+      "to": "R-16",
+      "type": "contains",
+      "status": "FROZEN_STRUCTURE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-G2-R-17",
+      "from": "G2",
+      "to": "R-17",
+      "type": "contains",
+      "status": "FROZEN_STRUCTURE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-G5-R17",
+      "from": "G5",
+      "to": "R-17",
+      "type": "attached_to_extension",
+      "status": "CANDIDATE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+      "notes": "埋骨之地暂挂R-17延伸段，不新增R-18"
+    },
+    {
+      "id": "E-O1-O6",
+      "from": "O1",
+      "to": "O6",
+      "type": "conflicts_over_access_and_maintenance_pricing",
+      "status": "CANDIDATE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-O3-O6",
+      "from": "O3",
+      "to": "O6",
+      "type": "conflicts_over_closed_decision",
+      "status": "CANDIDATE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-O4-O6",
+      "from": "O4",
+      "to": "O6",
+      "type": "trade_cooperation_and_competition",
+      "status": "CANDIDATE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-O3-O2",
+      "from": "O3",
+      "to": "O2",
+      "type": "jurisdiction_exclusion_and_shelter",
+      "status": "CANDIDATE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-O5-O1",
+      "from": "O5",
+      "to": "O1",
+      "type": "conflicts_over_living_membrane_maintainability",
+      "status": "CANDIDATE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-O5-O2",
+      "from": "O5",
+      "to": "O2",
+      "type": "alliance_and_debate",
+      "status": "CANDIDATE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-O7-O6",
+      "from": "O7",
+      "to": "O6",
+      "type": "competes_over_magic_registry",
+      "status": "CANDIDATE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-O1O6-GATE",
+      "from": "O1",
+      "to": "O6",
+      "type": "co_manage_return_and_identity_gate",
+      "status": "CANDIDATE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-T1-watch",
+      "from": "T1",
+      "to": "O5",
+      "type": "monitored_by",
+      "status": "CANDIDATE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md",
+      "notes": "O5/粉桶守夜人监测"
+    },
+    {
+      "id": "E-T2-O1",
+      "from": "T2",
+      "to": "O1",
+      "type": "disrupts_maintainability",
+      "status": "CANDIDATE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-T2-O6",
+      "from": "T2",
+      "to": "O6",
+      "type": "feeds_black_market_extraction",
+      "status": "CANDIDATE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-T3-gate",
+      "from": "T3",
+      "to": "F6",
+      "type": "overloads",
+      "status": "CANDIDATE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-T4-O6",
+      "from": "T4",
+      "to": "O6",
+      "type": "expands_contract_network",
+      "status": "CANDIDATE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-T4-O3",
+      "from": "T4",
+      "to": "O3",
+      "type": "triggers_closed_decision_cases",
+      "status": "CANDIDATE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-T5-O1",
+      "from": "T5",
+      "to": "O1",
+      "type": "handled_by_drainage_channel",
+      "status": "CANDIDATE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md",
+      "notes": ""
+    },
+    {
+      "id": "E-T6-O5",
+      "from": "T6",
+      "to": "O5",
+      "type": "monitored_by_secret_archive",
+      "status": "CANDIDATE",
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md",
+      "notes": ""
+    }
+  ],
+  "registries": {
+    "visual_candidate_pool": {
+      "ref": "VISUAL_POOL_HNSNPC",
+      "count": 86,
+      "ranges": [
+        "H01-H30",
+        "N01-N30",
+        "S01-S19",
+        "NPC-01-NPC-07"
+      ],
+      "stable_person_ids": false
+    },
+    "gallery_snapshot": {
+      "ref": "GALLERY_SNAPSHOT_20261130",
+      "different_denominators": true
+    },
+    "scene_slot_legacy": {
+      "count": 9,
+      "source": "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+      "slots": [
+        "旧城",
+        "学校（魔法/旧式）",
+        "医院（维修所性质）",
+        "公会",
+        "黑市",
+        "贫民区",
+        "塔顶",
+        "旅馆",
+        "理发店/快递公司"
+      ]
+    },
+    "character_index_snapshot": {
+      "indexed_stable_people": 4,
+      "source": "黎黎隆项目/03_角色/角色库/00_角色总索引.md"
+    },
+    "local_298_core_handoff": {
+      "reported_core_count": 13,
+      "ids_not_yet_fully_handed_off": true,
+      "conflict_with_remote_role_index": true
+    }
+  },
+  "event_proposals": [
+    {
+      "id": "EVP-291-001",
+      "status": "WORLD_PROPOSAL",
+      "chain": {
+        "role_ref": "H06（视觉候选，不是稳定角色身份）",
+        "organization_ref": "O1",
+        "scene_refs": [
+          "R-01",
+          "SC-05"
+        ],
+        "event": "年检季发现黑市不可拆接口：上报会使当事人被拒绝维护，不上报则违反教派年检纪律。"
+      },
+      "sources": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md"
+      ]
+    },
+    {
+      "id": "EVP-291-002",
+      "status": "WORLD_PROPOSAL",
+      "chain": {
+        "role_slots": [
+          "O6契约员（现有人物库标记为空位）",
+          "O3庭判官/书记员（现有人物库标记为空位）"
+        ],
+        "organization_refs": [
+          "O6",
+          "O3"
+        ],
+        "scene_refs": [
+          "SC-13",
+          "SC-15"
+        ],
+        "event": "商会以断供或扣配额逼迫某人接受身体接入；审判之庭按“闭决”边界审查。"
+      },
+      "sources": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md"
+      ]
+    },
+    {
+      "id": "EVP-291-003",
+      "status": "WORLD_PROPOSAL",
+      "chain": {
+        "role_ref": "CH-014 晞棠（旧CH引用；未映射为LLL-CHAR）",
+        "organization_ref": "O5",
+        "scene_ref": "SC-17",
+        "event": "记忆寄存廊出现一段含死者画面的寄存记忆：它是寄存者留下的遗言，还是活膜正在替他记忆？"
+      },
+      "sources": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md"
+      ]
+    },
+    {
+      "id": "EVP-291-004",
+      "status": "WORLD_PROPOSAL",
+      "chain": {
+        "role_ref": "S09赤罩主角（S视觉候选，身份待确认）",
+        "organization_ref": "O4",
+        "scene_refs": [
+          "SC-02",
+          "SC-14"
+        ],
+        "event": "船员离船后第三次要求返回：离船权保护无理由离开，但是否保护反复返回成为船队内部边界事件。"
+      },
+      "sources": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "id": "GAP-291-001",
+      "topic": "Canvas authority routing",
+      "detail": "世界Agent索引/知识库指向00_世界观发散树.canvas；项目总索引仍列黎黎隆_世界观总纲_v2.0.canvas。两者节点/边数量不同，未声明supersedes。"
+    },
+    {
+      "id": "GAP-291-002",
+      "topic": "L3 scene slots",
+      "detail": "正式地域表为9个泛场景槽位；短名表为SC-01..SC-18（SC-11空号）且STAGING。需逐个映射L2并去重，不能把短名表直接升级。"
+    },
+    {
+      "id": "GAP-291-003",
+      "topic": "O/F status and hierarchy",
+      "detail": "O1-O7与F1-F6均候选；F1/F2隔离于线A；不得把分类关系误画成行政隶属。"
+    },
+    {
+      "id": "GAP-291-004",
+      "topic": "Character identity handoff",
+      "detail": "远端角色总索引只列LLL-CHAR-001..004且均未完成素材核验；298回执报13核心实体，但完整身份/素材交接包未到。"
+    },
+    {
+      "id": "GAP-291-005",
+      "topic": "Asset denominator mismatch",
+      "detail": "2064图库记录、1309唯一SHA、1388图卡、936待归属、279实体、269有图等是不同统计对象。"
+    },
+    {
+      "id": "GAP-291-006",
+      "topic": "Metric scale migration",
+      "detail": "旧世界影响力1-10与新W1-1000并存；保留旧值，禁止直接换算。"
+    },
+    {
+      "id": "GAP-291-007",
+      "topic": "Threat status metadata",
+      "detail": "威胁清单v0.1 frontmatter写ACTIVE且tags含CANDIDATE，T1-T6状态需二审。"
+    },
+    {
+      "id": "GAP-291-008",
+      "topic": "World seven layers vs G1-G7",
+      "detail": "七层构成（表/水/膜/骨/金/梦/门）与L1编号G1-G7是两套轴，不能一一对应。"
+    },
+    {
+      "id": "GAP-291-009",
+      "topic": "Canvas layout gate",
+      "detail": "现有00_世界观发散树.canvas为77节点/122边/0 group；布局Skill 1.6.4要求语义分组审计，当前不做自动重排，等待342/UI与本地Obsidian实屏。"
+    }
+  ],
+  "next_route": {
+    "291": "继续补资源/产业/生活/职业层与G/R/SC映射；完成来源冲突二审后再回写Canon。",
+    "298": "提供13核心身份/素材对账包，按LLL-CHAR稳定ID，不把视觉候选自动转正。",
+    "342": "消费本JSON同一ID/关系源，做组织/场景层级视图；不改世界设定。",
+    "354": "只消费经确认的事件关系；四条EVP先保持WORLD_PROPOSAL。"
+  }
+}
