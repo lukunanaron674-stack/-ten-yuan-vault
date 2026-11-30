@@ -74,7 +74,10 @@
         }
       },
       "scoring_note": "Analyst baseline only; component ratings are judgments, not an objective formula. Re-score after role/scene evidence and story tests.",
-      "story_exposure_value": null
+      "story_exposure_value": null,
+      "method_source": "15-总思路/世界观体量G与世界影响W_双标尺_跨作品比较_20261116.md",
+      "reference_band": "G301-500: city-level multi-organization society; G501-700: multi-city regional social network",
+      "band_interpretation": "460 is a design-coverage candidate in the city-level multi-organization band; it is not a story-exposure score or frozen Canon."
     },
     "W": {
       "scale": "1-1000",
@@ -92,7 +95,8 @@
       },
       "interval_note": "These are evidence-sensitivity ranges, not statistical confidence intervals.",
       "no_evidence_value": null,
-      "current_org_scores": "NOT_SCORED: O1-O7 and F1-F6 remain candidates; do not assign numeric W without evidence of operating reach."
+      "current_org_scores": "NOT_SCORED: O1-O7 and F1-F6 remain candidates; do not assign numeric W without evidence of operating reach.",
+      "method_source": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R23_世界影响体量W1-1000候选评分总表_20261115.md"
     },
     "P": {
       "scale": "1-1000",
@@ -107,7 +111,7 @@
     },
     "legacy_world_impact_1_10": {
       "status": "PRESERVE",
-      "source": "Existing green/red/pink world canons and WORLD_GOVERNANCE_PROTOCOL",
+      "source": "Existing green/red/pink world canons and WORLD_GOVERNANCE_PROTOCOL; 黎黎隆项目/20_Agent系统/04_协议/WORLD_GOVERNANCE_PROTOCOL.md",
       "conversion_to_W": "NONE",
       "note": "Old 1-10 impact scale is an ordinal regional scale; do not multiply by 100 or auto-map."
     },
@@ -1295,5 +1299,11 @@
     "298": "提供13核心身份/素材对账包，按LLL-CHAR稳定ID，不把视觉候选自动转正。",
     "342": "消费本JSON同一ID/关系源，做组织/场景层级视图；不改世界设定。",
     "354": "只消费经确认的事件关系；四条EVP先保持WORLD_PROPOSAL。"
-  }
+  },
+  "source_references": [
+    "15-总思路/世界观体量G与世界影响W_双标尺_跨作品比较_20261116.md",
+    "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R23_世界影响体量W1-1000候选评分总表_20261115.md",
+    "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R24_全组织世界体量树_终局整合阅读版_20261115.md",
+    "黎黎隆项目/20_Agent系统/04_协议/WORLD_GOVERNANCE_PROTOCOL.md"
+  ]
 }
