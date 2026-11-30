@@ -140,19 +140,11 @@
       "scene_id_conflict": "06正式地域表摘要声称L3×9；正文表格8行/若拆分末行则10个场所；291短名表列SC-01..SC-18共18个编号，其中SC-11空号、17个有名。三套口径未对齐，SC编号全部保持STAGING，不升格。"
     },
     "organization_tree": {
-      "levels": [
-        "active region classification",
-        "O1-O7 organization candidates",
-        "F1-F6 force-system candidates",
-        "resource/industry/lifestyle/occupation layers"
+      "views": [
+        "O1-O7组织登记视图",
+        "F1-F6势力登记视图"
       ],
-      "rule": "Region-to-organization is social_classification, not territorial containment. O and F are separate registries; do not invent a top-level government or force hierarchy.",
-      "negative_space": [
-        "kingdom/empire/royalty",
-        "cross-national merchant guild",
-        "military group",
-        "religious inquisition"
-      ]
+      "rule": "O与F是并列编号轴，不互相包含；区域到O/F只做分类/关联，不自动形成行政隶属。资源/产业/生活/职业是后续社会层，不作为O/F的默认子级。"
     },
     "person_tree": {
       "stable_id": "LLL-CHAR-###",
@@ -166,6 +158,33 @@
         "asset_status"
       ],
       "visual_candidate_pool": "H/N/S/NPC is not a stable person identity and cannot be merged into CH or LLL-CHAR without the registered identity and asset audit."
+    },
+    "parallel_axes": {
+      "status": "PRESERVE_PARALLEL_AXES",
+      "axes": {
+        "L": "空间轴：L1 G1-G7 / L2 R-01-R-17 / L3 SC候选",
+        "F": "势力轴：F1-F6，独立于组织轴",
+        "O": "组织轴：O1-O7",
+        "T": "威胁轴：T1-T6，跨空间/组织/角色影响",
+        "character": "角色轴：CH/NPC/S/H/N/LLL-CHAR，身份规则独立"
+      },
+      "cross_axes": [
+        "五桶",
+        "P00五色视觉系统",
+        "十元"
+      ],
+      "upper_name": {
+        "status": "UNRESOLVED",
+        "options": [
+          "世界条目",
+          "关联对象"
+        ],
+        "note": "历史用户回执明确正本没有统一上位名；名称未拍板，不在本轮定名。"
+      }
+    },
+    "threat_axis": {
+      "ids": "T1-T6",
+      "rule": "T是独立威胁轴，可跨区域、组织、势力和人物产生影响，不归入O组织树或L空间树。"
     }
   },
   "nodes": [
@@ -571,9 +590,21 @@
       "name": "钢铁教派",
       "status": "CANDIDATE",
       "region": "cyan",
-      "stance": "维护者：身体是设施，按规程维护即自由",
+      "stance": "组织主十元ZX、次NZ；对外扩张侵占并将世界纳入自身体系，对内真诚友善、爱护成员。旧可拆卸教义与不可逆基因层钢铁化/青色化存在未裁冲突。",
       "W": null,
-      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md"
+      "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+      "ten_yuan_primary": "ZX",
+      "ten_yuan_secondary": "NZ",
+      "ten_yuan_scope": "ORGANIZATION_ONLY",
+      "ten_yuan_status": "USER_CONFIRMED_FOR_WORKING_USE",
+      "world_goal": "expand, occupy and assimilate the world into its own system",
+      "internal_ethos": "sincere care, kindness and love toward its own members",
+      "open_canon_conflict": "OPEN_CANON_CONFLICT_O1_REVERSIBILITY: old rule says all modifications must be detachable; gene-level steelification/cyanization may be irreversible.",
+      "source_refs": [
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
+        "黎黎隆项目/01_世界观/07_三色组织与人物关系发散/O1_钢铁教派_组织十元与H3表达_20261009_STAGING.md",
+        "Linear 674-291 user-confirmed comment 2026-10-08"
+      ]
     },
     {
       "id": "O2",
@@ -801,7 +832,8 @@
       "count": 86,
       "ids": "H01-H30;N01-N30;S01-S19;NPC-01-NPC-07",
       "is_person_identity": false,
-      "rule": "视觉候选编号不是LLL-CHAR稳定主ID，不得由头像推断职业/组织/十元"
+      "rule": "视觉候选编号不是LLL-CHAR稳定主ID，不得由头像推断职业/组织/十元",
+      "notes": "H/N/S/NPC编号池；H06有独立角色参考节点，但不因此成为LLL-CHAR。"
     },
     {
       "id": "GALLERY_SNAPSHOT_20261130",
@@ -823,6 +855,22 @@
       "source_ref": "Linear 674-298 最新回执（2026-11-30）",
       "unresolved_asset_paths": 0,
       "entities_without_images": 10
+    },
+    {
+      "id": "H06",
+      "type": "character_reference",
+      "name": "钢铁教派主教",
+      "status": "H_SERIES_CHARACTER_REFERENCE_NOT_LLL_CHAR",
+      "region": "cyan",
+      "organization_ref": "O1",
+      "ten_yuan_primary": "ZN",
+      "ten_yuan_secondary": "XN",
+      "ten_yuan_scope": "CHARACTER_ONLY",
+      "ten_yuan_change": "NO_CHANGE",
+      "historical_role_label": "接口复核员（旧档历史称谓，不作为现行身份）",
+      "asset_status": "NOT_AUDITED_IN_THIS_TURN",
+      "source_ref": "黎黎隆项目/01_世界观/07_三色组织与人物关系发散/O1_钢铁教派_组织十元与H3表达_20261009_STAGING.md",
+      "warning": "H06角色十元与O1组织十元严格分离；H06不得映射或覆盖LLL-CHAR稳定主ID。"
     }
   ],
   "edges": [
@@ -1122,6 +1170,24 @@
       "status": "CANDIDATE",
       "source_ref": "黎黎隆项目/01_世界观/00_设定整理_20260925/11_巨物关系_世界构成_威胁_黑金_v0.1.md",
       "notes": ""
+    },
+    {
+      "id": "E-H06-O1",
+      "from": "H06",
+      "to": "O1",
+      "type": "belongs_to",
+      "status": "USER_CONFIRMED_FOR_WORKING_USE",
+      "source_ref": "黎黎隆项目/01_世界观/07_三色组织与人物关系发散/O1_钢铁教派_组织十元与H3表达_20261009_STAGING.md",
+      "notes": "H06现行身份=钢铁教派主教；个人十元ZN/XN不改。"
+    },
+    {
+      "id": "E-H06-HPOOL",
+      "from": "H06",
+      "to": "VISUAL_POOL_HNSNPC",
+      "type": "indexed_in_visual_candidate_registry",
+      "status": "REGISTRY_REFERENCE",
+      "source_ref": "黎黎隆项目/03_角色/角色库/00_角色总索引.md",
+      "notes": "H系列编号不等于LLL-CHAR稳定主ID。"
     }
   ],
   "registries": {
@@ -1171,18 +1237,19 @@
       "id": "EVP-291-001",
       "status": "WORLD_PROPOSAL",
       "chain": {
-        "role_ref": "H06（视觉候选，不是稳定角色身份）",
+        "role_ref": "H06钢铁教派主教（H系列角色编号；未映射为LLL-CHAR；具体参与年检事件待核）",
         "organization_ref": "O1",
         "scene_refs": [
           "R-01",
           "SC-05"
         ],
-        "event": "年检季发现黑市不可拆接口：上报会使当事人被拒绝维护，不上报则违反教派年检纪律。"
+        "event": "年检季，一名成员的黑市不可拆接口触发旧规程；O1内部对成员真诚照料，却仍执行组织边界。该事件同时检验组织对内NZ之爱与对外ZX扩张、旧可拆卸教义与不可逆基因钢铁化之间的OPEN_CANON_CONFLICT，不预先裁定冲突。"
       },
       "sources": [
         "黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md",
         "黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md",
-        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md"
+        "黎黎隆项目/01_世界观/00_设定整理_20260925/13_人物库_按桶组织索引_v0.1.md",
+        "黎黎隆项目/01_世界观/07_三色组织与人物关系发散/O1_钢铁教派_组织十元与H3表达_20261009_STAGING.md"
       ]
     },
     {
@@ -1292,6 +1359,16 @@
       "id": "GAP-291-010",
       "topic": "L3 scene slot count mismatch",
       "detail": "06文件摘要L3×9、正文8行/拆末行10个场所、短名表18编号/17个有名，必须逐条映射后才能冻结。"
+    },
+    {
+      "id": "GAP-291-011",
+      "topic": "Parallel axis upper name",
+      "detail": "2026-10-07用户回执确认正本没有统一上位名，L/F/O/T/角色是并行轴；‘世界条目’与‘关联对象’仅为候选名称，尚未拍板。"
+    },
+    {
+      "id": "GAP-291-012",
+      "topic": "O1 confirmed organization core and reversibility conflict",
+      "detail": "O1组织级十元ZX主/NZ次及对外扩张、对内爱护成员已由用户确认；H06个人ZN/XN不变。旧‘必须可拆卸’与基因层不可逆钢铁化/青色化冲突保持OPEN_CANON_CONFLICT。旧H06接口复核员称谓为历史，不作现行身份。"
     }
   ],
   "next_route": {
