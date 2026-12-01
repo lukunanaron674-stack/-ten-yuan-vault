@@ -1,0 +1,280 @@
+{
+ "nodes": [
+  {
+   "id": "banner",
+   "type": "text",
+   "text": "# 291｜世界体量树 · 问题状态树\n\n**2026-12-01 · 树二（体量树×三树×事件链）**\n\n问题起点：344 段角色已建档，但「人 → 组织 → 区域 → 事件 → 可拍故事 → H3 出片」只跑通到「事件写出来」，**没有一条真实出片**。\n\n本轮判定：Q11 卡在「原 S04 首帧几何不成立」。",
+   "x": 0,
+   "y": 0,
+   "width": 2080,
+   "height": 190,
+   "color": "5"
+  },
+  {
+   "id": "h1",
+   "type": "text",
+   "text": "## ① 结构｜树可信吗",
+   "x": 0,
+   "y": 210,
+   "width": 480,
+   "height": 80,
+   "color": "6"
+  },
+  {
+   "id": "h2",
+   "type": "text",
+   "text": "## ② 事件｜拍得成吗",
+   "x": 560,
+   "y": 210,
+   "width": 480,
+   "height": 80,
+   "color": "6"
+  },
+  {
+   "id": "h3",
+   "type": "text",
+   "text": "## ③ 出片｜现在能跑吗",
+   "x": 1120,
+   "y": 210,
+   "width": 480,
+   "height": 80,
+   "color": "6"
+  },
+  {
+   "id": "h4",
+   "type": "text",
+   "text": "## ④ 边界｜坑位与规则",
+   "x": 1680,
+   "y": 210,
+   "width": 480,
+   "height": 80,
+   "color": "6"
+  },
+  {
+   "id": "q10",
+   "type": "text",
+   "text": "### Q10｜三树可信吗\n\n121 节点 / 123 边。\n\n**过**：重复主ID 0、悬空边 0、自环 0、包含成环 0。\n\n**不够**：31/123 条边没有 ID；18 个孤立节点；36 次来源写成自然语言。\n\n→ 够生成事件，**不够当稳定正本**。",
+   "x": 0,
+   "y": 310,
+   "width": 480,
+   "height": 300,
+   "color": "1"
+  },
+  {
+   "id": "audit",
+   "type": "text",
+   "text": "### 审计硬结果（脚本可复跑）\n\n孤立 18 个：\n- world_structure 7→4 连通（G3 断裂带 / G4 雾与未知区 / G7 七色浮陆）\n- scene_candidate 19→10 连通（SC-01/03/06/07/08/09/10/11/18 九格未挂区域）\n- person_identity 4→1（澈 / 洛维恩 / 逃票学徒）\n- F3 调查队 · T6 翻身周期 · GALLERY 快照\n\n**纪律：不造边。** 只补 `unresolved_relation_ledger`，逐条写「为什么现在没边」。",
+   "x": 0,
+   "y": 660,
+   "width": 480,
+   "height": 340,
+   "color": "2"
+  },
+  {
+   "id": "f1",
+   "type": "text",
+   "text": "**证据**\n\n`_291/audit_291_tree.py`\n`_291/audit_291_tree_report.txt`\n`_291/tree_origin_main.json`\n\n参数化路径，可直接对其他树 JSON 跑。",
+   "x": 0,
+   "y": 1040,
+   "width": 480,
+   "height": 280,
+   "color": "6"
+  },
+  {
+   "id": "q11",
+   "type": "text",
+   "text": "### Q11｜事件拍得成吗\n\nR10 判原 S04 = `SOURCE_GEOMETRY_RISK`：\n\nP3 门槛上站的**是主教本人**，身后信众被门扇切到只剩上半身与兜帽。\n\n**不是机位问题，是画里没有那个信众。**",
+   "x": 560,
+   "y": 310,
+   "width": 480,
+   "height": 300,
+   "color": "1"
+  },
+  {
+   "id": "fix",
+   "type": "text",
+   "text": "### 293 门禁｜本地结案\n\n五件资产 SHA 逐字节全中台账：\n- 母板 `941daa3f…d0c729`\n- P3 `469a387d…8e98c4`\n- P4 `34de1d31…c2bde`\n\n173 审核链已落账（96c8bc90 终审 / 62c0db04 取格），无需重问用户。\n\n**A 路 = CLOSED_EMPTY**：现有已审资产内 0 张「信众全身 + 门槛两侧」。阻塞方是端C 新图，不是 293 回执。",
+   "x": 560,
+   "y": 660,
+   "width": 480,
+   "height": 340,
+   "color": "2"
+  },
+  {
+   "id": "f2",
+   "type": "text",
+   "text": "**证据**\n\n`00_总览/291_三树结构审计_H06P3P4资产实证_20261201.md`\n\n本地路径：\n`…/03_审核数据/173/derived/H06_back_cell3.jpg`\n`…/H06_back_cell4.jpg`",
+   "x": 560,
+   "y": 1040,
+   "width": 480,
+   "height": 280,
+   "color": "6"
+  },
+  {
+   "id": "q12",
+   "type": "text",
+   "text": "### Q12｜现在能跑吗\n\n**不能。**\n\n4080:8188 在线（ComfyUI 0.45.3 / 64G RAM），但 `queue_running` 非空 —— 正被 LibTV 任务占用。\n\n296 A_READY 未回。本轮 0 job、0 出片。",
+   "x": 1120,
+   "y": 310,
+   "width": 480,
+   "height": 300,
+   "color": "1"
+  },
+  {
+   "id": "nx",
+   "type": "text",
+   "text": "### 唯一 NX｜B 路一镜可读性\n\nP4（`34de1d31…c2bde`）单镜 ~124f / 24fps。\n\n五条验收按**空间关系可读**判，不按十元证明判：\n1. 重心改变 + 脚部接地\n2. 手臂在人群与坠落之间形成阻挡\n3. ≥2 名可辨成员同步俯身\n4. 无新增人/构件、无切镜\n5. 删危险或删响应后仍只读出「宣讲」→ 返 286",
+   "x": 1120,
+   "y": 660,
+   "width": 480,
+   "height": 340,
+   "color": "3"
+  },
+  {
+   "id": "f3",
+   "type": "text",
+   "text": "**排队顺序**\n\n① 等 queue_running 空\n② 296 出 A_READY\n③ 286 冻结唯一 READY 包\n④ 216 只跑这一短块\n⑤ 173 人工看片\n\nB 草案不当 READY。",
+   "x": 1120,
+   "y": 1040,
+   "width": 480,
+   "height": 280,
+   "color": "6"
+  },
+  {
+   "id": "pit",
+   "type": "text",
+   "text": "### 坑位\n\n1. **中文叙述与图不符**：R10 写「拦住身后成员」，P4 里群体在**前下方**。以英文 prompt 与实图为准。\n2. **293 四个选格 notes 全写 `CELL_3`**，按 notes 取 P4 会拿错，须按文件名。\n3. **version 全 UNKNOWN**，建议填 `sha8:34de1d31`。\n4. 非路径来源 36 次，机器不可解析。",
+   "x": 1680,
+   "y": 310,
+   "width": 480,
+   "height": 300,
+   "color": "3"
+  },
+  {
+   "id": "read",
+   "type": "text",
+   "text": "### 阅读规则\n\n- 正本只读，新增走 STAGING\n- 候选不自动进 Canon\n- 无证据不造边，标 UNKNOWN\n- 未渲染不算完成，只有分镜稿也不算\n- 每轮只做一组，不同时开其他组织",
+   "x": 1680,
+   "y": 660,
+   "width": 480,
+   "height": 340,
+   "color": "5"
+  },
+  {
+   "id": "chain",
+   "type": "text",
+   "text": "### R01–R10 已做\n\nR01 基线 → R02 采集 → R03 三树 → R04 缺口 → R05 体量 → R06 交付 → R07 职业/事件域 → R08 红粉流动 → R09 事件试点图 → R10 实读 173 图。\n\n⚠️ 全在 `origin/main`；本地工作树**没有 `黎黎隆项目/世界观/` 目录**，本地这条线未推送。",
+   "x": 1680,
+   "y": 1040,
+   "width": 480,
+   "height": 280,
+   "color": "6"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e-b-q10",
+   "fromNode": "banner",
+   "toNode": "q10",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-b-q11",
+   "fromNode": "banner",
+   "toNode": "q11",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-b-q12",
+   "fromNode": "banner",
+   "toNode": "q12",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-q10-audit",
+   "fromNode": "q10",
+   "toNode": "audit",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": "机检"
+  },
+  {
+   "id": "e-audit-f1",
+   "fromNode": "audit",
+   "toNode": "f1",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-q11-fix",
+   "fromNode": "q11",
+   "toNode": "fix",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": "本地实证"
+  },
+  {
+   "id": "e-fix-f2",
+   "fromNode": "fix",
+   "toNode": "f2",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-q12-nx",
+   "fromNode": "q12",
+   "toNode": "nx",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": "唯一可推进"
+  },
+  {
+   "id": "e-nx-f3",
+   "fromNode": "nx",
+   "toNode": "f3",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-audit-pit",
+   "fromNode": "audit",
+   "toNode": "pit",
+   "fromSide": "right",
+   "toSide": "left",
+   "label": "缺陷来源"
+  },
+  {
+   "id": "e-fix-pit",
+   "fromNode": "fix",
+   "toNode": "pit",
+   "fromSide": "right",
+   "toSide": "left",
+   "label": "看图纠错"
+  },
+  {
+   "id": "e-nx-read",
+   "fromNode": "nx",
+   "toNode": "read",
+   "fromSide": "right",
+   "toSide": "left",
+   "label": "受约束于"
+  },
+  {
+   "id": "e-read-chain",
+   "fromNode": "read",
+   "toNode": "chain",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  }
+ ]
+}

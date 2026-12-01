@@ -1,0 +1,93 @@
+==============================================================
+674-291 三树结构校验
+file      : tree_origin_main.json
+status    : STAGING_R09_H06_PILOT_GRAPH_UPDATED
+schema    : LLL_WORLD_SCALE_TREE/0.1
+snapshot  : 2026-12-01 / source_main_commit=b612ffedab02012e1921453a29adb1f6f39f85d5
+nodes     : 121
+edges     : 123
+==============================================================
+[1] 重复节点ID        : 0 
+[2] 边ID 缺失/重复     : 缺 31 / 重 0 
+      missing-id: SEED-CYAN-01 -> CY-KEEP-02 (derived_from_system)
+      missing-id: SEED-CYAN-02 -> CY-KEEP-03 (derived_from_system)
+      missing-id: SEED-CYAN-03 -> CY-KEEP-04 (derived_from_system)
+      missing-id: SEED-CYAN-04 -> CY-KEEP-06 (derived_from_system)
+      missing-id: SEED-RED-01 -> RED-06 (derived_from_system)
+      missing-id: SEED-RED-02 -> RED-12 (derived_from_system)
+      missing-id: SEED-PINK-01 -> PINK-11 (derived_from_system)
+      missing-id: SEED-PINK-02 -> PINK-07 (derived_from_system)
+      missing-id: EVP-291-001 -> H06 (candidate_role_reference)
+      missing-id: EVP-291-001 -> O1 (involves_organization)
+      missing-id: EVP-291-001 -> R-01 (candidate_occurs_in_region)
+      missing-id: EVP-291-001 -> SC-05 (candidate_occurs_at_scene)
+      missing-id: EVP-291-002 -> SLOT-EVP-291-002-A (requires_actor_slot)
+      missing-id: EVP-291-002 -> SLOT-EVP-291-002-B (requires_actor_slot)
+      missing-id: EVP-291-002 -> O6 (involves_organization)
+      missing-id: EVP-291-002 -> O3 (involves_organization)
+      missing-id: EVP-291-002 -> SC-13 (candidate_occurs_at_scene)
+      missing-id: EVP-291-002 -> SC-15 (candidate_occurs_at_scene)
+      missing-id: EVP-291-003 -> SLOT-EVP-291-003-A (requires_actor_slot)
+      missing-id: EVP-291-003 -> O5 (involves_organization)
+      missing-id: EVP-291-003 -> SC-17 (candidate_occurs_at_scene)
+      missing-id: EVP-291-004 -> SLOT-EVP-291-004-A (requires_actor_slot)
+      missing-id: EVP-291-004 -> O4 (involves_organization)
+      missing-id: EVP-291-004 -> SC-02 (candidate_occurs_at_scene)
+      missing-id: EVP-291-004 -> SC-14 (candidate_occurs_at_scene)
+      missing-id: H06 -> SC-CAND-H06-001 (candidate_associated_with_scene)
+      missing-id: O1 -> SC-CAND-H06-001 (candidate_uses_local_scene)
+      missing-id: EVP-291-005 -> H06 (candidate_participant)
+      missing-id: EVP-291-005 -> O1 (involves_organization)
+      missing-id: EVP-291-005 -> SC-CAND-H06-001 (candidate_occurs_at_scene)
+      missing-id: EVP-291-005 -> SLOT-EVP-291-005-A (requires_actor_slot)
+[3] 悬空边            : 0
+[4] 自环              : 0 
+[5] 包含关系成环      : 0 
+[6] 孤立节点          : 18
+      G3                       world_structure        CANON                          断裂带（旧桥残迹）
+      G4                       world_structure        CANON                          雾与未知区
+      G7                       world_structure        ISOLATED_LINE_C                七色浮陆
+      SC-01                    scene_candidate        STAGING_CANDIDATE              白骨营地·骨环广场
+      SC-03                    scene_candidate        STAGING_CANDIDATE              黑金渗口
+      SC-06                    scene_candidate        STAGING_CANDIDATE              门站带
+      SC-07                    scene_candidate        STAGING_CANDIDATE              共鸣庭
+      SC-08                    scene_candidate        STAGING_CANDIDATE              北缘雾路
+      SC-09                    scene_candidate        STAGING_CANDIDATE              生态边缘
+      SC-10                    scene_candidate        STAGING_CANDIDATE              东裂隙带
+      SC-11                    scene_candidate        UNUSED_RESERVED                None
+      SC-18                    scene_candidate        STAGING_CANDIDATE              巨物迁徙改泊湾
+      F3                       force_system           CANDIDATE                      调查队系统
+      T6                       world_threat           ACTIVE_SOURCE_CANDIDATE_TAG_CONFLICT 翻身周期缩短
+      LLL-CHAR-001             person_identity        ROLE_INDEX_STAGING             澈
+      LLL-CHAR-002             person_identity        ROLE_INDEX_STAGING             洛维恩（工作名）
+      LLL-CHAR-003             person_identity        ROLE_INDEX_STAGING             逃票魔法学徒
+      GALLERY_SNAPSHOT_20261130 asset_inventory_snapshot EVIDENCE_SNAPSHOT              298角色素材图库快照
+[7] 各类型关系覆盖:
+      world_system              31 /  31 连通
+      scene_candidate           19 /  10 连通  <-- 有孤立
+      geography_region          17 /  17 连通
+      occupation_seed            8 /   8 连通
+      world_structure            7 /   4 连通  <-- 有孤立
+      organization               7 /   7 连通
+      force_system               6 /   5 连通  <-- 有孤立
+      world_threat               6 /   5 连通  <-- 有孤立
+      event_proposal             5 /   5 连通
+      event_actor_slot           5 /   5 连通
+      person_identity            4 /   1 连通  <-- 有孤立
+      world_region               3 /   3 连通
+      visual_candidate_pool      1 /   1 连通
+      asset_inventory_snapshot   1 /   0 连通  <-- 有孤立
+      character_reference        1 /   1 连通
+[8] source_ref 回落本地: 命中 7 / 缺失 4 / 非路径 7
+      MISS     x30  黎黎隆项目/世界观/红色世界观/README.md
+      MISS     x28  黎黎隆项目/世界观/粉色世界设定/README.md
+      MISS     x20  黎黎隆项目/世界观/青色世界观/青色世界观正本.md
+      MISS     x5   黎黎隆项目/05_故事/事件试点/LLL_TY_EVENT_PILOT_001_门槛上的一人_STAGING_20261130.md
+      NONPATH  x18  674-291短名速查表（附件）
+      NONPATH  x5   黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md；Linear 674-291 短名速查表附件（2026-10-08）
+      NONPATH  x4   674-291 event proposal
+      NONPATH  x3   Linear 674-291 短名速查表附件（2026-10-08）
+      NONPATH  x1   Linear 674-291 user-confirmed comment 2026-10-08
+      NONPATH  x1   Linear 674-298 最新回执（2026-11-30）
+      NONPATH  x1   黎黎隆项目/01_世界观/00_设定整理_20260925/08_六组织设定_v0.1.md；黎黎隆项目/01_世界观/00_设定整理_20260925/06_正式地域与势力表_v0.1.md
+==============================================================
