@@ -322,6 +322,102 @@
    "width": 2080,
    "height": 220,
    "color": "6"
+  },
+  {
+   "id": "style-head",
+   "type": "text",
+   "text": "## ⑥ 风格修复｜Q13 建筑语言脱靶\n\nQ11-b 的 4 张不是「缺房间」，是**风格全错**（现代矩形板墙+维护缝+机房语言）。\n\n根因四条：① prompt 全是零件词、零轮廓词；② `clean color masses` 把厚涂洗平；③ 拿已污染的 A03 当参考图自我强化；④ 完全没用 P00 五色。\n\n修法：回到 `场景氛围概念背景_常用描述词_v1.0` + R6 冻结稿 + P00，纯文生图，撤掉「门」这个概念。",
+   "x": 0,
+   "y": 2180,
+   "width": 2080,
+   "height": 150,
+   "color": "1"
+  },
+  {
+   "id": "st-img-0",
+   "type": "file",
+   "file": "黎黎隆项目/00_总览/291_风格变体_20261201/A03_V1d_bone_cavity_candidate_00001_.png",
+   "x": 0,
+   "y": 2360,
+   "width": 470,
+   "height": 264
+  },
+  {
+   "id": "st-txt-0",
+   "type": "text",
+   "text": "**V1d 肋骨腔**\n\n中上：肋端一短一长一开岔。肋骨排太密像柱廊",
+   "x": 0,
+   "y": 2650,
+   "width": 470,
+   "height": 130,
+   "color": "3"
+  },
+  {
+   "id": "st-img-1",
+   "type": "file",
+   "file": "黎黎隆项目/00_总览/291_风格变体_20261201/A03_V2d_root_burrow_candidate_00001_.png",
+   "x": 500,
+   "y": 2360,
+   "width": 470,
+   "height": 264
+  },
+  {
+   "id": "st-txt-1",
+   "type": "text",
+   "text": "**V2d 活体根穴**\n\n最佳：巨根绞成洞，根压弯成下坠弧+根瘤堵角",
+   "x": 500,
+   "y": 2650,
+   "width": 470,
+   "height": 130,
+   "color": "2"
+  },
+  {
+   "id": "st-img-2",
+   "type": "file",
+   "file": "黎黎隆项目/00_总览/291_风格变体_20261201/A03_V3d_no_frame_shell_candidate_00001_.png",
+   "x": 1000,
+   "y": 2360,
+   "width": 470,
+   "height": 264
+  },
+  {
+   "id": "st-txt-2",
+   "type": "text",
+   "text": "**V3d 螺旋壳腔**\n\n最佳：壳缘内卷后断开，左右错开半层，上沿是斜的",
+   "x": 1000,
+   "y": 2650,
+   "width": 470,
+   "height": 130,
+   "color": "2"
+  },
+  {
+   "id": "st-img-3",
+   "type": "file",
+   "file": "黎黎隆项目/00_总览/291_风格变体_20261201/A03_V4d_fracture_span_candidate_00001_.png",
+   "x": 1500,
+   "y": 2360,
+   "width": 470,
+   "height": 264
+  },
+  {
+   "id": "st-txt-3",
+   "type": "text",
+   "text": "**V4d 断裂断面**\n\n弱：层叠结构像砌块墙+工字钢，矮而空",
+   "x": 1500,
+   "y": 2650,
+   "width": 470,
+   "height": 130,
+   "color": "1"
+  },
+  {
+   "id": "style-law",
+   "type": "text",
+   "text": "### 两条新硬规律\n\n**A｜题面里有「门」，H3 必画矩形门框。** V2c 直接给科幻舱门。负面词写满也压不住 —— 问题不在负面，在题面。撤掉「门」、改成「结构在中央收拢留出的不规则空隙」后一次成功。\n\n**B｜构图必须量化。** 「巨大门洞」会压过「宽占三分之一」。要写 `central one-third / bottom third / corners cropped`。与上一轮「参考图管取景」同族：**机位和尺度只能用量和参考图给，修饰语无效。**\n\n反面样本留框：V1c 石枕门 / V2c 科幻舱门 / V3c 金属框 / V4c 骨质框。不得复用。",
+   "x": 0,
+   "y": 2820,
+   "width": 2080,
+   "height": 230,
+   "color": "6"
   }
  ],
  "edges": [
@@ -436,6 +532,14 @@
    "fromSide": "bottom",
    "toSide": "top",
    "label": "补缺图"
+  },
+  {
+   "id": "e-scene-style",
+   "fromNode": "scene-head",
+   "toNode": "style-head",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": "风格不对，回退重做"
   }
  ]
 }
