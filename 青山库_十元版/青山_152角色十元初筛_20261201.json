@@ -1,0 +1,4464 @@
+{
+  "schema": "qsfe-role-screen-v1",
+  "issue": "674-354",
+  "date": "2026-12-01",
+  "scope": "R47已有152角色全员摘要级初筛；非逐章复读、非长期主次定核、非独立复审",
+  "source_blob": "7416ca1b4f860cc81e9cc0b634511205193bbdbb",
+  "method": "AG11 20261122：主次须跨两阶段至少三次有代价自主选择；既有九人WAIT优先；只读原著资产；局部标签仅沙盒假设，不自动执行L2",
+  "stats": {
+    "total": 152,
+    "unique": 152,
+    "local_candidates": 57,
+    "wait": 95,
+    "stable_locked": 0,
+    "legacy_review": 9
+  },
+  "people": [
+    {
+      "id": "QSP-0001",
+      "name": "陈迹",
+      "source_summary": "东宫右司卫的既有任职被章节提及；卷入寻粮、调查、冲突及后期报纸印发",
+      "source_chapters": [
+        259,
+        260,
+        262,
+        263,
+        393,
+        847
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 259,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者259假戏真做_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 260,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者260寻粮_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 262,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者262道歉_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 263,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者263胡将军有请_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 393,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者393_五猖兵马_正文核证_20261115.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 847,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R24_E036_作者846-848_金陵晚报印刷发行运营链补证_20261117.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "ZX",
+          "hypothesis": "反抗、突破或对抗的局部机制"
+        },
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        },
+        {
+          "ten_yuan": "ZN",
+          "hypothesis": "自主选择或尊重他人选择的竞争解释"
+        },
+        {
+          "ten_yuan": "NZ",
+          "hypothesis": "照料、保护或支持的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "沿用R09重开排序，不得恢复ZX主元；四元是互斥竞争与局部解释。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": true,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0002",
+      "name": "张夏",
+      "source_summary": "被白龙提出招揽，未接受；曾公开维护陈迹",
+      "source_chapters": [
+        259,
+        262,
+        263,
+        393
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 259,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者259假戏真做_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 262,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者262道歉_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 263,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者263胡将军有请_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 393,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者393_五猖兵马_正文核证_20261115.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "NZ",
+          "hypothesis": "照料、保护或支持的局部机制"
+        },
+        {
+          "ten_yuan": "ZN",
+          "hypothesis": "自主选择或尊重他人选择的竞争解释"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0003",
+      "name": "白龙",
+      "source_summary": "自述统筹假降引敌计划并现场命令三名潜伏观察者；密谍司职衔待补证",
+      "source_chapters": [
+        259
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 259,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者259假戏真做_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0004",
+      "name": "周遊",
+      "source_summary": "边军指挥层人物；被白龙描述为假降计划参与者（按其陈述）",
+      "source_chapters": [
+        259
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 259,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者259假戏真做_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0005",
+      "name": "李玄",
+      "source_summary": "带领羽林军寻粮、向太子奏请处分齐斟酌并获批准",
+      "source_chapters": [
+        260,
+        262,
+        263
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 260,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者260寻粮_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 262,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者262道歉_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 263,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者263胡将军有请_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        },
+        {
+          "ten_yuan": "XZ",
+          "hypothesis": "风险、防备或受威胁的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": true,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0006",
+      "name": "齐斟酌",
+      "source_summary": "羽林军副指挥使后被贬伍长；与陈迹发生争执冲突",
+      "source_chapters": [
+        260,
+        262,
+        263,
+        393
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 260,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者260寻粮_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 262,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者262道歉_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 263,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者263胡将军有请_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 393,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者393_五猖兵马_正文核证_20261115.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "继承AG11结阵现场功能，不由争执推稳定元。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": true,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0007",
+      "name": "陈礼钦",
+      "source_summary": "参与寻粮纪律劝告，并向王贵作家内差遣",
+      "source_chapters": [
+        260,
+        262,
+        263
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 260,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者260寻粮_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 262,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者262道歉_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 263,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者263胡将军有请_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        },
+        {
+          "ten_yuan": "XZ",
+          "hypothesis": "风险、防备或受威胁的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "继承AG11风险劝阻解释，动机未证。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": true,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0008",
+      "name": "陈问宗",
+      "source_summary": "参加寻粮；拒绝替李玄迫使陈迹原谅",
+      "source_chapters": [
+        260,
+        262,
+        263
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 260,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者260寻粮_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 262,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者262道歉_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 263,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者263胡将军有请_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "ZN",
+          "hypothesis": "自主选择或尊重他人选择的竞争解释"
+        },
+        {
+          "ten_yuan": "ZX",
+          "hypothesis": "反抗、突破或对抗的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0009",
+      "name": "王贵",
+      "source_summary": "陈家随行家仆，受陈礼钦差遣调粮；代表陈家询问军粮",
+      "source_chapters": [
+        260,
+        263
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 260,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者260寻粮_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 263,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者263胡将军有请_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0010",
+      "name": "小满",
+      "source_summary": "就张夏维护陈迹的言语作出回应；与陈迹同行关系待详核",
+      "source_chapters": [
+        263
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 263,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者263胡将军有请_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0011",
+      "name": "徐术",
+      "source_summary": "钦天监副监正；曾拒绝张夏求授行官门径（回忆）",
+      "source_chapters": [
+        259
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 259,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者259假戏真做_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0012",
+      "name": "张铮",
+      "source_summary": "263章参与粮食对话；393章列为人物；具体身份须回原文校勘",
+      "source_chapters": [
+        263,
+        393
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 263,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者263胡将军有请_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 393,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者393_五猖兵马_正文核证_20261115.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0013",
+      "name": "太子（姓名未核）",
+      "source_summary": "监督寻粮并批准军纪处分；不得自动合并到张铮",
+      "source_chapters": [
+        260,
+        262,
+        263,
+        393
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 260,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者260寻粮_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 262,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者262道歉_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 263,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者263胡将军有请_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        },
+        {
+          "chapter": 393,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者393_五猖兵马_正文核证_20261115.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "Z",
+          "hypothesis": "坚持或主动推进的局部竞争解释"
+        },
+        {
+          "ten_yuan": "ZN",
+          "hypothesis": "自主选择或尊重他人选择的竞争解释"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "继承AG11拒绝撤离等旧样本，仅竞争。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": true,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0014",
+      "name": "周旷",
+      "source_summary": "曾任五军营，失官后在福王身边护卫；万岁军招揽未成",
+      "source_chapters": [
+        393
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 393,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者393_五猖兵马_正文核证_20261115.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0015",
+      "name": "周怀瑾",
+      "source_summary": "历史人物；护驾事迹有茶馆民间版本，周家门径名称恢复有章内叙述",
+      "source_chapters": [
+        393
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 393,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者393_五猖兵马_正文核证_20261115.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0016",
+      "name": "福王",
+      "source_summary": "与周旷有现场护卫、社交接触；王爵是身份而非独立组织",
+      "source_chapters": [
+        393
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 393,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者393_五猖兵马_正文核证_20261115.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0017",
+      "name": "羊羊",
+      "source_summary": "提议周旷、陈迹加入万岁军；仅证明招揽意向",
+      "source_chapters": [
+        393
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 393,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者393_五猖兵马_正文核证_20261115.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0018",
+      "name": "廖先生",
+      "source_summary": "毒箭出现时发出保护太子的现场指令",
+      "source_chapters": [
+        393
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 393,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者393_五猖兵马_正文核证_20261115.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "NZ",
+          "hypothesis": "照料、保护或支持的局部机制"
+        },
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0019",
+      "name": "宁朝太祖（未核姓名）",
+      "source_summary": "章内开国战事叙述与门径更名批复关联人物",
+      "source_chapters": [
+        393
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 393,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者393_五猖兵马_正文核证_20261115.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0020",
+      "name": "北魏皇帝（未核姓名）",
+      "source_summary": "茶馆版本涉及的历史皇帝；不得当作当前在位者",
+      "source_chapters": [
+        393
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 393,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者393_五猖兵马_正文核证_20261115.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0021",
+      "name": "小五",
+      "source_summary": "龙门客栈伙计，告知陈迹一早离开并评论粮食争议",
+      "source_chapters": [
+        262
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 262,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者262道歉_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "履职与带路不足以推个人元，保持旧WAIT。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": true,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0022",
+      "name": "刘成",
+      "source_summary": "自称漕帮吕爷手下，实际负责雕版印报、组织发行与收款",
+      "source_chapters": [
+        847
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 847,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R24_E036_作者846-848_金陵晚报印刷发行运营链补证_20261117.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0023",
+      "name": "吕爷",
+      "source_summary": "刘成称其为所从属的漕帮人物，尚未独立直接核验其职衔",
+      "source_chapters": [
+        847
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 847,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R24_E036_作者846-848_金陵晚报印刷发行运营链补证_20261117.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0024",
+      "name": "姚安",
+      "source_summary": "既有R24证据指其委托季氏一方筹办、刊印报纸；法定产权未证",
+      "source_chapters": [
+        847
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 847,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R24_E036_作者846-848_金陵晚报印刷发行运营链补证_20261117.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0025",
+      "name": "胡将军（姓名未核）",
+      "source_summary": "边军甲士代其向陈迹转达邀约，身份和邀约目的待核",
+      "source_chapters": [
+        263
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 263,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者263胡将军有请_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0026",
+      "name": "郑继业",
+      "source_summary": "R24证据指其在作者814章被任为中军都督府指挥使",
+      "source_chapters": [
+        814
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 814,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R24_全组织世界体量树_终局整合阅读版_20261115.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0027",
+      "name": "宝丰斋老板（未具名）",
+      "source_summary": "向白龙请罪并接受返回无念山指令，店铺产权归属未证",
+      "source_chapters": [
+        259
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 259,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者259假戏真做_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0028",
+      "name": "裁缝铺老板娘（未具名）",
+      "source_summary": "向白龙请罪并接受返回无念山指令，店铺产权归属未证",
+      "source_chapters": [
+        259
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 259,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者259假戏真做_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0029",
+      "name": "街口打更人（未具名）",
+      "source_summary": "向白龙请罪并接受返回无念山指令，雇佣及组织隶属待核",
+      "source_chapters": [
+        259
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 259,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R05_作者259假戏真做_20261114.md",
+          "basis": "已有逐章采矿记录，不等于本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0030",
+      "name": "羊放",
+      "source_summary": "战时为保护羊羊挡下骨箭，当场死亡；不推断其家属、职位或生前完整履历",
+      "source_chapters": [
+        394
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 394,
+          "title": "百夫长",
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者394_百夫长_正文核证_20261115.md",
+          "primary_mirror_url": "https://czbooks.net/n/s6ojkc/hj67poja?chapterNumber=399",
+          "basis": "GitHub既有组织采矿章证记录；本轮未重新取得出版原章全文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "NZ",
+          "hypothesis": "照料、保护或支持的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "挡箭已付死亡代价，NZ保护候选；单次不能定长期。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0031",
+      "name": "羊贤",
+      "source_summary": "战时为保护羊羊挡下骨箭，当场死亡；不推断其家属、职位或生前完整履历",
+      "source_chapters": [
+        394
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 394,
+          "title": "百夫长",
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者394_百夫长_正文核证_20261115.md",
+          "primary_mirror_url": "https://czbooks.net/n/s6ojkc/hj67poja?chapterNumber=399",
+          "basis": "GitHub既有组织采矿章证记录；本轮未重新取得出版原章全文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "NZ",
+          "hypothesis": "照料、保护或支持的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "挡箭已付死亡代价，NZ保护候选；单次不能定长期。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0032",
+      "name": "封刀接骨五猖百夫长（未具名）",
+      "source_summary": "自述五路大军中小百夫长；带队追击陈迹并派游山捕猎小队追踪",
+      "source_chapters": [
+        394,
+        395
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 394,
+          "title": "百夫长",
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者394_百夫长_正文核证_20261115.md",
+          "primary_mirror_url": "https://czbooks.net/n/s6ojkc/hj67poja?chapterNumber=399",
+          "basis": "GitHub既有组织采矿章证记录；本轮未重新取得出版原章全文"
+        },
+        {
+          "chapter": 395,
+          "title": "幕后主使",
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者395_幕后主使_正文双源穷尽核证_20261115.md",
+          "primary_mirror_url": "https://czbooks.net/n/s6ojkc/hj6807of?chapterNumber=400",
+          "basis": "GitHub既有组织采矿章证记录；本轮未重新取得出版原章全文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0033",
+      "name": "游山捕猎五猖什长（未具名）",
+      "source_summary": "受指挥参与十名游山捕猎的追踪，判读断草及行迹；日常军籍未知",
+      "source_chapters": [
+        395
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 395,
+          "title": "幕后主使",
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者395_幕后主使_正文双源穷尽核证_20261115.md",
+          "primary_mirror_url": "https://czbooks.net/n/s6ojkc/hj6807of?chapterNumber=400",
+          "basis": "GitHub既有组织采矿章证记录；本轮未重新取得出版原章全文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0034",
+      "name": "梁氏",
+      "source_summary": "与陈家旧案相关，被陈迹怀疑；397章与陈礼治的保密/威胁直接对话有章证",
+      "source_chapters": [
+        395,
+        397
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 395,
+          "title": "幕后主使",
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者395_幕后主使_正文双源穷尽核证_20261115.md",
+          "primary_mirror_url": "https://czbooks.net/n/s6ojkc/hj6807of?chapterNumber=400",
+          "basis": "GitHub既有组织采矿章证记录；本轮未重新取得出版原章全文"
+        },
+        {
+          "chapter": 397,
+          "title": "灭口",
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_394-403_正文证据二次核证_20261115.md",
+          "primary_mirror_url": "https://czbooks.net/n/s6ojkc/hj680h7i?chapterNumber=402",
+          "basis": "GitHub既有组织采矿章证记录；本轮未重新取得出版原章全文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XZ",
+          "hypothesis": "风险、防备或受威胁的局部机制"
+        },
+        {
+          "ten_yuan": "X并Z",
+          "hypothesis": "排斥、胁迫或剥夺的局部竞争解释"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0035",
+      "name": "陈礼治",
+      "source_summary": "陈家二房相关人物；397章向府中主事下令追捕，并与梁氏谈及报仇与知情压力",
+      "source_chapters": [
+        395,
+        397
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 395,
+          "title": "幕后主使",
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者395_幕后主使_正文双源穷尽核证_20261115.md",
+          "primary_mirror_url": "https://czbooks.net/n/s6ojkc/hj6807of?chapterNumber=400",
+          "basis": "GitHub既有组织采矿章证记录；本轮未重新取得出版原章全文"
+        },
+        {
+          "chapter": 397,
+          "title": "灭口",
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_394-403_正文证据二次核证_20261115.md",
+          "primary_mirror_url": "https://czbooks.net/n/s6ojkc/hj680h7i?chapterNumber=402",
+          "basis": "GitHub既有组织采矿章证记录；本轮未重新取得出版原章全文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        },
+        {
+          "ten_yuan": "X并Z",
+          "hypothesis": "排斥、胁迫或剥夺的局部竞争解释"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0036",
+      "name": "小和尚",
+      "source_summary": "396章与小满在陈府共同生活/劳动，遭追击并获张黎协助脱身；对行官门径自述不作组织证明",
+      "source_chapters": [
+        395,
+        396
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 395,
+          "title": "幕后主使",
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者395_幕后主使_正文双源穷尽核证_20261115.md",
+          "primary_mirror_url": "https://czbooks.net/n/s6ojkc/hj6807of?chapterNumber=400",
+          "basis": "GitHub既有组织采矿章证记录；本轮未重新取得出版原章全文"
+        },
+        {
+          "chapter": 396,
+          "title": "六壬",
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者396_六壬_正文核证_20261115.md",
+          "primary_mirror_url": "https://czbooks.net/n/s6ojkc/hj6807oi?chapterNumber=401",
+          "basis": "GitHub既有组织采矿章证记录；本轮未重新取得出版原章全文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0037",
+      "name": "张黎",
+      "source_summary": "自称黄山道庭首徒；驾车使用术法救小满和小和尚，救援已执行而后续安全未证",
+      "source_chapters": [
+        396
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 396,
+          "title": "六壬",
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者396_六壬_正文核证_20261115.md",
+          "primary_mirror_url": "https://czbooks.net/n/s6ojkc/hj6807oi?chapterNumber=401",
+          "basis": "GitHub既有组织采矿章证记录；本轮未重新取得出版原章全文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "NZ",
+          "hypothesis": "照料、保护或支持的局部机制"
+        },
+        {
+          "ten_yuan": "ZX",
+          "hypothesis": "反抗、突破或对抗的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0038",
+      "name": "张拙",
+      "source_summary": "小满拟求助的吏部衙门相关人物；398章接见陈问德并听取政治游说，未证结盟",
+      "source_chapters": [
+        396,
+        398
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 396,
+          "title": "六壬",
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者396_六壬_正文核证_20261115.md",
+          "primary_mirror_url": "https://czbooks.net/n/s6ojkc/hj6807oi?chapterNumber=401",
+          "basis": "GitHub既有组织采矿章证记录；本轮未重新取得出版原章全文"
+        },
+        {
+          "chapter": 398,
+          "title": "猎物与猎人",
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_394-403_正文证据二次核证_20261115.md",
+          "primary_mirror_url": "https://czbooks.net/n/s6ojkc/hj68105j?chapterNumber=403",
+          "basis": "GitHub既有组织采矿章证记录；本轮未重新取得出版原章全文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0039",
+      "name": "陈问德",
+      "source_summary": "拜访张拙并以齐陈联姻等政治条件游说其对付陈家大房；政治交易结果未证",
+      "source_chapters": [
+        398
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 398,
+          "title": "猎物与猎人",
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_394-403_正文证据二次核证_20261115.md",
+          "primary_mirror_url": "https://czbooks.net/n/s6ojkc/hj68105j?chapterNumber=403",
+          "basis": "GitHub既有组织采矿章证记录；本轮未重新取得出版原章全文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0040",
+      "name": "陈家二房主事（未具名）",
+      "source_summary": "397章向陈礼治报告并承接追捕安排；实际调动漕帮是否成功未证",
+      "source_chapters": [
+        397
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 397,
+          "title": "灭口",
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_394-403_正文证据二次核证_20261115.md",
+          "primary_mirror_url": "https://czbooks.net/n/s6ojkc/hj680h7i?chapterNumber=402",
+          "basis": "GitHub既有组织采矿章证记录；本轮未重新取得出版原章全文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0041",
+      "name": "陈府持山鬼花钱小厮（未具名）",
+      "source_summary": "与追捕小满和小和尚的陈府袭击者有关，持山鬼花钱召唤攻击；正式归属待核",
+      "source_chapters": [
+        396
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 396,
+          "title": "六壬",
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者396_六壬_正文核证_20261115.md",
+          "primary_mirror_url": "https://czbooks.net/n/s6ojkc/hj6807oi?chapterNumber=401",
+          "basis": "GitHub既有组织采矿章证记录；本轮未重新取得出版原章全文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0042",
+      "name": "廖忠（与廖先生待核同体）",
+      "source_summary": "太子随行秘密行动负责人；402章实际实施死士灭口；本轮不能证明与395章‘廖先生’同一人",
+      "source_chapters": [
+        401
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 401,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_394-403_正文证据二次核证_20261115.md",
+          "primary_mirror_url": "https://czbooks.net/n/s6ojkc/hj68198m?chapterNumber=406",
+          "basis": "R10组织实查片段；不等于此轮独立双源复核"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "X并Z",
+          "hypothesis": "排斥、胁迫或剥夺的局部竞争解释"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0043",
+      "name": "太子私人死士证人（未具名）",
+      "source_summary": "402章向廖忠陈述过去曾为太子行刺杀事，随后出现灭口行动；不把其口述旧案当司法证成",
+      "source_chapters": [
+        402
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 402,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_394-403_正文证据二次核证_20261115.md",
+          "primary_mirror_url": "https://czbooks.net/n/s6ojkc/hj681iie?chapterNumber=407",
+          "basis": "R10组织实查片段；不等于此轮独立双源复核"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0044",
+      "name": "宝猴",
+      "source_summary": "作为密谍司十二生肖成员与白龙现场调查香山",
+      "source_chapters": [
+        406
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 406,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者394-413_正文组织观察_20261115.md",
+          "basis": "已归档R10章节观察，非本轮全文复读"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0045",
+      "name": "玄蛇",
+      "source_summary": "密谍司生肖成员，参与406调查和411京仓搜查交涉",
+      "source_chapters": [
+        406
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 406,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者394-413_正文组织观察_20261115.md",
+          "basis": "已归档R10章节观察，非本轮全文复读"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0046",
+      "name": "陆氏（灯火东家）",
+      "source_summary": "灯火主持者，向胡三爷交代接班意向并与陈迹讨论庇护；未证接班执行",
+      "source_chapters": [
+        408
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 408,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者394-413_正文组织观察_20261115.md",
+          "basis": "已归档R10章节观察，非本轮全文复读"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "NZ",
+          "hypothesis": "照料、保护或支持的局部机制"
+        },
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0047",
+      "name": "胡三爷",
+      "source_summary": "灯火联系人，陆氏提出若自己身故由其接督主；继任未见发生",
+      "source_chapters": [
+        408
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 408,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者394-413_正文组织观察_20261115.md",
+          "basis": "已归档R10章节观察，非本轮全文复读"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0048",
+      "name": "苏舟",
+      "source_summary": "自述在灯火工作多年，所在据点有井下密室；作者213明确女刺客身份并自述为靖王复仇，214带伤藏陈府、挟持小满；与精怪操纵者是否同伙未证",
+      "source_chapters": [
+        409,
+        212,
+        213,
+        214,
+        215
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 409,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者394-413_正文组织观察_20261115.md",
+          "basis": "已归档R10章节观察，非本轮全文复读"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "ZX",
+          "hypothesis": "反抗、突破或对抗的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0049",
+      "name": "墓狗",
+      "source_summary": "陆氏转述墓狗发现十二卷古籍；本轮没有墓狗本人现场行动",
+      "source_chapters": [
+        412
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 412,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者394-413_正文组织观察_20261115.md",
+          "basis": "已归档R10章节观察，非本轮全文复读"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0050",
+      "name": "京仓万岁军千户（未具名）",
+      "source_summary": "与密谍司玄蛇一方就京仓搜查进行现场交涉；姓名职位未核",
+      "source_chapters": [
+        411
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 411,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R10_作者394-413_正文组织观察_20261115.md",
+          "basis": "已归档R10章节观察，非本轮全文复读"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0051",
+      "name": "林言初",
+      "source_summary": "羽林军仪仗时杀害王贵，后其他章节涉及调任五城兵马司",
+      "source_chapters": [
+        440
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 440,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R11_作者431-473_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "ZX",
+          "hypothesis": "反抗、突破或对抗的局部机制"
+        },
+        {
+          "ten_yuan": "X并Z",
+          "hypothesis": "排斥、胁迫或剥夺的局部竞争解释"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0052",
+      "name": "洪祖二",
+      "source_summary": "崇礼关老夜不收，组织队员边境救援与行动",
+      "source_chapters": [
+        445
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 445,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R11_作者431-473_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "NZ",
+          "hypothesis": "照料、保护或支持的局部机制"
+        },
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0053",
+      "name": "阿笙",
+      "source_summary": "少年边境同行者，与夜不收及陈迹涉及军功交易和协助",
+      "source_chapters": [
+        445
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 445,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R11_作者431-473_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0054",
+      "name": "张摆失",
+      "source_summary": "边关夜不收行动参与者，与洪祖二及阿笙开展边境接应",
+      "source_chapters": [
+        448
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 448,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R11_作者431-473_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0055",
+      "name": "姜显升",
+      "source_summary": "景朝外交使臣，指挥随行人员办理回报",
+      "source_chapters": [
+        460
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 460,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R11_作者431-473_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0056",
+      "name": "姜阙",
+      "source_summary": "姜显升随行者之一，受任务安排",
+      "source_chapters": [
+        461
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 461,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R11_作者431-473_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0057",
+      "name": "姜果",
+      "source_summary": "姜显升随行者之一，受任务安排",
+      "source_chapters": [
+        461
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 461,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R11_作者431-473_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0058",
+      "name": "姜显宗",
+      "source_summary": "景朝边镇节帅，参与皇权与边境军政议题",
+      "source_chapters": [
+        465
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 465,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R11_作者431-473_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0059",
+      "name": "离阳公主",
+      "source_summary": "景朝公主/外交人质议题当事人，参与跨境谈判",
+      "source_chapters": [
+        460
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 460,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R11_作者431-473_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0060",
+      "name": "皎兔",
+      "source_summary": "密谍司生肖成员，与云羊救援被追击人员；475章留字称曾救小满及小和尚",
+      "source_chapters": [
+        474
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 474,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R12_作者474-516_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "NZ",
+          "hypothesis": "照料、保护或支持的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0061",
+      "name": "云羊（生肖）",
+      "source_summary": "生肖成员参与对景朝捉生将作战，不能与羊羊自动合并",
+      "source_chapters": [
+        474
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 474,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R12_作者474-516_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0062",
+      "name": "周放",
+      "source_summary": "与洪祖二讨论山中战术及是否撤守同伴",
+      "source_chapters": [
+        477
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 477,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R12_作者474-516_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "NZ",
+          "hypothesis": "照料、保护或支持的局部机制"
+        },
+        {
+          "ten_yuan": "XZ",
+          "hypothesis": "风险、防备或受威胁的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0063",
+      "name": "姜琉仙",
+      "source_summary": "景朝女刀客，追击陈迹",
+      "source_chapters": [
+        479
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 479,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R12_作者474-516_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0064",
+      "name": "乌云",
+      "source_summary": "与陈迹谈内廷丧仪及后宫监视的情形",
+      "source_chapters": [
+        546
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 546,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R13_作者517-559_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XZ",
+          "hypothesis": "风险、防备或受威胁的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "继承AG11证词危险警报，仅时窗。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": true,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0065",
+      "name": "陈阁老（身份待核）",
+      "source_summary": "公开指定陈迹作为未来陈家宗祠主持者，官职与宗族两层分开",
+      "source_chapters": [
+        497
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 497,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R12_作者474-516_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0066",
+      "name": "陈序",
+      "source_summary": "陈府财产与盐号账册事务，陈迹安排家业时的重要参与者",
+      "source_chapters": [
+        508
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 508,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R12_作者474-516_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0067",
+      "name": "袍哥（个人称谓）",
+      "source_summary": "梅花渡接应人，参与报纸、侦查及秘密传讯；不能按称谓创建帮会",
+      "source_chapters": [
+        511
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 511,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R12_作者474-516_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        },
+        {
+          "ten_yuan": "NZ",
+          "hypothesis": "照料、保护或支持的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0068",
+      "name": "二刀（个人称谓）",
+      "source_summary": "梅花渡行动参与人，协助调查与捕捉潜伏人员",
+      "source_chapters": [
+        511
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 511,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R12_作者474-516_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0069",
+      "name": "齐昭宁",
+      "source_summary": "齐氏婚约与京城报纸舆论中的当事人；‘齐三小姐’称谓尚待同一核验",
+      "source_chapters": [
+        514
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 514,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R12_作者474-516_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0070",
+      "name": "十三（灯火成员）",
+      "source_summary": "受陆氏指令参与对景朝军情司司曹癸的行动",
+      "source_chapters": [
+        502
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 502,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R12_作者474-516_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0071",
+      "name": "景朝司曹癸（姓名未核）",
+      "source_summary": "景朝军情司司曹癸身份人物，和陆氏当面会谈并遭伏击",
+      "source_chapters": [
+        501
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 501,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R12_作者474-516_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0072",
+      "name": "林朝青",
+      "source_summary": "解烦卫相关人员，与白龙在陈问德拘押案件上发生争执",
+      "source_chapters": [
+        505
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 505,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R12_作者474-516_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "ZX",
+          "hypothesis": "反抗、突破或对抗的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0073",
+      "name": "林朝京",
+      "source_summary": "解烦卫/景朝军情司案件调查涉案人物，供述与讯问应分层",
+      "source_chapters": [
+        524
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 524,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R13_作者517-559_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0074",
+      "name": "沈野",
+      "source_summary": "陈迹调查的文昌书局涉谍嫌疑人之一，尚不能认定有罪",
+      "source_chapters": [
+        521
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 521,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R13_作者517-559_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0075",
+      "name": "梦鸡",
+      "source_summary": "密谍司十二生肖角色，参与对白龙拘捕对象的审讯",
+      "source_chapters": [
+        526
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 526,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R13_作者517-559_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0076",
+      "name": "囚鼠",
+      "source_summary": "无念山受训人员组织者，与生肖成员协调搜捕",
+      "source_chapters": [
+        527
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 527,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R13_作者517-559_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0077",
+      "name": "金猪",
+      "source_summary": "密谍司生肖成员，曾参与护送/交接与后续搜捕行动",
+      "source_chapters": [
+        499
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 499,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R12_作者474-516_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0078",
+      "name": "天马",
+      "source_summary": "生肖成员，与金猪一道处理护送交接任务",
+      "source_chapters": [
+        499
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 499,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R12_作者474-516_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0079",
+      "name": "吴恪之",
+      "source_summary": "武庙人物，与离阳公主谈山门及师承邀请",
+      "source_chapters": [
+        531
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 531,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R13_作者517-559_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0080",
+      "name": "羊旬",
+      "source_summary": "安南使团中的交趾布政使，参与使团进京活动",
+      "source_chapters": [
+        536
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 536,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R13_作者517-559_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0081",
+      "name": "吴秀",
+      "source_summary": "内廷具有调动女使、宫闱事务影响的人物",
+      "source_chapters": [
+        544
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 544,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R13_作者517-559_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0082",
+      "name": "薛贵妃",
+      "source_summary": "内廷妃嫔，卷入坤宁宫的关系制衡",
+      "source_chapters": [
+        544
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 544,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R13_作者517-559_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0083",
+      "name": "白鲤",
+      "source_summary": "宫廷身份与漕帮家属线索相关，遭限制行动并有营救安排",
+      "source_chapters": [
+        543
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 543,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R13_作者517-559_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XZ",
+          "hypothesis": "风险、防备或受威胁的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0084",
+      "name": "韩童",
+      "source_summary": "漕帮重要人物，554章被密谍司拘押，557章提出与白鲤亲属关系说法",
+      "source_chapters": [
+        540
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 540,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R13_作者517-559_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0085",
+      "name": "朱骁",
+      "source_summary": "漕帮内部重要人物，551章命人扣押陈迹盘问",
+      "source_chapters": [
+        541
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 541,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R13_作者517-559_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        },
+        {
+          "ten_yuan": "X并Z",
+          "hypothesis": "排斥、胁迫或剥夺的局部竞争解释"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0086",
+      "name": "徐希",
+      "source_summary": "尚衣监典簿，利用衣料调拨理由帮助白鲤试图出宫",
+      "source_chapters": [
+        543
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 543,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R13_作者517-559_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "NZ",
+          "hypothesis": "照料、保护或支持的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0087",
+      "name": "文云茉",
+      "source_summary": "韩童所称白鲤母亲；本轮仅掌握韩童公开供称",
+      "source_chapters": [
+        557
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 557,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R13_作者517-559_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0088",
+      "name": "祁公",
+      "source_summary": "三山会参与者，与漕帮交涉并参与白鲤营救交换",
+      "source_chapters": [
+        548
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 548,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R13_作者517-559_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "NZ",
+          "hypothesis": "照料、保护或支持的局部机制"
+        },
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0089",
+      "name": "杨仲",
+      "source_summary": "自称代表齐三小姐向陈迹转达谈判条件的人物",
+      "source_chapters": [
+        559
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 559,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R13_作者517-559_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0090",
+      "name": "周标",
+      "source_summary": "都察院巡按御史，凭驾帖查封梅花渡资产",
+      "source_chapters": [
+        559
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 559,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R13_作者517-559_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        },
+        {
+          "ten_yuan": "X并Z",
+          "hypothesis": "排斥、胁迫或剥夺的局部竞争解释"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0091",
+      "name": "王旬",
+      "source_summary": "张夏追述参与抵抗景朝的兵部郎中，报纸出现威胁信息",
+      "source_chapters": [
+        518
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 518,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R13_作者517-559_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0092",
+      "name": "齐三小姐（待核齐昭宁）",
+      "source_summary": "涉及陈迹的谈判条件与婚约，被杨仲作为委托方提及；与齐昭宁同一身份待核",
+      "source_chapters": [
+        558
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 558,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R13_作者517-559_正文组织初勘_20261115.md",
+          "basis": "已归档逐章初勘卡，非新一轮出版方正文逐字校对"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0093",
+      "name": "姜柴",
+      "source_summary": "在靖江围城期间部署水井值守、征粮与里甲排查，命令执行程度另核",
+      "source_chapters": [
+        776
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 776,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R19_作者775-817_分章核证_STAGING_20261115.md",
+          "basis": "原R19/R20整理单站章证和情境，非本次全章逐字复读"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        },
+        {
+          "ten_yuan": "XZ",
+          "hypothesis": "风险、防备或受威胁的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0094",
+      "name": "元杏",
+      "source_summary": "参与夜袭与战术协助，后决定赴景朝；个人行动与国籍不得混淆",
+      "source_chapters": [
+        782
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 782,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R19_作者775-817_分章核证_STAGING_20261115.md",
+          "basis": "原R19/R20整理单站章证和情境，非本次全章逐字复读"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "Z",
+          "hypothesis": "坚持或主动推进的局部竞争解释"
+        },
+        {
+          "ten_yuan": "ZX",
+          "hypothesis": "反抗、突破或对抗的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0095",
+      "name": "李思",
+      "source_summary": "被派去金陵协调盐帮与报业资源；是否收到援军与时间需核",
+      "source_chapters": [
+        788
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 788,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R19_作者775-817_分章核证_STAGING_20261115.md",
+          "basis": "原R19/R20整理单站章证和情境，非本次全章逐字复读"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0096",
+      "name": "黄阙",
+      "source_summary": "盐帮重要人物，自述带来援军，794章以事实权力调度巡逻和开粮",
+      "source_chapters": [
+        793
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 793,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R19_作者775-817_分章核证_STAGING_20261115.md",
+          "basis": "原R19/R20整理单站章证和情境，非本次全章逐字复读"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        },
+        {
+          "ten_yuan": "NZ",
+          "hypothesis": "照料、保护或支持的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0097",
+      "name": "吕七",
+      "source_summary": "漕帮行动人物，后在金陵参与刘成与陈迹的隐蔽接应",
+      "source_chapters": [
+        793
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 793,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R19_作者775-817_分章核证_STAGING_20261115.md",
+          "basis": "原R19/R20整理单站章证和情境，非本次全章逐字复读"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "NZ",
+          "hypothesis": "照料、保护或支持的局部机制"
+        },
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0098",
+      "name": "陈屿",
+      "source_summary": "与陈迹讨论海上商贸及利益安排，实际交易结果未证",
+      "source_chapters": [
+        804
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 804,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R19_作者775-817_分章核证_STAGING_20261115.md",
+          "basis": "原R19/R20整理单站章证和情境，非本次全章逐字复读"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0099",
+      "name": "王植",
+      "source_summary": "海上商贸与武装船队负责人，讨论海贸条件；是否执行需核",
+      "source_chapters": [
+        804
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 804,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R19_作者775-817_分章核证_STAGING_20261115.md",
+          "basis": "原R19/R20整理单站章证和情境，非本次全章逐字复读"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0100",
+      "name": "胡钧业",
+      "source_summary": "召集商号掌柜拟结港股联盟，随后参与盐引市场压力决策",
+      "source_chapters": [
+        811
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 811,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R19_作者775-817_分章核证_STAGING_20261115.md",
+          "basis": "原R19/R20整理单站章证和情境，非本次全章逐字复读"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0101",
+      "name": "王长真",
+      "source_summary": "兵部人物，携中军都督府兵马行动，820章押解时遭袭",
+      "source_chapters": [
+        813
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 813,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R19_作者775-817_分章核证_STAGING_20261115.md",
+          "basis": "原R19/R20整理单站章证和情境，非本次全章逐字复读"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0102",
+      "name": "张宁",
+      "source_summary": "黄山道庭方面人员，赴朝天宫传达宗教处分和追索法箓要求",
+      "source_chapters": [
+        817
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 817,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R19_作者775-817_分章核证_STAGING_20261115.md",
+          "basis": "原R19/R20整理单站章证和情境，非本次全章逐字复读"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0103",
+      "name": "青牛",
+      "source_summary": "被张宁宣称奉上尊之令追索的人物；去留与处分结果待核",
+      "source_chapters": [
+        818
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 818,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R20_作者818-860_分章核证_STAGING_20261115.md",
+          "basis": "原R19/R20整理单站章证和情境，非本次全章逐字复读"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0104",
+      "name": "季家掌柜（未具名）",
+      "source_summary": "姚安指示的季氏刊印经营执行者；法律产权、其个人代号未核",
+      "source_chapters": [
+        821
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 821,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R20_作者818-860_分章核证_STAGING_20261115.md",
+          "basis": "原R19/R20整理单站章证和情境，非本次全章逐字复读"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0105",
+      "name": "徐崇义",
+      "source_summary": "徐家金融和盐引账务压力中的人物，具体审批权待查",
+      "source_chapters": [
+        827
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 827,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R20_作者818-860_分章核证_STAGING_20261115.md",
+          "basis": "原R19/R20整理单站章证和情境，非本次全章逐字复读"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0106",
+      "name": "董遮",
+      "source_summary": "与姚安、漕帮等情报和江湖关系相关人物，后参与吕七的接触和交易提案",
+      "source_chapters": [
+        832
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 832,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R20_作者818-860_分章核证_STAGING_20261115.md",
+          "basis": "原R19/R20整理单站章证和情境，非本次全章逐字复读"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0107",
+      "name": "陆阳",
+      "source_summary": "武庙山长，公开向黄山道庭问剑，后邀请惊蛰守护武庙",
+      "source_chapters": [
+        839
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 839,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R20_作者818-860_分章核证_STAGING_20261115.md",
+          "basis": "原R19/R20整理单站章证和情境，非本次全章逐字复读"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "ZX",
+          "hypothesis": "反抗、突破或对抗的局部机制"
+        },
+        {
+          "ten_yuan": "NZ",
+          "hypothesis": "照料、保护或支持的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0108",
+      "name": "使徒子",
+      "source_summary": "黄山道庭人物，举办普天大醮与迎接武庙山长的行为相关",
+      "source_chapters": [
+        840
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 840,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R20_作者818-860_分章核证_STAGING_20261115.md",
+          "basis": "原R19/R20整理单站章证和情境，非本次全章逐字复读"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0109",
+      "name": "惊蛰",
+      "source_summary": "受陆阳邀请守护武庙并作个人首肯，官署化职务未证",
+      "source_chapters": [
+        843
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 843,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R20_作者818-860_分章核证_STAGING_20261115.md",
+          "basis": "原R19/R20整理单站章证和情境，非本次全章逐字复读"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "NZ",
+          "hypothesis": "照料、保护或支持的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0110",
+      "name": "南风",
+      "source_summary": "在金陵带人围捕报纸发售点，具体授权来源另核",
+      "source_chapters": [
+        847
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 847,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R20_作者818-860_分章核证_STAGING_20261115.md",
+          "basis": "原R19/R20整理单站章证和情境，非本次全章逐字复读"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        },
+        {
+          "ten_yuan": "X并Z",
+          "hypothesis": "排斥、胁迫或剥夺的局部竞争解释"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0111",
+      "name": "郑舟",
+      "source_summary": "被吕七与刘成提及的漕帮四梁八柱内部派系相关人物，856开篇有动员",
+      "source_chapters": [
+        848
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 848,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R20_作者818-860_分章核证_STAGING_20261115.md",
+          "basis": "原R19/R20整理单站章证和情境，非本次全章逐字复读"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0112",
+      "name": "陈淮北",
+      "source_summary": "被提及为漕帮四梁八柱派系人物，856开篇参与漕工动员",
+      "source_chapters": [
+        848
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 848,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R20_作者818-860_分章核证_STAGING_20261115.md",
+          "basis": "原R19/R20整理单站章证和情境，非本次全章逐字复读"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0113",
+      "name": "成胤",
+      "source_summary": "白鲤疑认为姚安一方后发现实际身份为成胤；本章仅首分页材料",
+      "source_chapters": [
+        855
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 855,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_R20_作者818-860_分章核证_STAGING_20261115.md",
+          "basis": "章节首分页或目录旁证，仅可记录已见事实"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0114",
+      "name": "姚太医",
+      "source_summary": "在太平医馆行医并拥有三名学徒，医馆与靖王府是服务而非法定直属关系",
+      "source_chapters": [
+        7
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 7,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_A_R01-R04_1-172.md",
+          "basis": "已有章证摘要/缺源回补，不在本轮重读原著整章"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0115",
+      "name": "喜饼",
+      "source_summary": "靖王府环境中的人员，提到可向制衣局订制衣物",
+      "source_chapters": [
+        11
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 11,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_A_R01-R04_1-172.md",
+          "basis": "已有章证摘要/缺源回补，不在本轮重读原著整章"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0116",
+      "name": "罗追萨迦",
+      "source_summary": "葛宁派佛子随靖王世子回洛城；与小和尚同体待核",
+      "source_chapters": [
+        37
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 37,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_A_R01-R04_1-172.md",
+          "basis": "已有章证摘要/缺源回补，不在本轮重读原著整章"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0117",
+      "name": "云妃",
+      "source_summary": "与景朝军情司接洽货物交付，个人活动不代表整个王府归属景朝",
+      "source_chapters": [
+        37
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 37,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_A_R01-R04_1-172.md",
+          "basis": "已有章证摘要/缺源回补，不在本轮重读原著整章"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0118",
+      "name": "静妃",
+      "source_summary": "持腰牌调动靖王府侍卫搜查太平医馆；46章与陈迹谈及报复刘明显",
+      "source_chapters": [
+        39
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 39,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_A_R01-R04_1-172.md",
+          "basis": "已有章证摘要/缺源回补，不在本轮重读原著整章"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        },
+        {
+          "ten_yuan": "ZX",
+          "hypothesis": "反抗、突破或对抗的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0119",
+      "name": "刘阁老（姓名待核）",
+      "source_summary": "返回豫州，有地方官迎接；具体与其他刘氏人物关系待核",
+      "source_chapters": [
+        38
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 38,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_A_R01-R04_1-172.md",
+          "basis": "已有章证摘要/缺源回补，不在本轮重读原著整章"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0120",
+      "name": "陈问孝",
+      "source_summary": "洛城陈家成员、东林书院学生，宗族与任职身份分开",
+      "source_chapters": [
+        37
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 37,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_A_R01-R04_1-172.md",
+          "basis": "已有章证摘要/缺源回补，不在本轮重读原著整章"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0121",
+      "name": "靖王世子（姓名未核）",
+      "source_summary": "靖王府世子，曾带随行人和葛宁派佛子出游",
+      "source_chapters": [
+        40
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 40,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_A_R01-R04_1-172.md",
+          "basis": "已有章证摘要/缺源回补，不在本轮重读原著整章"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0122",
+      "name": "靖王（姓名未核）",
+      "source_summary": "靖王府王爷政治军事影响与家宅组织分开记录",
+      "source_chapters": [
+        14
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 14,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_A_R01-R04_1-172.md",
+          "basis": "已有章证摘要/缺源回补，不在本轮重读原著整章"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0123",
+      "name": "刘明显",
+      "source_summary": "静妃与陈迹私人报复计划的对象，计划不等于实际已伤害",
+      "source_chapters": [
+        46
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 46,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_A_R01-R04_1-172.md",
+          "basis": "已有章证摘要/缺源回补，不在本轮重读原著整章"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0124",
+      "name": "病虎",
+      "source_summary": "被列为密谍司上三位直接向内相汇报者之一；本章仅职位与汇报链说明",
+      "source_chapters": [
+        49
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 49,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_A_R01-R04_1-172.md",
+          "basis": "已有章证摘要/缺源回补，不在本轮重读原著整章"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0125",
+      "name": "元允",
+      "source_summary": "景朝十四皇子，与离阳公主在归义坊粥棚施粥",
+      "source_chapters": [
+        706
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 706,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R14-R18_本轮收口账及章号校正_20261115.md",
+          "basis": "已有章证摘要/缺源回补，不在本轮重读原著整章"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "NZ",
+          "hypothesis": "照料、保护或支持的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0126",
+      "name": "姚奇门",
+      "source_summary": "归义坊粥棚附近诊病人物；诊治具体个人及所属机构待补",
+      "source_chapters": [
+        706
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 706,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R14-R18_本轮收口账及章号校正_20261115.md",
+          "basis": "已有章证摘要/缺源回补，不在本轮重读原著整章"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0127",
+      "name": "白行真",
+      "source_summary": "声称白氏握有左卫与上京道控制力，属于人物陈述，非已核机构直属",
+      "source_chapters": [
+        706
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 706,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R14-R18_本轮收口账及章号校正_20261115.md",
+          "basis": "已有章证摘要/缺源回补，不在本轮重读原著整章"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0128",
+      "name": "白简",
+      "source_summary": "带二十四名右卫御前班直随行的人物；编制稳定规模不能由此推出",
+      "source_chapters": [
+        710
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 710,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R14-R18_本轮收口账及章号校正_20261115.md",
+          "basis": "已有章证摘要/缺源回补，不在本轮重读原著整章"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0129",
+      "name": "景帝（姓名未核）",
+      "source_summary": "关于三省中书拟诏/门下封驳/尚书合议的政治陈述人",
+      "source_chapters": [
+        710
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 710,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R14-R18_本轮收口账及章号校正_20261115.md",
+          "basis": "已有章证摘要/缺源回补，不在本轮重读原著整章"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0130",
+      "name": "陆谨",
+      "source_summary": "早期景朝军情司关系人物，曾命令司曹癸拉陈迹入司（已有章证）",
+      "source_chapters": [
+        718
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 718,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R14-R18_本轮收口账及章号校正_20261115.md",
+          "basis": "已有章证摘要/缺源回补，不在本轮重读原著整章"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0131",
+      "name": "吴宏彪",
+      "source_summary": "在景朝军情司相关训练线索中出现，具体师徒对象待核",
+      "source_chapters": [
+        718
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 718,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R14-R18_本轮收口账及章号校正_20261115.md",
+          "basis": "已有章证摘要/缺源回补，不在本轮重读原著整章"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0132",
+      "name": "冯先生（与白龙待核同体）",
+      "source_summary": "作者742章证以冯先生/白龙身份与说客任务相联；尚需原文完整身份锚",
+      "source_chapters": [
+        742
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 742,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_334_R14-R18_本轮收口账及章号校正_20261115.md",
+          "basis": "已有章证摘要/缺源回补，不在本轮重读原著整章"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0133",
+      "name": "王崇理（王将军，千岁军）",
+      "source_summary": "千岁军将领；181章将靖王血书转交冯大伴，未照靖王救援意志行事；作者211–213明确率千岁军护卫、213被陈迹刺杀身亡，继任未知",
+      "source_chapters": [
+        180,
+        211,
+        212,
+        213
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 180,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_B_R05-R08_173-344.md",
+          "basis": "R05已有正文组织采矿卡，未在本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "X并Z",
+          "hypothesis": "排斥、胁迫或剥夺的局部竞争解释"
+        },
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0134",
+      "name": "冯大伴",
+      "source_summary": "181章接获血书并参与将其用于靖王谋逆指控；与冯先生/冯文正不凭同姓合并",
+      "source_chapters": [
+        181
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 181,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_B_R05-R08_173-344.md",
+          "url": "https://www.piaotia.com/html/15/15702/11445924.html",
+          "basis": "R05已有正文组织采矿卡，未在本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "X并Z",
+          "hypothesis": "排斥、胁迫或剥夺的局部竞争解释"
+        },
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0135",
+      "name": "梁狗儿",
+      "source_summary": "183章在琉璃宫出场；三不帮是其个人原则而非组织",
+      "source_chapters": [
+        183
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 183,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_B_R05-R08_173-344.md",
+          "url": "https://www.piaotia.com/html/15/15702/11447022.html",
+          "basis": "R05已有正文组织采矿卡，未在本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0136",
+      "name": "佘登科",
+      "source_summary": "182章在堂会力棒的劳动者环境出现，具体任职不明",
+      "source_chapters": [
+        182
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 182,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_B_R05-R08_173-344.md",
+          "url": "https://www.piaotia.com/html/15/15702/11445925.html",
+          "basis": "R05已有正文组织采矿卡，未在本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0137",
+      "name": "夜羊（前任生肖）",
+      "source_summary": "金猪提及前任夜羊遇伏及生肖位更替，属于转述历史",
+      "source_chapters": [
+        184
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 184,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_B_R05-R08_173-344.md",
+          "url": "https://www.piaotia.com/html/15/15702/11447023.html",
+          "basis": "R05已有正文组织采矿卡，未在本轮重读出版原文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0138",
+      "name": "毒相（本名未核）",
+      "source_summary": "梁狗儿追述其曾建立武盟并招安武人；历史事实和身份未独立证实",
+      "source_chapters": [
+        187
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 187,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_B_R05-R08_173-344.md",
+          "basis": "B窗口组织采矿摘要，未重读出版全文"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0139",
+      "name": "陀罗寺住持（姓名未核）",
+      "source_summary": "作者189章组织采矿记录其主持僧人协助藏匿、转移世子一行，并自述偿还徐术因果",
+      "source_chapters": [
+        189
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 189,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_B_R05-R08_173-344.md",
+          "basis": "B窗口组织采矿摘要，未重读出版全文"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "NZ",
+          "hypothesis": "照料、保护或支持的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0140",
+      "name": "陈礼尊",
+      "source_summary": "陈家成员，已有章卡记其任户部主事；与陈礼治、陈礼钦不能混同",
+      "source_chapters": [
+        191
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 191,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_B_R05-R08_173-344.md",
+          "url": "https://www.piaotia.com/html/15/15702/11451870.html",
+          "basis": "B窗口既有组织章卡，不是本轮独立全文审阅"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0141",
+      "name": "太医院乔老（姓名未核）",
+      "source_summary": "梁氏提出由太医院乔老收徒，属于未实施建议",
+      "source_chapters": [
+        195
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 195,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_B_R05-R08_173-344.md",
+          "url": "https://www.piaotia.com/html/15/15702/11459177.html",
+          "basis": "B窗口既有组织章卡，不是本轮独立全文审阅"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0142",
+      "name": "刘曲星",
+      "source_summary": "与陈迹同被章卡提及领取建工制备局分红，不等于持有机构产权",
+      "source_chapters": [
+        195
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 195,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_B_R05-R08_173-344.md",
+          "url": "https://www.piaotia.com/html/15/15702/11459177.html",
+          "basis": "B窗口既有组织章卡，不是本轮独立全文审阅"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0143",
+      "name": "王道圣",
+      "source_summary": "丁忧期满但起复任命文书尚未到；不可登记为已复职",
+      "source_chapters": [
+        200
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 200,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_B_R05-R08_173-344.md",
+          "url": "https://www.piaotia.com/html/15/15702/11462516.html",
+          "basis": "既有B窗口转载正文组织观察卡，未本轮独立全文核证"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0144",
+      "name": "李嬷嬷（陈迹乳母）",
+      "source_summary": "陈迹乳母，章卡记其被送至陈家城郊田庄；关于生母墓与空棺的说法仅是未经核实传言",
+      "source_chapters": [
+        203
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 203,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_B_R05-R08_173-344.md",
+          "url": "https://www.piaotia.com/html/15/15702/11465578.html",
+          "basis": "既有B窗口转载正文组织观察摘要；未独立逐字通读原著"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0145",
+      "name": "立秋",
+      "source_summary": "陈府佣人，向小满提出按月付酬以获取陈迹行踪与交往信息；幕后委托者不明",
+      "source_chapters": [
+        205
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 205,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_B_R05-R08_173-344.md",
+          "url": "https://tw.ttkan.co/novel/pagea/qingshan-huishuohuadezhouzi_209.html",
+          "basis": "既有B窗口转载正文组织观察摘要；未独立逐字通读原著"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0146",
+      "name": "冬至",
+      "source_summary": "梁氏身边一等丫鬟",
+      "source_chapters": [
+        206
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 206,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_B_R05-R08_173-344.md",
+          "url": "https://tw.ttkan.co/novel/pagea/qingshan-huishuohuadezhouzi_210.html",
+          "basis": "B窗口既有转载章卡，未本轮全文核验"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0147",
+      "name": "羊展",
+      "source_summary": "章卡称国子监祭酒，陈迹入学未成",
+      "source_chapters": [
+        206
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 206,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_B_R05-R08_173-344.md",
+          "url": "https://tw.ttkan.co/novel/pagea/qingshan-huishuohuadezhouzi_210.html",
+          "basis": "B窗口既有转载章卡，未本轮全文核验"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0148",
+      "name": "徐阁老（未核实名）",
+      "source_summary": "章卡称暂兼吏部尚书；不与其他徐姓人物合并",
+      "source_chapters": [
+        210
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 210,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_B_R05-R08_173-344.md",
+          "url": "https://www.hualiandao.com/read/evbefzlp7t/qs9dczjahz.html",
+          "basis": "B窗口既有转载章卡，未本轮全文核验"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0149",
+      "name": "求豫州尉氏县县丞缺官员（未具名）",
+      "source_summary": "礼单待补，未获正式任命",
+      "source_chapters": [
+        210
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 210,
+          "path": "09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_组织采集分片/QS_B_R05-R08_173-344.md",
+          "url": "https://www.hualiandao.com/read/evbefzlp7t/qs9dczjahz.html",
+          "basis": "B窗口既有转载章卡，未本轮全文核验"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "现有摘要不足以区分个人内核和身份、他人转述、履职或单次行动；不强行判元。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0150",
+      "name": "龙门客栈掌柜（未具名）",
+      "source_summary": "经营龙门客栈并主持江湖规矩；自述曾为边军，不认定现役",
+      "source_chapters": [
+        235,
+        236,
+        237
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 235,
+          "url": "https://czbooks.net/n/s6ojkc/s6o9c9ef?chapterNumber=238",
+          "basis": "转载正文页题、首行、章末标记；未独立定本核验"
+        },
+        {
+          "chapter": 236,
+          "url": "https://czbooks.net/n/s6ojkc/s6o9c401?chapterNumber=239",
+          "basis": "转载正文页题、首行、章末标记；未独立定本核验"
+        },
+        {
+          "chapter": 237,
+          "url": "https://czbooks.net/n/s6ojkc/s6o9020b?chapterNumber=240",
+          "basis": "转载正文页题、首行、章末标记；未独立定本核验"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        },
+        {
+          "ten_yuan": "X并Z",
+          "hypothesis": "排斥、胁迫或剥夺的局部竞争解释"
+        },
+        {
+          "ten_yuan": "NZ",
+          "hypothesis": "照料、保护或支持的局部机制"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "继承AG11管理/控制/保护竞争，客人结局和目的未证。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": true,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0151",
+      "name": "小六（龙门客栈伙计）",
+      "source_summary": "引导住客并说明东家保留桌位；不认定东家身份",
+      "source_chapters": [
+        235,
+        236
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 235,
+          "url": "https://czbooks.net/n/s6ojkc/s6o9c9ef?chapterNumber=238",
+          "basis": "转载正文页题、首行、章末标记；未独立定本核验"
+        },
+        {
+          "chapter": 236,
+          "url": "https://czbooks.net/n/s6ojkc/s6o9c401?chapterNumber=239",
+          "basis": "转载正文页题、首行、章末标记；未独立定本核验"
+        }
+      ],
+      "local_candidates": [],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "INSUFFICIENT",
+      "status": "WAIT_EVIDENCE",
+      "reason": "履职不足以推个人元，保持旧WAIT。",
+      "countercheck": "补既有行动证据、真实动机与反例；身份不明时保持HOLD。",
+      "existing_ag11_review": true,
+      "canonical_write_allowed": false
+    },
+    {
+      "id": "QSP-0152",
+      "name": "桃槐坊线索倾脚头（未具名）",
+      "source_summary": "在客栈向陈迹出售莎车街大量收粪的现场观察；用途未证",
+      "source_chapters": [
+        237
+      ],
+      "evidence_sources": [
+        {
+          "chapter": 237,
+          "url": "https://czbooks.net/n/s6ojkc/s6o9020b?chapterNumber=240",
+          "basis": "转载正文页题、首行、章末标记；未独立定本核验"
+        }
+      ],
+      "local_candidates": [
+        {
+          "ten_yuan": "XN",
+          "hypothesis": "组织、安排或执行控制的局部功能"
+        }
+      ],
+      "candidate_rank": null,
+      "stable_primary": null,
+      "stable_secondary": null,
+      "confidence": "LOW_HYPOTHESIS",
+      "status": "LOCAL_HYPOTHESIS_ONLY",
+      "reason": "现有摘要支持局部机制试读；未证明稳定内在欲望、跨两阶段三次自主选择及个人代价。",
+      "countercheck": "保留外在职责/利益/威胁等替代解释；对照相反处境下的自主选择与付出。",
+      "existing_ag11_review": false,
+      "canonical_write_allowed": false
+    }
+  ]
+}
