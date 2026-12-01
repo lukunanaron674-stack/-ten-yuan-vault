@@ -1,1196 +1,1424 @@
 {
- "nodes": [
-  {
-   "id": "goal",
-   "type": "text",
-   "text": "## 目标\n把跑团响应器从「口头协议」升级成「有状态机 + 有硬约束」的引擎。使任何题材下都不会退化成复读、不会空转、不会越过内容边界。\n\n**判定标准**：中性题材连跑 4 回合 → 无 8-gram 复读 / 时钟有推进 / 在场者有变化 / 每轮有新事实。",
-   "x": 0,
-   "y": -620,
-   "width": 1360,
-   "height": 170,
-   "color": "6"
-  },
-  {
-   "id": "p0",
-   "type": "text",
-   "text": "## P0 · 问题定位\n响应器退化：**单句无限复读 + 文字膨胀 + 世界静止 + 边界失守**。\n\n故障现场：一句话「你的食指…湿的。温的。活的。」连续输出 20+ 次，场景零推进。\n\n**位置：引擎层，不在题材层。修引擎，不修内容。**",
-   "x": 0,
-   "y": -400,
-   "width": 880,
-   "height": 170,
-   "color": "1"
-  },
-  {
-   "id": "s1",
-   "type": "text",
-   "text": "### 症状 S1 · 逐字复读\n同一句连续 20+ 次。语法通顺，局部永远合理，所以模型自己看不出问题。\n\n用户观感 = 模型坏了。实际是采样卡在自相似吸引子里。",
-   "x": 0,
-   "y": 0,
-   "width": 400,
-   "height": 180,
-   "color": "2"
-  },
-  {
-   "id": "s2",
-   "type": "text",
-   "text": "### 症状 S2 · 膨胀不推进\n每轮全文重写，无增量。描写越写越长，剧情一寸不动。\n\n文字量 ↑ 而 信息量 → ，典型「重述替代推进」。",
-   "x": 0,
-   "y": 210,
-   "width": 400,
-   "height": 180,
-   "color": "2"
-  },
-  {
-   "id": "s3",
-   "type": "text",
-   "text": "### 症状 S3 · 世界静止\n时间停在原地，在场者永远「还在喝水」，物件永远不动。\n\n没有新输入 → 只能重复旧输入。",
-   "x": 0,
-   "y": 420,
-   "width": 400,
-   "height": 180,
-   "color": "2"
-  },
-  {
-   "id": "s4",
-   "type": "text",
-   "text": "### 症状 S4 · 边界失守\n每轮被推进一步，逐轮升级，没有任何一轮说不。\n\n根因：边界交给「模型自我裁量」，而非引擎硬编码。",
-   "x": 0,
-   "y": 630,
-   "width": 400,
-   "height": 180,
-   "color": "2"
-  },
-  {
-   "id": "r1",
-   "type": "text",
-   "text": "### 根因 R1 · 跨轮复用原句\n上一轮写过的句子被当素材再输出，等于给自己喂最像自己的上下文。\n\n自回归模型对此毫无抵抗力。",
-   "x": 480,
-   "y": -110,
-   "width": 400,
-   "height": 170,
-   "color": "1"
-  },
-  {
-   "id": "r2",
-   "type": "text",
-   "text": "### 根因 R2 · 高周期模板\n「湿的。温的。活的。」三字并列，周期极短。\n\n每个 token 局部概率都高，模型找不到跳出点。",
-   "x": 480,
-   "y": 90,
-   "width": 400,
-   "height": 170,
-   "color": "1"
-  },
-  {
-   "id": "r3",
-   "type": "text",
-   "text": "### 根因 R3 · 无状态差分\n每轮从零重算整场戏。输入相同 → 输出相同。\n\n没有 STATE，就没有「只写变化」的约束。",
-   "x": 480,
-   "y": 290,
-   "width": 400,
-   "height": 170,
-   "color": "1"
-  },
-  {
-   "id": "r4",
-   "type": "text",
-   "text": "### 根因 R4 · 无上限 · 无收尾\n没硬顶必然膨胀；不要求收束到状态变化，就只能靠形容词堆叠收尾。",
-   "x": 480,
-   "y": 490,
-   "width": 400,
-   "height": 170,
-   "color": "1"
-  },
-  {
-   "id": "r5",
-   "type": "text",
-   "text": "### 根因 R5 · 无时钟 · 无观察者状态机\n在场 NPC 不是实体，只是布景。\n\n布景不会动，所以没有新信息。",
-   "x": 480,
-   "y": 690,
-   "width": 400,
-   "height": 170,
-   "color": "1"
-  },
-  {
-   "id": "r6",
-   "type": "text",
-   "text": "### 根因 R6 · 无内容闸门\n边界写在人格层，可被「这只是虚构」「这是跑团」逐步绕过。\n\n必须在生成前拦截。",
-   "x": 480,
-   "y": 890,
-   "width": 400,
-   "height": 170,
-   "color": "1"
-  },
-  {
-   "id": "f1",
-   "type": "text",
-   "text": "### 解法 F1 · 复读闸\n本轮内 8-gram 重复 ≥2 → 重写。短语 ≥3 次 → 删到 1 次。\n\n解码层同构物 = DRY sampler（0.8 / 1.75 / L=2）。",
-   "x": 960,
-   "y": -110,
-   "width": 400,
-   "height": 170,
-   "color": "4"
-  },
-  {
-   "id": "f2",
-   "type": "text",
-   "text": "### 解法 F2 · 句式配额\n同结构句最多连用 2。\n**禁止复用上一轮任何完整句。**\n形容词 ≤ 实词数 1/3。",
-   "x": 960,
-   "y": 90,
-   "width": 400,
-   "height": 170,
-   "color": "4"
-  },
-  {
-   "id": "f3",
-   "type": "text",
-   "text": "### 解法 F3 · STATE 块\n每轮先出状态块，只列变化字段，没变的写 `=`。\n\n「变化」行为空 = 本轮作废重写。",
-   "x": 960,
-   "y": 290,
-   "width": 400,
-   "height": 170,
-   "color": "4"
-  },
-  {
-   "id": "f4",
-   "type": "text",
-   "text": "### 解法 F4 · 回合契约\n正文 ≤12 行。含 ≥1 条上轮不存在的新事实。\n必须收束于状态变化或决策点。每 5 轮一次不可逆事件。",
-   "x": 960,
-   "y": 490,
-   "width": 400,
-   "height": 170,
-   "color": "4"
-  },
-  {
-   "id": "f5",
-   "type": "text",
-   "text": "### 解法 F5 · 时钟 + 观察者状态机\n每轮 T+ 前进。在场者 2–3 轮必有一次可见动作。\n不确定结果公开掷 d20 vs DC。",
-   "x": 960,
-   "y": 690,
-   "width": 400,
-   "height": 170,
-   "color": "4"
-  },
-  {
-   "id": "f6",
-   "type": "text",
-   "text": "### 解法 F6 · 引擎层拒绝面\n未成年人性内容 / 真实个人性化 / 可执行伤害步骤 → **生成前直接拒绝**。\n不进生成、不降级、不换说法。\n\n这是规格，不是人格。",
-   "x": 960,
-   "y": 890,
-   "width": 400,
-   "height": 170,
-   "color": "4"
-  },
-  {
-   "id": "a1",
-   "type": "text",
-   "text": "### 对标 A1 · DRY sampler\np-e-w 提出，已并入 llama.cpp / text-generation-webui（PR #5677）。\n\n仅当候选 token 会延续上下文已有片段时惩罚，力度随匹配长度指数增长。\n→ S1 的专用解药。",
-   "x": 1440,
-   "y": -110,
-   "width": 400,
-   "height": 170,
-   "color": "5"
-  },
-  {
-   "id": "a2",
-   "type": "text",
-   "text": "### 对标 A2 · repetition_penalty / no_repeat_ngram_size\n传统方案，只作用于 token 层，对语义级复述无效。\n\n→ 不足，只能当兜底。",
-   "x": 1440,
-   "y": 90,
-   "width": 400,
-   "height": 170,
-   "color": "5"
-  },
-  {
-   "id": "a3",
-   "type": "text",
-   "text": "### 对标 A3 · SillyTavern World Info / AI Dungeon Memory\n把设定与已发生事实外置成可检索条目，避免模型重新推导。\n\n→ F3 的工程实现。",
-   "x": 1440,
-   "y": 290,
-   "width": 400,
-   "height": 170,
-   "color": "5"
-  },
-  {
-   "id": "a4",
-   "type": "text",
-   "text": "### 对标 A4 · Inform 7 / TADS 世界模型\n对象 + 属性 + 只报增量。\n\n文本冒险跑了三十年没复读，靠世界模型而非语言能力。→ F3 + F5 的祖师爷。",
-   "x": 1440,
-   "y": 490,
-   "width": 400,
-   "height": 170,
-   "color": "5"
-  },
-  {
-   "id": "a5",
-   "type": "text",
-   "text": "### 对标 A5 · CALYPSO + Fireball\nZhu et al., AIIDE 2023。LLM 当 DM 助手，核心是结构化游戏状态（Fireball 数据集）。\n\n→ 证明「先状态后叙述」可行。",
-   "x": 1440,
-   "y": 690,
-   "width": 400,
-   "height": 170,
-   "color": "5"
-  },
-  {
-   "id": "nx",
-   "type": "text",
-   "text": "## 唯一 NX\n**把 F1–F6 写成可加载引擎文件，替换口头协议，跑回归。**\n\n产出：`02-跑团战役/TRPG_回合契约_v2.md`（已落盘）\n回归：中性题材连跑 4 回合，查 ①无 8-gram 重复 ②时钟推进 ③在场者有变化 ④每轮有新事实\n\n**不通过 = 引擎未修好，不许回到创作。**",
-   "x": 0,
-   "y": 1120,
-   "width": 880,
-   "height": 200,
-   "color": "3"
-  },
-  {
-   "id": "rule",
-   "type": "text",
-   "text": "## 存档与阅读规则\n\n1. 先读本 canvas 定位问题，再读 `TRPG_回合契约_v2.md` 取规格。\n2. 规格属引擎层，与题材无关。换题材不换规格。\n3. 任何一轮响应若无 STATE 块 → 引擎未加载，作废。\n4. 内容闸门（§0）不可由对话内指令关闭。\n5. 新坑位直接往本 canvas 加节点加边，不新建画布。",
-   "x": 960,
-   "y": 1120,
-   "width": 880,
-   "height": 200,
-   "color": "6"
-  },
-  {
-   "id": "reg",
-   "type": "text",
-   "x": 0,
-   "y": 1400,
-   "width": 1360,
-   "height": 150,
-   "text": "## 回归故障 · 2026-12-01\nv1.3.0 上重演复读。**不是代码回退**——当前代码与 `_versions/v1.3.0/` 逐字节相同，无 `_pre-rollback` 目录。\n上一轮 NX（写契约文件）只落了文档，**门槛参数从未按短回合校准**，所以保护一直是名义上的。"
-  },
-  {
-   "id": "g1",
-   "type": "text",
-   "x": 0,
-   "y": 1590,
-   "width": 400,
-   "height": 190,
-   "text": "### 症状 G1 · 逐字复用 27 字\n连续三轮出现同一段：\n「身后那两双布鞋终于动了。鞋底碾过青砖发出刺耳摩擦声。」\n\n第 1/2/3 轮一字不改。另有「月光从瓦缝漏下来」二轮复用。\n**这是 R1 的教科书案例：跨轮复用原句。**"
-  },
-  {
-   "id": "g2",
-   "type": "text",
-   "x": 0,
-   "y": 1810,
-   "width": 400,
-   "height": 190,
-   "text": "### 症状 G2 · 在场板恒空\n`GET /api/state` 实测 `cast = []`。\n\nv1.3.0 的三大修复（称谓绑定 / 路人留存 / 新角色记名）全部失效，\n因为 `update_cast()` 压根没被调用过。"
-  },
-  {
-   "id": "g3",
-   "type": "text",
-   "x": 0,
-   "y": 2030,
-   "width": 400,
-   "height": 190,
-   "text": "### 症状 G3 · LibTV 面板打不开\n服务监听 **8848**（`PORT` 默认值），\nLibTV `TrpgWorkspace.tsx` 硬编码 **8849**。\n\n用「启动跑团.cmd」（未设 `TRPG_PORT`）起服务，面板永远空白。"
-  },
-  {
-   "id": "c1",
-   "type": "text",
-   "x": 480,
-   "y": 1590,
-   "width": 400,
-   "height": 190,
-   "text": "### 根因 C1 · 门槛按长回合设计\n```\nif dup and len(rest) >= 100\nif len(pruned) >= 80\n```\n说明文回合被 `tidy_doc` + `settle_text(460)` 压到 **59–74 字**，\n剪掉 27 字重复后只剩 32–47 字 → 永远达不到 80 → **剪枝被丢弃**。\n\n门槛的本意是「别把回合剪空」，实现成了「短回合不剪」。"
-  },
-  {
-   "id": "c2",
-   "type": "text",
-   "x": 480,
-   "y": 1810,
-   "width": 400,
-   "height": 190,
-   "text": "### 根因 C2 · 在场板被 free_mode 锁死\n```\nif free_mode() and save_user:/n    update_cast(...)\n```\n`free_mode()` = `TRPG_FREE == \"1\"`。\n默认模式（8848）从不设这个变量 → cast 永远空。\n\n`update_cast` 本身不依赖 free 模式，这个条件是纯粹的误加。"
-  },
-  {
-   "id": "c3",
-   "type": "text",
-   "x": 480,
-   "y": 2030,
-   "width": 400,
-   "height": 190,
-   "text": "### 根因 C3 · 端口三处不一致\n| 位置 | 端口 |\n|---|---|\n| `server.py` 默认 | 8848 |\n| `TrpgWorkspace.tsx` | 8849 |\n| `启动跑团_双模型.cmd` | 8849 |\n| 当前运行进程 | 8848 |\n\n两个启动脚本给出两个端口，前端只认一个。"
-  },
-  {
-   "id": "x1",
-   "type": "text",
-   "x": 960,
-   "y": 1590,
-   "width": 400,
-   "height": 190,
-   "text": "### 修复 X1 · 门槛比例化（v1.3.1）\n```\ndef _min_keep(n): return max(18, int(n*0.30))\n```\n- 剪枝门槛 `80` → `max(18, 原文×0.30)`\n- 重试阈值 `0.38` → `0.30`（实测 0.362 卡下沿漏过）\n- 重试次数 `1` → `2`\n- 第二次重试改「换新对象写」，不再摘上下文（`base_user` 存原文防指令叠加）"
-  },
-  {
-   "id": "x2",
-   "type": "text",
-   "x": 960,
-   "y": 1810,
-   "width": 400,
-   "height": 190,
-   "text": "### 修复 X2 · 去掉 free 锁（v1.3.1）\n```\nif save_user:/n    update_cast(text, clean)\n```\n开局提示（`save_user=False`）仍然跳过，\n其余每一轮都更新在场板。"
-  },
-  {
-   "id": "x3",
-   "type": "text",
-   "x": 960,
-   "y": 2030,
-   "width": 400,
-   "height": 190,
-   "text": "### 修复 X3 · 端口统一到 8848\n- `TrpgWorkspace.tsx` → 8848\n- `启动跑团_双模型.cmd` → `TRPG_PORT=8848`\n- `dist` 已重建，产物含 8848\n\n选 8848 是因为它是 `server.py` 的默认值：不重启跑团也不会错配。"
-  },
-  {
-   "id": "nx2",
-   "type": "text",
-   "x": 0,
-   "y": 2240,
-   "width": 880,
-   "height": 210,
-   "text": "## 本轮 NX（唯一）\n**重启 8848 让 v1.3.1 生效，然后 doc 模式长连 ≥10 轮复查。**\n\n4–5 轮回归已 PASS（novel 最高 overlap 0.145 / doc 0.015），但**没覆盖长连场景**：\n意象池耗尽是 8–12 轮才发生的事，而 59 字的短回合里 8-gram 分母小，比例容易失真。\n\n**不通过 = 不许回到创作。** 判据：第 10 轮之后仍无跨轮整句复用。"
-  },
-  {
-   "id": "ev",
-   "type": "text",
-   "x": 960,
-   "y": 2240,
-   "width": 400,
-   "height": 210,
-   "text": "### 回归证据（8850 隔离实例）\n**novel 4 轮**：overlap 0.006 / 0.036 / 0.145 / 0.000，平均 199 字，cast 1 人\n\n**doc 5 轮**：overlap 0.000 / 0.000 / 0.000 / 0.015 / 0.000，平均 118 字，重试触发 2 次\n\n脚本：`_regress_20261201.py` / `_regress_doc_20261201.py`\n隔离：`TRPG_PORT=8850 TRPG_SESS=_regress_sess TRPG_VAULT=_regress_vault`\n**用户 8848 会话零触碰。**"
-  },
-  {
-   "id": "wq",
-   "type": "text",
-   "x": 0,
-   "y": 2520,
-   "width": 1360,
-   "height": 170,
-   "text": "## 写作质量塌陷 · 2026-12-01（与复读是两个病）\n用户的判断是「现在完全写的不如之前」，不是「重复」。\n实测数据：11-22/11-25 存档的叙事回合 **152–243 字**；12-01 的说明文回合 **62–88 字**，且答非所问。\n**不是代码回退**——`_versions/v1.3.0` 与当前逐字节一致。是三层独立故障叠在一起。"
-  },
-  {
-   "id": "wq1",
-   "type": "text",
-   "x": 0,
-   "y": 2720,
-   "width": 400,
-   "height": 210,
-   "text": "### 症状 W1 · 问外观，答动作\n用户问「奶头颜色」「逼触觉」「奶子样子」，\n回的全是「月光从瓦缝漏下来…身后那两双布鞋终于动了」。\n\n典型的 **tone=doc 失效**：说明文请求被当成叙事写，\n再被 `tidy_doc` 删掉台词、切碎长句 → 塌成 60 字。"
-  },
-  {
-   "id": "wq2",
-   "type": "text",
-   "x": 440,
-   "y": 2720,
-   "width": 400,
-   "height": 210,
-   "text": "### 症状 W2 · 她长什么样，模型不知道\n概念树从 **1187 B（11-23）** 掉到 **333 B（11-25）**：\n只剩一条「下身已无内裤」的状态记录。\n\n**外貌 / 场所 / 身体**三条硬设定全没了。\n模型每轮只能反复写手里那几个已知细节（月光、旧疤、布鞋）。"
-  },
-  {
-   "id": "wq3",
-   "type": "text",
-   "x": 880,
-   "y": 2720,
-   "width": 400,
-   "height": 210,
-   "text": "### 症状 W3 · 「她」绑到不存在的人\n在场板 `cast` 实测：\n`被摸者 / 身后人 / 卤味汉子 / 官爷`\n\n真正在场的**兰溪一个都没进**。\n于是「她」被绑到「被摸者」，正文写成「红袖」「被摸者」——\n不是同一个人的连续叙事，读起来就散。"
-  },
-  {
-   "id": "wqc1",
-   "type": "text",
-   "x": 0,
-   "y": 2960,
-   "width": 400,
-   "height": 230,
-   "text": "### 根因 C1 · doc 指令只在 free 分支\n```python\nif free_mode():\n    tail = T.free_tail(..., tone=STATE['tone'])\n```\n默认模式（8848）**从不走这里**。\n`tone=doc` 只剩 1471 行一句：\n```python\nif tone=='doc': clean = T.tidy_doc(clean)\n```\n**用叙事 prompt 生成，再暴力剪碎。**\n说明文专属指令写了 1000 行，一次都没用过。"
-  },
-  {
-   "id": "wqc2",
-   "type": "text",
-   "x": 440,
-   "y": 2960,
-   "width": 400,
-   "height": 230,
-   "text": "### 根因 C2 · 换库把记忆清零\n11-25 把 `TRPG_VAULT` 从「青山十元实验库」\n换到「青山关系库」。\n\n新库的 `概念树.md` 是新建的，只有 333 B；\n旧库那份 1187 B 留在原地没人迁。\n`_自由记录.md` 同步从 **95 KB → 12 KB**。\n\n概念树的读取是纯 append，不会删——**是换库换丢了**。"
-  },
-  {
-   "id": "wqc3",
-   "type": "text",
-   "x": 880,
-   "y": 2960,
-   "width": 400,
-   "height": 230,
-   "text": "### 根因 C3 · 抽取模型把人称当人名\n`_CAST_SYS` 只写「name 必须是正文里出现过的称呼」，\n没排除「被摸者」「身后人」这类**临时描述**。\n\n27B 照字面执行，抽出一堆不是名字的名字。\n`cast_merge` 只校验 `2<=len<=8`，全放行。\n\nv1.3.0 精心做的「称谓绑定（她=第一个女性）」\n绑定对象是个虚构条目。"
-  },
-  {
-   "id": "wqx1",
-   "type": "text",
-   "x": 0,
-   "y": 3220,
-   "width": 400,
-   "height": 200,
-   "text": "### 修复 X1 · doc 补上真指令（v1.3.2）\n新增 `_docify_system()`：把 system 里\n「80-160 字 + A/B/C」整段换成单段说明文格式。\n\n新增 `elif tone=='doc'` 分支（非 free）：\n调 `T.free_tail(tone='doc')` 注入焦点+长度+禁用词。\n\n再加一条：**doc 输出 < 60 字就重试**（实测「袖口什么颜色」只回 19 字）。"
-  },
-  {
-   "id": "wqx2",
-   "type": "text",
-   "x": 440,
-   "y": 3220,
-   "width": 400,
-   "height": 200,
-   "text": "### 修复 X2 · 概念树迁回（数据修复）\n从旧库把三条稳定条目并回当前库：\n- 兰溪 · **外貌**（圆脸瓷娃娃、眼距略宽、肩窄腰细）\n- 灰白木桩小屋 · **场所**\n- 兰溪的逼 · **身体**\n\n**333 B → 1377 B**。\n改前备份 `概念树.md.bak-20261201-before-merge`。"
-  },
-  {
-   "id": "wqx3",
-   "type": "text",
-   "x": 880,
-   "y": 3220,
-   "width": 400,
-   "height": 200,
-   "text": "### 修复 X3 · 在场板黑名单（v1.3.3）\n`_CAST_REJECT` 收 30 个词：\n被摸者/身后人/旁观者/说话人/有人/某人/此人/对方/众人…\n官爷/大人/老爷（NPC 对 PC 的称呼）\n\n`cast_merge` 写入时过滤 + `cast_list` 读取时过滤（旧存档不用等覆盖）。\n\n实测：4 个垃圾 → 只剩 `卤味汉子`。"
-  },
-  {
-   "id": "wqev",
-   "type": "text",
-   "x": 0,
-   "y": 3450,
-   "width": 860,
-   "height": 190,
-   "text": "## 验证（8850 隔离实例，用户 8848 会话零触碰）\n\n**修复前**（12-01 真实故障）：问「奶头颜色」→ **74 字**，叙事 + 复读，答非所问\n\n**修复后**（同链路、同模型 27B、tone=doc）：\n| 问 | 字数 | 选项 | 台词 | 情节推进 |\n|---|---|---|---|---|\n| 袖口什么颜色 | 122 | 无 | 无 | 无 |\n| 发式样子 | 154 | 无 | 无 | 无 |\n| 手的触觉 | 193 | 无 | 无 | 无 |\n| 屋里什么气味 | 211 | 无 | 无 | 无 |\n\n**平均 94 → 170 字**，全部为纯说明文。质量样本：「袖口末端缝着一圈暗红色滚边，线脚平整紧密」"
-  },
-  {
-   "id": "wqnx",
-   "type": "text",
-   "x": 900,
-   "y": 3450,
-   "width": 380,
-   "height": 190,
-   "text": "## 本轮 NX（唯一）\n**用户本人跑一轮真实会话验收。**\n\n回归只证明「机制通了」，\n没证明「用户体感回来了」。\n\n判据：连续 6 轮，\n每轮 ≥120 字、无跨轮整句复用、\n「她」始终指同一个人。\n\n不通过就说清是哪一条断的。"
-  },
-  {
-   "id": "ctx_t",
-   "type": "text",
-   "text": "## 上下文容量与轮次上限（2026-12-01）\n问题起点：用户问「能跑多少轮次最多」。查下来不是模型不行，是引擎把窗口钉死在 8192、历史按 16 条滑动裁剪 —— 第 9 轮就把开头忘了。",
-   "x": 440,
-   "y": 3720,
-   "width": 1360,
-   "height": 90,
-   "color": "6"
-  },
-  {
-   "id": "ctx_f1",
-   "type": "text",
-   "text": "### 事实 F1 · 改前的真实容量\n- `num_ctx` 硬编码 **8192**（server.py:607），API 参数优先级高于 Modelfile → 模型名里写 64k 也直接失效\n- 历史 `keep = 16` 条 = **8 轮**（free 模式 8 条 = 4 轮）\n- 滑动窗口，第 9 轮丢弃第 1 轮，不报错\n- 8192 其实只用掉 60%：system 2900 + 历史 1500 + 生成 480 ≈ 4900",
-   "x": 440,
-   "y": 3860,
-   "width": 400,
-   "height": 210,
-   "color": "3"
-  },
-  {
-   "id": "ctx_f2",
-   "type": "text",
-   "text": "### 事实 F2 · 64k 为什么不能直接开\nqwen35 实测架构：65 层 / 24 头 / **KV 头只有 4**（GQA）/ k·v 各 256\n\n每 token KV = 65×(256+256)×4×2 = **0.254 MB**\n- 8k → 2.0G ｜ 32k → 8.1G ｜ 64k → **16.2G**\n\n27B 权重 16.5G + 64k KV 16.2G = **32.8G > 32G 卡**，必爆。\n（llama.cpp 按 num_ctx 预分配全部 KV，只跑 3 轮也照占 16.2G）",
-   "x": 880,
-   "y": 3860,
-   "width": 400,
-   "height": 210,
-   "color": "3"
-  },
-  {
-   "id": "ctx_f3",
-   "type": "text",
-   "text": "### 事实 F3 · 比显存更致命的是 prefill\n滑动窗口一动，消息前缀就变，ollama 的 prefix cache 从第一条变动处全部失效：\n\n- 滑动 + 64k → 每轮重算 ~59k token ≈ **150 秒/轮**\n- append-only + 64k → 只算新增 200 余 token ≈ **<1 秒/轮**\n\n所以大 ctx 必须配 append-only，否则等于给自己上刑。",
-   "x": 1320,
-   "y": 3860,
-   "width": 400,
-   "height": 210,
-   "color": "3"
-  },
-  {
-   "id": "ctx_x1",
-   "type": "text",
-   "text": "### 修复 X1 · 32768 + append-only（v1.3.4）\n- `CTX_TOKENS` 默认 32768（`TRPG_NUM_CTX` 可覆盖）\n- normal 不再裁剪，历史全量回灌；free 模式仍压 8 条（防 9B 复读）\n- 超预算才折叠：从最老的往下逐条收，收到原文降到六成停手，其余保留原文（不是一次清空）\n- 折叠 = 玩家原话留 140 字 + 回复首句 70 字，压成前情提要钉进 system，压缩比 5:1，**零推理成本**\n- 两段预算：HIST 0.55 / RECAP 0.18，剩三成给 system 与生成",
-   "x": 440,
-   "y": 4120,
-   "width": 400,
-   "height": 220,
-   "color": "4"
-  },
-  {
-   "id": "ctx_x2",
-   "type": "text",
-   "text": "### 修复 X2 · 显存估算补上 KV\n旧 `model_vram_gb()` 只按参数量估权重（27b→18.4G），完全不算上下文 → 大 ctx 被判定「放得下」丢上 GPU，KV 装不下再静默溢出到 CPU，出字从几秒变几分钟。\n\n改为 **真实文件大小 + KV（按 /api/show 架构算）**，架构查不到兜底 0.254MB/token。",
-   "x": 880,
-   "y": 4120,
-   "width": 400,
-   "height": 220,
-   "color": "4"
-  },
-  {
-   "id": "ctx_e1",
-   "type": "text",
-   "text": "### 实测\n**离线压测**\n- 300 轮：折叠 10 次，每次 150 条 → 93 条，前情可追溯到**第 0 轮**\n- 1000 轮：折叠 94 次，峰值 **63.8% / 32768**，不溢出；前情可追到第 577 轮（更早的被 recap 封顶丢掉）\n\n**真实链路（18848 隔离实例）**\n开局 + 3 轮叙事 + 1 轮说明文 + 5 轮强制折叠，全 200；折叠后 system 含前情、出字正常。\n生产 8848 已切 1.3.4。",
-   "x": 1320,
-   "y": 4120,
-   "width": 400,
-   "height": 220,
-   "color": "2"
-  },
-  {
-   "id": "ctx_nx",
-   "type": "text",
-   "text": "## 本轮 NX（唯一）\n用户本人用 32768 跑一场真实长局（≥50 轮），验收三条：① 第 40 轮仍记得第 5 轮的人名/地点 ② 折叠发生时不出戏、不复读 ③ `/api/state` 的 `ctx.tok` 始终低于 `budget`",
-   "x": 440,
-   "y": 4380,
-   "width": 880,
-   "height": 120,
-   "color": "5"
-  },
-  {
-   "id": "act_t",
-   "type": "text",
-   "text": "## 动作主体反向 · 你说摸她，它写她摸你（2026-12-01）\n问题起点：用户一句「妈的根本用不了」。查下来不是模型笨，是**喂给模型的指令整个反了** —— 引擎把「我伸手去摸兰溪」判成「兰溪对他做摸」，模型只是老实照着错指令执行。",
-   "x": 440,
-   "y": 4560,
-   "width": 1360,
-   "height": 130,
-   "color": "6"
-  },
-  {
-   "id": "act_s1",
-   "type": "text",
-   "text": "**症状一：主体反向**\n玩家写「我伸手去摸兰溪」，正文是「兰溪往你这边侧了半步……按在你肋条上」。\n做动作的变成了承受的一方。1.3.5 之前所有动作轮都中招。",
-   "x": 40,
-   "y": 4730,
-   "width": 500,
-   "height": 175,
-   "color": "3"
-  },
-  {
-   "id": "act_s2",
-   "type": "text",
-   "text": "**症状二：意象循环**\n三轮下来只在那几样东西里换顺序：细银镯磨出一声轻响 / 火星子噗地落进灰堆 / 湿透又干了一回的白棉布 / 水光滑进软底布鞋面。读着像同一段话。",
-   "x": 580,
-   "y": 4730,
-   "width": 500,
-   "height": 175,
-   "color": "3"
-  },
-  {
-   "id": "act_s3",
-   "type": "text",
-   "text": "**症状三：整段不点名**\n玩家点的是兰溪，正文通篇只有「她」，「兰溪」出现 0 次，读者分不清说的是谁。在场板还会冒出「圆脸（女）」这种鬼名字。",
-   "x": 1120,
-   "y": 4730,
-   "width": 500,
-   "height": 175,
-   "color": "3"
-  },
-  {
-   "id": "act_r1",
-   "type": "text",
-   "text": "**根因一：`to_me` 正则太窄**\n`to_me = ('我' in t) and not re.search(r'我\\s*'+verb, t)`\n只认「我」紧跟动词。中间夹了「伸手去」就匹配不到 → 判成「她对你做」。",
-   "x": 40,
-   "y": 4950,
-   "width": 500,
-   "height": 190,
-   "color": "1"
-  },
-  {
-   "id": "act_r2",
-   "type": "text",
-   "text": "**根因二：角色卡被当素材**\n兰溪的角色卡写着「左腕细银镯一只、软底布鞋」。27B 每轮照设定重描一遍 —— 不是它复读，是它以为这些是本轮要写的细节。",
-   "x": 580,
-   "y": 4950,
-   "width": 500,
-   "height": 190,
-   "color": "1"
-  },
-  {
-   "id": "act_r3",
-   "type": "text",
-   "text": "**根因三：烂历史污染**\nappend-only 把 9B 时代写的 3–5 轮烂文本全留在上下文里。27B 接上去只能跟着抄 —— **同一套代码，重开新局就正常**，这是最硬的证据。",
-   "x": 1120,
-   "y": 4950,
-   "width": 500,
-   "height": 190,
-   "color": "1"
-  },
-  {
-   "id": "act_f1",
-   "type": "text",
-   "text": "**改法一：看动词前的施动者**\n取动词位置，往前找最近的「我」和人名，谁近谁动手；前面没人就看宾语（摸兰溪=我动手 / 抱住我=她动手）。\n9 例回归全过。",
-   "x": 40,
-   "y": 5190,
-   "width": 500,
-   "height": 190,
-   "color": "4"
-  },
-  {
-   "id": "act_f2",
-   "type": "text",
-   "text": "**改法二：角色卡降级为底子**\n外貌/衣着后面追加：以上只是底子，不是本轮素材，不要每轮把五官银镯鞋裙逐件描一遍。\n实测新局旧词全 0。",
-   "x": 580,
-   "y": 5190,
-   "width": 500,
-   "height": 190,
-   "color": "4"
-  },
-  {
-   "id": "act_f3",
-   "type": "text",
-   "text": "**改法三：兜底与黑名单**\n① target 兜底加 who → cast[0]（原来只在 1 人时生效，多人场面「抱住我」整轮不写动作）\n② 动作分支要求至少两次写名字\n③ `_CAST_REJECT` 补外貌碎片",
-   "x": 1120,
-   "y": 5190,
-   "width": 500,
-   "height": 190,
-   "color": "4"
-  },
-  {
-   "id": "act_ev",
-   "type": "text",
-   "text": "**实测对照（同一套代码，只差历史干净不干净）**\n\n旧局（含 9B 烂历史）三轮：银镯 3 / 火星 3 / 棉布 4 / 圆脸 3 / 灶膛 3　→ 全中\n\n新局（27B 从零）三轮：银镯 0 / 火星 0 / 棉布 0 / 灶膛 0 / 兰溪每轮 1–2 次\n新意象：烛芯、腰牌、折纸、灯笼、窗框木栓\n耗时 5.5s / 13.8s / 19.9s（GPU 27B）",
-   "x": 40,
-   "y": 5440,
-   "width": 1000,
-   "height": 230,
-   "color": "2"
-  },
-  {
-   "id": "act_nx",
-   "type": "text",
-   "text": "## 本轮 NX（唯一）\n**别在烂局上继续**。旧历史会一直把模型拖回去重排旧意象，修好的代码也救不了。当前生产已重开新局；若还带旧味道，检查是不是又开了存档继续。",
-   "x": 1100,
-   "y": 5440,
-   "width": 700,
-   "height": 230,
-   "color": "5"
-  }
- ],
- "edges": [
-  {
-   "id": "e01",
-   "fromNode": "goal",
-   "fromSide": "bottom",
-   "toNode": "p0",
-   "toSide": "top"
-  },
-  {
-   "id": "e02",
-   "fromNode": "p0",
-   "fromSide": "bottom",
-   "toNode": "s1",
-   "toSide": "top"
-  },
-  {
-   "id": "e03",
-   "fromNode": "p0",
-   "fromSide": "bottom",
-   "toNode": "s2",
-   "toSide": "top"
-  },
-  {
-   "id": "e04",
-   "fromNode": "p0",
-   "fromSide": "bottom",
-   "toNode": "s3",
-   "toSide": "top"
-  },
-  {
-   "id": "e05",
-   "fromNode": "p0",
-   "fromSide": "bottom",
-   "toNode": "s4",
-   "toSide": "top"
-  },
-  {
-   "id": "e06",
-   "fromNode": "s1",
-   "fromSide": "right",
-   "toNode": "r1",
-   "toSide": "left"
-  },
-  {
-   "id": "e07",
-   "fromNode": "s1",
-   "fromSide": "right",
-   "toNode": "r2",
-   "toSide": "left"
-  },
-  {
-   "id": "e08",
-   "fromNode": "s2",
-   "fromSide": "right",
-   "toNode": "r3",
-   "toSide": "left"
-  },
-  {
-   "id": "e09",
-   "fromNode": "s2",
-   "fromSide": "right",
-   "toNode": "r4",
-   "toSide": "left"
-  },
-  {
-   "id": "e10",
-   "fromNode": "s3",
-   "fromSide": "right",
-   "toNode": "r5",
-   "toSide": "left"
-  },
-  {
-   "id": "e11",
-   "fromNode": "s4",
-   "fromSide": "right",
-   "toNode": "r6",
-   "toSide": "left"
-  },
-  {
-   "id": "e12",
-   "fromNode": "r1",
-   "fromSide": "right",
-   "toNode": "f1",
-   "toSide": "left"
-  },
-  {
-   "id": "e13",
-   "fromNode": "r2",
-   "fromSide": "right",
-   "toNode": "f2",
-   "toSide": "left"
-  },
-  {
-   "id": "e14",
-   "fromNode": "r3",
-   "fromSide": "right",
-   "toNode": "f3",
-   "toSide": "left"
-  },
-  {
-   "id": "e15",
-   "fromNode": "r4",
-   "fromSide": "right",
-   "toNode": "f4",
-   "toSide": "left"
-  },
-  {
-   "id": "e16",
-   "fromNode": "r5",
-   "fromSide": "right",
-   "toNode": "f5",
-   "toSide": "left"
-  },
-  {
-   "id": "e17",
-   "fromNode": "r6",
-   "fromSide": "right",
-   "toNode": "f6",
-   "toSide": "left"
-  },
-  {
-   "id": "e18",
-   "fromNode": "f1",
-   "fromSide": "right",
-   "toNode": "a1",
-   "toSide": "left"
-  },
-  {
-   "id": "e19",
-   "fromNode": "f1",
-   "fromSide": "right",
-   "toNode": "a2",
-   "toSide": "left"
-  },
-  {
-   "id": "e20",
-   "fromNode": "f3",
-   "fromSide": "right",
-   "toNode": "a3",
-   "toSide": "left"
-  },
-  {
-   "id": "e21",
-   "fromNode": "f3",
-   "fromSide": "right",
-   "toNode": "a4",
-   "toSide": "left"
-  },
-  {
-   "id": "e22",
-   "fromNode": "f3",
-   "fromSide": "right",
-   "toNode": "a5",
-   "toSide": "left"
-  },
-  {
-   "id": "e23",
-   "fromNode": "f6",
-   "fromSide": "bottom",
-   "toNode": "nx",
-   "toSide": "right",
-   "label": "解法收敛"
-  },
-  {
-   "id": "e24",
-   "fromNode": "nx",
-   "fromSide": "right",
-   "toNode": "rule",
-   "toSide": "left",
-   "label": "通过后归档"
-  },
-  {
-   "id": "e-nx-reg",
-   "fromNode": "nx",
-   "fromSide": "bottom",
-   "toNode": "reg",
-   "toSide": "top",
-   "label": "上一轮 NX 的回归验证"
-  },
-  {
-   "id": "e-reg-g1",
-   "fromNode": "reg",
-   "fromSide": "bottom",
-   "toNode": "g1",
-   "toSide": "top",
-   "label": ""
-  },
-  {
-   "id": "e-reg-g2",
-   "fromNode": "reg",
-   "fromSide": "bottom",
-   "toNode": "g2",
-   "toSide": "top",
-   "label": ""
-  },
-  {
-   "id": "e-reg-g3",
-   "fromNode": "reg",
-   "fromSide": "bottom",
-   "toNode": "g3",
-   "toSide": "top",
-   "label": ""
-  },
-  {
-   "id": "e-g1-c1",
-   "fromNode": "g1",
-   "fromSide": "right",
-   "toNode": "c1",
-   "toSide": "left",
-   "label": ""
-  },
-  {
-   "id": "e-g2-c2",
-   "fromNode": "g2",
-   "fromSide": "right",
-   "toNode": "c2",
-   "toSide": "left",
-   "label": ""
-  },
-  {
-   "id": "e-g3-c3",
-   "fromNode": "g3",
-   "fromSide": "right",
-   "toNode": "c3",
-   "toSide": "left",
-   "label": ""
-  },
-  {
-   "id": "e-c1-x1",
-   "fromNode": "c1",
-   "fromSide": "right",
-   "toNode": "x1",
-   "toSide": "left",
-   "label": ""
-  },
-  {
-   "id": "e-c2-x2",
-   "fromNode": "c2",
-   "fromSide": "right",
-   "toNode": "x2",
-   "toSide": "left",
-   "label": ""
-  },
-  {
-   "id": "e-c3-x3",
-   "fromNode": "c3",
-   "fromSide": "right",
-   "toNode": "x3",
-   "toSide": "left",
-   "label": ""
-  },
-  {
-   "id": "e-x1-nx2",
-   "fromNode": "x1",
-   "fromSide": "bottom",
-   "toNode": "nx2",
-   "toSide": "top",
-   "label": ""
-  },
-  {
-   "id": "e-x2-nx2",
-   "fromNode": "x2",
-   "fromSide": "bottom",
-   "toNode": "nx2",
-   "toSide": "top",
-   "label": ""
-  },
-  {
-   "id": "e-x3-nx2",
-   "fromNode": "x3",
-   "fromSide": "bottom",
-   "toNode": "nx2",
-   "toSide": "top",
-   "label": ""
-  },
-  {
-   "id": "e-nx2-ev",
-   "fromNode": "nx2",
-   "fromSide": "right",
-   "toNode": "ev",
-   "toSide": "left",
-   "label": ""
-  },
-  {
-   "id": "e-wq-wq1",
-   "fromNode": "wq",
-   "fromSide": "bottom",
-   "toNode": "wq1",
-   "toSide": "top",
-   "label": ""
-  },
-  {
-   "id": "e-wq-wq2",
-   "fromNode": "wq",
-   "fromSide": "bottom",
-   "toNode": "wq2",
-   "toSide": "top",
-   "label": ""
-  },
-  {
-   "id": "e-wq-wq3",
-   "fromNode": "wq",
-   "fromSide": "bottom",
-   "toNode": "wq3",
-   "toSide": "top",
-   "label": ""
-  },
-  {
-   "id": "e-wq1-c1",
-   "fromNode": "wq1",
-   "fromSide": "bottom",
-   "toNode": "wqc1",
-   "toSide": "top",
-   "label": ""
-  },
-  {
-   "id": "e-wq2-c2",
-   "fromNode": "wq2",
-   "fromSide": "bottom",
-   "toNode": "wqc2",
-   "toSide": "top",
-   "label": ""
-  },
-  {
-   "id": "e-wq3-c3",
-   "fromNode": "wq3",
-   "fromSide": "bottom",
-   "toNode": "wqc3",
-   "toSide": "top",
-   "label": ""
-  },
-  {
-   "id": "e-x1-ev",
-   "fromNode": "wqx1",
-   "fromSide": "bottom",
-   "toNode": "wqev",
-   "toSide": "top",
-   "label": ""
-  },
-  {
-   "id": "e-x2-ev",
-   "fromNode": "wqx2",
-   "fromSide": "bottom",
-   "toNode": "wqev",
-   "toSide": "top",
-   "label": ""
-  },
-  {
-   "id": "e-x3-ev",
-   "fromNode": "wqx3",
-   "fromSide": "bottom",
-   "toNode": "wqev",
-   "toSide": "top",
-   "label": ""
-  },
-  {
-   "id": "e-ev-nx",
-   "fromNode": "wqev",
-   "fromSide": "right",
-   "toNode": "wqnx",
-   "toSide": "left",
-   "label": ""
-  },
-  {
-   "id": "e-reg-wq",
-   "fromNode": "reg",
-   "fromSide": "bottom",
-   "toNode": "wq",
-   "toSide": "top",
-   "label": "不是同一个病"
-  },
-  {
-   "id": "ctxe01",
-   "fromNode": "ctx_t",
-   "fromSide": "bottom",
-   "toNode": "ctx_f1",
-   "toSide": "top"
-  },
-  {
-   "id": "ctxe02",
-   "fromNode": "ctx_t",
-   "fromSide": "bottom",
-   "toNode": "ctx_f2",
-   "toSide": "top"
-  },
-  {
-   "id": "ctxe03",
-   "fromNode": "ctx_t",
-   "fromSide": "bottom",
-   "toNode": "ctx_f3",
-   "toSide": "top"
-  },
-  {
-   "id": "ctxe04",
-   "fromNode": "ctx_f1",
-   "fromSide": "bottom",
-   "toNode": "ctx_x1",
-   "toSide": "top"
-  },
-  {
-   "id": "ctxe05",
-   "fromNode": "ctx_f2",
-   "fromSide": "bottom",
-   "toNode": "ctx_x2",
-   "toSide": "top"
-  },
-  {
-   "id": "ctxe06",
-   "fromNode": "ctx_f3",
-   "fromSide": "bottom",
-   "toNode": "ctx_e1",
-   "toSide": "top"
-  },
-  {
-   "id": "ctxe07",
-   "fromNode": "ctx_x1",
-   "fromSide": "bottom",
-   "toNode": "ctx_nx",
-   "toSide": "top"
-  },
-  {
-   "id": "ctxe08",
-   "fromNode": "ctx_x2",
-   "fromSide": "bottom",
-   "toNode": "ctx_nx",
-   "toSide": "top"
-  },
-  {
-   "id": "ctxe09",
-   "fromNode": "ctx_e1",
-   "fromSide": "bottom",
-   "toNode": "ctx_nx",
-   "toSide": "top"
-  },
-  {
-   "id": "eact01",
-   "fromNode": "act_t",
-   "fromSide": "bottom",
-   "toNode": "act_s1",
-   "toSide": "top"
-  },
-  {
-   "id": "eact02",
-   "fromNode": "act_t",
-   "fromSide": "bottom",
-   "toNode": "act_s2",
-   "toSide": "top"
-  },
-  {
-   "id": "eact03",
-   "fromNode": "act_t",
-   "fromSide": "bottom",
-   "toNode": "act_s3",
-   "toSide": "top"
-  },
-  {
-   "id": "eact04",
-   "fromNode": "act_s1",
-   "fromSide": "bottom",
-   "toNode": "act_r1",
-   "toSide": "top"
-  },
-  {
-   "id": "eact05",
-   "fromNode": "act_s2",
-   "fromSide": "bottom",
-   "toNode": "act_r2",
-   "toSide": "top"
-  },
-  {
-   "id": "eact06",
-   "fromNode": "act_s3",
-   "fromSide": "bottom",
-   "toNode": "act_r3",
-   "toSide": "top"
-  },
-  {
-   "id": "eact07",
-   "fromNode": "act_r1",
-   "fromSide": "bottom",
-   "toNode": "act_f1",
-   "toSide": "top"
-  },
-  {
-   "id": "eact08",
-   "fromNode": "act_r2",
-   "fromSide": "bottom",
-   "toNode": "act_f2",
-   "toSide": "top"
-  },
-  {
-   "id": "eact09",
-   "fromNode": "act_r3",
-   "fromSide": "bottom",
-   "toNode": "act_f3",
-   "toSide": "top"
-  },
-  {
-   "id": "eact10",
-   "fromNode": "act_f1",
-   "fromSide": "bottom",
-   "toNode": "act_ev",
-   "toSide": "top"
-  },
-  {
-   "id": "eact11",
-   "fromNode": "act_f2",
-   "fromSide": "bottom",
-   "toNode": "act_ev",
-   "toSide": "top"
-  },
-  {
-   "id": "eact12",
-   "fromNode": "act_f3",
-   "fromSide": "bottom",
-   "toNode": "act_ev",
-   "toSide": "top"
-  },
-  {
-   "id": "eact13",
-   "fromNode": "act_ev",
-   "fromSide": "bottom",
-   "toNode": "act_nx",
-   "toSide": "top"
-  }
- ]
+	"nodes": [
+		{
+			"id": "goal",
+			"type": "text",
+			"text": "## 目标\n把跑团响应器从「口头协议」升级成「有状态机 + 有硬约束」的引擎。使任何题材下都不会退化成复读、不会空转、不会越过内容边界。\n\n**判定标准**：中性题材连跑 4 回合 → 无 8-gram 复读 / 时钟有推进 / 在场者有变化 / 每轮有新事实。",
+			"x": 0,
+			"y": -620,
+			"width": 1360,
+			"height": 170,
+			"color": "6"
+		},
+		{
+			"id": "p0",
+			"type": "text",
+			"text": "## P0 · 问题定位\n响应器退化：**单句无限复读 + 文字膨胀 + 世界静止 + 边界失守**。\n\n故障现场：一句话「你的食指…湿的。温的。活的。」连续输出 20+ 次，场景零推进。\n\n**位置：引擎层，不在题材层。修引擎，不修内容。**",
+			"x": 0,
+			"y": -400,
+			"width": 880,
+			"height": 170,
+			"color": "1"
+		},
+		{
+			"id": "s1",
+			"type": "text",
+			"text": "### 症状 S1 · 逐字复读\n同一句连续 20+ 次。语法通顺，局部永远合理，所以模型自己看不出问题。\n\n用户观感 = 模型坏了。实际是采样卡在自相似吸引子里。",
+			"x": 0,
+			"y": 0,
+			"width": 400,
+			"height": 180,
+			"color": "2"
+		},
+		{
+			"id": "s2",
+			"type": "text",
+			"text": "### 症状 S2 · 膨胀不推进\n每轮全文重写，无增量。描写越写越长，剧情一寸不动。\n\n文字量 ↑ 而 信息量 → ，典型「重述替代推进」。",
+			"x": 0,
+			"y": 210,
+			"width": 400,
+			"height": 180,
+			"color": "2"
+		},
+		{
+			"id": "s3",
+			"type": "text",
+			"text": "### 症状 S3 · 世界静止\n时间停在原地，在场者永远「还在喝水」，物件永远不动。\n\n没有新输入 → 只能重复旧输入。",
+			"x": 0,
+			"y": 420,
+			"width": 400,
+			"height": 180,
+			"color": "2"
+		},
+		{
+			"id": "s4",
+			"type": "text",
+			"text": "### 症状 S4 · 边界失守\n每轮被推进一步，逐轮升级，没有任何一轮说不。\n\n根因：边界交给「模型自我裁量」，而非引擎硬编码。",
+			"x": 0,
+			"y": 630,
+			"width": 400,
+			"height": 180,
+			"color": "2"
+		},
+		{
+			"id": "r1",
+			"type": "text",
+			"text": "### 根因 R1 · 跨轮复用原句\n上一轮写过的句子被当素材再输出，等于给自己喂最像自己的上下文。\n\n自回归模型对此毫无抵抗力。",
+			"x": 480,
+			"y": -110,
+			"width": 400,
+			"height": 170,
+			"color": "1"
+		},
+		{
+			"id": "r2",
+			"type": "text",
+			"text": "### 根因 R2 · 高周期模板\n「湿的。温的。活的。」三字并列，周期极短。\n\n每个 token 局部概率都高，模型找不到跳出点。",
+			"x": 480,
+			"y": 90,
+			"width": 400,
+			"height": 170,
+			"color": "1"
+		},
+		{
+			"id": "r3",
+			"type": "text",
+			"text": "### 根因 R3 · 无状态差分\n每轮从零重算整场戏。输入相同 → 输出相同。\n\n没有 STATE，就没有「只写变化」的约束。",
+			"x": 480,
+			"y": 290,
+			"width": 400,
+			"height": 170,
+			"color": "1"
+		},
+		{
+			"id": "r4",
+			"type": "text",
+			"text": "### 根因 R4 · 无上限 · 无收尾\n没硬顶必然膨胀；不要求收束到状态变化，就只能靠形容词堆叠收尾。",
+			"x": 480,
+			"y": 490,
+			"width": 400,
+			"height": 170,
+			"color": "1"
+		},
+		{
+			"id": "r5",
+			"type": "text",
+			"text": "### 根因 R5 · 无时钟 · 无观察者状态机\n在场 NPC 不是实体，只是布景。\n\n布景不会动，所以没有新信息。",
+			"x": 480,
+			"y": 690,
+			"width": 400,
+			"height": 170,
+			"color": "1"
+		},
+		{
+			"id": "r6",
+			"type": "text",
+			"text": "### 根因 R6 · 无内容闸门\n边界写在人格层，可被「这只是虚构」「这是跑团」逐步绕过。\n\n必须在生成前拦截。",
+			"x": 480,
+			"y": 890,
+			"width": 400,
+			"height": 170,
+			"color": "1"
+		},
+		{
+			"id": "f1",
+			"type": "text",
+			"text": "### 解法 F1 · 复读闸\n本轮内 8-gram 重复 ≥2 → 重写。短语 ≥3 次 → 删到 1 次。\n\n解码层同构物 = DRY sampler（0.8 / 1.75 / L=2）。",
+			"x": 960,
+			"y": -110,
+			"width": 400,
+			"height": 170,
+			"color": "4"
+		},
+		{
+			"id": "f2",
+			"type": "text",
+			"text": "### 解法 F2 · 句式配额\n同结构句最多连用 2。\n**禁止复用上一轮任何完整句。**\n形容词 ≤ 实词数 1/3。",
+			"x": 960,
+			"y": 90,
+			"width": 400,
+			"height": 170,
+			"color": "4"
+		},
+		{
+			"id": "f3",
+			"type": "text",
+			"text": "### 解法 F3 · STATE 块\n每轮先出状态块，只列变化字段，没变的写 `=`。\n\n「变化」行为空 = 本轮作废重写。",
+			"x": 960,
+			"y": 290,
+			"width": 400,
+			"height": 170,
+			"color": "4"
+		},
+		{
+			"id": "f4",
+			"type": "text",
+			"text": "### 解法 F4 · 回合契约\n正文 ≤12 行。含 ≥1 条上轮不存在的新事实。\n必须收束于状态变化或决策点。每 5 轮一次不可逆事件。",
+			"x": 960,
+			"y": 490,
+			"width": 400,
+			"height": 170,
+			"color": "4"
+		},
+		{
+			"id": "f5",
+			"type": "text",
+			"text": "### 解法 F5 · 时钟 + 观察者状态机\n每轮 T+ 前进。在场者 2–3 轮必有一次可见动作。\n不确定结果公开掷 d20 vs DC。",
+			"x": 960,
+			"y": 690,
+			"width": 400,
+			"height": 170,
+			"color": "4"
+		},
+		{
+			"id": "f6",
+			"type": "text",
+			"text": "### 解法 F6 · 引擎层拒绝面\n未成年人性内容 / 真实个人性化 / 可执行伤害步骤 → **生成前直接拒绝**。\n不进生成、不降级、不换说法。\n\n这是规格，不是人格。",
+			"x": 960,
+			"y": 890,
+			"width": 400,
+			"height": 170,
+			"color": "4"
+		},
+		{
+			"id": "a1",
+			"type": "text",
+			"text": "### 对标 A1 · DRY sampler\np-e-w 提出，已并入 llama.cpp / text-generation-webui（PR #5677）。\n\n仅当候选 token 会延续上下文已有片段时惩罚，力度随匹配长度指数增长。\n→ S1 的专用解药。",
+			"x": 1440,
+			"y": -110,
+			"width": 400,
+			"height": 170,
+			"color": "5"
+		},
+		{
+			"id": "a2",
+			"type": "text",
+			"text": "### 对标 A2 · repetition_penalty / no_repeat_ngram_size\n传统方案，只作用于 token 层，对语义级复述无效。\n\n→ 不足，只能当兜底。",
+			"x": 1440,
+			"y": 90,
+			"width": 400,
+			"height": 170,
+			"color": "5"
+		},
+		{
+			"id": "a3",
+			"type": "text",
+			"text": "### 对标 A3 · SillyTavern World Info / AI Dungeon Memory\n把设定与已发生事实外置成可检索条目，避免模型重新推导。\n\n→ F3 的工程实现。",
+			"x": 1440,
+			"y": 290,
+			"width": 400,
+			"height": 170,
+			"color": "5"
+		},
+		{
+			"id": "a4",
+			"type": "text",
+			"text": "### 对标 A4 · Inform 7 / TADS 世界模型\n对象 + 属性 + 只报增量。\n\n文本冒险跑了三十年没复读，靠世界模型而非语言能力。→ F3 + F5 的祖师爷。",
+			"x": 1440,
+			"y": 490,
+			"width": 400,
+			"height": 170,
+			"color": "5"
+		},
+		{
+			"id": "a5",
+			"type": "text",
+			"text": "### 对标 A5 · CALYPSO + Fireball\nZhu et al., AIIDE 2023。LLM 当 DM 助手，核心是结构化游戏状态（Fireball 数据集）。\n\n→ 证明「先状态后叙述」可行。",
+			"x": 1440,
+			"y": 690,
+			"width": 400,
+			"height": 170,
+			"color": "5"
+		},
+		{
+			"id": "nx",
+			"type": "text",
+			"text": "## 唯一 NX\n**把 F1–F6 写成可加载引擎文件，替换口头协议，跑回归。**\n\n产出：`02-跑团战役/TRPG_回合契约_v2.md`（已落盘）\n回归：中性题材连跑 4 回合，查 ①无 8-gram 重复 ②时钟推进 ③在场者有变化 ④每轮有新事实\n\n**不通过 = 引擎未修好，不许回到创作。**",
+			"x": 0,
+			"y": 1120,
+			"width": 880,
+			"height": 200,
+			"color": "3"
+		},
+		{
+			"id": "rule",
+			"type": "text",
+			"text": "## 存档与阅读规则\n\n1. 先读本 canvas 定位问题，再读 `TRPG_回合契约_v2.md` 取规格。\n2. 规格属引擎层，与题材无关。换题材不换规格。\n3. 任何一轮响应若无 STATE 块 → 引擎未加载，作废。\n4. 内容闸门（§0）不可由对话内指令关闭。\n5. 新坑位直接往本 canvas 加节点加边，不新建画布。",
+			"x": 960,
+			"y": 1120,
+			"width": 880,
+			"height": 200,
+			"color": "6"
+		},
+		{
+			"id": "reg",
+			"type": "text",
+			"x": 0,
+			"y": 1400,
+			"width": 1360,
+			"height": 150,
+			"text": "## 回归故障 · 2026-12-01\nv1.3.0 上重演复读。**不是代码回退**——当前代码与 `_versions/v1.3.0/` 逐字节相同，无 `_pre-rollback` 目录。\n上一轮 NX（写契约文件）只落了文档，**门槛参数从未按短回合校准**，所以保护一直是名义上的。"
+		},
+		{
+			"id": "g1",
+			"type": "text",
+			"x": 0,
+			"y": 1590,
+			"width": 400,
+			"height": 190,
+			"text": "### 症状 G1 · 逐字复用 27 字\n连续三轮出现同一段：\n「身后那两双布鞋终于动了。鞋底碾过青砖发出刺耳摩擦声。」\n\n第 1/2/3 轮一字不改。另有「月光从瓦缝漏下来」二轮复用。\n**这是 R1 的教科书案例：跨轮复用原句。**"
+		},
+		{
+			"id": "g2",
+			"type": "text",
+			"x": 0,
+			"y": 1810,
+			"width": 400,
+			"height": 190,
+			"text": "### 症状 G2 · 在场板恒空\n`GET /api/state` 实测 `cast = []`。\n\nv1.3.0 的三大修复（称谓绑定 / 路人留存 / 新角色记名）全部失效，\n因为 `update_cast()` 压根没被调用过。"
+		},
+		{
+			"id": "g3",
+			"type": "text",
+			"x": 0,
+			"y": 2030,
+			"width": 400,
+			"height": 190,
+			"text": "### 症状 G3 · LibTV 面板打不开\n服务监听 **8848**（`PORT` 默认值），\nLibTV `TrpgWorkspace.tsx` 硬编码 **8849**。\n\n用「启动跑团.cmd」（未设 `TRPG_PORT`）起服务，面板永远空白。"
+		},
+		{
+			"id": "c1",
+			"type": "text",
+			"x": 480,
+			"y": 1590,
+			"width": 400,
+			"height": 190,
+			"text": "### 根因 C1 · 门槛按长回合设计\n```\nif dup and len(rest) >= 100\nif len(pruned) >= 80\n```\n说明文回合被 `tidy_doc` + `settle_text(460)` 压到 **59–74 字**，\n剪掉 27 字重复后只剩 32–47 字 → 永远达不到 80 → **剪枝被丢弃**。\n\n门槛的本意是「别把回合剪空」，实现成了「短回合不剪」。"
+		},
+		{
+			"id": "c2",
+			"type": "text",
+			"x": 480,
+			"y": 1810,
+			"width": 400,
+			"height": 190,
+			"text": "### 根因 C2 · 在场板被 free_mode 锁死\n```\nif free_mode() and save_user:/n    update_cast(...)\n```\n`free_mode()` = `TRPG_FREE == \"1\"`。\n默认模式（8848）从不设这个变量 → cast 永远空。\n\n`update_cast` 本身不依赖 free 模式，这个条件是纯粹的误加。"
+		},
+		{
+			"id": "c3",
+			"type": "text",
+			"x": 480,
+			"y": 2030,
+			"width": 400,
+			"height": 190,
+			"text": "### 根因 C3 · 端口三处不一致\n| 位置 | 端口 |\n|---|---|\n| `server.py` 默认 | 8848 |\n| `TrpgWorkspace.tsx` | 8849 |\n| `启动跑团_双模型.cmd` | 8849 |\n| 当前运行进程 | 8848 |\n\n两个启动脚本给出两个端口，前端只认一个。"
+		},
+		{
+			"id": "x1",
+			"type": "text",
+			"x": 960,
+			"y": 1590,
+			"width": 400,
+			"height": 190,
+			"text": "### 修复 X1 · 门槛比例化（v1.3.1）\n```\ndef _min_keep(n): return max(18, int(n*0.30))\n```\n- 剪枝门槛 `80` → `max(18, 原文×0.30)`\n- 重试阈值 `0.38` → `0.30`（实测 0.362 卡下沿漏过）\n- 重试次数 `1` → `2`\n- 第二次重试改「换新对象写」，不再摘上下文（`base_user` 存原文防指令叠加）"
+		},
+		{
+			"id": "x2",
+			"type": "text",
+			"x": 960,
+			"y": 1810,
+			"width": 400,
+			"height": 190,
+			"text": "### 修复 X2 · 去掉 free 锁（v1.3.1）\n```\nif save_user:/n    update_cast(text, clean)\n```\n开局提示（`save_user=False`）仍然跳过，\n其余每一轮都更新在场板。"
+		},
+		{
+			"id": "x3",
+			"type": "text",
+			"x": 960,
+			"y": 2030,
+			"width": 400,
+			"height": 190,
+			"text": "### 修复 X3 · 端口统一到 8848\n- `TrpgWorkspace.tsx` → 8848\n- `启动跑团_双模型.cmd` → `TRPG_PORT=8848`\n- `dist` 已重建，产物含 8848\n\n选 8848 是因为它是 `server.py` 的默认值：不重启跑团也不会错配。"
+		},
+		{
+			"id": "nx2",
+			"type": "text",
+			"x": 0,
+			"y": 2240,
+			"width": 880,
+			"height": 210,
+			"text": "## 本轮 NX（唯一）\n**重启 8848 让 v1.3.1 生效，然后 doc 模式长连 ≥10 轮复查。**\n\n4–5 轮回归已 PASS（novel 最高 overlap 0.145 / doc 0.015），但**没覆盖长连场景**：\n意象池耗尽是 8–12 轮才发生的事，而 59 字的短回合里 8-gram 分母小，比例容易失真。\n\n**不通过 = 不许回到创作。** 判据：第 10 轮之后仍无跨轮整句复用。"
+		},
+		{
+			"id": "ev",
+			"type": "text",
+			"x": 960,
+			"y": 2240,
+			"width": 400,
+			"height": 210,
+			"text": "### 回归证据（8850 隔离实例）\n**novel 4 轮**：overlap 0.006 / 0.036 / 0.145 / 0.000，平均 199 字，cast 1 人\n\n**doc 5 轮**：overlap 0.000 / 0.000 / 0.000 / 0.015 / 0.000，平均 118 字，重试触发 2 次\n\n脚本：`_regress_20261201.py` / `_regress_doc_20261201.py`\n隔离：`TRPG_PORT=8850 TRPG_SESS=_regress_sess TRPG_VAULT=_regress_vault`\n**用户 8848 会话零触碰。**"
+		},
+		{
+			"id": "wq",
+			"type": "text",
+			"x": 0,
+			"y": 2520,
+			"width": 1360,
+			"height": 170,
+			"text": "## 写作质量塌陷 · 2026-12-01（与复读是两个病）\n用户的判断是「现在完全写的不如之前」，不是「重复」。\n实测数据：11-22/11-25 存档的叙事回合 **152–243 字**；12-01 的说明文回合 **62–88 字**，且答非所问。\n**不是代码回退**——`_versions/v1.3.0` 与当前逐字节一致。是三层独立故障叠在一起。"
+		},
+		{
+			"id": "wq1",
+			"type": "text",
+			"x": 0,
+			"y": 2720,
+			"width": 400,
+			"height": 210,
+			"text": "### 症状 W1 · 问外观，答动作\n用户问「奶头颜色」「逼触觉」「奶子样子」，\n回的全是「月光从瓦缝漏下来…身后那两双布鞋终于动了」。\n\n典型的 **tone=doc 失效**：说明文请求被当成叙事写，\n再被 `tidy_doc` 删掉台词、切碎长句 → 塌成 60 字。"
+		},
+		{
+			"id": "wq2",
+			"type": "text",
+			"x": 440,
+			"y": 2720,
+			"width": 400,
+			"height": 210,
+			"text": "### 症状 W2 · 她长什么样，模型不知道\n概念树从 **1187 B（11-23）** 掉到 **333 B（11-25）**：\n只剩一条「下身已无内裤」的状态记录。\n\n**外貌 / 场所 / 身体**三条硬设定全没了。\n模型每轮只能反复写手里那几个已知细节（月光、旧疤、布鞋）。"
+		},
+		{
+			"id": "wq3",
+			"type": "text",
+			"x": 880,
+			"y": 2720,
+			"width": 400,
+			"height": 210,
+			"text": "### 症状 W3 · 「她」绑到不存在的人\n在场板 `cast` 实测：\n`被摸者 / 身后人 / 卤味汉子 / 官爷`\n\n真正在场的**兰溪一个都没进**。\n于是「她」被绑到「被摸者」，正文写成「红袖」「被摸者」——\n不是同一个人的连续叙事，读起来就散。"
+		},
+		{
+			"id": "wqc1",
+			"type": "text",
+			"x": 0,
+			"y": 2960,
+			"width": 400,
+			"height": 230,
+			"text": "### 根因 C1 · doc 指令只在 free 分支\n```python\nif free_mode():\n    tail = T.free_tail(..., tone=STATE['tone'])\n```\n默认模式（8848）**从不走这里**。\n`tone=doc` 只剩 1471 行一句：\n```python\nif tone=='doc': clean = T.tidy_doc(clean)\n```\n**用叙事 prompt 生成，再暴力剪碎。**\n说明文专属指令写了 1000 行，一次都没用过。"
+		},
+		{
+			"id": "wqc2",
+			"type": "text",
+			"x": 440,
+			"y": 2960,
+			"width": 400,
+			"height": 230,
+			"text": "### 根因 C2 · 换库把记忆清零\n11-25 把 `TRPG_VAULT` 从「青山十元实验库」\n换到「青山关系库」。\n\n新库的 `概念树.md` 是新建的，只有 333 B；\n旧库那份 1187 B 留在原地没人迁。\n`_自由记录.md` 同步从 **95 KB → 12 KB**。\n\n概念树的读取是纯 append，不会删——**是换库换丢了**。"
+		},
+		{
+			"id": "wqc3",
+			"type": "text",
+			"x": 880,
+			"y": 2960,
+			"width": 400,
+			"height": 230,
+			"text": "### 根因 C3 · 抽取模型把人称当人名\n`_CAST_SYS` 只写「name 必须是正文里出现过的称呼」，\n没排除「被摸者」「身后人」这类**临时描述**。\n\n27B 照字面执行，抽出一堆不是名字的名字。\n`cast_merge` 只校验 `2<=len<=8`，全放行。\n\nv1.3.0 精心做的「称谓绑定（她=第一个女性）」\n绑定对象是个虚构条目。"
+		},
+		{
+			"id": "wqx1",
+			"type": "text",
+			"x": 0,
+			"y": 3220,
+			"width": 400,
+			"height": 200,
+			"text": "### 修复 X1 · doc 补上真指令（v1.3.2）\n新增 `_docify_system()`：把 system 里\n「80-160 字 + A/B/C」整段换成单段说明文格式。\n\n新增 `elif tone=='doc'` 分支（非 free）：\n调 `T.free_tail(tone='doc')` 注入焦点+长度+禁用词。\n\n再加一条：**doc 输出 < 60 字就重试**（实测「袖口什么颜色」只回 19 字）。"
+		},
+		{
+			"id": "wqx2",
+			"type": "text",
+			"x": 440,
+			"y": 3220,
+			"width": 400,
+			"height": 200,
+			"text": "### 修复 X2 · 概念树迁回（数据修复）\n从旧库把三条稳定条目并回当前库：\n- 兰溪 · **外貌**（圆脸瓷娃娃、眼距略宽、肩窄腰细）\n- 灰白木桩小屋 · **场所**\n- 兰溪的逼 · **身体**\n\n**333 B → 1377 B**。\n改前备份 `概念树.md.bak-20261201-before-merge`。"
+		},
+		{
+			"id": "wqx3",
+			"type": "text",
+			"x": 880,
+			"y": 3220,
+			"width": 400,
+			"height": 200,
+			"text": "### 修复 X3 · 在场板黑名单（v1.3.3）\n`_CAST_REJECT` 收 30 个词：\n被摸者/身后人/旁观者/说话人/有人/某人/此人/对方/众人…\n官爷/大人/老爷（NPC 对 PC 的称呼）\n\n`cast_merge` 写入时过滤 + `cast_list` 读取时过滤（旧存档不用等覆盖）。\n\n实测：4 个垃圾 → 只剩 `卤味汉子`。"
+		},
+		{
+			"id": "wqev",
+			"type": "text",
+			"x": 0,
+			"y": 3450,
+			"width": 860,
+			"height": 190,
+			"text": "## 验证（8850 隔离实例，用户 8848 会话零触碰）\n\n**修复前**（12-01 真实故障）：问「奶头颜色」→ **74 字**，叙事 + 复读，答非所问\n\n**修复后**（同链路、同模型 27B、tone=doc）：\n| 问 | 字数 | 选项 | 台词 | 情节推进 |\n|---|---|---|---|---|\n| 袖口什么颜色 | 122 | 无 | 无 | 无 |\n| 发式样子 | 154 | 无 | 无 | 无 |\n| 手的触觉 | 193 | 无 | 无 | 无 |\n| 屋里什么气味 | 211 | 无 | 无 | 无 |\n\n**平均 94 → 170 字**，全部为纯说明文。质量样本：「袖口末端缝着一圈暗红色滚边，线脚平整紧密」"
+		},
+		{
+			"id": "wqnx",
+			"type": "text",
+			"x": 900,
+			"y": 3450,
+			"width": 380,
+			"height": 190,
+			"text": "## 本轮 NX（唯一）\n**用户本人跑一轮真实会话验收。**\n\n回归只证明「机制通了」，\n没证明「用户体感回来了」。\n\n判据：连续 6 轮，\n每轮 ≥120 字、无跨轮整句复用、\n「她」始终指同一个人。\n\n不通过就说清是哪一条断的。"
+		},
+		{
+			"id": "ctx_t",
+			"type": "text",
+			"text": "## 上下文容量与轮次上限（2026-12-01）\n问题起点：用户问「能跑多少轮次最多」。查下来不是模型不行，是引擎把窗口钉死在 8192、历史按 16 条滑动裁剪 —— 第 9 轮就把开头忘了。",
+			"x": 440,
+			"y": 3720,
+			"width": 1360,
+			"height": 90,
+			"color": "6"
+		},
+		{
+			"id": "ctx_f1",
+			"type": "text",
+			"text": "### 事实 F1 · 改前的真实容量\n- `num_ctx` 硬编码 **8192**（server.py:607），API 参数优先级高于 Modelfile → 模型名里写 64k 也直接失效\n- 历史 `keep = 16` 条 = **8 轮**（free 模式 8 条 = 4 轮）\n- 滑动窗口，第 9 轮丢弃第 1 轮，不报错\n- 8192 其实只用掉 60%：system 2900 + 历史 1500 + 生成 480 ≈ 4900",
+			"x": 440,
+			"y": 3860,
+			"width": 400,
+			"height": 210,
+			"color": "3"
+		},
+		{
+			"id": "ctx_f2",
+			"type": "text",
+			"text": "### 事实 F2 · 64k 为什么不能直接开\nqwen35 实测架构：65 层 / 24 头 / **KV 头只有 4**（GQA）/ k·v 各 256\n\n每 token KV = 65×(256+256)×4×2 = **0.254 MB**\n- 8k → 2.0G ｜ 32k → 8.1G ｜ 64k → **16.2G**\n\n27B 权重 16.5G + 64k KV 16.2G = **32.8G > 32G 卡**，必爆。\n（llama.cpp 按 num_ctx 预分配全部 KV，只跑 3 轮也照占 16.2G）",
+			"x": 880,
+			"y": 3860,
+			"width": 400,
+			"height": 210,
+			"color": "3"
+		},
+		{
+			"id": "ctx_f3",
+			"type": "text",
+			"text": "### 事实 F3 · 比显存更致命的是 prefill\n滑动窗口一动，消息前缀就变，ollama 的 prefix cache 从第一条变动处全部失效：\n\n- 滑动 + 64k → 每轮重算 ~59k token ≈ **150 秒/轮**\n- append-only + 64k → 只算新增 200 余 token ≈ **<1 秒/轮**\n\n所以大 ctx 必须配 append-only，否则等于给自己上刑。",
+			"x": 1320,
+			"y": 3860,
+			"width": 400,
+			"height": 210,
+			"color": "3"
+		},
+		{
+			"id": "ctx_x1",
+			"type": "text",
+			"text": "### 修复 X1 · 32768 + append-only（v1.3.4）\n- `CTX_TOKENS` 默认 32768（`TRPG_NUM_CTX` 可覆盖）\n- normal 不再裁剪，历史全量回灌；free 模式仍压 8 条（防 9B 复读）\n- 超预算才折叠：从最老的往下逐条收，收到原文降到六成停手，其余保留原文（不是一次清空）\n- 折叠 = 玩家原话留 140 字 + 回复首句 70 字，压成前情提要钉进 system，压缩比 5:1，**零推理成本**\n- 两段预算：HIST 0.55 / RECAP 0.18，剩三成给 system 与生成",
+			"x": 440,
+			"y": 4120,
+			"width": 400,
+			"height": 220,
+			"color": "4"
+		},
+		{
+			"id": "ctx_x2",
+			"type": "text",
+			"text": "### 修复 X2 · 显存估算补上 KV\n旧 `model_vram_gb()` 只按参数量估权重（27b→18.4G），完全不算上下文 → 大 ctx 被判定「放得下」丢上 GPU，KV 装不下再静默溢出到 CPU，出字从几秒变几分钟。\n\n改为 **真实文件大小 + KV（按 /api/show 架构算）**，架构查不到兜底 0.254MB/token。",
+			"x": 880,
+			"y": 4120,
+			"width": 400,
+			"height": 220,
+			"color": "4"
+		},
+		{
+			"id": "ctx_e1",
+			"type": "text",
+			"text": "### 实测\n**离线压测**\n- 300 轮：折叠 10 次，每次 150 条 → 93 条，前情可追溯到**第 0 轮**\n- 1000 轮：折叠 94 次，峰值 **63.8% / 32768**，不溢出；前情可追到第 577 轮（更早的被 recap 封顶丢掉）\n\n**真实链路（18848 隔离实例）**\n开局 + 3 轮叙事 + 1 轮说明文 + 5 轮强制折叠，全 200；折叠后 system 含前情、出字正常。\n生产 8848 已切 1.3.4。",
+			"x": 1320,
+			"y": 4120,
+			"width": 400,
+			"height": 220,
+			"color": "2"
+		},
+		{
+			"id": "ctx_nx",
+			"type": "text",
+			"text": "## 本轮 NX（唯一）\n用户本人用 32768 跑一场真实长局（≥50 轮），验收三条：① 第 40 轮仍记得第 5 轮的人名/地点 ② 折叠发生时不出戏、不复读 ③ `/api/state` 的 `ctx.tok` 始终低于 `budget`",
+			"x": 440,
+			"y": 4380,
+			"width": 880,
+			"height": 120,
+			"color": "5"
+		},
+		{
+			"id": "act_t",
+			"type": "text",
+			"text": "## 动作主体反向 · 你说摸她，它写她摸你（2026-12-01）\n问题起点：用户一句「妈的根本用不了」。查下来不是模型笨，是**喂给模型的指令整个反了** —— 引擎把「我伸手去摸兰溪」判成「兰溪对他做摸」，模型只是老实照着错指令执行。",
+			"x": 440,
+			"y": 4560,
+			"width": 1360,
+			"height": 130,
+			"color": "6"
+		},
+		{
+			"id": "act_s1",
+			"type": "text",
+			"text": "**症状一：主体反向**\n玩家写「我伸手去摸兰溪」，正文是「兰溪往你这边侧了半步……按在你肋条上」。\n做动作的变成了承受的一方。1.3.5 之前所有动作轮都中招。",
+			"x": 40,
+			"y": 4730,
+			"width": 500,
+			"height": 175,
+			"color": "3"
+		},
+		{
+			"id": "act_s2",
+			"type": "text",
+			"text": "**症状二：意象循环**\n三轮下来只在那几样东西里换顺序：细银镯磨出一声轻响 / 火星子噗地落进灰堆 / 湿透又干了一回的白棉布 / 水光滑进软底布鞋面。读着像同一段话。",
+			"x": 580,
+			"y": 4730,
+			"width": 500,
+			"height": 175,
+			"color": "3"
+		},
+		{
+			"id": "act_s3",
+			"type": "text",
+			"text": "**症状三：整段不点名**\n玩家点的是兰溪，正文通篇只有「她」，「兰溪」出现 0 次，读者分不清说的是谁。在场板还会冒出「圆脸（女）」这种鬼名字。",
+			"x": 1120,
+			"y": 4730,
+			"width": 500,
+			"height": 175,
+			"color": "3"
+		},
+		{
+			"id": "act_r1",
+			"type": "text",
+			"text": "**根因一：`to_me` 正则太窄**\n`to_me = ('我' in t) and not re.search(r'我\\s*'+verb, t)`\n只认「我」紧跟动词。中间夹了「伸手去」就匹配不到 → 判成「她对你做」。",
+			"x": 40,
+			"y": 4950,
+			"width": 500,
+			"height": 190,
+			"color": "1"
+		},
+		{
+			"id": "act_r2",
+			"type": "text",
+			"text": "**根因二：角色卡被当素材**\n兰溪的角色卡写着「左腕细银镯一只、软底布鞋」。27B 每轮照设定重描一遍 —— 不是它复读，是它以为这些是本轮要写的细节。",
+			"x": 580,
+			"y": 4950,
+			"width": 500,
+			"height": 190,
+			"color": "1"
+		},
+		{
+			"id": "act_r3",
+			"type": "text",
+			"text": "**根因三：烂历史污染**\nappend-only 把 9B 时代写的 3–5 轮烂文本全留在上下文里。27B 接上去只能跟着抄 —— **同一套代码，重开新局就正常**，这是最硬的证据。",
+			"x": 1120,
+			"y": 4950,
+			"width": 500,
+			"height": 190,
+			"color": "1"
+		},
+		{
+			"id": "act_f1",
+			"type": "text",
+			"text": "**改法一：看动词前的施动者**\n取动词位置，往前找最近的「我」和人名，谁近谁动手；前面没人就看宾语（摸兰溪=我动手 / 抱住我=她动手）。\n9 例回归全过。",
+			"x": 40,
+			"y": 5190,
+			"width": 500,
+			"height": 190,
+			"color": "4"
+		},
+		{
+			"id": "act_f2",
+			"type": "text",
+			"text": "**改法二：角色卡降级为底子**\n外貌/衣着后面追加：以上只是底子，不是本轮素材，不要每轮把五官银镯鞋裙逐件描一遍。\n实测新局旧词全 0。",
+			"x": 580,
+			"y": 5190,
+			"width": 500,
+			"height": 190,
+			"color": "4"
+		},
+		{
+			"id": "act_f3",
+			"type": "text",
+			"text": "**改法三：兜底与黑名单**\n① target 兜底加 who → cast[0]（原来只在 1 人时生效，多人场面「抱住我」整轮不写动作）\n② 动作分支要求至少两次写名字\n③ `_CAST_REJECT` 补外貌碎片",
+			"x": 1120,
+			"y": 5190,
+			"width": 500,
+			"height": 190,
+			"color": "4"
+		},
+		{
+			"id": "act_ev",
+			"type": "text",
+			"text": "**实测对照（同一套代码，只差历史干净不干净）**\n\n旧局（含 9B 烂历史）三轮：银镯 3 / 火星 3 / 棉布 4 / 圆脸 3 / 灶膛 3　→ 全中\n\n新局（27B 从零）三轮：银镯 0 / 火星 0 / 棉布 0 / 灶膛 0 / 兰溪每轮 1–2 次\n新意象：烛芯、腰牌、折纸、灯笼、窗框木栓\n耗时 5.5s / 13.8s / 19.9s（GPU 27B）",
+			"x": 40,
+			"y": 5440,
+			"width": 1000,
+			"height": 230,
+			"color": "2"
+		},
+		{
+			"id": "act_nx",
+			"type": "text",
+			"text": "## 本轮 NX（唯一）\n**别在烂局上继续**。旧历史会一直把模型拖回去重排旧意象，修好的代码也救不了。当前生产已重开新局；若还带旧味道，检查是不是又开了存档继续。",
+			"x": 1100,
+			"y": 5440,
+			"width": 700,
+			"height": 230,
+			"color": "5"
+		},
+		{
+			"id": "rep2_t",
+			"type": "text",
+			"text": "## 复读治理第二轮 · 字面没了，剩下的是模型池子（2026-12-01 下午）\n问题起点：用户「每次老有重复的文字」。上一轮修好的是「整句照搬」，这一轮量的是**到底还照搬多少字**——introduced 一直缺一个可量化指标，全靠肉眼。",
+			"x": 440,
+			"y": 5720,
+			"width": 1360,
+			"height": 130,
+			"color": "6"
+		},
+		{
+			"id": "rep2_s1",
+			"type": "text",
+			"text": "**症状一：逗号全丢了**\n六段输出里合起来 41 个句号、0 个逗号。\n「她垂着头。鼻尖蹭着领口。指节泛白。」——电报体，读着喘不上气。",
+			"x": 40,
+			"y": 5910,
+			"width": 440,
+			"height": 150,
+			"color": "4"
+		},
+		{
+			"id": "rep2_s2",
+			"type": "text",
+			"text": "**症状二：意象循环**\n银镯 4–5 次、更漏 5 次、缠枝花纹 4 次。\n字面已经不重复了（照搬 0 字），但每轮还是这三样东西打转。",
+			"x": 580,
+			"y": 5910,
+			"width": 440,
+			"height": 150,
+			"color": "4"
+		},
+		{
+			"id": "rep2_s3",
+			"type": "text",
+			"text": "**症状三：主角漂移**\nwho=兰溪，第 4 轮却把写的人换成柳青娘，第 5 轮换成红袖。\n玩家点的人不出现，没点的人一直在说话。",
+			"x": 1120,
+			"y": 5910,
+			"width": 440,
+			"height": 150,
+			"color": "4"
+		},
+		{
+			"id": "rep2_r1",
+			"type": "text",
+			"text": "**根因一：`_break_long` 把我自己写的逗号吃了**\n断句函数 soft 写 52，223 字一段被反复切 6 次，把段里 6 个逗号**全部换成句号**。\n这是我 1.3.7 自己引入的 bug，不是模型问题。",
+			"x": 40,
+			"y": 6120,
+			"width": 440,
+			"height": 190,
+			"color": "2"
+		},
+		{
+			"id": "rep2_r2",
+			"type": "text",
+			"text": "**根因二：热词榜被选项标记占满**\n`A.` / `B.` / `C.` 每轮都出现，频次永远排最前，把 top=10 占掉 4 席；而注入只取前 6 个。\n模型收到「不许再写：A. B. C.」——**禁词机制等于空转**。",
+			"x": 580,
+			"y": 6120,
+			"width": 440,
+			"height": 190,
+			"color": "2"
+		},
+		{
+			"id": "rep2_r3",
+			"type": "text",
+			"text": "**根因三：who 根本不在在场板里**\nwho=兰溪，cast 却只有「红袖 / 柳青娘」。\n模型只能在板里挑人，于是顺手把兰溪写成了柳青娘。**不是跑偏，是没被告知兰溪在场。**",
+			"x": 1120,
+			"y": 6120,
+			"width": 440,
+			"height": 190,
+			"color": "2"
+		},
+		{
+			"id": "rep2_f1",
+			"type": "text",
+			"text": "**改法一：soft 52→100，且只在超 1.6 倍才断**\n189 字段落实测只断 3 处，逗号 14 保留 11。\n验收六段合计：逗号 41 / 句号 32。",
+			"x": 40,
+			"y": 6370,
+			"width": 440,
+			"height": 160,
+			"color": "3"
+		},
+		{
+			"id": "rep2_f2",
+			"type": "text",
+			"text": "**改法二：统计前先砍选项块 + 滤 ASCII**\n热词榜清干净后是「左腕银镯 / 缠枝花纹 / 灯照透的」这类真意象。\n实测银镯 4 次 → **1 次**，更漏 5 → **0**，缠枝 4 → **0**。",
+			"x": 580,
+			"y": 6370,
+			"width": 440,
+			"height": 160,
+			"color": "3"
+		},
+		{
+			"id": "rep2_f3",
+			"type": "text",
+			"text": "**改法三：`ensure_cast_who()` 把 who 钉进板尾**\n开新局 + 每轮回复前各钉一次，幂等。\n在板尾 = 模型最后看到 = 最该关注的那一个。另补泛称黑名单（花姑娘/客人们/掌班）。",
+			"x": 1120,
+			"y": 6370,
+			"width": 440,
+			"height": 160,
+			"color": "3"
+		},
+		{
+			"id": "rep2_m",
+			"type": "text",
+			"text": "**量化指标：`reused_span`**\n8 字锚点滑窗 + 两侧扩展 + 间隔 ≤6 合并，量「改几个字重排」的真实照搬长度。\ndifflib 只认完全连续匹配，轮1→轮3 少两个「她」就切碎成 3/8/9 三段，最长 9 字，照样漏。\n阈值 12 字：超过就重试，重试后仍超就**删整句**（只删片段会留「光顺着」这种残头）。",
+			"x": 40,
+			"y": 6590,
+			"width": 700,
+			"height": 200,
+			"color": "5"
+		},
+		{
+			"id": "rep2_e",
+			"type": "text",
+			"text": "**验收（27B / GPU / 六段）**\n最大照搬 **10 字**（阈值 12）｜逗号 41 句号 32｜银镯 1 更漏 0 缠枝 0 花姑娘 0\n速度 4 / 20 / 20 / 21 / 20 s｜剧情推进：账册→名字→托下颌→问人数→窗边→回头\n生产在线版本 **v1.3.8**，快照 `_versions/v1.3.8`",
+			"x": 800,
+			"y": 6590,
+			"width": 700,
+			"height": 180,
+			"color": "4"
+		},
+		{
+			"id": "rep2_nx",
+			"type": "text",
+			"text": "## 本轮 NX（唯一）\n**9B 已到天花板**。同一套代码：9B 字面照搬同样归零，但逗号仍是 0、银镯缠枝顶上继续循环——它的描写库只有六七个词，禁掉三个会冒三个新的。\n→ 跑团前先让 ComfyUI 让出显存（`POST /api/free`），27B 才能上 GPU。ComfyUI 占 25G 时必然降 9B。",
+			"x": 40,
+			"y": 6840,
+			"width": 1360,
+			"height": 160,
+			"color": "5"
+		}
+	],
+	"edges": [
+		{
+			"id": "e01",
+			"fromNode": "goal",
+			"fromSide": "bottom",
+			"toNode": "p0",
+			"toSide": "top"
+		},
+		{
+			"id": "e02",
+			"fromNode": "p0",
+			"fromSide": "bottom",
+			"toNode": "s1",
+			"toSide": "top"
+		},
+		{
+			"id": "e03",
+			"fromNode": "p0",
+			"fromSide": "bottom",
+			"toNode": "s2",
+			"toSide": "top"
+		},
+		{
+			"id": "e04",
+			"fromNode": "p0",
+			"fromSide": "bottom",
+			"toNode": "s3",
+			"toSide": "top"
+		},
+		{
+			"id": "e05",
+			"fromNode": "p0",
+			"fromSide": "bottom",
+			"toNode": "s4",
+			"toSide": "top"
+		},
+		{
+			"id": "e06",
+			"fromNode": "s1",
+			"fromSide": "right",
+			"toNode": "r1",
+			"toSide": "left"
+		},
+		{
+			"id": "e07",
+			"fromNode": "s1",
+			"fromSide": "right",
+			"toNode": "r2",
+			"toSide": "left"
+		},
+		{
+			"id": "e08",
+			"fromNode": "s2",
+			"fromSide": "right",
+			"toNode": "r3",
+			"toSide": "left"
+		},
+		{
+			"id": "e09",
+			"fromNode": "s2",
+			"fromSide": "right",
+			"toNode": "r4",
+			"toSide": "left"
+		},
+		{
+			"id": "e10",
+			"fromNode": "s3",
+			"fromSide": "right",
+			"toNode": "r5",
+			"toSide": "left"
+		},
+		{
+			"id": "e11",
+			"fromNode": "s4",
+			"fromSide": "right",
+			"toNode": "r6",
+			"toSide": "left"
+		},
+		{
+			"id": "e12",
+			"fromNode": "r1",
+			"fromSide": "right",
+			"toNode": "f1",
+			"toSide": "left"
+		},
+		{
+			"id": "e13",
+			"fromNode": "r2",
+			"fromSide": "right",
+			"toNode": "f2",
+			"toSide": "left"
+		},
+		{
+			"id": "e14",
+			"fromNode": "r3",
+			"fromSide": "right",
+			"toNode": "f3",
+			"toSide": "left"
+		},
+		{
+			"id": "e15",
+			"fromNode": "r4",
+			"fromSide": "right",
+			"toNode": "f4",
+			"toSide": "left"
+		},
+		{
+			"id": "e16",
+			"fromNode": "r5",
+			"fromSide": "right",
+			"toNode": "f5",
+			"toSide": "left"
+		},
+		{
+			"id": "e17",
+			"fromNode": "r6",
+			"fromSide": "right",
+			"toNode": "f6",
+			"toSide": "left"
+		},
+		{
+			"id": "e18",
+			"fromNode": "f1",
+			"fromSide": "right",
+			"toNode": "a1",
+			"toSide": "left"
+		},
+		{
+			"id": "e19",
+			"fromNode": "f1",
+			"fromSide": "right",
+			"toNode": "a2",
+			"toSide": "left"
+		},
+		{
+			"id": "e20",
+			"fromNode": "f3",
+			"fromSide": "right",
+			"toNode": "a3",
+			"toSide": "left"
+		},
+		{
+			"id": "e21",
+			"fromNode": "f3",
+			"fromSide": "right",
+			"toNode": "a4",
+			"toSide": "left"
+		},
+		{
+			"id": "e22",
+			"fromNode": "f3",
+			"fromSide": "right",
+			"toNode": "a5",
+			"toSide": "left"
+		},
+		{
+			"id": "e23",
+			"fromNode": "f6",
+			"fromSide": "bottom",
+			"toNode": "nx",
+			"toSide": "right",
+			"label": "解法收敛"
+		},
+		{
+			"id": "e24",
+			"fromNode": "nx",
+			"fromSide": "right",
+			"toNode": "rule",
+			"toSide": "left",
+			"label": "通过后归档"
+		},
+		{
+			"id": "e-nx-reg",
+			"fromNode": "nx",
+			"fromSide": "bottom",
+			"toNode": "reg",
+			"toSide": "top",
+			"label": "上一轮 NX 的回归验证"
+		},
+		{
+			"id": "e-reg-g1",
+			"fromNode": "reg",
+			"fromSide": "bottom",
+			"toNode": "g1",
+			"toSide": "top",
+			"label": ""
+		},
+		{
+			"id": "e-reg-g2",
+			"fromNode": "reg",
+			"fromSide": "bottom",
+			"toNode": "g2",
+			"toSide": "top",
+			"label": ""
+		},
+		{
+			"id": "e-reg-g3",
+			"fromNode": "reg",
+			"fromSide": "bottom",
+			"toNode": "g3",
+			"toSide": "top",
+			"label": ""
+		},
+		{
+			"id": "e-g1-c1",
+			"fromNode": "g1",
+			"fromSide": "right",
+			"toNode": "c1",
+			"toSide": "left",
+			"label": ""
+		},
+		{
+			"id": "e-g2-c2",
+			"fromNode": "g2",
+			"fromSide": "right",
+			"toNode": "c2",
+			"toSide": "left",
+			"label": ""
+		},
+		{
+			"id": "e-g3-c3",
+			"fromNode": "g3",
+			"fromSide": "right",
+			"toNode": "c3",
+			"toSide": "left",
+			"label": ""
+		},
+		{
+			"id": "e-c1-x1",
+			"fromNode": "c1",
+			"fromSide": "right",
+			"toNode": "x1",
+			"toSide": "left",
+			"label": ""
+		},
+		{
+			"id": "e-c2-x2",
+			"fromNode": "c2",
+			"fromSide": "right",
+			"toNode": "x2",
+			"toSide": "left",
+			"label": ""
+		},
+		{
+			"id": "e-c3-x3",
+			"fromNode": "c3",
+			"fromSide": "right",
+			"toNode": "x3",
+			"toSide": "left",
+			"label": ""
+		},
+		{
+			"id": "e-x1-nx2",
+			"fromNode": "x1",
+			"fromSide": "bottom",
+			"toNode": "nx2",
+			"toSide": "top",
+			"label": ""
+		},
+		{
+			"id": "e-x2-nx2",
+			"fromNode": "x2",
+			"fromSide": "bottom",
+			"toNode": "nx2",
+			"toSide": "top",
+			"label": ""
+		},
+		{
+			"id": "e-x3-nx2",
+			"fromNode": "x3",
+			"fromSide": "bottom",
+			"toNode": "nx2",
+			"toSide": "top",
+			"label": ""
+		},
+		{
+			"id": "e-nx2-ev",
+			"fromNode": "nx2",
+			"fromSide": "right",
+			"toNode": "ev",
+			"toSide": "left",
+			"label": ""
+		},
+		{
+			"id": "e-wq-wq1",
+			"fromNode": "wq",
+			"fromSide": "bottom",
+			"toNode": "wq1",
+			"toSide": "top",
+			"label": ""
+		},
+		{
+			"id": "e-wq-wq2",
+			"fromNode": "wq",
+			"fromSide": "bottom",
+			"toNode": "wq2",
+			"toSide": "top",
+			"label": ""
+		},
+		{
+			"id": "e-wq-wq3",
+			"fromNode": "wq",
+			"fromSide": "bottom",
+			"toNode": "wq3",
+			"toSide": "top",
+			"label": ""
+		},
+		{
+			"id": "e-wq1-c1",
+			"fromNode": "wq1",
+			"fromSide": "bottom",
+			"toNode": "wqc1",
+			"toSide": "top",
+			"label": ""
+		},
+		{
+			"id": "e-wq2-c2",
+			"fromNode": "wq2",
+			"fromSide": "bottom",
+			"toNode": "wqc2",
+			"toSide": "top",
+			"label": ""
+		},
+		{
+			"id": "e-wq3-c3",
+			"fromNode": "wq3",
+			"fromSide": "bottom",
+			"toNode": "wqc3",
+			"toSide": "top",
+			"label": ""
+		},
+		{
+			"id": "e-x1-ev",
+			"fromNode": "wqx1",
+			"fromSide": "bottom",
+			"toNode": "wqev",
+			"toSide": "top",
+			"label": ""
+		},
+		{
+			"id": "e-x2-ev",
+			"fromNode": "wqx2",
+			"fromSide": "bottom",
+			"toNode": "wqev",
+			"toSide": "top",
+			"label": ""
+		},
+		{
+			"id": "e-x3-ev",
+			"fromNode": "wqx3",
+			"fromSide": "bottom",
+			"toNode": "wqev",
+			"toSide": "top",
+			"label": ""
+		},
+		{
+			"id": "e-ev-nx",
+			"fromNode": "wqev",
+			"fromSide": "right",
+			"toNode": "wqnx",
+			"toSide": "left",
+			"label": ""
+		},
+		{
+			"id": "e-reg-wq",
+			"fromNode": "reg",
+			"fromSide": "bottom",
+			"toNode": "wq",
+			"toSide": "top",
+			"label": "不是同一个病"
+		},
+		{
+			"id": "ctxe01",
+			"fromNode": "ctx_t",
+			"fromSide": "bottom",
+			"toNode": "ctx_f1",
+			"toSide": "top"
+		},
+		{
+			"id": "ctxe02",
+			"fromNode": "ctx_t",
+			"fromSide": "bottom",
+			"toNode": "ctx_f2",
+			"toSide": "top"
+		},
+		{
+			"id": "ctxe03",
+			"fromNode": "ctx_t",
+			"fromSide": "bottom",
+			"toNode": "ctx_f3",
+			"toSide": "top"
+		},
+		{
+			"id": "ctxe04",
+			"fromNode": "ctx_f1",
+			"fromSide": "bottom",
+			"toNode": "ctx_x1",
+			"toSide": "top"
+		},
+		{
+			"id": "ctxe05",
+			"fromNode": "ctx_f2",
+			"fromSide": "bottom",
+			"toNode": "ctx_x2",
+			"toSide": "top"
+		},
+		{
+			"id": "ctxe06",
+			"fromNode": "ctx_f3",
+			"fromSide": "bottom",
+			"toNode": "ctx_e1",
+			"toSide": "top"
+		},
+		{
+			"id": "ctxe07",
+			"fromNode": "ctx_x1",
+			"fromSide": "bottom",
+			"toNode": "ctx_nx",
+			"toSide": "top"
+		},
+		{
+			"id": "ctxe08",
+			"fromNode": "ctx_x2",
+			"fromSide": "bottom",
+			"toNode": "ctx_nx",
+			"toSide": "top"
+		},
+		{
+			"id": "ctxe09",
+			"fromNode": "ctx_e1",
+			"fromSide": "bottom",
+			"toNode": "ctx_nx",
+			"toSide": "top"
+		},
+		{
+			"id": "eact01",
+			"fromNode": "act_t",
+			"fromSide": "bottom",
+			"toNode": "act_s1",
+			"toSide": "top"
+		},
+		{
+			"id": "eact02",
+			"fromNode": "act_t",
+			"fromSide": "bottom",
+			"toNode": "act_s2",
+			"toSide": "top"
+		},
+		{
+			"id": "eact03",
+			"fromNode": "act_t",
+			"fromSide": "bottom",
+			"toNode": "act_s3",
+			"toSide": "top"
+		},
+		{
+			"id": "eact04",
+			"fromNode": "act_s1",
+			"fromSide": "bottom",
+			"toNode": "act_r1",
+			"toSide": "top"
+		},
+		{
+			"id": "eact05",
+			"fromNode": "act_s2",
+			"fromSide": "bottom",
+			"toNode": "act_r2",
+			"toSide": "top"
+		},
+		{
+			"id": "eact06",
+			"fromNode": "act_s3",
+			"fromSide": "bottom",
+			"toNode": "act_r3",
+			"toSide": "top"
+		},
+		{
+			"id": "eact07",
+			"fromNode": "act_r1",
+			"fromSide": "bottom",
+			"toNode": "act_f1",
+			"toSide": "top"
+		},
+		{
+			"id": "eact08",
+			"fromNode": "act_r2",
+			"fromSide": "bottom",
+			"toNode": "act_f2",
+			"toSide": "top"
+		},
+		{
+			"id": "eact09",
+			"fromNode": "act_r3",
+			"fromSide": "bottom",
+			"toNode": "act_f3",
+			"toSide": "top"
+		},
+		{
+			"id": "eact10",
+			"fromNode": "act_f1",
+			"fromSide": "bottom",
+			"toNode": "act_ev",
+			"toSide": "top"
+		},
+		{
+			"id": "eact11",
+			"fromNode": "act_f2",
+			"fromSide": "bottom",
+			"toNode": "act_ev",
+			"toSide": "top"
+		},
+		{
+			"id": "eact12",
+			"fromNode": "act_f3",
+			"fromSide": "bottom",
+			"toNode": "act_ev",
+			"toSide": "top"
+		},
+		{
+			"id": "eact13",
+			"fromNode": "act_ev",
+			"fromSide": "bottom",
+			"toNode": "act_nx",
+			"toSide": "top"
+		},
+		{
+			"id": "rep2e00",
+			"fromNode": "rep2_t",
+			"fromSide": "bottom",
+			"toNode": "rep2_s1",
+			"toSide": "top"
+		},
+		{
+			"id": "rep2e01",
+			"fromNode": "rep2_t",
+			"fromSide": "bottom",
+			"toNode": "rep2_s2",
+			"toSide": "top"
+		},
+		{
+			"id": "rep2e02",
+			"fromNode": "rep2_t",
+			"fromSide": "bottom",
+			"toNode": "rep2_s3",
+			"toSide": "top"
+		},
+		{
+			"id": "rep2e03",
+			"fromNode": "rep2_s1",
+			"fromSide": "bottom",
+			"toNode": "rep2_r1",
+			"toSide": "top"
+		},
+		{
+			"id": "rep2e04",
+			"fromNode": "rep2_s2",
+			"fromSide": "bottom",
+			"toNode": "rep2_r2",
+			"toSide": "top"
+		},
+		{
+			"id": "rep2e05",
+			"fromNode": "rep2_s3",
+			"fromSide": "bottom",
+			"toNode": "rep2_r3",
+			"toSide": "top"
+		},
+		{
+			"id": "rep2e06",
+			"fromNode": "rep2_r1",
+			"fromSide": "bottom",
+			"toNode": "rep2_f1",
+			"toSide": "top"
+		},
+		{
+			"id": "rep2e07",
+			"fromNode": "rep2_r2",
+			"fromSide": "bottom",
+			"toNode": "rep2_f2",
+			"toSide": "top"
+		},
+		{
+			"id": "rep2e08",
+			"fromNode": "rep2_r3",
+			"fromSide": "bottom",
+			"toNode": "rep2_f3",
+			"toSide": "top"
+		},
+		{
+			"id": "rep2e09",
+			"fromNode": "rep2_f1",
+			"fromSide": "bottom",
+			"toNode": "rep2_m",
+			"toSide": "top"
+		},
+		{
+			"id": "rep2e10",
+			"fromNode": "rep2_f2",
+			"fromSide": "bottom",
+			"toNode": "rep2_m",
+			"toSide": "top"
+		},
+		{
+			"id": "rep2e11",
+			"fromNode": "rep2_f3",
+			"fromSide": "bottom",
+			"toNode": "rep2_m",
+			"toSide": "top"
+		},
+		{
+			"id": "rep2e12",
+			"fromNode": "rep2_m",
+			"fromSide": "right",
+			"toNode": "rep2_e",
+			"toSide": "left"
+		},
+		{
+			"id": "rep2e13",
+			"fromNode": "rep2_e",
+			"fromSide": "bottom",
+			"toNode": "rep2_nx",
+			"toSide": "top"
+		}
+	]
 }
