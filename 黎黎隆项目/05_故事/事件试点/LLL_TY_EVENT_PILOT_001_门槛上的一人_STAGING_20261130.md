@@ -225,3 +225,58 @@ S04通过后再跑S01/S02/S03/S05，剪辑取用总长15.0秒（360帧@24fps）�
 - 296为Todo，4080端A_READY未回传。
 
 **R09放行结论：** 关系建模与WHAT_IF故事结构可继续；H3渲染保持WAIT。三项门禁（293资产事实、173精确审核、296 A_READY）全部满足后，先只跑S04关键验证镜。
+
+
+## 9. R10｜真实图像可拍性审计与导演候选纠偏｜2026-12-01
+
+状态：VISUAL_SOURCE_INSPECTED / ORIGINAL_S04_SOURCE_GEOMETRY_RISK / WAIT_LOCAL_A_READY。不是USER PASS或H3视频实测。
+
+### 9.1 实际证据与恢复已有审核
+
+本轮Chat直接读取并观察674-173图像附件（不是只读标题）：
+- 母板：3dd702eb-9877-4c2b-93b5-8f8177451283（青桶0929后版四宫格）。
+- P3：e1ca99af-4228-4631-9fdf-6e84e9ac965d（左下，门槛）。
+- P4：c3e0ebdb-376a-4e1e-9de1-b384bdec7503（右下，坠落结构与群体）。
+
+173历史终审记录 96c8bc90-85c1-4785-94ed-a792e4ef3a47 原话转录：“要后面四张，画法核心；前面不要”。取格回执 62c0db04-9004-4863-a2bf-503f6566325f 登记四个独立选格附件。因此无需重新询问用户选哪个版本或重新生成后版四宫格。保留已记录的版本/选格裁决，不扩写为生产PASS。附件读取返回JPEG呈现，不能以该呈现字节证明本地PNG的SHA一致或当前293 manifest已完成；4080路径、原始字节、精确生产审核仍待核对。
+
+### 9.2 可见事实与镜头适配
+
+| 格位 | 图像中直接可见 | 可执行动作候选 | 边界 |
+|---|---|---|---|
+| P1 | 主教全身、石地、建筑纵深、权杖 | 向前行走 | 不单独证明群体扩张 |
+| P2 | 主教举臂、讲台、前景灰袍群体 | 宣讲姿态、群体抬头响应 | 群体腿脚不可见 |
+| P3 | 主教居中占据开放门框，举掌，后方人物部分可见 | 主教停止、侧移、群体上身响应 | 背景个体腿脚及从门内至门外路径被遮挡，不能直接保证完整跨步 |
+| P4 | 主教跨步低姿伸臂、上方破损横梁及碎片、前景兜帽群体 | 主教以全身移动介入危险与群体间，既有群体俯身回应 | 静帧不证明已保护成功，不证明具体坠落因果、教义或历史 |
+
+原S04：SOURCE_GEOMETRY_RISK，暂不提交。P3全身可见的是主教而非待跨门槛的独立信众；锁定机位不能仅靠提示词保证遮挡后的脚步及人数连续。不得用模型补出新信众假装完成原镜头。原事件EVP-291-005不删除，不标渲染失败（尚无渲染）。
+
+### 9.3 两个互斥的下一步（仅选一个实际执行）
+
+A：保留原事件。只在293提供经过审核、能看见同一信众完整身体和门槛两侧的真实参考时，恢复原S04。若无该参考，则不提交原镜。
+
+B：复用P4的可见危险结构，另作WHAT_IF导演候选（内部代号PILOT-001-B，未分配正式事件ID）。建议先验证这一条，因为前景群体与主教保护动作有真实构图锚点；不需凭空造新角色。
+
+候选故事：主教领队前行（O1-ZX工作假设）→上方既有破损结构成为阻碍→主教中断推进、横跨一步伸臂拦住身后成员（O1-NZ行为候选）→既有群体俯身/停止→主教维持阻挡姿态直到危险解除前（延迟出发）。不让碎片击中人物，不新增伤亡或破坏正史。主教保护并不独占NZ解释；也可能是一般职责或ZN仪式权威，故必须保留竞争解释。单镜仅测试保护行为可读性，不证明组织扩张、完整故事或严格十元生克补。
+
+### 9.4 B候选关键镜（独立单镜，不覆盖原S04）
+
+packet_id: LLL-TY-EVENT-PILOT-001-B-P4-DRAFT-R10
+status: WAIT_293_173_296 / NOT_SUBMITTED
+reference: 173 P4 attachment c3e0ebdb-376a-4e1e-9de1-b384bdec7503；293原始P4 asset_id/path/SHA/version待填，不借用P3 SHA。
+test: 当前合法短块约124f/24fps；目标16:9需真实工作流验证，竖图不得拉伸，不得为横构图虚构画外群体。若无法保留危险结构、主教和前景人群，则STOP。
+
+Prompt:
+Use the exact H06 later-version P4 reference as a connected image input. Preserve the mechanical mask, cyan eyes, muted red stole, layered robes, staff, existing damaged overhead structure and the visible hooded crowd. In one continuous stable shot, the bishop takes a grounded lateral protective step, plants his feet, and extends his free arm between the existing crowd and the already visible falling debris. The foreground followers react by visibly ducking and halting. Keep the staff in its original hand, maintain the same people, keep the same architecture, and show a readable change from movement to a protective stance. The debris stays in the existing overhead area and does not hit anyone. No new faces, no extra followers, no invented weapons or props, no glow, no text, no face morph, no camera cut. Do not substitute finger or mouth motion for the full-body action.
+
+机器验收候选：
+1. 主教可见完整侧移或明确重心改变、脚部接地，非微动。
+2. 手臂在群体与危险方向之间形成可读保护/阻止关系；不误读成无因的挥手。
+3. 至少两名源图中可辨前景成员出现同步但非复制的俯身/停顿响应；人数、身份、服装不漂移。
+4. 无新增人物/构件、无镜头跳变；静音也可看出危险→保护→群体响应。
+5. 对照解释：若去掉上方危险或群体响应，观众仍只读出宣讲/命令，则本候选未证明内部照料；返回286，不扩跑。
+
+### 9.5 NEXT与证据边界
+
+本轮完成真实附件视图审计、历史选格裁决恢复、原镜头可拍性风险定位及P4替代导演草案。未修改三树数据、Canon、正式事件或全量素材；不建立第二套索引。
+293只需给出P3/P4当前原始资产与SHA及已存在审核记录，173仅补确实缺失的生产审核范围，296实机核验后，286选择A或B并冻结唯一READY包；216只执行选中的一个关键短块。本轮无4080本地调用、无A_READY、无新视频。禁止将本草案当READY。
