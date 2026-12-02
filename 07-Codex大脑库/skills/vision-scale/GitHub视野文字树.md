@@ -1,6 +1,6 @@
 # GitHub视野文字树｜148应用
 
-快照仓库：lukunanaron674-stack/-ten-yuan-vault；基准提交 [d34531377232249e11feb761ea56581a450e76d7](https://github.com/lukunanaron674-stack/-ten-yuan-vault/commit/d34531377232249e11feb761ea56581a450e76d7)。真实 Git Trees recursive=1，truncated=false。8847个跟踪节点（1023目录、7824文件、0子模块），最深L8。不含未跟踪本地文件、其他分支、子模块内部。索引为派生结构，不改仓库原始目录/语义/文件权力。
+快照仓库：lukunanaron674-stack/-ten-yuan-vault；基准提交 [15f812d54bc2aae81445a74e556847df3302e601](https://github.com/lukunanaron674-stack/-ten-yuan-vault/commit/15f812d54bc2aae81445a74e556847df3302e601)。真实 Git Trees recursive=1，truncated=false。8,851个跟踪节点（1,023目录、7,828文件、0子模块），最深L8。相对 d345313 快照新增4个已跟踪的视野Skill文件、移除0个路径。不含未跟踪本地文件、其他分支、子模块内部。索引为派生结构，不改仓库原始目录/语义/文件权力。
 
 ## 内部视野
 
