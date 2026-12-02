@@ -7894,7 +7894,6 @@
     "available_count": 2,
     "hold": {
       "674-55": "Two OPEN Q files bind old number; protect until explicit routing migration",
-      "674-148": "Historical fix staged but not committed in receipt; retain until 315/77 evidence reconciliation",
       "674-175": "Driver package ready but OOBE acceptance absent; protect recovery evidence",
       "674-86": "Boot validation absent; protect recovery evidence"
     },
@@ -7924,6 +7923,15 @@
       }
     },
     "gate": "At allocation, re-read current issue and 294; check local-only Vault/runtime references and reserve with unique execution key. Do not overwrite if new active dependency is discovered; preserve prior comments; keep Duplicate until actual allocation.",
-    "limits": "Remote GitHub search and live active descriptions checked; local-only files/runtime not accessible. No issue title/status/relations modified; no deletion or new issue."
+    "limits": "Remote GitHub search and live active descriptions checked; local-only files/runtime not accessible. No issue title/status/relations modified; no deletion or new issue.",
+    "occupied": {
+      "674-148": {
+        "title": "通用视野系统｜无向量尺标 V｜跨尺度·跨域观察",
+        "status": "Backlog",
+        "execution_key": "VISION-SCALE-01",
+        "verified_at": "2026-12-02",
+        "note": "parallel reuse observed on final live recheck; exclude from idle pool"
+      }
+    }
   }
 }
