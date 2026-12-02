@@ -1,0 +1,205 @@
+{
+  "type": "legacy-reuse-snapshot",
+  "registry": "674-294",
+  "date": "2026-12-02",
+  "records": [
+    {
+      "issue": {
+        "id": "674-78",
+        "uuid": "4df8ba9f-2338-45dc-b0fa-889ee1ad9cca",
+        "title": "SYS-01｜只读盘点现有 Vault / Canvas / 问题相关结构",
+        "description": "# 目的\n\n先看清真实仓库，再动手。禁止猜路径。\n\n# Codex 执行\n\n* 只读扫描 Vault 中与：问题系统、Canvas、黎黎隆问题、角色问题、Linear 回写有关的文件。\n* 找出当前可复用目录与命名习惯。\n* 查找 `黎黎隆_问题系统_Canvas_v1.canvas` 是否已进入 Vault。\n* 列出重复、冲突、孤立文件。\n* 给出最小目录方案，不做大规模迁移。\n\n# 回写\n\n* discovered_paths\n* reusable_structure\n* conflicts\n* missing\n* proposed_minimal_layout\n* BLOCKED\n\n# 验收\n\n所有路径必须来自真实扫描结果。",
+        "status": "Duplicate",
+        "relations": {
+          "blocks": [],
+          "blockedBy": [],
+          "relatedTo": [
+            {
+              "id": "674-294",
+              "title": "ISSUE-REGISTRY｜Linear工单号总注册表｜Recover Before Create×去重建号门禁"
+            }
+          ],
+          "duplicateOf": {
+            "id": "674-77",
+            "title": "SYSTEM｜Chat × Linear × Codex 长期问题交互系统"
+          }
+        },
+        "attachments": [],
+        "documents": [],
+        "parentId": "674-77",
+        "project": "黎黎隆｜AI视觉生产总控",
+        "assignee": null,
+        "delegate": null,
+        "labels": [
+          "SYSTEM",
+          "CODEX"
+        ],
+        "updatedAt": "2026-10-07T18:25:39.746Z",
+        "url": "https://linear.app/674/issue/674-78/sys-01只读盘点现有-vault-canvas-问题相关结构",
+        "createdAt": "2026-10-03T11:55:02.688Z"
+      },
+      "comment_count": 0,
+      "child_count": 0,
+      "history_only": true,
+      "old_route": "674-77"
+    },
+    {
+      "issue": {
+        "id": "674-79",
+        "uuid": "3f1e53e1-c142-4f6b-b243-dcf01a8e2df1",
+        "title": "SYS-02｜建立全局问题系统：Canvas + 可点击 Markdown",
+        "description": "# 目标\n\n建立独立于《黎黎隆》的长期全局问题系统。\n\n# 必须产出\n\n* 问题系统.canvas\n* 问题系统总纲.md\n* 问题卡模板.md\n* 至少 3 个完整 Q Markdown 样例\n\n# Canvas\n\n正式问题节点必须指向真实 Markdown，不准只放摘要文本卡。\n边必须有关系语义：causes / blocks / affects / depends_on / instance_of / resolved_by / spawns。\n\n# Q Markdown\n\n包含 q_id、scope、domain、volume、blocker、priority_score、linear_issue、因果链、上下游、证据、实验、验收、结论、未解决点、下一问题。\n\n# 验收\n\nObsidian 内点击节点可进入对应 Markdown。",
+        "status": "Duplicate",
+        "relations": {
+          "blocks": [],
+          "blockedBy": [],
+          "relatedTo": [
+            {
+              "id": "674-294",
+              "title": "ISSUE-REGISTRY｜Linear工单号总注册表｜Recover Before Create×去重建号门禁"
+            }
+          ],
+          "duplicateOf": {
+            "id": "674-77",
+            "title": "SYSTEM｜Chat × Linear × Codex 长期问题交互系统"
+          }
+        },
+        "attachments": [],
+        "documents": [],
+        "parentId": "674-77",
+        "project": "黎黎隆｜AI视觉生产总控",
+        "assignee": null,
+        "delegate": null,
+        "labels": [
+          "SYSTEM",
+          "CODEX"
+        ],
+        "updatedAt": "2026-10-07T18:25:39.746Z",
+        "url": "https://linear.app/674/issue/674-79/sys-02建立全局问题系统canvas-可点击-markdown",
+        "createdAt": "2026-10-03T11:55:06.934Z"
+      },
+      "comment_count": 0,
+      "child_count": 0,
+      "history_only": true,
+      "old_route": "674-77"
+    },
+    {
+      "issue": {
+        "id": "674-80",
+        "uuid": "cd57b33e-bd47-44b2-92cc-583b0e13a6a0",
+        "title": "SYS-03｜建立《黎黎隆》项目问题系统：独立 Canvas + MD",
+        "description": "# 目标\n\n建立只收《黎黎隆》真实问题的项目级问题系统。\n\n# 首批样例\n\n至少完整整理本框真实出现的：\n\n1. 角色头像如何稳定扩中全景\n2. 旧角色设定与新设定如何同步、谁优先\n3. 角色冻结项 / 可发散项 / 禁止项如何进入生图流程\n\n# 规则\n\n* 不把别的聊天框问题冒充成本框问题。\n* 若引用全局问题，使用 instance_of / depends_on 等关系，不复制成两份失去同步。\n* 每个正式节点必须有 Markdown 全文。\n\n# 验收\n\nCanvas 能看关系，Markdown 能看完整研究，Linear 能追踪执行状态。",
+        "status": "Duplicate",
+        "relations": {
+          "blocks": [],
+          "blockedBy": [],
+          "relatedTo": [
+            {
+              "id": "674-294",
+              "title": "ISSUE-REGISTRY｜Linear工单号总注册表｜Recover Before Create×去重建号门禁"
+            }
+          ],
+          "duplicateOf": {
+            "id": "674-77",
+            "title": "SYSTEM｜Chat × Linear × Codex 长期问题交互系统"
+          }
+        },
+        "attachments": [],
+        "documents": [],
+        "parentId": "674-77",
+        "project": "黎黎隆｜AI视觉生产总控",
+        "assignee": null,
+        "delegate": null,
+        "labels": [
+          "SYSTEM",
+          "CODEX"
+        ],
+        "updatedAt": "2026-10-07T18:25:39.746Z",
+        "url": "https://linear.app/674/issue/674-80/sys-03建立黎黎隆项目问题系统独立-canvas-md",
+        "createdAt": "2026-10-03T11:55:12.087Z"
+      },
+      "comment_count": 0,
+      "child_count": 0,
+      "history_only": true,
+      "old_route": "674-77"
+    },
+    {
+      "issue": {
+        "id": "674-212",
+        "uuid": "dab8d662-f035-4b45-9b89-4c6da26cb36c",
+        "title": "三元讲解｜初学者版：X/Z/N 为什么能概括大量感觉",
+        "description": "## 目标\n\n产出一份**真正给初学者看的三元讲解**，先让人理解 X / Z / N 为什么能作为很多感觉、行为与关系的底层观察框架，再进入十元五组对子。\n\n本工单是**教学层**，不是改写三元正式定义。\n\n## 当前正本\n\nGitHub 教学稿：\n[https://github.com/lukunanaron674-stack/-ten-yuan-vault](<https://github.com/lukunanaron674-stack/-ten-yuan-vault>)\n\n正式定义依赖：\n`01-十元系统/00-三元底层定义_醒耐z_v0.2.md`\n\n## 核心讲法\n\n### X\n\n关注**具体物象、物质关系、所有权、功能、边界**。\n\n最短句：\n\n> X 看具体东西和边界。\n\n### Z\n\n关注**认可主体有没有看见、回应、确认自己/对象**。\n\n最短句：\n\n> Z 看我有没有被确认。\n\n### N\n\n关注**精神、整体、人与人/群体之间的多方关系**。\n\n最短句：\n\n> N 看精神、整体与关系。\n\n## “为什么三元能概括很多感觉”\n\n不是因为世界只有三种情绪，而是很多复杂感觉继续往下拆时，常会落到三类关系变化：\n\n1. 具体对象与边界怎么了 → X\n2. 看见、认可、确认怎么了 → Z\n3. 精神、整体、人际关系怎么了 → N\n\n同一种情绪可以有不同三元来源，禁止把“恐惧=某元”“愤怒=某元”机械对应。\n\n## 教学顺序\n\n1. 先讲 X / Z / N 三个底层观察方向\n2. 用害怕、孤独、愤怒、安心、爱做五个拆解例子\n3. 让学习者会问“我到底在意哪个层面的变化”\n4. 再进入十元五组对子\n5. 最后才进入生 / 克 / 补与动态链\n\n## 非目标\n\n* 不把 X 简化成“控制感”全部定义\n* 不把 N 简化成“被接住”全部定义\n* 不宣称这是心理学已经验证的三维情绪模型\n* 不把三元写成十元的机械父子派生关系\n* 不在本工单展开五对子、生克补、动态链细节\n\n## 验收标准\n\n- [ ] 初学者能用一句话区分 X / Z / N\n- [ ] 能解释“同一种愤怒为什么可能来自不同三元”\n- [ ] 能解释“三元概括感觉 ≠ 世界只有三种情绪”\n- [ ] 不违反 `00-三元底层定义_醒耐z_v0.2.md` 的锁定口径\n- [ ] 讲解末尾能自然衔接下一课“五行五对子解释十元”\n- [ ] 保留 3 个物象记忆锚点：X=钥匙/边界，Z=聚光灯/印章，N=网/圆桌\n\n## DONE\n\n一页初学者讲义可独立阅读，且能作为“五对子讲十元”的前置入口。",
+        "status": "Duplicate",
+        "relations": {
+          "blocks": [],
+          "blockedBy": [],
+          "relatedTo": [
+            {
+              "id": "674-300",
+              "title": "CHATGPT｜五对十元导师讲解：10轮文字发散×感受命名×UI图标语义"
+            },
+            {
+              "id": "674-294",
+              "title": "ISSUE-REGISTRY｜Linear工单号总注册表｜Recover Before Create×去重建号门禁"
+            }
+          ],
+          "duplicateOf": {
+            "id": "674-93",
+            "title": "三元Lina00｜十元总控与索引"
+          }
+        },
+        "attachments": [],
+        "documents": [],
+        "parentId": null,
+        "project": "五轴｜十元可视化研究总控",
+        "assignee": null,
+        "delegate": null,
+        "labels": [],
+        "updatedAt": "2026-10-08T23:36:44.828Z",
+        "url": "https://linear.app/674/issue/674-212/三yuan讲解初学者版xzn-为什么能概括大量感觉",
+        "createdAt": "2026-10-05T13:31:25.100Z"
+      },
+      "comment_count": 0,
+      "child_count": 0,
+      "history_only": true,
+      "old_route": "674-93 (teaching history; current core takes precedence)"
+    },
+    {
+      "issue": {
+        "id": "674-285",
+        "uuid": "b8e39cb8-dbf9-4017-961c-67ed3c724477",
+        "title": "WORKBUDDY｜PAPER-C-INTENT R5｜历史真实 case 抽取＋t0/t1 遮蔽＋B0–B4 盲测数据验证",
+        "description": "# ⛔ VOID｜旧实验模型已作废\n\n用户已明确：此前把十元拆成“创作意图图 + 独立生克补关系层”的研究对象定义错误，R1–R5 不再作为当前论文依据。本工单停止，不再执行 B0–B4。\n\n真正研究对象改为：对象/概念跨领域十元映射 → 同型统一 → 五行/十元关系构成 → 动态链审美。\n\n---\n\n# ⛔ 研究模型重置｜先停 B4 验证\n\n当前发现：此前 R3–R5 将十元过度缩写为“Relation Layer”，研究单位定义错误。\n\n因此本工单即刻调整：\n\n## 继续允许\n\n* 抽取真实历史 case\n* 建 CASE_MANIFEST\n* 做 t0 / t1 截断\n* 标记 outcome leakage\n* 整理 ACCEPT / REWORK / REJECT\n* 整理 source trace\n\n## 暂停\n\n* B4 十元编码\n* B4 vs B3 结果比较\n* 任何关于十元增量/无增量的结论\n\n## 原因\n\n十元应先按“映射模型”重新定义实验处理：\n对象/概念 → 十元映射 → 三元复核 → 端点成立 → 生克补关系启动 → 动态链。\n当前 R3–R5 旧 B4 定义作废，待新研究模型重建后再恢复。\n\n状态建议：DATA_PREP_ONLY / THEORY_RESET_PENDING\n\n---",
+        "status": "Duplicate",
+        "relations": {
+          "blocks": [],
+          "blockedBy": [],
+          "relatedTo": [
+            {
+              "id": "674-294",
+              "title": "ISSUE-REGISTRY｜Linear工单号总注册表｜Recover Before Create×去重建号门禁"
+            }
+          ],
+          "duplicateOf": {
+            "id": "674-118",
+            "title": "PAPER-00｜论文问题系统：3 RQ × 20 编制问题分层与冻结"
+          }
+        },
+        "attachments": [],
+        "documents": [],
+        "parentId": "674-119",
+        "project": null,
+        "assignee": null,
+        "delegate": null,
+        "labels": [],
+        "updatedAt": "2026-10-07T18:25:39.746Z",
+        "url": "https://linear.app/674/issue/674-285/workbuddypaper-c-intent-r5历史真实-case-抽取t0t1-遮蔽b0-b4-盲测数据验证",
+        "createdAt": "2026-10-06T20:05:02.139Z"
+      },
+      "comment_count": 0,
+      "child_count": 0,
+      "history_only": true,
+      "old_route": "674-118 (VOID research model; history only; no B0–B4 restart)"
+    }
+  ]
+}
