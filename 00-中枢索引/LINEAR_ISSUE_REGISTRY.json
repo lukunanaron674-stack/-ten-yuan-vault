@@ -7880,5 +7880,50 @@
       "next_action": "Continue with the next READY control-plane or registry-validation slice; do not bypass the 296 A_READY gate or the 297 stop condition.",
       "comment_policy": "SINGLE_RESPONDER; one consolidated comment only for real evidence deltas."
     }
-  ]
+  ],
+  "reuse_pool": {
+    "version": "1.1",
+    "verified_at": "2026-12-02",
+    "authority": "674-294",
+    "scope": "first six registered candidates; separate from frozen 75-issue audit cohort",
+    "status": "AVAILABLE_REMOTE",
+    "available": [
+      "674-27",
+      "674-29"
+    ],
+    "available_count": 2,
+    "hold": {
+      "674-55": "Two OPEN Q files bind old number; protect until explicit routing migration",
+      "674-148": "Historical fix staged but not committed in receipt; retain until 315/77 evidence reconciliation",
+      "674-175": "Driver package ready but OOBE acceptance absent; protect recovery evidence",
+      "674-86": "Boot validation absent; protect recovery evidence"
+    },
+    "deep_review": [
+      "674-174",
+      "674-176"
+    ],
+    "historical_snapshot": {
+      "path": "AI问题解决Canvas/context_gc/674-294/REUSE_POOL_20261202_R03.json",
+      "commit": "a52c3dd70dcee09ee87b73077aedb6de0bbee3f4",
+      "blob_sha": "4050146f5b2f0ff2a31fd8fe3c2be4d6dc48a91b",
+      "verified_full_readback": true,
+      "comment_count": 6
+    },
+    "legacy_routes": {
+      "674-27": {
+        "old_title": "卡5-2D｜推到·天旋地转｜图生图首帧",
+        "old_target": "674-19",
+        "history": "674-303 / 674-314",
+        "state": "REFERENCE_ONLY"
+      },
+      "674-29": {
+        "old_title": "卡5-2F｜粘稠血液被拉开·遮挡｜图生图首帧",
+        "old_target": "674-19",
+        "history": "674-303 / 674-314",
+        "state": "REFERENCE_ONLY"
+      }
+    },
+    "gate": "At allocation, re-read current issue and 294; check local-only Vault/runtime references and reserve with unique execution key. Do not overwrite if new active dependency is discovered; preserve prior comments; keep Duplicate until actual allocation.",
+    "limits": "Remote GitHub search and live active descriptions checked; local-only files/runtime not accessible. No issue title/status/relations modified; no deletion or new issue."
+  }
 }
