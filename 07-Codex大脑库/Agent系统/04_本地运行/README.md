@@ -123,3 +123,7 @@ node --input-type=module -e "import fs from 'node:fs'; import {selfTest} from '.
 优先T-R01→04，先实现真实生图代理。T-R05/07依赖355视觉测试，T-R08/09按359教学实测，未通过可标BLOCKED并推进无依赖项。T-R08逐岗原有LA-R2～R6验收不删，原19个模拟断言不冒充本机PASS。
 Luna独立队列：359 LUNA-TY（现有R06–R10、TY-Q4/Q6/Q8三档复跑，真实答卷/注入/逐题证据回传Chat，保留85门）；355 LUNA-VISION（现有V1–V5视觉组件兼容与正常图像/视频样本时序识别，构图原CLI/API回归在许可下进行）。Luna先做359，完成或BLOCKED再做355；不重写LibTV/Hermes主工程，不直接修改生产8849或概念树，不启动H3生产、不自行重启共享服务。仅独立测试目录；共享GPU由Terra/既有调度锁协调，GPU忙先做CPU/只读工作。356跑团由原占用端负责，Luna只准备和回传可复用普通剧情评测，不接管其源码；347仍为独立Linear工具桥，不另派并行改动。20个profile真实创建及集成由Terra负责；Luna可提供只读校验清单/测试回执，不创建同名生产配置。
 状态：仅Chat完成排程、登记和已交付网页端框架；本机T-R01～10未收到实测回执，Luna新队列未启动。Terra与Luna均须在Codex由用户选择对应模型执行，工单本身不触发本机运行。
+
+## 674-276｜AUTO-CLOSE 完成门接入（2026-12-02）
+规则权威仍为 Linear 674-276；本目录 completion_gate.mjs 是新增的独立完成判定纯函数，不替代 dispatch_gate.mjs、原调度器或生产门禁。来源机制：treygoff24/autonomous-loop 的冻结合同与可信验收门；MattMagg/ralph-wiggum-codex 的施工/复审及可恢复状态；snarktank/ralph 的逐目标完成账本。仅吸收机制，未安装第三方hook。
+本机先在隔离工作区导入 `completionDecision(contract,snapshot,control)`，运行 `node --input-type=module -e "import {selfTestCompletion} from './completion_gate.mjs'; console.log(selfTestCompletion())"`。网页隔离 JS 15/15；本机待测。宿主冻结 contract.id/revision、全部必需任务 id/deps/checks，独立执行白名单验收并构造 snapshot.verified（每项证据绑定run/合同版本/任务/检查）；禁止从模型自报状态生成可信证明。宿主负责原子持久化、锁/租约、人工暂停、预算、真实执行及重启恢复，本纯函数不执行任何外部命令。CONTINUE→现有执行器继续指定READY项；RECONCILE→先核实在途副作用，不重发，无法确认则转局部等待再继续其他READY项；WAIT_DEPENDENCY→保留未完成目标；仅DONE且真实验收证据有效才允许正式结束。PAUSED_USER/WAIT_AUTH/PAUSED_BUDGET必须尊重，不自动绕过。首个试点674-342，继承已验证成果前必须由宿主核验绑定当前冻结合同，不重做已验项；第二试点276真实生图入库闭环。现有116只巡检状态与恢复条件，不新增运行器或任务。当前为代码交付、非本地运行。
