@@ -8,7 +8,7 @@
       "width": 860,
       "height": 240,
       "color": "5",
-      "text": "# H3 生态能力总树｜2026-12-02\n生态地图 ≠ 安装清单。12 个能力分支；优先能生、快生、完成片，再优化。\n[官方组织维护的社区索引](https://github.com/MiniMax-AI/awesome-minimax-h3-integration) ｜ [本地运行指南](https://github.com/MiniMax-AI/awesome-minimax-h3-integration/blob/main/docs/run-h3-locally.md)\n[[H3视频生产系统发展路线_20261202]] ｜ 674-341\n来源为公开项目文档，所有新增候选未完成本地实测。\n本版：39 个代表技术节点（不是全网项目总数）。"
+      "text": "# H3 生态能力总树｜2026-12-03\n生态地图 ≠ 安装清单。12 个能力分支；优先能生、快生、完成片，再优化。\n[官方组织维护的社区索引](https://github.com/MiniMax-AI/awesome-minimax-h3-integration) ｜ [本地运行指南](https://github.com/MiniMax-AI/awesome-minimax-h3-integration/blob/main/docs/run-h3-locally.md)\n[[H3视频生产系统发展路线_20261202]] ｜ 674-341\n来源为公开项目文档；下方挂接 2026-12-03 本机验收状态，候选与实测分开记录。\n本版：39 个代表技术节点（不是全网项目总数）。"
     },
     {
       "id": "b0",
@@ -64,7 +64,7 @@
       "y": 1500,
       "width": 660,
       "height": 210,
-      "text": "### pi-H3\n2/4步适配器；DWD 直接预测视频画面，另有普通 VAE 解码适配器。首先验证出片，再测速度。\n[公开资料](https://github.com/Lakonik/ComfyUI-piFlow/blob/main/docs/piH3.md)\n状态：公开资料可查 / 本机待验"
+      "text": "### pi-H3\n2/4步适配器；DWD 直接预测视频画面，另有普通 VAE 解码适配器。首先验证出片，再测速度。\n[公开资料](https://github.com/Lakonik/ComfyUI-piFlow/blob/main/docs/piH3.md)\n状态：公开资料与Comfy版本兼容；adapter权重缺失，许可地区待确认，未下载/未运行"
     },
     {
       "id": "b1n1",
@@ -73,7 +73,7 @@
       "y": 1760,
       "width": 660,
       "height": 210,
-      "text": "### HyperFlow H3 Flash\n13.7B FL2VA / 13.9B Ref2VA 压缩模型，4–8步音画生成；H3 Editor 默认候选。\n[公开资料](https://github.com/Video-Rebirth/hyperflow-h3-flash)\n状态：公开资料可查 / 本机待验"
+      "text": "### HyperFlow H3 Flash\n13.7B FL2VA / 13.9B Ref2VA 压缩模型，4–8步音画生成；H3 Editor 默认候选。\n[公开资料](https://github.com/Video-Rebirth/hyperflow-h3-flash)\n状态：源码核对；本机无Flash权重/节点，未运行；与pi-H3/DWD不是同一条适配路线"
     },
     {
       "id": "b1n2",
@@ -156,7 +156,7 @@
       "y": 3800,
       "width": 660,
       "height": 210,
-      "text": "### Singularity V2\n社区 H3 微调/融合分支，作为动作与参考生成候选；不是无损后期插件。\n[公开资料](https://huggingface.co/WarmBloodAban/Minimax-h3_Singularity)\n状态：公开资料可查 / 本机待验"
+      "text": "### Singularity V2\n社区 H3 微调/融合分支，作为动作与参考生成候选；不是无损后期插件。\n[公开资料](https://huggingface.co/WarmBloodAban/Minimax-h3_Singularity)\n状态：模型卡核对；本机无该权重/未运行；Apache标注仍需核上游派生许可"
     },
     {
       "id": "b3n1",
@@ -165,7 +165,7 @@
       "y": 4060,
       "width": 660,
       "height": 210,
-      "text": "### Sulphur-3 / 10Eros-Max\n社区模型分支登记；不同训练或融合来源，不预设动画质量提升；既有记录见357。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+      "text": "### Sulphur-3 / 10Eros-Max\n社区模型分支登记；不同训练或融合来源，不预设动画质量提升；既有记录见357。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：Sulphur-3基模型已在本机Director链实跑；10Eros-Max权重缺失且许可门待确认，未对照"
     },
     {
       "id": "b3n2",
@@ -174,7 +174,7 @@
       "y": 4320,
       "width": 660,
       "height": 210,
-      "text": "### TriPRISM / TurboFusion\n已融合多个社区分支的权重；一次运行一个融合模型，不是三个视频串行优化。\n[公开资料](https://huggingface.co/OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion)\n状态：公开资料可查 / 本机待验"
+      "text": "### TriPRISM / TurboFusion\n已融合多个社区分支的权重；一次运行一个融合模型，不是三个视频串行优化。\n[公开资料](https://huggingface.co/OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion)\n状态：模型卡声明INT8 ConvRot/原生加载；本机无权重、未运行，许可门待确认 / 本机待验"
     },
     {
       "id": "b4",
@@ -415,7 +415,7 @@
       "y": 4950,
       "width": 660,
       "height": 210,
-      "text": "### H3 Editor\n分镜时间线、角色/声音管理、镜头渲染、草稿正式版、剪辑及代理 API；独立安装预览，再决定与LibTV适配。\n[公开资料](https://github.com/igorls/comfyui-h3-editor)\n状态：公开资料可查 / 本机待验"
+      "text": "### H3 Editor\n分镜时间线、角色/声音管理、镜头渲染、草稿正式版、剪辑及代理 API；独立安装预览，再决定与LibTV适配。\n[公开资料](https://github.com/igorls/comfyui-h3-editor)\n状态：本机未安装/未运行；GPL-3.0，未移植其源码"
     },
     {
       "id": "b10n1",
@@ -424,7 +424,7 @@
       "y": 5210,
       "width": 660,
       "height": 210,
-      "text": "### H3 Director / Continuity Studio\n多镜头导演模板、上下文连续性与代理接入；避免重复造内核。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+      "text": "### H3 Director / Continuity Studio\n多镜头导演模板、上下文连续性与代理接入；避免重复造内核。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：LibTV真实三镜导演/自动验片/拼接回填已运行；Director记录重启持久化已部署，自动续算未实现"
     },
     {
       "id": "b10n2",
@@ -480,6 +480,16 @@
       "width": 660,
       "height": 210,
       "text": "### 统一基线与证据\n固定普通动画样本；记录真实 MP4、耗时、峰值显存、角色/动作/音画质量。无本地回执均为候选。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration/blob/main/docs/run-h3-locally.md)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "ebf0782cc8216800",
+      "type": "text",
+      "x": 2830,
+      "y": 5170,
+      "width": 660,
+      "height": 500,
+      "color": "4",
+      "text": "## 674-341 本机验收｜2026-12-03\n\n- R00：LibTV H3 Image 16:9 生图、官方本地H3视频节点实际回填通过；现有生产模型与5.17s基线保留。\n- R01：行走、门框交互与明显位移已有真实10秒镜头；身份漂移、运镜和全程显存峰值仍未通过。\n- R02：pi-H3 adapter缺权重且地区许可确认待回；HyperFlow Flash节点/权重缺失，均未运行。\n- R03：真实LibTV时间线排序、拼接、MP4归档与节点回填通过；原生Clip/Take分组、多版本与草稿/正式切换未完成。\n- R04：A03故事三镜本地生成、首中尾验片、拼接、回填、归档闭环通过；成片15.117秒，需用户主观作品验收。\n- R05/R06：Singularity V2、10Eros-Max、TriPRISM本机无权重/未运行；Sulphur-3基模型用于R04，但非对照结论。\n- R07：运行记录SQLite持久化已部署并通过隔离重启恢复验证；真实服务健康。自动GPU续算、失败注入恢复、原生Canvas与档案仓事件联动待验。\n\n状态：生产闭环已有实证，整单保持 In Progress；不以模型卡或装包替代出片证据。"
     }
   ],
   "edges": [
@@ -839,6 +849,15 @@
       "fromSide": "right",
       "toNode": "b11n3",
       "toSide": "left"
+    },
+    {
+      "id": "ec099d6f64e31800",
+      "fromNode": "b10",
+      "fromSide": "right",
+      "toNode": "ebf0782cc8216800",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "本机验收状态"
     }
   ]
 }
