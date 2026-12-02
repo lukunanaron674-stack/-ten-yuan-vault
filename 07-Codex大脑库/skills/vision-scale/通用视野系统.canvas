@@ -119,6 +119,16 @@
       "width": 400,
       "height": 140,
       "color": "4"
+    },
+    {
+      "id": "b5",
+      "type": "text",
+      "text": "## 674-27｜STORAGE-VISION-01\n全电脑只读存储索引与六层视野；本机元数据，未挂载卷标记覆盖缺口。\n[Linear 工单](https://linear.app/674/issue/674-27/storage-vision-01)",
+      "x": 2130,
+      "y": 455,
+      "width": 400,
+      "height": 150,
+      "color": "3"
     }
   ],
   "edges": [
@@ -177,6 +187,13 @@
       "toNode": "b4",
       "fromSide": "right",
       "toSide": "left"
+    },
+    {
+      "id": "e9",
+      "fromNode": "b0",
+      "toNode": "b5",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ]
 }
