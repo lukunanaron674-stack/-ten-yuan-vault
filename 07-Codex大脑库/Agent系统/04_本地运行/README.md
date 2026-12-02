@@ -129,10 +129,5 @@ Luna独立队列：359 LUNA-TY（现有R06–R10、TY-Q4/Q6/Q8三档复跑，真
 本机先在隔离工作区导入 `completionDecision(contract,snapshot,control)`，运行 `node --input-type=module -e "import {selfTestCompletion} from './completion_gate.mjs'; console.log(selfTestCompletion())"`。网页隔离 JS 15/15；本机待测。宿主冻结 contract.id/revision、全部必需任务 id/deps/checks，独立执行白名单验收并构造 snapshot.verified（每项证据绑定run/合同版本/任务/检查）；禁止从模型自报状态生成可信证明。宿主负责原子持久化、锁/租约、人工暂停、预算、真实执行及重启恢复，本纯函数不执行任何外部命令。CONTINUE→现有执行器继续指定READY项；RECONCILE→先核实在途副作用，不重发，无法确认则转局部等待再继续其他READY项；WAIT_DEPENDENCY→保留未完成目标；仅DONE且真实验收证据有效才允许正式结束。PAUSED_USER/WAIT_AUTH/PAUSED_BUDGET必须尊重，不自动绕过。首个试点674-342，继承已验证成果前必须由宿主核验绑定当前冻结合同，不重做已验项；第二试点276真实生图入库闭环。现有116只巡检状态与恢复条件，不新增运行器或任务。当前为代码交付、非本地运行。
 
 
-## PLAN-METHOD-01｜276 自主视野学习 R01（2026-12-03）
-- 来源：GTPyhop [方法回溯](https://github.com/dananau/GTPyhop/blob/main/additional_information.md)；[TaskGraph](https://github.com/BudEcosystem/taskgraph) 层次与依赖；Paperclip [任务互斥](https://github.com/paperclipai/paperclip/blob/master/docs/guides/board-operator/managing-tasks.md)。只借鉴公开机制，未复制第三方代码、未安装依赖；许可及实际部署兼容性需在引入第三方代码前核查。
-- V0=276；V-1=现有 dispatch_gate / completion_gate；横向294编号门、跨枝342/355实际验收；外部V+1规划、V+2组织管理。差量：现有固定route与完成门缺少冻结合同前的备选方法筛选，故直接扩展 completion_gate.mjs，旧函数逐字保留。
-- `selectPlanningMethod(goal, methods, host)`：goal含id/revision/requiredChecks；methods为宿主审阅的有序候选，含id/goalId/revision/checks/requires/cost/tasks；host含真实授权、stop/inFlight、capabilities、reviewedMethods、failedMethods、remainingBudget。不得用模型生成的host字段充当真实授权。按候选顺序选第一个满足覆盖、依赖DAG、能力与预算者；失败方法跳过；无可行方案WAIT_REPLAN。PLAN_CANDIDATE不是执行授权、不等于目标完成。仅在冻结合同前调用；既有run不得被重规划覆盖，inFlight先RECONCILE。实际执行仍经dispatch/完成门与持久化锁、幂等、可信验收；本函数不实施原子认领、真实预算计量或自动生成计划，也不绕过人工停止。
-- 代码commit af725d0f43e2bded25687acc13878e81b57b5097，blob 02273088e45462bfb406073123ddc4cf9fb876dd，远端逐字回读一致；新增函数在Chat隔离JS执行15/15断言（正常、缺能力/失败切换、未审阅拒绝、检查覆盖、任务覆盖、循环/缺依赖、预算、停止、授权、在途、版本、重复ID、空检查）。342只作为结构化夹具，非真实桌面操作。
-- 本地验收命令：`node --input-type=module -e "import {selfTestPlanning,selfTestCompletion} from './completion_gate.mjs'; console.log(selfTestPlanning(),selfTestCompletion())"`。在现有运行器中接入冻结合同之前的规划候选门，真实宿主只提供可信事实；不新增调度器、不自动接管342、不重复派发。回滚只撤销本次新增函数与本段说明（保留其他提交）。
-- 状态：ABSORBED_SOURCE / TESTED_REFERENCE / WAIT_RUNTIME；不是276业务DONE。执行人本次Chat；未运行Windows、未调用GPU、未真实启动本地代理。
+## 2026-12-03｜自主学习筛选裁决
+USER明确淘汰 GTPyhop 与 TaskGraph，不再研究、吸收、实现或派发这两条技术路线。PLAN-METHOD-01混合原型已撤回；原有dispatch_gate与completion_gate保持。Paperclip未被淘汰，但其机制仅保留候选，不宣称本轮已集成。历史提交仅供审计，不作为实施依据。
