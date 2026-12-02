@@ -1,7 +1,7 @@
 {
   "schema": "issue-vision/v1",
   "status": "DERIVED_SNAPSHOT",
-  "snapshot_date": "2026-12-02",
+  "snapshot_date": "2026-12-03",
   "source": {
     "team": "674",
     "includeArchived": true,
@@ -9,7 +9,7 @@
     "live_authority": "Linear",
     "registry_authority": "674-294 / LINEAR_ISSUE_REGISTRY.json (existing 75-cohort unchanged)",
     "scope": "all visible issues returned by pagination",
-    "relation_coverage": "parentId complete within visible scope; project membership is metadata; blocks/blockedBy/relatedTo/duplicateOf not bulk verified in this run: fetch live for focal issue"
+    "relation_coverage": "parentId refreshed after hierarchy V2; other edges not bulk verified; fetch live for focal issue"
   },
   "frame": {
     "id": "linear:674:internal",
@@ -23,13 +23,13 @@
   "counts": {
     "total": 279,
     "archived": 4,
-    "roots": 95,
-    "parent_edges": 184,
+    "roots": 84,
+    "parent_edges": 195,
     "depth": {
-      "1": 95,
-      "2": 82,
-      "3": 70,
-      "4": 20,
+      "1": 84,
+      "2": 97,
+      "3": 67,
+      "4": 19,
       "5": 11,
       "6": 1
     },
@@ -82,6 +82,7 @@
     "674-122",
     "674-123",
     "674-148",
+    "674-173",
     "674-174",
     "674-175",
     "674-176",
@@ -91,25 +92,19 @@
     "674-262",
     "674-270",
     "674-272",
+    "674-276",
     "674-278",
-    "674-282",
     "674-283",
     "674-284",
     "674-286",
     "674-287",
     "674-288",
-    "674-289",
     "674-291",
     "674-293",
-    "674-296",
-    "674-297",
     "674-298",
     "674-300",
     "674-301",
     "674-302",
-    "674-304",
-    "674-305",
-    "674-306",
     "674-307",
     "674-308",
     "674-310",
@@ -118,23 +113,17 @@
     "674-313",
     "674-315",
     "674-316",
-    "674-318",
     "674-327",
     "674-328",
     "674-329",
-    "674-332",
-    "674-333",
     "674-334",
+    "674-341",
+    "674-342",
     "674-343",
     "674-344",
     "674-345",
     "674-346",
-    "674-347",
     "674-348",
-    "674-351",
-    "674-352",
-    "674-355",
-    "674-356",
     "674-357",
     "674-358",
     "674-362"
@@ -148,16 +137,14 @@
       "archived_at": "2026-11-24T14:56:48.484Z",
       "parent": "674-276",
       "project": null,
-      "L": 4,
+      "L": 2,
       "ancestors": [
-        "674-77",
-        "674-116",
         "674-276"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-1",
-      "V_out_max": 4,
+      "V_out_max": 2,
       "V_in_max": 0,
       "updated_at": "2026-11-29T17:04:25.740Z",
       "url": "https://linear.app/674/issue/674-1/codexproblem-ui-01现有canvas排版skill问题关系自动化6轮"
@@ -186,18 +173,18 @@
       "status": "Backlog",
       "status_type": "backlog",
       "archived_at": null,
-      "parent": "674-77",
+      "parent": "674-276",
       "project": null,
       "L": 2,
       "ancestors": [
-        "674-77"
+        "674-276"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-3",
       "V_out_max": 2,
       "V_in_max": 0,
-      "updated_at": "2026-11-29T20:52:18.660Z",
+      "updated_at": "2026-12-02T17:45:49.049Z",
       "url": "https://linear.app/674/issue/674-3/codexlocal-agent-close-01hermes动画代理收口视觉视频20岗恢复"
     },
     "674-4": {
@@ -215,7 +202,7 @@
       "V0": "674-4",
       "V_out_max": 1,
       "V_in_max": 0,
-      "updated_at": "2026-12-02T11:26:39.008Z",
+      "updated_at": "2026-12-02T17:41:47.664Z",
       "url": "https://linear.app/674/issue/674-4/codexlocal-infer-opt-014080-32g-27b推理加速-mtp缓存dflash26轮"
     },
     "674-7": {
@@ -838,19 +825,15 @@
       "children": [
         "674-113",
         "674-117",
-        "674-124",
         "674-125",
         "674-126",
         "674-127",
-        "674-173",
-        "674-216",
-        "674-260",
-        "674-341"
+        "674-260"
       ],
       "V0": "674-76",
       "V_out_max": 1,
       "V_in_max": 2,
-      "updated_at": "2026-12-01T08:22:02.545Z",
+      "updated_at": "2026-12-02T17:45:32.824Z",
       "url": "https://linear.app/674/issue/674-76/pipeline黎黎隆首片直跑十yuan事件完整成片成果总控"
     },
     "674-77": {
@@ -865,7 +848,6 @@
       "ancestors": [],
       "root": "674-77",
       "children": [
-        "674-3",
         "674-78",
         "674-79",
         "674-80",
@@ -873,17 +855,12 @@
         "674-82",
         "674-83",
         "674-84",
-        "674-115",
-        "674-116",
-        "674-171",
-        "674-294",
-        "674-314",
-        "674-342"
+        "674-171"
       ],
       "V0": "674-77",
       "V_out_max": 1,
       "V_in_max": 5,
-      "updated_at": "2026-12-02T11:05:19.417Z",
+      "updated_at": "2026-12-02T17:46:12.860Z",
       "url": "https://linear.app/674/issue/674-77/systemchat-linear-codex-长期问题交互系统"
     },
     "674-78": {
@@ -1227,7 +1204,7 @@
       ],
       "V0": "674-93",
       "V_out_max": 1,
-      "V_in_max": 3,
+      "V_in_max": 4,
       "updated_at": "2026-11-29T21:05:17.319Z",
       "url": "https://linear.app/674/issue/674-93/三yuanlina00十yuan总控与索引"
     },
@@ -1520,11 +1497,15 @@
         "674-93"
       ],
       "root": "674-93",
-      "children": [],
+      "children": [
+        "674-297",
+        "674-332",
+        "674-333"
+      ],
       "V0": "674-106",
       "V_out_max": 2,
-      "V_in_max": 0,
-      "updated_at": "2026-11-29T20:37:36.585Z",
+      "V_in_max": 3,
+      "updated_at": "2026-12-02T17:47:24.613Z",
       "url": "https://linear.app/674/issue/674-106/三yuanlina03证据可视化与应用总框"
     },
     "674-107": {
@@ -1699,18 +1680,20 @@
       "status": "In Progress",
       "status_type": "started",
       "archived_at": null,
-      "parent": "674-77",
+      "parent": "674-276",
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 2,
       "ancestors": [
-        "674-77"
+        "674-276"
       ],
-      "root": "674-77",
-      "children": [],
+      "root": "674-276",
+      "children": [
+        "674-314"
+      ],
       "V0": "674-115",
       "V_out_max": 2,
-      "V_in_max": 0,
-      "updated_at": "2026-11-29T20:49:50.171Z",
+      "V_in_max": 1,
+      "updated_at": "2026-12-02T17:45:51.257Z",
       "url": "https://linear.app/674/issue/674-115/codex-memory-hourly旧记忆-来源-问题提取固定工单"
     },
     "674-116": {
@@ -1719,13 +1702,13 @@
       "status": "In Progress",
       "status_type": "started",
       "archived_at": null,
-      "parent": "674-77",
+      "parent": "674-276",
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 2,
       "ancestors": [
-        "674-77"
+        "674-276"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [
         "674-177",
         "674-181",
@@ -1758,13 +1741,12 @@
         "674-209",
         "674-210",
         "674-211",
-        "674-276",
         "674-299"
       ],
       "V0": "674-116",
       "V_out_max": 2,
-      "V_in_max": 3,
-      "updated_at": "2026-12-02T12:57:29.662Z",
+      "V_in_max": 2,
+      "updated_at": "2026-12-02T17:45:53.649Z",
       "url": "https://linear.app/674/issue/674-116/loop-l1-l4黎黎隆每小时增量问题闭环固定母工单"
     },
     "674-117": {
@@ -1926,13 +1908,13 @@
       "status": "In Progress",
       "status_type": "started",
       "archived_at": null,
-      "parent": "674-76",
+      "parent": "674-341",
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 2,
       "ancestors": [
-        "674-76"
+        "674-341"
       ],
-      "root": "674-76",
+      "root": "674-341",
       "children": [
         "674-149",
         "674-150",
@@ -1943,7 +1925,7 @@
       "V0": "674-124",
       "V_out_max": 2,
       "V_in_max": 1,
-      "updated_at": "2026-11-29T20:49:20.215Z",
+      "updated_at": "2026-12-02T17:45:56.550Z",
       "url": "https://linear.app/674/issue/674-124/image-prod角色视觉每小时生产规则包44四宫格回传"
     },
     "674-125": {
@@ -2421,7 +2403,7 @@
       "V0": "674-148",
       "V_out_max": 1,
       "V_in_max": 0,
-      "updated_at": "2026-12-02T13:07:12.058Z",
+      "updated_at": "2026-12-02T17:47:26.684Z",
       "url": "https://linear.app/674/issue/674-148/通用视野系统无向量尺标-v跨尺度跨域观察"
     },
     "674-149": {
@@ -2434,10 +2416,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-76",
+        "674-341",
         "674-124"
       ],
-      "root": "674-76",
+      "root": "674-341",
       "children": [],
       "V0": "674-149",
       "V_out_max": 3,
@@ -2455,10 +2437,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-76",
+        "674-341",
         "674-124"
       ],
-      "root": "674-76",
+      "root": "674-341",
       "children": [],
       "V0": "674-150",
       "V_out_max": 3,
@@ -2520,10 +2502,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-76",
+        "674-341",
         "674-124"
       ],
-      "root": "674-76",
+      "root": "674-341",
       "children": [],
       "V0": "674-153",
       "V_out_max": 3,
@@ -2768,13 +2750,11 @@
       "status": "In Progress",
       "status_type": "started",
       "archived_at": null,
-      "parent": "674-76",
+      "parent": null,
       "project": null,
-      "L": 2,
-      "ancestors": [
-        "674-76"
-      ],
-      "root": "674-76",
+      "L": 1,
+      "ancestors": [],
+      "root": "674-173",
       "children": [
         "674-214",
         "674-215",
@@ -2789,9 +2769,9 @@
         "674-292"
       ],
       "V0": "674-173",
-      "V_out_max": 2,
+      "V_out_max": 1,
       "V_in_max": 1,
-      "updated_at": "2026-12-02T13:08:19.640Z",
+      "updated_at": "2026-12-02T17:45:37.843Z",
       "url": "https://linear.app/674/issue/674-173/user视觉审核总入口静态角色视频裁决user-nx"
     },
     "674-174": {
@@ -2858,10 +2838,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-177",
       "V_out_max": 3,
@@ -2945,10 +2925,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-181",
       "V_out_max": 3,
@@ -2966,10 +2946,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-182",
       "V_out_max": 3,
@@ -3009,10 +2989,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-184",
       "V_out_max": 3,
@@ -3030,10 +3010,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-185",
       "V_out_max": 3,
@@ -3051,10 +3031,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-186",
       "V_out_max": 3,
@@ -3072,10 +3052,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-187",
       "V_out_max": 3,
@@ -3093,10 +3073,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-188",
       "V_out_max": 3,
@@ -3114,10 +3094,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-189",
       "V_out_max": 3,
@@ -3135,10 +3115,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-190",
       "V_out_max": 3,
@@ -3156,10 +3136,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-191",
       "V_out_max": 3,
@@ -3177,10 +3157,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-192",
       "V_out_max": 3,
@@ -3198,10 +3178,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-193",
       "V_out_max": 3,
@@ -3219,10 +3199,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-194",
       "V_out_max": 3,
@@ -3240,10 +3220,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-195",
       "V_out_max": 3,
@@ -3261,10 +3241,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-196",
       "V_out_max": 3,
@@ -3282,10 +3262,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-197",
       "V_out_max": 3,
@@ -3303,10 +3283,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-198",
       "V_out_max": 3,
@@ -3324,10 +3304,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-199",
       "V_out_max": 3,
@@ -3345,10 +3325,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-200",
       "V_out_max": 3,
@@ -3366,10 +3346,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-201",
       "V_out_max": 3,
@@ -3387,10 +3367,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-202",
       "V_out_max": 3,
@@ -3408,10 +3388,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [
         "674-213"
       ],
@@ -3431,10 +3411,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-204",
       "V_out_max": 3,
@@ -3452,10 +3432,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-205",
       "V_out_max": 3,
@@ -3473,10 +3453,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-206",
       "V_out_max": 3,
@@ -3494,10 +3474,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-207",
       "V_out_max": 3,
@@ -3515,10 +3495,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-208",
       "V_out_max": 3,
@@ -3536,10 +3516,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-209",
       "V_out_max": 3,
@@ -3557,10 +3537,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-210",
       "V_out_max": 3,
@@ -3578,10 +3558,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-211",
       "V_out_max": 3,
@@ -3617,11 +3597,11 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 4,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116",
         "674-203"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-213",
       "V_out_max": 4,
@@ -3637,15 +3617,14 @@
       "archived_at": null,
       "parent": "674-173",
       "project": null,
-      "L": 3,
+      "L": 2,
       "ancestors": [
-        "674-76",
         "674-173"
       ],
-      "root": "674-76",
+      "root": "674-173",
       "children": [],
       "V0": "674-214",
-      "V_out_max": 3,
+      "V_out_max": 2,
       "V_in_max": 0,
       "updated_at": "2026-10-07T18:25:39.746Z",
       "url": "https://linear.app/674/issue/674-214/worker头像审核裁切修复人像感知安全框坏裁切回退入库门禁"
@@ -3658,15 +3637,14 @@
       "archived_at": null,
       "parent": "674-173",
       "project": null,
-      "L": 3,
+      "L": 2,
       "ancestors": [
-        "674-76",
         "674-173"
       ],
-      "root": "674-76",
+      "root": "674-173",
       "children": [],
       "V0": "674-215",
-      "V_out_max": 3,
+      "V_out_max": 2,
       "V_in_max": 0,
       "updated_at": "2026-10-07T18:25:39.746Z",
       "url": "https://linear.app/674/issue/674-215/worker头像审核同图重复门跨目录感知去重增量入库阻断"
@@ -3677,24 +3655,26 @@
       "status": "In Progress",
       "status_type": "started",
       "archived_at": null,
-      "parent": "674-76",
+      "parent": "674-341",
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 2,
       "ancestors": [
-        "674-76"
+        "674-341"
       ],
-      "root": "674-76",
+      "root": "674-341",
       "children": [
         "674-218",
         "674-219",
         "674-257",
         "674-258",
+        "674-305",
+        "674-306",
         "674-317"
       ],
       "V0": "674-216",
       "V_out_max": 2,
       "V_in_max": 1,
-      "updated_at": "2026-11-30T14:16:50.209Z",
+      "updated_at": "2026-12-02T17:45:59.275Z",
       "url": "https://linear.app/674/issue/674-216/h3-batch-all-video-test非黎黎隆多角色全量视频测试4080-32g"
     },
     "674-217": {
@@ -3725,10 +3705,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-76",
+        "674-341",
         "674-216"
       ],
-      "root": "674-76",
+      "root": "674-341",
       "children": [],
       "V0": "674-218",
       "V_out_max": 3,
@@ -3746,10 +3726,10 @@
       "project": null,
       "L": 3,
       "ancestors": [
-        "674-76",
+        "674-341",
         "674-216"
       ],
-      "root": "674-76",
+      "root": "674-341",
       "children": [],
       "V0": "674-219",
       "V_out_max": 3,
@@ -3807,10 +3787,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-76",
+        "674-341",
         "674-124"
       ],
-      "root": "674-76",
+      "root": "674-341",
       "children": [],
       "V0": "674-253",
       "V_out_max": 3,
@@ -3897,10 +3877,10 @@
       "project": null,
       "L": 3,
       "ancestors": [
-        "674-76",
+        "674-341",
         "674-216"
       ],
-      "root": "674-76",
+      "root": "674-341",
       "children": [],
       "V0": "674-257",
       "V_out_max": 3,
@@ -3918,10 +3898,10 @@
       "project": null,
       "L": 3,
       "ancestors": [
-        "674-76",
+        "674-341",
         "674-216"
       ],
-      "root": "674-76",
+      "root": "674-341",
       "children": [],
       "V0": "674-258",
       "V_out_max": 3,
@@ -3982,15 +3962,14 @@
       "archived_at": null,
       "parent": "674-173",
       "project": null,
-      "L": 3,
+      "L": 2,
       "ancestors": [
-        "674-76",
         "674-173"
       ],
-      "root": "674-76",
+      "root": "674-173",
       "children": [],
       "V0": "674-261",
-      "V_out_max": 3,
+      "V_out_max": 2,
       "V_in_max": 0,
       "updated_at": "2026-10-07T18:25:39.746Z",
       "url": "https://linear.app/674/issue/674-261/worker头像审核身份级重复清理同角色变体全池聚类证据对照"
@@ -4021,15 +4000,14 @@
       "archived_at": null,
       "parent": "674-173",
       "project": null,
-      "L": 3,
+      "L": 2,
       "ancestors": [
-        "674-76",
         "674-173"
       ],
-      "root": "674-76",
+      "root": "674-173",
       "children": [],
       "V0": "674-263",
-      "V_out_max": 3,
+      "V_out_max": 2,
       "V_in_max": 0,
       "updated_at": "2026-10-07T18:25:39.746Z",
       "url": "https://linear.app/674/issue/674-263/173-1worker青色-l3-输入归集头像四宫格文字十yuan来源-manifest"
@@ -4042,15 +4020,14 @@
       "archived_at": null,
       "parent": "674-173",
       "project": null,
-      "L": 3,
+      "L": 2,
       "ancestors": [
-        "674-76",
         "674-173"
       ],
-      "root": "674-76",
+      "root": "674-173",
       "children": [],
       "V0": "674-264",
-      "V_out_max": 3,
+      "V_out_max": 2,
       "V_in_max": 0,
       "updated_at": "2026-10-11T19:05:42.713Z",
       "url": "https://linear.app/674/issue/674-264/173-2world-agent青色区域组织世界机制对象表单主次十yuan"
@@ -4063,15 +4040,14 @@
       "archived_at": null,
       "parent": "674-173",
       "project": null,
-      "L": 3,
+      "L": 2,
       "ancestors": [
-        "674-76",
         "674-173"
       ],
-      "root": "674-76",
+      "root": "674-173",
       "children": [],
       "V0": "674-265",
-      "V_out_max": 3,
+      "V_out_max": 2,
       "V_in_max": 0,
       "updated_at": "2026-10-07T18:25:39.746Z",
       "url": "https://linear.app/674/issue/674-265/173-3character-agent青色角色-l3视觉旧设定单主次十yuan与身份"
@@ -4084,15 +4060,14 @@
       "archived_at": null,
       "parent": "674-173",
       "project": null,
-      "L": 3,
+      "L": 2,
       "ancestors": [
-        "674-76",
         "674-173"
       ],
-      "root": "674-76",
+      "root": "674-173",
       "children": [],
       "V0": "674-266",
-      "V_out_max": 3,
+      "V_out_max": 2,
       "V_in_max": 0,
       "updated_at": "2026-10-07T18:25:39.746Z",
       "url": "https://linear.app/674/issue/674-266/173-4ten-yuan-agent青色双对象-pairab-主次十yuan有方向关系"
@@ -4105,15 +4080,14 @@
       "archived_at": null,
       "parent": "674-173",
       "project": null,
-      "L": 3,
+      "L": 2,
       "ancestors": [
-        "674-76",
         "674-173"
       ],
-      "root": "674-76",
+      "root": "674-173",
       "children": [],
       "V0": "674-267",
-      "V_out_max": 3,
+      "V_out_max": 2,
       "V_in_max": 0,
       "updated_at": "2026-10-07T18:25:39.746Z",
       "url": "https://linear.app/674/issue/674-267/173-5story-agent青色双对象史料叙事档案地方志旁人口述"
@@ -4126,15 +4100,14 @@
       "archived_at": null,
       "parent": "674-173",
       "project": null,
-      "L": 3,
+      "L": 2,
       "ancestors": [
-        "674-76",
         "674-173"
       ],
-      "root": "674-76",
+      "root": "674-173",
       "children": [],
       "V0": "674-268",
-      "V_out_max": 3,
+      "V_out_max": 2,
       "V_in_max": 0,
       "updated_at": "2026-10-07T18:25:39.746Z",
       "url": "https://linear.app/674/issue/674-268/173-6audit-agent青色-l3-冲突unknown来源审核收口与回写"
@@ -4147,15 +4120,14 @@
       "archived_at": null,
       "parent": "674-173",
       "project": null,
-      "L": 3,
+      "L": 2,
       "ancestors": [
-        "674-76",
         "674-173"
       ],
-      "root": "674-76",
+      "root": "674-173",
       "children": [],
       "V0": "674-269",
-      "V_out_max": 3,
+      "V_out_max": 2,
       "V_in_max": 0,
       "updated_at": "2026-10-07T18:25:39.746Z",
       "url": "https://linear.app/674/issue/674-269/173-01喜爱角色-001-018-图生文字批chat-侧执行"
@@ -4288,22 +4260,23 @@
       "status": "In Progress",
       "status_type": "started",
       "archived_at": null,
-      "parent": "674-116",
+      "parent": null,
       "project": "黎黎隆｜AI视觉生产总控",
-      "L": 3,
-      "ancestors": [
-        "674-77",
-        "674-116"
-      ],
-      "root": "674-77",
+      "L": 1,
+      "ancestors": [],
+      "root": "674-276",
       "children": [
         "674-1",
-        "674-277"
+        "674-3",
+        "674-115",
+        "674-116",
+        "674-277",
+        "674-294"
       ],
       "V0": "674-276",
-      "V_out_max": 3,
-      "V_in_max": 2,
-      "updated_at": "2026-12-02T12:58:33.082Z",
+      "V_out_max": 1,
+      "V_in_max": 3,
+      "updated_at": "2026-12-02T17:47:28.811Z",
       "url": "https://linear.app/674/issue/674-276/chatgptworker问题系统架构zzxnpath执行反馈总控重构"
     },
     "674-277": {
@@ -4314,18 +4287,16 @@
       "archived_at": null,
       "parent": "674-276",
       "project": "黎黎隆｜AI视觉生产总控",
-      "L": 4,
+      "L": 2,
       "ancestors": [
-        "674-77",
-        "674-116",
         "674-276"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [
         "674-280"
       ],
       "V0": "674-277",
-      "V_out_max": 4,
+      "V_out_max": 2,
       "V_in_max": 1,
       "updated_at": "2026-11-29T21:05:17.319Z",
       "url": "https://linear.app/674/issue/674-277/chatgpt74问题系统核心z-canvas校准多体量zxnnx权力关系"
@@ -4379,17 +4350,15 @@
       "archived_at": null,
       "parent": "674-277",
       "project": "黎黎隆｜AI视觉生产总控",
-      "L": 5,
+      "L": 3,
       "ancestors": [
-        "674-77",
-        "674-116",
         "674-276",
         "674-277"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-280",
-      "V_out_max": 5,
+      "V_out_max": 3,
       "V_in_max": 0,
       "updated_at": "2026-11-29T21:05:17.319Z",
       "url": "https://linear.app/674/issue/674-280/chatgpt74角色l1l2l3-human-in-nx校准三个z实例"
@@ -4421,18 +4390,22 @@
       "status": "In Progress",
       "status_type": "started",
       "archived_at": null,
-      "parent": null,
+      "parent": "674-297",
       "project": null,
-      "L": 1,
-      "ancestors": [],
-      "root": "674-282",
+      "L": 4,
+      "ancestors": [
+        "674-93",
+        "674-106",
+        "674-297"
+      ],
+      "root": "674-93",
       "children": [
         "674-295"
       ],
       "V0": "674-282",
-      "V_out_max": 1,
+      "V_out_max": 4,
       "V_in_max": 1,
-      "updated_at": "2026-11-29T20:36:32.112Z",
+      "updated_at": "2026-12-02T17:46:02.519Z",
       "url": "https://linear.app/674/issue/674-282/role-xn-lab角色l1l2l3规则验证nxxnsn生产规则"
     },
     "674-283": {
@@ -4506,7 +4479,7 @@
       "V0": "674-286",
       "V_out_max": 1,
       "V_in_max": 0,
-      "updated_at": "2026-11-30T20:27:57.842Z",
+      "updated_at": "2026-12-02T17:41:59.634Z",
       "url": "https://linear.app/674/issue/674-286/b-end端b问题系统总控zxnpathh3生产反馈"
     },
     "674-287": {
@@ -4551,16 +4524,18 @@
       "status": "In Progress",
       "status_type": "started",
       "archived_at": null,
-      "parent": null,
+      "parent": "674-293",
       "project": null,
-      "L": 1,
-      "ancestors": [],
-      "root": "674-289",
+      "L": 2,
+      "ancestors": [
+        "674-293"
+      ],
+      "root": "674-293",
       "children": [],
       "V0": "674-289",
-      "V_out_max": 1,
+      "V_out_max": 2,
       "V_in_max": 0,
-      "updated_at": "2026-11-30T14:15:07.019Z",
+      "updated_at": "2026-12-02T17:46:05.173Z",
       "url": "https://linear.app/674/issue/674-289/h3vlibh3-视频库视频仓库编号系统-h3v-nnnn-描述词-审核登记"
     },
     "674-290": {
@@ -4573,10 +4548,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-76",
+        "674-341",
         "674-124"
       ],
-      "root": "674-76",
+      "root": "674-341",
       "children": [],
       "V0": "674-290",
       "V_out_max": 3,
@@ -4610,15 +4585,14 @@
       "archived_at": null,
       "parent": "674-173",
       "project": null,
-      "L": 3,
+      "L": 2,
       "ancestors": [
-        "674-76",
         "674-173"
       ],
-      "root": "674-76",
+      "root": "674-173",
       "children": [],
       "V0": "674-292",
-      "V_out_max": 3,
+      "V_out_max": 2,
       "V_in_max": 0,
       "updated_at": "2026-10-07T18:46:19.397Z",
       "url": "https://linear.app/674/issue/674-292/ident-repeat头像身份重复信号4条h14h19n06八款候选02-r2c3-身份锚对账"
@@ -4634,11 +4608,14 @@
       "L": 1,
       "ancestors": [],
       "root": "674-293",
-      "children": [],
+      "children": [
+        "674-289",
+        "674-296"
+      ],
       "V0": "674-293",
       "V_out_max": 1,
-      "V_in_max": 0,
-      "updated_at": "2026-12-02T13:07:21.083Z",
+      "V_in_max": 1,
+      "updated_at": "2026-12-02T17:47:31.018Z",
       "url": "https://linear.app/674/issue/674-293/pocket角色素材总仓obsidian-md图像base审核输入"
     },
     "674-294": {
@@ -4647,18 +4624,20 @@
       "status": "In Progress",
       "status_type": "started",
       "archived_at": null,
-      "parent": "674-77",
+      "parent": "674-276",
       "project": null,
       "L": 2,
       "ancestors": [
-        "674-77"
+        "674-276"
       ],
-      "root": "674-77",
-      "children": [],
+      "root": "674-276",
+      "children": [
+        "674-347"
+      ],
       "V0": "674-294",
       "V_out_max": 2,
-      "V_in_max": 0,
-      "updated_at": "2026-12-02T11:27:21.628Z",
+      "V_in_max": 1,
+      "updated_at": "2026-12-02T17:47:33.732Z",
       "url": "https://linear.app/674/issue/674-294/issue-registrylinear工单号总注册表recover-before-create去重建号门禁"
     },
     "674-295": {
@@ -4669,14 +4648,17 @@
       "archived_at": null,
       "parent": "674-282",
       "project": null,
-      "L": 2,
+      "L": 5,
       "ancestors": [
+        "674-93",
+        "674-106",
+        "674-297",
         "674-282"
       ],
-      "root": "674-282",
+      "root": "674-93",
       "children": [],
       "V0": "674-295",
-      "V_out_max": 2,
+      "V_out_max": 5,
       "V_in_max": 0,
       "updated_at": "2026-11-29T20:58:54.056Z",
       "url": "https://linear.app/674/issue/674-295/l2-fourgrid-rule-extract已明确四宫格规则提取与受控验证"
@@ -4687,16 +4669,18 @@
       "status": "Todo",
       "status_type": "unstarted",
       "archived_at": null,
-      "parent": null,
+      "parent": "674-293",
       "project": null,
-      "L": 1,
-      "ancestors": [],
-      "root": "674-296",
+      "L": 2,
+      "ancestors": [
+        "674-293"
+      ],
+      "root": "674-293",
       "children": [],
       "V0": "674-296",
-      "V_out_max": 1,
+      "V_out_max": 2,
       "V_in_max": 0,
-      "updated_at": "2026-11-30T20:27:55.468Z",
+      "updated_at": "2026-12-02T17:46:16.213Z",
       "url": "https://linear.app/674/issue/674-296/workera端可用素材切池提取图视觉文字化十yuan状态a-ready"
     },
     "674-297": {
@@ -4705,16 +4689,21 @@
       "status": "In Progress",
       "status_type": "started",
       "archived_at": null,
-      "parent": null,
+      "parent": "674-106",
       "project": null,
-      "L": 1,
-      "ancestors": [],
-      "root": "674-297",
-      "children": [],
+      "L": 3,
+      "ancestors": [
+        "674-93",
+        "674-106"
+      ],
+      "root": "674-93",
+      "children": [
+        "674-282"
+      ],
       "V0": "674-297",
-      "V_out_max": 1,
-      "V_in_max": 0,
-      "updated_at": "2026-11-29T21:53:14.347Z",
+      "V_out_max": 3,
+      "V_in_max": 2,
+      "updated_at": "2026-12-02T17:46:18.959Z",
       "url": "https://linear.app/674/issue/674-297/feeling-lab全资产感受实验总控台角色npc场景世界观十yuancodex多框协同"
     },
     "674-298": {
@@ -4745,10 +4734,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-77",
+        "674-276",
         "674-116"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-299",
       "V_out_max": 3,
@@ -4838,16 +4827,18 @@
       "status": "In Progress",
       "status_type": "started",
       "archived_at": null,
-      "parent": null,
+      "parent": "674-341",
       "project": "黎黎隆｜AI视觉生产总控",
-      "L": 1,
-      "ancestors": [],
-      "root": "674-304",
+      "L": 2,
+      "ancestors": [
+        "674-341"
+      ],
+      "root": "674-341",
       "children": [],
       "V0": "674-304",
-      "V_out_max": 1,
+      "V_out_max": 2,
       "V_in_max": 0,
-      "updated_at": "2026-11-29T20:42:30.311Z",
+      "updated_at": "2026-12-02T17:46:21.851Z",
       "url": "https://linear.app/674/issue/674-304/chatgpth3-15秒极限测试4080-32gb最高mp分辨率"
     },
     "674-305": {
@@ -4856,16 +4847,19 @@
       "status": "Backlog",
       "status_type": "backlog",
       "archived_at": null,
-      "parent": null,
+      "parent": "674-216",
       "project": null,
-      "L": 1,
-      "ancestors": [],
-      "root": "674-305",
+      "L": 3,
+      "ancestors": [
+        "674-341",
+        "674-216"
+      ],
+      "root": "674-341",
       "children": [],
       "V0": "674-305",
-      "V_out_max": 1,
+      "V_out_max": 3,
       "V_in_max": 0,
-      "updated_at": "2026-11-29T21:08:46.819Z",
+      "updated_at": "2026-12-02T17:46:24.370Z",
       "url": "https://linear.app/674/issue/674-305/h3-a端维护异常-2026-10-12-0539"
     },
     "674-306": {
@@ -4874,16 +4868,19 @@
       "status": "Backlog",
       "status_type": "backlog",
       "archived_at": null,
-      "parent": null,
+      "parent": "674-216",
       "project": null,
-      "L": 1,
-      "ancestors": [],
-      "root": "674-306",
+      "L": 3,
+      "ancestors": [
+        "674-341",
+        "674-216"
+      ],
+      "root": "674-341",
       "children": [],
       "V0": "674-306",
-      "V_out_max": 1,
+      "V_out_max": 3,
       "V_in_max": 0,
-      "updated_at": "2026-11-29T21:05:17.319Z",
+      "updated_at": "2026-12-02T17:46:27.193Z",
       "url": "https://linear.app/674/issue/674-306/h3-a端维护异常-2026-10-12-sageattention-dll-被系统策略阻止"
     },
     "674-307": {
@@ -5008,6 +5005,7 @@
       "ancestors": [],
       "root": "674-313",
       "children": [
+        "674-318",
         "674-319",
         "674-320",
         "674-321",
@@ -5017,7 +5015,7 @@
       "V0": "674-313",
       "V_out_max": 1,
       "V_in_max": 1,
-      "updated_at": "2026-11-29T20:37:01.210Z",
+      "updated_at": "2026-12-02T17:47:36.365Z",
       "url": "https://linear.app/674/issue/674-313/userncda-9c3二手书店的时间信封省赛片花与国赛三集"
     },
     "674-314": {
@@ -5026,18 +5024,19 @@
       "status": "In Progress",
       "status_type": "started",
       "archived_at": null,
-      "parent": "674-77",
+      "parent": "674-115",
       "project": "黎黎隆｜AI视觉生产总控",
-      "L": 2,
+      "L": 3,
       "ancestors": [
-        "674-77"
+        "674-276",
+        "674-115"
       ],
-      "root": "674-77",
+      "root": "674-276",
       "children": [],
       "V0": "674-314",
-      "V_out_max": 2,
+      "V_out_max": 3,
       "V_in_max": 0,
-      "updated_at": "2026-11-29T20:49:52.604Z",
+      "updated_at": "2026-12-02T17:46:30.056Z",
       "url": "https://linear.app/674/issue/674-314/codex方志敏全会话上下文-l1-l4原始session证据决策版本恢复包"
     },
     "674-315": {
@@ -5086,10 +5085,10 @@
       "project": "黎黎隆｜AI视觉生产总控",
       "L": 3,
       "ancestors": [
-        "674-76",
+        "674-341",
         "674-216"
       ],
-      "root": "674-76",
+      "root": "674-341",
       "children": [],
       "V0": "674-317",
       "V_out_max": 3,
@@ -5103,16 +5102,18 @@
       "status": "In Progress",
       "status_type": "started",
       "archived_at": null,
-      "parent": null,
+      "parent": "674-313",
       "project": null,
-      "L": 1,
-      "ancestors": [],
-      "root": "674-318",
+      "L": 2,
+      "ancestors": [
+        "674-313"
+      ],
+      "root": "674-313",
       "children": [],
       "V0": "674-318",
-      "V_out_max": 1,
+      "V_out_max": 2,
       "V_in_max": 0,
-      "updated_at": "2026-11-29T21:05:17.319Z",
+      "updated_at": "2026-12-02T17:46:32.520Z",
       "url": "https://linear.app/674/issue/674-318/status二手书店的时间信封项目状态维护与验收台账"
     },
     "674-319": {
@@ -5384,16 +5385,19 @@
       "status": "Backlog",
       "status_type": "backlog",
       "archived_at": null,
-      "parent": null,
+      "parent": "674-106",
       "project": "五轴｜十元可视化研究总控",
-      "L": 1,
-      "ancestors": [],
-      "root": "674-332",
+      "L": 3,
+      "ancestors": [
+        "674-93",
+        "674-106"
+      ],
+      "root": "674-93",
       "children": [],
       "V0": "674-332",
-      "V_out_max": 1,
+      "V_out_max": 3,
       "V_in_max": 0,
-      "updated_at": "2026-11-29T21:09:07.443Z",
+      "updated_at": "2026-12-02T17:46:34.775Z",
       "url": "https://linear.app/674/issue/674-332/ag-16材料采集代理跨领域材料发现溯源与去重"
     },
     "674-333": {
@@ -5402,16 +5406,19 @@
       "status": "Backlog",
       "status_type": "backlog",
       "archived_at": null,
-      "parent": null,
+      "parent": "674-106",
       "project": "五轴｜十元可视化研究总控",
-      "L": 1,
-      "ancestors": [],
-      "root": "674-333",
+      "L": 3,
+      "ancestors": [
+        "674-93",
+        "674-106"
+      ],
+      "root": "674-93",
       "children": [],
       "V0": "674-333",
-      "V_out_max": 1,
+      "V_out_max": 3,
       "V_in_max": 0,
-      "updated_at": "2026-11-29T20:53:41.406Z",
+      "updated_at": "2026-12-02T17:46:37.310Z",
       "url": "https://linear.app/674/issue/674-333/ag-17材料解构代理条件行为变量感受十yuan候选"
     },
     "674-334": {
@@ -5433,12 +5440,13 @@
         "674-339",
         "674-340",
         "674-353",
-        "674-354"
+        "674-354",
+        "674-356"
       ],
       "V0": "674-334",
       "V_out_max": 1,
-      "V_in_max": 1,
-      "updated_at": "2026-11-29T21:29:21.734Z",
+      "V_in_max": 2,
+      "updated_at": "2026-12-02T17:47:39.171Z",
       "url": "https://linear.app/674/issue/674-334/qs-soc-master青山社会结构与大小体量树r24只读基线故事系统主控"
     },
     "674-335": {
@@ -5567,18 +5575,20 @@
       "status": "In Progress",
       "status_type": "started",
       "archived_at": null,
-      "parent": "674-76",
+      "parent": null,
       "project": "黎黎隆｜AI视觉生产总控",
-      "L": 2,
-      "ancestors": [
-        "674-76"
+      "L": 1,
+      "ancestors": [],
+      "root": "674-341",
+      "children": [
+        "674-124",
+        "674-216",
+        "674-304"
       ],
-      "root": "674-76",
-      "children": [],
       "V0": "674-341",
-      "V_out_max": 2,
-      "V_in_max": 0,
-      "updated_at": "2026-12-02T13:05:52.057Z",
+      "V_out_max": 1,
+      "V_in_max": 2,
+      "updated_at": "2026-12-02T17:47:43.777Z",
       "url": "https://linear.app/674/issue/674-341/codexlibtv-obsidian-canvas内置生图原位回填本地4080-h3视频"
     },
     "674-342": {
@@ -5587,18 +5597,18 @@
       "status": "In Progress",
       "status_type": "started",
       "archived_at": null,
-      "parent": "674-77",
+      "parent": null,
       "project": "黎黎隆｜AI视觉生产总控",
-      "L": 2,
-      "ancestors": [
-        "674-77"
+      "L": 1,
+      "ancestors": [],
+      "root": "674-342",
+      "children": [
+        "674-355"
       ],
-      "root": "674-77",
-      "children": [],
       "V0": "674-342",
-      "V_out_max": 2,
-      "V_in_max": 0,
-      "updated_at": "2026-12-02T12:58:25.786Z",
+      "V_out_max": 1,
+      "V_in_max": 1,
+      "updated_at": "2026-12-02T17:47:46.732Z",
       "url": "https://linear.app/674/issue/674-342/codexrelation-weaver-obsidian-关系工作台隔离安装信封试点一致性审核"
     },
     "674-343": {
@@ -5679,16 +5689,19 @@
       "status": "Backlog",
       "status_type": "backlog",
       "archived_at": null,
-      "parent": null,
+      "parent": "674-294",
       "project": null,
-      "L": 1,
-      "ancestors": [],
-      "root": "674-347",
+      "L": 3,
+      "ancestors": [
+        "674-276",
+        "674-294"
+      ],
+      "root": "674-276",
       "children": [],
       "V0": "674-347",
-      "V_out_max": 1,
+      "V_out_max": 3,
       "V_in_max": 0,
-      "updated_at": "2026-11-29T20:53:36.336Z",
+      "updated_at": "2026-12-02T17:46:39.407Z",
       "url": "https://linear.app/674/issue/674-347/system本地模型跑-linear-工单登记内置本地模型离线建单链路"
     },
     "674-348": {
@@ -5702,11 +5715,14 @@
       "L": 1,
       "ancestors": [],
       "root": "674-348",
-      "children": [],
+      "children": [
+        "674-351",
+        "674-352"
+      ],
       "V0": "674-348",
       "V_out_max": 1,
-      "V_in_max": 0,
-      "updated_at": "2026-11-29T20:53:05.428Z",
+      "V_in_max": 1,
+      "updated_at": "2026-12-02T17:47:49.708Z",
       "url": "https://linear.app/674/issue/674-348/edu超星双端跑课总控索引-351艺术鉴赏-352动手学ai"
     },
     "674-351": {
@@ -5715,16 +5731,18 @@
       "status": "Backlog",
       "status_type": "backlog",
       "archived_at": null,
-      "parent": null,
+      "parent": "674-348",
       "project": null,
-      "L": 1,
-      "ancestors": [],
-      "root": "674-351",
+      "L": 2,
+      "ancestors": [
+        "674-348"
+      ],
+      "root": "674-348",
       "children": [],
       "V0": "674-351",
-      "V_out_max": 1,
+      "V_out_max": 2,
       "V_in_max": 0,
-      "updated_at": "2026-11-29T20:53:05.218Z",
+      "updated_at": "2026-12-02T17:46:41.714Z",
       "url": "https://linear.app/674/issue/674-351/edu超星跑课艺术鉴赏任务点台账"
     },
     "674-352": {
@@ -5733,16 +5751,18 @@
       "status": "Backlog",
       "status_type": "backlog",
       "archived_at": null,
-      "parent": null,
+      "parent": "674-348",
       "project": null,
-      "L": 1,
-      "ancestors": [],
-      "root": "674-352",
+      "L": 2,
+      "ancestors": [
+        "674-348"
+      ],
+      "root": "674-348",
       "children": [],
       "V0": "674-352",
-      "V_out_max": 1,
+      "V_out_max": 2,
       "V_in_max": 0,
-      "updated_at": "2026-11-29T20:53:03.160Z",
+      "updated_at": "2026-12-02T17:46:43.799Z",
       "url": "https://linear.app/674/issue/674-352/edu超星跑课动手学ai任务点台账"
     },
     "674-353": {
@@ -5791,16 +5811,18 @@
       "status": "Backlog",
       "status_type": "backlog",
       "archived_at": null,
-      "parent": null,
+      "parent": "674-342",
       "project": null,
-      "L": 1,
-      "ancestors": [],
-      "root": "674-355",
+      "L": 2,
+      "ancestors": [
+        "674-342"
+      ],
+      "root": "674-342",
       "children": [],
       "V0": "674-355",
-      "V_out_max": 1,
+      "V_out_max": 2,
       "V_in_max": 0,
-      "updated_at": "2026-12-02T13:05:51.876Z",
+      "updated_at": "2026-12-02T17:46:55.072Z",
       "url": "https://linear.app/674/issue/674-355/h3文字树"
     },
     "674-356": {
@@ -5809,18 +5831,20 @@
       "status": "In Progress",
       "status_type": "started",
       "archived_at": null,
-      "parent": null,
+      "parent": "674-334",
       "project": null,
-      "L": 1,
-      "ancestors": [],
-      "root": "674-356",
+      "L": 2,
+      "ancestors": [
+        "674-334"
+      ],
+      "root": "674-334",
       "children": [
         "674-359"
       ],
       "V0": "674-356",
-      "V_out_max": 1,
+      "V_out_max": 2,
       "V_in_max": 1,
-      "updated_at": "2026-12-02T11:13:22.091Z",
+      "updated_at": "2026-12-02T17:46:57.860Z",
       "url": "https://linear.app/674/issue/674-356/trpg-gm青山跑团gm输出质量v112实测-换24b27b31b-两段调用"
     },
     "674-357": {
@@ -5838,7 +5862,7 @@
       "V0": "674-357",
       "V_out_max": 1,
       "V_in_max": 0,
-      "updated_at": "2026-12-02T07:44:41.315Z",
+      "updated_at": "2026-12-02T17:42:15.666Z",
       "url": "https://linear.app/674/issue/674-357/libtv去衣姿势特写补下体-青山聊天投喂总记录台"
     },
     "674-358": {
@@ -5867,14 +5891,15 @@
       "archived_at": null,
       "parent": "674-356",
       "project": null,
-      "L": 2,
+      "L": 3,
       "ancestors": [
+        "674-334",
         "674-356"
       ],
-      "root": "674-356",
+      "root": "674-334",
       "children": [],
       "V0": "674-359",
-      "V_out_max": 2,
+      "V_out_max": 3,
       "V_in_max": 0,
       "updated_at": "2026-12-02T10:38:45.379Z",
       "url": "https://linear.app/674/issue/674-359/qstrpg-01青山十yuan跑团小世界人物场景事件动态链ab实测"
@@ -5899,15 +5924,15 @@
     }
   },
   "validation": {
-    "tests_passed": 18,
-    "tests_total": 18,
+    "tests_passed": 15,
+    "tests_total": 15,
     "tests": [
       {
-        "n": "全量分页、唯一ID",
+        "n": "分页完整唯一",
         "pass": true
       },
       {
-        "n": "父节点完整",
+        "n": "父节点存在",
         "pass": true
       },
       {
@@ -5915,66 +5940,54 @@
         "pass": true
       },
       {
-        "n": "层级与祖先一致",
+        "n": "祖先及深度",
         "pass": true
       },
       {
-        "n": "文字树全覆盖且无重复",
+        "n": "全树覆盖",
         "pass": true
       },
       {
-        "n": "每单V0定位",
+        "n": "活动树覆盖",
         "pass": true
       },
       {
-        "n": "每单最大向外到虚拟根",
+        "n": "V0定位",
         "pass": true
       },
       {
-        "n": "每单向内一层与直接子单一致",
+        "n": "V内边界",
         "pass": true
       },
       {
-        "n": "每单最大向内范围与叶深匹配",
+        "n": "276独立根",
         "pass": true
       },
       {
-        "n": "每单同级必须真实同父",
+        "n": "116归276",
         "pass": true
       },
       {
-        "n": "342内部V+1=77",
+        "n": "355归342",
         "pass": true
       },
       {
-        "n": "342内部V+2=工作区而非虚构母单",
+        "n": "216归341",
         "pass": true
       },
       {
-        "n": "148独立根",
+        "n": "289归293",
         "pass": true
       },
       {
-        "n": "越界不编造",
+        "n": "活动计数",
         "pass": true
       },
       {
-        "n": "横向与纵向不可混淆",
-        "pass": true
-      },
-      {
-        "n": "非整数拒绝",
-        "pass": true
-      },
-      {
-        "n": "活跃筛选保留祖先",
-        "pass": true
-      },
-      {
-        "n": "项目标签不生成虚假父节点",
+        "n": "全库深度分布",
         "pass": true
       }
     ],
-    "execution": "ChatGPT JS tool; deterministic assertions run over real Linear metadata; not user Windows runtime"
+    "execution": "ChatGPT JS structural assertions over full live Linear metadata; not Windows host or query CLI test."
   }
 }
