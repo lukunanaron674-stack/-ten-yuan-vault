@@ -3,7 +3,7 @@
   "registry": "674-294",
   "canonical_parent": "674-118",
   "date": "2026-12-02",
-  "scope": "P-01–P-10 (part 1, not yet available)",
+  "scope": "Complete P-01–P-20 historical contracts; retain execution semantics under 674-118, not evidence of completion",
   "records": [
     {
       "paper_key": "P-01",
@@ -390,6 +390,396 @@
         "updatedAt": "2026-10-07T18:25:39.746Z",
         "url": "https://linear.app/674/issue/674-137/p-10hierarchical-实验组编制",
         "createdAt": "2026-10-04T17:22:31.574Z"
+      },
+      "comment_count": 0,
+      "child_count": 0,
+      "history_only": true
+    },
+    {
+      "paper_key": "P-11",
+      "issue": {
+        "id": "674-138",
+        "uuid": "67a14f56-5af0-45a4-9bf8-1f7e52875b78",
+        "title": "P-11｜Prompt 信息量控制",
+        "description": "## 类型\n\nPaper Production / Preparation Problem\n\n## 服务 RQ\n\nRQ-03\n\n## 解决方式\n\n文本长度/信息单元配平\n\n## Artifact\n\nPrompt 控制表\n\n## DONE\n\nFlat/Hierarchical 的核心信息、长度和约束项差异受控\n\n## NEXT\n\n统计并配平两组信息单元、长度、示例数量\n\n## 管理规则\n\nOPEN → ACTION → EXP/EVIDENCE → RESULT → CANDIDATE CONCLUSION → DONE / BLOCKED / WAIT_USER。禁止无证据标 DONE。",
+        "status": "Duplicate",
+        "relations": {
+          "blocks": [],
+          "blockedBy": [],
+          "relatedTo": [
+            {
+              "id": "674-294",
+              "title": "ISSUE-REGISTRY｜Linear工单号总注册表｜Recover Before Create×去重建号门禁"
+            }
+          ],
+          "duplicateOf": {
+            "id": "674-118",
+            "title": "PAPER-00｜论文问题系统：3 RQ × 20 编制问题分层与冻结"
+          }
+        },
+        "attachments": [],
+        "documents": [],
+        "parentId": "674-118",
+        "project": "毕业论文｜AIGC视觉规范研究",
+        "assignee": null,
+        "delegate": null,
+        "labels": [
+          "PAPER-P"
+        ],
+        "updatedAt": "2026-10-07T18:25:39.746Z",
+        "url": "https://linear.app/674/issue/674-138/p-11prompt-信息量控制",
+        "createdAt": "2026-10-04T17:22:34.938Z"
+      },
+      "comment_count": 0,
+      "child_count": 0,
+      "history_only": true
+    },
+    {
+      "paper_key": "P-12",
+      "issue": {
+        "id": "674-139",
+        "uuid": "f573a8f6-88ca-45d4-bad7-8995c0e7c120",
+        "title": "P-12｜模型 / Seed / 尺寸等实验变量控制",
+        "description": "## 类型\n\nPaper Production / Preparation Problem\n\n## 服务 RQ\n\nRQ-03\n\n## 解决方式\n\nA/B 实验控制\n\n## Artifact\n\n实验参数冻结表\n\n## DONE\n\n除自变量外模型、Seed、尺寸、采样等条件全部可追溯\n\n## NEXT\n\n冻结生成模型与所有非研究变量\n\n## 管理规则\n\nOPEN → ACTION → EXP/EVIDENCE → RESULT → CANDIDATE CONCLUSION → DONE / BLOCKED / WAIT_USER。禁止无证据标 DONE。",
+        "status": "Duplicate",
+        "relations": {
+          "blocks": [],
+          "blockedBy": [],
+          "relatedTo": [
+            {
+              "id": "674-294",
+              "title": "ISSUE-REGISTRY｜Linear工单号总注册表｜Recover Before Create×去重建号门禁"
+            }
+          ],
+          "duplicateOf": {
+            "id": "674-118",
+            "title": "PAPER-00｜论文问题系统：3 RQ × 20 编制问题分层与冻结"
+          }
+        },
+        "attachments": [],
+        "documents": [],
+        "parentId": "674-118",
+        "project": "毕业论文｜AIGC视觉规范研究",
+        "assignee": null,
+        "delegate": null,
+        "labels": [
+          "PAPER-P"
+        ],
+        "updatedAt": "2026-10-07T18:25:39.746Z",
+        "url": "https://linear.app/674/issue/674-139/p-12模型-seed-尺寸等实验变量控制",
+        "createdAt": "2026-10-04T17:22:44.867Z"
+      },
+      "comment_count": 0,
+      "child_count": 0,
+      "history_only": true
+    },
+    {
+      "paper_key": "P-13",
+      "issue": {
+        "id": "674-140",
+        "uuid": "95256778-ef75-4260-9645-397a649b1cfb",
+        "title": "P-13｜实验任务选择",
+        "description": "## 类型\n\nPaper Production / Preparation Problem\n\n## 服务 RQ\n\nRQ-03\n\n## 解决方式\n\n任务分层\n\n## Artifact\n\n实验任务矩阵\n\n## DONE\n\n覆盖跨角色×跨场景，难度与任务类型分布合理\n\n## NEXT\n\n确定 64 张实验图对应的任务、角色、场景与组合\n\n## 管理规则\n\nOPEN → ACTION → EXP/EVIDENCE → RESULT → CANDIDATE CONCLUSION → DONE / BLOCKED / WAIT_USER。禁止无证据标 DONE。",
+        "status": "Duplicate",
+        "relations": {
+          "blocks": [],
+          "blockedBy": [],
+          "relatedTo": [
+            {
+              "id": "674-294",
+              "title": "ISSUE-REGISTRY｜Linear工单号总注册表｜Recover Before Create×去重建号门禁"
+            }
+          ],
+          "duplicateOf": {
+            "id": "674-118",
+            "title": "PAPER-00｜论文问题系统：3 RQ × 20 编制问题分层与冻结"
+          }
+        },
+        "attachments": [],
+        "documents": [],
+        "parentId": "674-118",
+        "project": "毕业论文｜AIGC视觉规范研究",
+        "assignee": null,
+        "delegate": null,
+        "labels": [
+          "PAPER-P"
+        ],
+        "updatedAt": "2026-10-07T18:25:39.746Z",
+        "url": "https://linear.app/674/issue/674-140/p-13实验任务选择",
+        "createdAt": "2026-10-04T17:22:48.212Z"
+      },
+      "comment_count": 0,
+      "child_count": 0,
+      "history_only": true
+    },
+    {
+      "paper_key": "P-14",
+      "issue": {
+        "id": "674-141",
+        "uuid": "d9a0e171-e5b3-4b93-9196-521555ada03c",
+        "title": "P-14｜64 张实验图组织与资产登记",
+        "description": "## 类型\n\nPaper Production / Preparation Problem\n\n## 服务 RQ\n\nRQ-03\n\n## 解决方式\n\n受控生成 / 资产登记\n\n## Artifact\n\n64 张实验图 + manifest\n\n## DONE\n\n数量完整、参数可追溯、命名/分组盲化，无缺失资产\n\n## NEXT\n\n按冻结协议执行生成并登记全部资产\n\n## 管理规则\n\nOPEN → ACTION → EXP/EVIDENCE → RESULT → CANDIDATE CONCLUSION → DONE / BLOCKED / WAIT_USER。禁止无证据标 DONE。",
+        "status": "Duplicate",
+        "relations": {
+          "blocks": [],
+          "blockedBy": [],
+          "relatedTo": [
+            {
+              "id": "674-294",
+              "title": "ISSUE-REGISTRY｜Linear工单号总注册表｜Recover Before Create×去重建号门禁"
+            }
+          ],
+          "duplicateOf": {
+            "id": "674-118",
+            "title": "PAPER-00｜论文问题系统：3 RQ × 20 编制问题分层与冻结"
+          }
+        },
+        "attachments": [],
+        "documents": [],
+        "parentId": "674-118",
+        "project": "毕业论文｜AIGC视觉规范研究",
+        "assignee": null,
+        "delegate": null,
+        "labels": [
+          "PAPER-P"
+        ],
+        "updatedAt": "2026-10-07T18:25:39.746Z",
+        "url": "https://linear.app/674/issue/674-141/p-1464-张实验图组织与资产登记",
+        "createdAt": "2026-10-04T17:22:50.971Z"
+      },
+      "comment_count": 0,
+      "child_count": 0,
+      "history_only": true
+    },
+    {
+      "paper_key": "P-15",
+      "issue": {
+        "id": "674-142",
+        "uuid": "6b457281-b0e4-49af-abbd-4be27a6ef5b3",
+        "title": "P-15｜盲评指标定义",
+        "description": "## 类型\n\nPaper Production / Preparation Problem\n\n## 服务 RQ\n\nRQ-03\n\n## 解决方式\n\n评价协议设计\n\n## Artifact\n\n盲评量表 v1\n\n## DONE\n\n指标能分别测风格归属、一致性、指令遵循与非目标保持\n\n## NEXT\n\n把 <issue id=\"3cafc5a4-5827-490f-9542-244005fad17d\" label=\"674-122\" href=\"https://linear.app/674/issue/674-122/paper-e-real-eval创作型与长链ai真实评价\" /> 的三层评价原则压到本论文可执行指标\n\n## 管理规则\n\nOPEN → ACTION → EXP/EVIDENCE → RESULT → CANDIDATE CONCLUSION → DONE / BLOCKED / WAIT_USER。禁止无证据标 DONE。",
+        "status": "Duplicate",
+        "relations": {
+          "blocks": [],
+          "blockedBy": [],
+          "relatedTo": [
+            {
+              "id": "674-294",
+              "title": "ISSUE-REGISTRY｜Linear工单号总注册表｜Recover Before Create×去重建号门禁"
+            }
+          ],
+          "duplicateOf": {
+            "id": "674-118",
+            "title": "PAPER-00｜论文问题系统：3 RQ × 20 编制问题分层与冻结"
+          }
+        },
+        "attachments": [],
+        "documents": [],
+        "parentId": "674-118",
+        "project": "毕业论文｜AIGC视觉规范研究",
+        "assignee": null,
+        "delegate": null,
+        "labels": [
+          "PAPER-P"
+        ],
+        "updatedAt": "2026-10-07T18:25:39.746Z",
+        "url": "https://linear.app/674/issue/674-142/p-15盲评指标定义",
+        "createdAt": "2026-10-04T17:22:53.935Z"
+      },
+      "comment_count": 0,
+      "child_count": 0,
+      "history_only": true
+    },
+    {
+      "paper_key": "P-16",
+      "issue": {
+        "id": "674-143",
+        "uuid": "985a19cb-be7e-4bce-861a-803049f6cd03",
+        "title": "P-16｜盲评人员与流程",
+        "description": "## 类型\n\nPaper Production / Preparation Problem\n\n## 服务 RQ\n\nRQ-03\n\n## 解决方式\n\n盲评流程 / 随机化\n\n## Artifact\n\n盲评执行方案\n\n## DONE\n\n评审不知道组别，顺序随机，记录可审计且避免互相污染\n\n## NEXT\n\n确定评审人数、资格、随机化、记录与冲突处理\n\n## 管理规则\n\nOPEN → ACTION → EXP/EVIDENCE → RESULT → CANDIDATE CONCLUSION → DONE / BLOCKED / WAIT_USER。禁止无证据标 DONE。",
+        "status": "Duplicate",
+        "relations": {
+          "blocks": [],
+          "blockedBy": [],
+          "relatedTo": [
+            {
+              "id": "674-294",
+              "title": "ISSUE-REGISTRY｜Linear工单号总注册表｜Recover Before Create×去重建号门禁"
+            }
+          ],
+          "duplicateOf": {
+            "id": "674-118",
+            "title": "PAPER-00｜论文问题系统：3 RQ × 20 编制问题分层与冻结"
+          }
+        },
+        "attachments": [],
+        "documents": [],
+        "parentId": "674-118",
+        "project": "毕业论文｜AIGC视觉规范研究",
+        "assignee": null,
+        "delegate": null,
+        "labels": [
+          "PAPER-P"
+        ],
+        "updatedAt": "2026-10-07T18:25:39.746Z",
+        "url": "https://linear.app/674/issue/674-143/p-16盲评人员与流程",
+        "createdAt": "2026-10-04T17:22:58.296Z"
+      },
+      "comment_count": 0,
+      "child_count": 0,
+      "history_only": true
+    },
+    {
+      "paper_key": "P-17",
+      "issue": {
+        "id": "674-144",
+        "uuid": "895bdd31-77c4-473e-a1f5-e363515ee74e",
+        "title": "P-17｜数据统计方法",
+        "description": "## 类型\n\nPaper Production / Preparation Problem\n\n## 服务 RQ\n\nRQ-03\n\n## 解决方式\n\n统计设计\n\n## Artifact\n\n统计分析方案 + 表格模板\n\n## DONE\n\n统计方法与数据类型匹配，报告效应/不确定性而非只报均值\n\n## NEXT\n\n定义比较方法、效应量、置信区间/一致性与失败切片\n\n## 管理规则\n\nOPEN → ACTION → EXP/EVIDENCE → RESULT → CANDIDATE CONCLUSION → DONE / BLOCKED / WAIT_USER。禁止无证据标 DONE。",
+        "status": "Duplicate",
+        "relations": {
+          "blocks": [],
+          "blockedBy": [],
+          "relatedTo": [
+            {
+              "id": "674-294",
+              "title": "ISSUE-REGISTRY｜Linear工单号总注册表｜Recover Before Create×去重建号门禁"
+            }
+          ],
+          "duplicateOf": {
+            "id": "674-118",
+            "title": "PAPER-00｜论文问题系统：3 RQ × 20 编制问题分层与冻结"
+          }
+        },
+        "attachments": [],
+        "documents": [],
+        "parentId": "674-118",
+        "project": "毕业论文｜AIGC视觉规范研究",
+        "assignee": null,
+        "delegate": null,
+        "labels": [
+          "PAPER-P"
+        ],
+        "updatedAt": "2026-10-07T18:25:39.746Z",
+        "url": "https://linear.app/674/issue/674-144/p-17数据统计方法",
+        "createdAt": "2026-10-04T17:23:00.974Z"
+      },
+      "comment_count": 0,
+      "child_count": 0,
+      "history_only": true
+    },
+    {
+      "paper_key": "P-18",
+      "issue": {
+        "id": "674-145",
+        "uuid": "f942f241-37f2-4eed-9f75-55eb75a78aaf",
+        "title": "P-18｜文献证据与 3 RQ 映射",
+        "description": "## 类型\n\nPaper Production / Preparation Problem\n\n## 服务 RQ\n\nRQ-01 / RQ-02 / RQ-03\n\n## 解决方式\n\n文献综述 / 证据映射\n\n## Artifact\n\nRQ×Evidence 文献矩阵\n\n## DONE\n\n每个 RQ 都有背景、现有方法、GAP 和方法依据，引用可核验\n\n## NEXT\n\n把已研究文献收束为三条 RQ 的证据链，删除无关 Agent 扩张\n\n## 管理规则\n\nOPEN → ACTION → EXP/EVIDENCE → RESULT → CANDIDATE CONCLUSION → DONE / BLOCKED / WAIT_USER。禁止无证据标 DONE。",
+        "status": "Duplicate",
+        "relations": {
+          "blocks": [],
+          "blockedBy": [],
+          "relatedTo": [
+            {
+              "id": "674-294",
+              "title": "ISSUE-REGISTRY｜Linear工单号总注册表｜Recover Before Create×去重建号门禁"
+            }
+          ],
+          "duplicateOf": {
+            "id": "674-118",
+            "title": "PAPER-00｜论文问题系统：3 RQ × 20 编制问题分层与冻结"
+          }
+        },
+        "attachments": [],
+        "documents": [],
+        "parentId": "674-118",
+        "project": "毕业论文｜AIGC视觉规范研究",
+        "assignee": null,
+        "delegate": null,
+        "labels": [
+          "PAPER-P"
+        ],
+        "updatedAt": "2026-10-07T18:25:39.746Z",
+        "url": "https://linear.app/674/issue/674-145/p-18文献证据与-3-rq-映射",
+        "createdAt": "2026-10-04T17:23:03.657Z"
+      },
+      "comment_count": 0,
+      "child_count": 0,
+      "history_only": true
+    },
+    {
+      "paper_key": "P-19",
+      "issue": {
+        "id": "674-146",
+        "uuid": "4b9d71d7-a3d8-4e1c-ba84-c09cd2f6c47b",
+        "title": "P-19｜实验结果 → 论文结论转换",
+        "description": "## 类型\n\nPaper Production / Preparation Problem\n\n## 服务 RQ\n\nRQ-01 / RQ-02 / RQ-03\n\n## 解决方式\n\n结果解释 / 限制分析\n\n## Artifact\n\nRQ 回答表 + C-xx 结论\n\n## DONE\n\n每个结论可追溯到 Evidence，区分支持/不支持/边界，禁止过度外推\n\n## NEXT\n\n实验完成后按 RQ 写证据→结论→限制\n\n## 管理规则\n\nOPEN → ACTION → EXP/EVIDENCE → RESULT → CANDIDATE CONCLUSION → DONE / BLOCKED / WAIT_USER。禁止无证据标 DONE。",
+        "status": "Duplicate",
+        "relations": {
+          "blocks": [],
+          "blockedBy": [],
+          "relatedTo": [
+            {
+              "id": "674-294",
+              "title": "ISSUE-REGISTRY｜Linear工单号总注册表｜Recover Before Create×去重建号门禁"
+            }
+          ],
+          "duplicateOf": {
+            "id": "674-118",
+            "title": "PAPER-00｜论文问题系统：3 RQ × 20 编制问题分层与冻结"
+          }
+        },
+        "attachments": [],
+        "documents": [],
+        "parentId": "674-118",
+        "project": "毕业论文｜AIGC视觉规范研究",
+        "assignee": null,
+        "delegate": null,
+        "labels": [
+          "PAPER-P"
+        ],
+        "updatedAt": "2026-10-07T18:25:39.746Z",
+        "url": "https://linear.app/674/issue/674-146/p-19实验结果-论文结论转换",
+        "createdAt": "2026-10-04T17:23:06.604Z"
+      },
+      "comment_count": 0,
+      "child_count": 0,
+      "history_only": true
+    },
+    {
+      "paper_key": "P-20",
+      "issue": {
+        "id": "674-147",
+        "uuid": "5d403e48-5dde-4ca7-b228-da8722aaaace",
+        "title": "P-20｜全文编制、检查与冻结",
+        "description": "## 类型\n\nPaper Production / Preparation Problem\n\n## 服务 RQ\n\nRQ-01 / RQ-02 / RQ-03\n\n## 解决方式\n\n论文写作 / 一致性检查\n\n## Artifact\n\n论文冻结版 + 检查表\n\n## DONE\n\nRQ、方法、实验、图表、引用、结论闭环且版本冻结\n\n## NEXT\n\n合并全文，做编号/引用/图表/术语/结论一致性检查\n\n## 管理规则\n\nOPEN → ACTION → EXP/EVIDENCE → RESULT → CANDIDATE CONCLUSION → DONE / BLOCKED / WAIT_USER。禁止无证据标 DONE。",
+        "status": "Duplicate",
+        "relations": {
+          "blocks": [],
+          "blockedBy": [],
+          "relatedTo": [
+            {
+              "id": "674-294",
+              "title": "ISSUE-REGISTRY｜Linear工单号总注册表｜Recover Before Create×去重建号门禁"
+            }
+          ],
+          "duplicateOf": {
+            "id": "674-118",
+            "title": "PAPER-00｜论文问题系统：3 RQ × 20 编制问题分层与冻结"
+          }
+        },
+        "attachments": [],
+        "documents": [],
+        "parentId": "674-118",
+        "project": "毕业论文｜AIGC视觉规范研究",
+        "assignee": null,
+        "delegate": null,
+        "labels": [
+          "PAPER-P"
+        ],
+        "updatedAt": "2026-10-07T18:25:39.746Z",
+        "url": "https://linear.app/674/issue/674-147/p-20全文编制检查与冻结",
+        "createdAt": "2026-10-04T17:23:09.682Z"
       },
       "comment_count": 0,
       "child_count": 0,
