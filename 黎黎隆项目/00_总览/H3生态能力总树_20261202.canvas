@@ -1,0 +1,844 @@
+{
+  "nodes": [
+    {
+      "id": "root",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 860,
+      "height": 240,
+      "color": "5",
+      "text": "# H3 生态能力总树｜2026-12-02\n生态地图 ≠ 安装清单。12 个能力分支；优先能生、快生、完成片，再优化。\n[官方组织维护的社区索引](https://github.com/MiniMax-AI/awesome-minimax-h3-integration) ｜ [本地运行指南](https://github.com/MiniMax-AI/awesome-minimax-h3-integration/blob/main/docs/run-h3-locally.md)\n[[H3视频生产系统发展路线_20261202]] ｜ 674-341\n来源为公开项目文档，所有新增候选未完成本地实测。\n本版：39 个代表技术节点（不是全网项目总数）。"
+    },
+    {
+      "id": "b0",
+      "type": "text",
+      "x": -1050,
+      "y": 570,
+      "width": 540,
+      "height": 150,
+      "color": "3",
+      "text": "## 01｜基础生成模型\nP0｜先能生成\n3 个代表技术方向"
+    },
+    {
+      "id": "b0n0",
+      "type": "text",
+      "x": -1930,
+      "y": 350,
+      "width": 660,
+      "height": 210,
+      "text": "### FL2VA / Ref2VA\n首尾帧控制与多模态参考两条原生路线；文本、图、视频、音频条件按模型模式使用。\n[公开资料](https://huggingface.co/MiniMaxAI/MiniMax-H3)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b0n1",
+      "type": "text",
+      "x": -1930,
+      "y": 610,
+      "width": 660,
+      "height": 210,
+      "text": "### ComfyUI 原生工作流\n提供文生、图生、参考生成模板；当前生产基线，保留现有可用配置。\n[公开资料](https://github.com/Comfy-Org/docs/blob/main/tutorials/video/minimax/minimax-h3-native.mdx)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b0n2",
+      "type": "text",
+      "x": -1930,
+      "y": 870,
+      "width": 660,
+      "height": 210,
+      "text": "### H3-Image\n独立静态图像与参考编辑模型，用来提供角色、场景及分镜锚图，不是视频模型。\n[公开资料](https://huggingface.co/MiniMaxAI/MiniMax-H3-Image)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b1",
+      "type": "text",
+      "x": -1050,
+      "y": 1720,
+      "width": 540,
+      "height": 150,
+      "color": "3",
+      "text": "## 02｜少步蒸馏与快速草稿\nP0｜首要新增\n4 个代表技术方向"
+    },
+    {
+      "id": "b1n0",
+      "type": "text",
+      "x": -1930,
+      "y": 1500,
+      "width": 660,
+      "height": 210,
+      "text": "### pi-H3\n2/4步适配器；DWD 直接预测视频画面，另有普通 VAE 解码适配器。首先验证出片，再测速度。\n[公开资料](https://github.com/Lakonik/ComfyUI-piFlow/blob/main/docs/piH3.md)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b1n1",
+      "type": "text",
+      "x": -1930,
+      "y": 1760,
+      "width": 660,
+      "height": 210,
+      "text": "### HyperFlow H3 Flash\n13.7B FL2VA / 13.9B Ref2VA 压缩模型，4–8步音画生成；H3 Editor 默认候选。\n[公开资料](https://github.com/Video-Rebirth/hyperflow-h3-flash)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b1n2",
+      "type": "text",
+      "x": -1930,
+      "y": 2020,
+      "width": 660,
+      "height": 210,
+      "text": "### LightX2V Turbo / PDD\n不同少步 LoRA 路线；4步或8步候选，按动作与音频质量取舍。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b1n3",
+      "type": "text",
+      "x": -1930,
+      "y": 2280,
+      "width": 660,
+      "height": 210,
+      "text": "### FastH3 / Pika H3 Flex / PTD\n不同少步蒸馏路径，含参考模式候选；不直接推断与现有 LoRA 兼容。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b2",
+      "type": "text",
+      "x": -1050,
+      "y": 2870,
+      "width": 540,
+      "height": 150,
+      "color": "4",
+      "text": "## 03｜显存与底层推理\nP1｜资源优化\n4 个代表技术方向"
+    },
+    {
+      "id": "b2n0",
+      "type": "text",
+      "x": -1930,
+      "y": 2650,
+      "width": 660,
+      "height": 210,
+      "text": "### INT8 ConvRot / GGUF / W4A8\n压缩主干权重；量化格式、内核与显卡代际必须匹配。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration/blob/main/docs/run-h3-locally.md)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b2n1",
+      "type": "text",
+      "x": -1930,
+      "y": 2910,
+      "width": 660,
+      "height": 210,
+      "text": "### H3-Tiny / Pruned\n裁剪参数或结构，降低资源需求；需要测实际能力损失。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b2n2",
+      "type": "text",
+      "x": -1930,
+      "y": 3170,
+      "width": 660,
+      "height": 210,
+      "text": "### ClipProj / 小文本编码器\n使用学习投影接入较小文本编码器；验证语义与参考能力是否退化。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b2n3",
+      "type": "text",
+      "x": -1930,
+      "y": 3430,
+      "width": 660,
+      "height": 210,
+      "text": "### Sol-Attn / Spark-H3 / cache-dit\n稀疏注意力与缓存复用，减少单步计算；与减少采样步数是不同技术。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration/blob/main/docs/run-h3-locally.md)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b3",
+      "type": "text",
+      "x": -1050,
+      "y": 4020,
+      "width": 540,
+      "height": 150,
+      "color": "6",
+      "text": "## 04｜模型微调与融合\nP2–P3｜稳定出片后\n3 个代表技术方向"
+    },
+    {
+      "id": "b3n0",
+      "type": "text",
+      "x": -1930,
+      "y": 3800,
+      "width": 660,
+      "height": 210,
+      "text": "### Singularity V2\n社区 H3 微调/融合分支，作为动作与参考生成候选；不是无损后期插件。\n[公开资料](https://huggingface.co/WarmBloodAban/Minimax-h3_Singularity)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b3n1",
+      "type": "text",
+      "x": -1930,
+      "y": 4060,
+      "width": 660,
+      "height": 210,
+      "text": "### Sulphur-3 / 10Eros-Max\n社区模型分支登记；不同训练或融合来源，不预设动画质量提升；既有记录见357。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b3n2",
+      "type": "text",
+      "x": -1930,
+      "y": 4320,
+      "width": 660,
+      "height": 210,
+      "text": "### TriPRISM / TurboFusion\n已融合多个社区分支的权重；一次运行一个融合模型，不是三个视频串行优化。\n[公开资料](https://huggingface.co/OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b4",
+      "type": "text",
+      "x": -1050,
+      "y": 5170,
+      "width": 540,
+      "height": 150,
+      "color": "6",
+      "text": "## 05｜可控动作与空间\nP2｜动态控制\n4 个代表技术方向"
+    },
+    {
+      "id": "b4n0",
+      "type": "text",
+      "x": -1930,
+      "y": 4950,
+      "width": 660,
+      "height": 210,
+      "text": "### Fun ControlNet Union\n姿态、深度、边缘、线段控制及视频局部编辑；对应指定角色运动与空间。\n[公开资料](https://huggingface.co/alibaba-pai/MiniMax-H3-Fun-Controlnet-Union)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b4n1",
+      "type": "text",
+      "x": -1930,
+      "y": 5210,
+      "width": 660,
+      "height": 210,
+      "text": "### Motion transfer / VBVR\n运动参考与物体关系训练；尝试减轻穿模和重复物体。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b4n2",
+      "type": "text",
+      "x": -1930,
+      "y": 5470,
+      "width": 660,
+      "height": 210,
+      "text": "### Viggle Remake / 360 Orbit\n视频角色重构和环绕镜头候选，非普遍无损编辑。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b4n3",
+      "type": "text",
+      "x": -1930,
+      "y": 5730,
+      "width": 660,
+      "height": 210,
+      "text": "### SolarWM / XGEN-JING\n探索实时相机控制与交互式世界生成；研究分支，不承诺现有本地兼容。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b5",
+      "type": "text",
+      "x": -1050,
+      "y": 6320,
+      "width": 540,
+      "height": 150,
+      "color": "6",
+      "text": "## 06｜角色一致性与画风\nP2｜风格控制\n3 个代表技术方向"
+    },
+    {
+      "id": "b5n0",
+      "type": "text",
+      "x": -1930,
+      "y": 6100,
+      "width": 660,
+      "height": 210,
+      "text": "### Character Swap / Character Sheet\n身份替换与多视角角色参考图；需区分锁身份与实际替换。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b5n1",
+      "type": "text",
+      "x": -1930,
+      "y": 6360,
+      "width": 660,
+      "height": 210,
+      "text": "### Style Transfer / Keyframe Animation\n风格迁移与手绘动画节奏 LoRA；适合黎黎隆画风专项对照。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b5n2",
+      "type": "text",
+      "x": -1930,
+      "y": 6620,
+      "width": 660,
+      "height": 210,
+      "text": "### H3-Image 图像 LoRA\n姿势迁移、扩图、角色编辑等静态图像资产工作流。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b6",
+      "type": "text",
+      "x": 1250,
+      "y": 570,
+      "width": 540,
+      "height": 150,
+      "color": "4",
+      "text": "## 07｜多镜头与长视频\nP1｜连接成片\n3 个代表技术方向"
+    },
+    {
+      "id": "b6n0",
+      "type": "text",
+      "x": 2070,
+      "y": 350,
+      "width": 660,
+      "height": 210,
+      "text": "### H3 Motion Context\n把上一段的动作上下文和音频传给下一段；长片由短块续接。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration/blob/main/docs/run-h3-locally.md)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b6n1",
+      "type": "text",
+      "x": 2070,
+      "y": 610,
+      "width": 660,
+      "height": 210,
+      "text": "### MiniMax H3 Extender\n串联多段视频与音频、缓存和动态参考；可研究单段重跑。\n[公开资料](https://github.com/tritant/ComfyUI_MiniMax_H3_Extender)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b6n2",
+      "type": "text",
+      "x": 2070,
+      "y": 870,
+      "width": 660,
+      "height": 210,
+      "text": "### Continuum / PrefixStream\n按段续接、恢复生成及重试；对应长片失败不整片重跑。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b7",
+      "type": "text",
+      "x": 1250,
+      "y": 1720,
+      "width": 540,
+      "height": 150,
+      "color": "4",
+      "text": "## 08｜音频与表演\nP1–P2｜音画\n2 个代表技术方向"
+    },
+    {
+      "id": "b7n0",
+      "type": "text",
+      "x": 2070,
+      "y": 1500,
+      "width": 660,
+      "height": 210,
+      "text": "### 原生双声道音画\n音频参考、对白与环境声；需验证实际同步和可懂度。\n[公开资料](https://huggingface.co/MiniMaxAI/MiniMax-H3)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b7n1",
+      "type": "text",
+      "x": 2070,
+      "y": 1760,
+      "width": 660,
+      "height": 210,
+      "text": "### H3 AudioRefine / LongMedia\n固定视频潜变量后追加音频采样，或进行长音画和重新配音；兼容性待测。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b8",
+      "type": "text",
+      "x": 1250,
+      "y": 2870,
+      "width": 540,
+      "height": 150,
+      "color": "6",
+      "text": "## 09｜局部修复与清晰度\nP2｜后处理\n3 个代表技术方向"
+    },
+    {
+      "id": "b8n0",
+      "type": "text",
+      "x": 2070,
+      "y": 2650,
+      "width": 660,
+      "height": 210,
+      "text": "### LanPaint / FunControl inpaint\n局部视频及音频编辑候选，验证未编辑区域的保持程度。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration/blob/main/docs/run-h3-locally.md)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b8n1",
+      "type": "text",
+      "x": 2070,
+      "y": 2910,
+      "width": 660,
+      "height": 210,
+      "text": "### H3 FaceRefine\n跟踪画面中较小面部区域，局部细化并合成回视频。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b8n2",
+      "type": "text",
+      "x": 2070,
+      "y": 3170,
+      "width": 660,
+      "height": 210,
+      "text": "### H3 Latent Upscaler / TAE\n潜空间放大与轻量预览；两者用途不同，不直接等于画质提升。\n[公开资料](https://huggingface.co/LBH-123-AI/Minimax_h3_latent_Upscaler)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b9",
+      "type": "text",
+      "x": 1250,
+      "y": 4020,
+      "width": 540,
+      "height": 150,
+      "color": "4",
+      "text": "## 10｜导演提示词与代理\nP1｜编排\n3 个代表技术方向"
+    },
+    {
+      "id": "b9n0",
+      "type": "text",
+      "x": 2070,
+      "y": 3800,
+      "width": 660,
+      "height": 210,
+      "text": "### OpenH3-IR / H3 Guide\n结构化角色、动作、首尾帧、声音等条件，检查提示词引用。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b9n1",
+      "type": "text",
+      "x": 2070,
+      "y": 4060,
+      "width": 660,
+      "height": 210,
+      "text": "### Prompt Rewriter / T8\n把简短导演意图转成 H3 格式，保留用户原意与参考角色约束。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b9n2",
+      "type": "text",
+      "x": 2070,
+      "y": 4320,
+      "width": 660,
+      "height": 210,
+      "text": "### ComfyUI Agent Kit / storyboard skill\n代理驱动本地生成、分镜编译与审查；实际工具回执才算执行。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b10",
+      "type": "text",
+      "x": 1250,
+      "y": 5170,
+      "width": 540,
+      "height": 150,
+      "color": "4",
+      "text": "## 11｜生产工作台与时间线\nP1｜必需\n3 个代表技术方向"
+    },
+    {
+      "id": "b10n0",
+      "type": "text",
+      "x": 2070,
+      "y": 4950,
+      "width": 660,
+      "height": 210,
+      "text": "### H3 Editor\n分镜时间线、角色/声音管理、镜头渲染、草稿正式版、剪辑及代理 API；独立安装预览，再决定与LibTV适配。\n[公开资料](https://github.com/igorls/comfyui-h3-editor)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b10n1",
+      "type": "text",
+      "x": 2070,
+      "y": 5210,
+      "width": 660,
+      "height": 210,
+      "text": "### H3 Director / Continuity Studio\n多镜头导演模板、上下文连续性与代理接入；避免重复造内核。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b10n2",
+      "type": "text",
+      "x": 2070,
+      "y": 5470,
+      "width": 660,
+      "height": 210,
+      "text": "### OpenMontage / CozyClay / Pallaidium\n代理生产编排、3D预演、Blender剪辑等不同产品形态；区分本地与付费云调用。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b11",
+      "type": "text",
+      "x": 1250,
+      "y": 6320,
+      "width": 540,
+      "height": 150,
+      "color": "6",
+      "text": "## 12｜训练、部署与评测\nP3｜扩展能力\n4 个代表技术方向"
+    },
+    {
+      "id": "b11n0",
+      "type": "text",
+      "x": 2070,
+      "y": 6100,
+      "width": 660,
+      "height": 210,
+      "text": "### AI Toolkit / H3 FineTuning / musubi-tuner\n训练角色、动作或风格专用适配器；资源与数据授权另评估。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b11n1",
+      "type": "text",
+      "x": 2070,
+      "y": 6360,
+      "width": 660,
+      "height": 210,
+      "text": "### SGLang / vLLM-Omni / LocalAI\n服务化、任务调度和接口统一；不是画面优化模型。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b11n2",
+      "type": "text",
+      "x": 2070,
+      "y": 6620,
+      "width": 660,
+      "height": 210,
+      "text": "### H3 Max / fal / 官方 API\n云端托管模型与 API；部分权重不公开，费用与本地能力分开。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)\n状态：公开资料可查 / 本机待验"
+    },
+    {
+      "id": "b11n3",
+      "type": "text",
+      "x": 2070,
+      "y": 6880,
+      "width": 660,
+      "height": 210,
+      "text": "### 统一基线与证据\n固定普通动画样本；记录真实 MP4、耗时、峰值显存、角色/动作/音画质量。无本地回执均为候选。\n[公开资料](https://github.com/MiniMax-AI/awesome-minimax-h3-integration/blob/main/docs/run-h3-locally.md)\n状态：公开资料可查 / 本机待验"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "fromNode": "root",
+      "fromSide": "left",
+      "toNode": "b0",
+      "toSide": "right"
+    },
+    {
+      "id": "e1",
+      "fromNode": "b0",
+      "fromSide": "left",
+      "toNode": "b0n0",
+      "toSide": "right"
+    },
+    {
+      "id": "e2",
+      "fromNode": "b0",
+      "fromSide": "left",
+      "toNode": "b0n1",
+      "toSide": "right"
+    },
+    {
+      "id": "e3",
+      "fromNode": "b0",
+      "fromSide": "left",
+      "toNode": "b0n2",
+      "toSide": "right"
+    },
+    {
+      "id": "e4",
+      "fromNode": "root",
+      "fromSide": "left",
+      "toNode": "b1",
+      "toSide": "right"
+    },
+    {
+      "id": "e5",
+      "fromNode": "b1",
+      "fromSide": "left",
+      "toNode": "b1n0",
+      "toSide": "right"
+    },
+    {
+      "id": "e6",
+      "fromNode": "b1",
+      "fromSide": "left",
+      "toNode": "b1n1",
+      "toSide": "right"
+    },
+    {
+      "id": "e7",
+      "fromNode": "b1",
+      "fromSide": "left",
+      "toNode": "b1n2",
+      "toSide": "right"
+    },
+    {
+      "id": "e8",
+      "fromNode": "b1",
+      "fromSide": "left",
+      "toNode": "b1n3",
+      "toSide": "right"
+    },
+    {
+      "id": "e9",
+      "fromNode": "root",
+      "fromSide": "left",
+      "toNode": "b2",
+      "toSide": "right"
+    },
+    {
+      "id": "e10",
+      "fromNode": "b2",
+      "fromSide": "left",
+      "toNode": "b2n0",
+      "toSide": "right"
+    },
+    {
+      "id": "e11",
+      "fromNode": "b2",
+      "fromSide": "left",
+      "toNode": "b2n1",
+      "toSide": "right"
+    },
+    {
+      "id": "e12",
+      "fromNode": "b2",
+      "fromSide": "left",
+      "toNode": "b2n2",
+      "toSide": "right"
+    },
+    {
+      "id": "e13",
+      "fromNode": "b2",
+      "fromSide": "left",
+      "toNode": "b2n3",
+      "toSide": "right"
+    },
+    {
+      "id": "e14",
+      "fromNode": "root",
+      "fromSide": "left",
+      "toNode": "b3",
+      "toSide": "right"
+    },
+    {
+      "id": "e15",
+      "fromNode": "b3",
+      "fromSide": "left",
+      "toNode": "b3n0",
+      "toSide": "right"
+    },
+    {
+      "id": "e16",
+      "fromNode": "b3",
+      "fromSide": "left",
+      "toNode": "b3n1",
+      "toSide": "right"
+    },
+    {
+      "id": "e17",
+      "fromNode": "b3",
+      "fromSide": "left",
+      "toNode": "b3n2",
+      "toSide": "right"
+    },
+    {
+      "id": "e18",
+      "fromNode": "root",
+      "fromSide": "left",
+      "toNode": "b4",
+      "toSide": "right"
+    },
+    {
+      "id": "e19",
+      "fromNode": "b4",
+      "fromSide": "left",
+      "toNode": "b4n0",
+      "toSide": "right"
+    },
+    {
+      "id": "e20",
+      "fromNode": "b4",
+      "fromSide": "left",
+      "toNode": "b4n1",
+      "toSide": "right"
+    },
+    {
+      "id": "e21",
+      "fromNode": "b4",
+      "fromSide": "left",
+      "toNode": "b4n2",
+      "toSide": "right"
+    },
+    {
+      "id": "e22",
+      "fromNode": "b4",
+      "fromSide": "left",
+      "toNode": "b4n3",
+      "toSide": "right"
+    },
+    {
+      "id": "e23",
+      "fromNode": "root",
+      "fromSide": "left",
+      "toNode": "b5",
+      "toSide": "right"
+    },
+    {
+      "id": "e24",
+      "fromNode": "b5",
+      "fromSide": "left",
+      "toNode": "b5n0",
+      "toSide": "right"
+    },
+    {
+      "id": "e25",
+      "fromNode": "b5",
+      "fromSide": "left",
+      "toNode": "b5n1",
+      "toSide": "right"
+    },
+    {
+      "id": "e26",
+      "fromNode": "b5",
+      "fromSide": "left",
+      "toNode": "b5n2",
+      "toSide": "right"
+    },
+    {
+      "id": "e27",
+      "fromNode": "root",
+      "fromSide": "right",
+      "toNode": "b6",
+      "toSide": "left"
+    },
+    {
+      "id": "e28",
+      "fromNode": "b6",
+      "fromSide": "right",
+      "toNode": "b6n0",
+      "toSide": "left"
+    },
+    {
+      "id": "e29",
+      "fromNode": "b6",
+      "fromSide": "right",
+      "toNode": "b6n1",
+      "toSide": "left"
+    },
+    {
+      "id": "e30",
+      "fromNode": "b6",
+      "fromSide": "right",
+      "toNode": "b6n2",
+      "toSide": "left"
+    },
+    {
+      "id": "e31",
+      "fromNode": "root",
+      "fromSide": "right",
+      "toNode": "b7",
+      "toSide": "left"
+    },
+    {
+      "id": "e32",
+      "fromNode": "b7",
+      "fromSide": "right",
+      "toNode": "b7n0",
+      "toSide": "left"
+    },
+    {
+      "id": "e33",
+      "fromNode": "b7",
+      "fromSide": "right",
+      "toNode": "b7n1",
+      "toSide": "left"
+    },
+    {
+      "id": "e34",
+      "fromNode": "root",
+      "fromSide": "right",
+      "toNode": "b8",
+      "toSide": "left"
+    },
+    {
+      "id": "e35",
+      "fromNode": "b8",
+      "fromSide": "right",
+      "toNode": "b8n0",
+      "toSide": "left"
+    },
+    {
+      "id": "e36",
+      "fromNode": "b8",
+      "fromSide": "right",
+      "toNode": "b8n1",
+      "toSide": "left"
+    },
+    {
+      "id": "e37",
+      "fromNode": "b8",
+      "fromSide": "right",
+      "toNode": "b8n2",
+      "toSide": "left"
+    },
+    {
+      "id": "e38",
+      "fromNode": "root",
+      "fromSide": "right",
+      "toNode": "b9",
+      "toSide": "left"
+    },
+    {
+      "id": "e39",
+      "fromNode": "b9",
+      "fromSide": "right",
+      "toNode": "b9n0",
+      "toSide": "left"
+    },
+    {
+      "id": "e40",
+      "fromNode": "b9",
+      "fromSide": "right",
+      "toNode": "b9n1",
+      "toSide": "left"
+    },
+    {
+      "id": "e41",
+      "fromNode": "b9",
+      "fromSide": "right",
+      "toNode": "b9n2",
+      "toSide": "left"
+    },
+    {
+      "id": "e42",
+      "fromNode": "root",
+      "fromSide": "right",
+      "toNode": "b10",
+      "toSide": "left"
+    },
+    {
+      "id": "e43",
+      "fromNode": "b10",
+      "fromSide": "right",
+      "toNode": "b10n0",
+      "toSide": "left"
+    },
+    {
+      "id": "e44",
+      "fromNode": "b10",
+      "fromSide": "right",
+      "toNode": "b10n1",
+      "toSide": "left"
+    },
+    {
+      "id": "e45",
+      "fromNode": "b10",
+      "fromSide": "right",
+      "toNode": "b10n2",
+      "toSide": "left"
+    },
+    {
+      "id": "e46",
+      "fromNode": "root",
+      "fromSide": "right",
+      "toNode": "b11",
+      "toSide": "left"
+    },
+    {
+      "id": "e47",
+      "fromNode": "b11",
+      "fromSide": "right",
+      "toNode": "b11n0",
+      "toSide": "left"
+    },
+    {
+      "id": "e48",
+      "fromNode": "b11",
+      "fromSide": "right",
+      "toNode": "b11n1",
+      "toSide": "left"
+    },
+    {
+      "id": "e49",
+      "fromNode": "b11",
+      "fromSide": "right",
+      "toNode": "b11n2",
+      "toSide": "left"
+    },
+    {
+      "id": "e50",
+      "fromNode": "b11",
+      "fromSide": "right",
+      "toNode": "b11n3",
+      "toSide": "left"
+    }
+  ]
+}
