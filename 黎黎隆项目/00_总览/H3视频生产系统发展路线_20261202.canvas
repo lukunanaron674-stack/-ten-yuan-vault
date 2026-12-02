@@ -1,0 +1,186 @@
+{
+  "nodes": [
+    {
+      "id": "root",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 680,
+      "height": 180,
+      "text": "# H3 视频生产系统发展路线\n**当前目标：先能生、再快生、最后优化。**\n674-341 工程实施；674-357 既有模型记录；286 导演包；216 A端执行；289 视频归档。2026-12-02 | DESIGN_READY / WAIT_LOCAL",
+      "color": "5"
+    },
+    {
+      "id": "base",
+      "type": "text",
+      "x": -650,
+      "y": 280,
+      "width": 520,
+      "height": 240,
+      "text": "## R01｜P0 出片基线\n现有 H3 + 普通动画参考图/提示词，核对真实 MP4、帧数、耗时、显存、参考接线。\n保留生产配置。先确认现有可用性；不要把历史成功当本轮成功。\n状态：待本地回执",
+      "color": "3"
+    },
+    {
+      "id": "pi",
+      "type": "text",
+      "x": 0,
+      "y": 280,
+      "width": 680,
+      "height": 300,
+      "text": "## R02｜P0 pi-H3 快速动态分镜（首要新增）\n2-step / 4-step；DWD 可跳过视频 VAE 解码，非 DWD 作为兼容对照。\n相同普通动画镜头输入，先单条有效出片，再比较完整耗时/峰值显存/角色与动作可读性。\n来源：[ComfyUI-piFlow](https://github.com/Lakonik/ComfyUI-piFlow/blob/main/docs/piH3.md)\n状态：公开支持已核；本地未验",
+      "color": "3"
+    },
+    {
+      "id": "editor",
+      "type": "text",
+      "x": 810,
+      "y": 280,
+      "width": 550,
+      "height": 260,
+      "text": "## R03｜P1 H3 Editor 生产工作台\n借鉴时间线、镜头级模型选择、任务/API、草稿与正式版分离。优先复用现有 LibTV 节点，不另造生产内核。\n[H3 Editor](https://github.com/igorls/comfyui-h3-editor)\n状态：待隔离验证",
+      "color": "2"
+    },
+    {
+      "id": "draft",
+      "type": "text",
+      "x": 0,
+      "y": 690,
+      "width": 680,
+      "height": 230,
+      "text": "## R04｜动态分镜生产闭环\n导演镜头包 → pi-H3 快速草稿 → 选择合格镜头 → H3 正式生成 → 289 归档。\n记录草稿与正式版本对应关系；失败只重跑对应镜头。\n验收：至少 3 个普通动画镜头成功出片，真实用时对照，不预设加速倍率。",
+      "color": "4"
+    },
+    {
+      "id": "later",
+      "type": "text",
+      "x": -650,
+      "y": 1040,
+      "width": 520,
+      "height": 240,
+      "text": "## R05｜P2 动态表现优化（后置）\nSingularity V2：候选独立模型；复杂动作/表情/多人物一致性单独验证。\n视频生视频属于重新生成，非无损后处理；先验证兼容模式。\nS3 既有记录见 674-357，本路线不启动该支线。\n状态：未验证",
+      "color": "6"
+    },
+    {
+      "id": "merge",
+      "type": "text",
+      "x": 0,
+      "y": 1040,
+      "width": 680,
+      "height": 240,
+      "text": "## R06｜P3 融合模型与调度（后置）\nTriPRISM：候选融合权重，不是串行运行多个模型。10Eros-Max：候选组成模型。\n仅对普通动画评估画风保持、角色一致性、动作可读性；与 H3 基线对照。\n不以融合或少步数直接推断质量。状态：未验证",
+      "color": "6"
+    },
+    {
+      "id": "gate",
+      "type": "text",
+      "x": 810,
+      "y": 690,
+      "width": 550,
+      "height": 250,
+      "text": "## 统一验收与回退\n固定素材/时长/画幅/提示词；记录 seed、工作流、模型版本、MP4、SHA、实际耗时与显存。失败记录具体错误及下轮可执行动作。\n不覆盖原片、不改生产默认模型；GPU 错峰；普通动画样本。",
+      "color": "5"
+    },
+    {
+      "id": "done",
+      "type": "text",
+      "x": 0,
+      "y": 1400,
+      "width": 680,
+      "height": 180,
+      "text": "## 目标终态\nLibTV：快速草稿 / 正式出片 / 动态优化 三类任务。镜头级模型选择，失败可重跑，可回退。\n当前仅发展路线设计；未安装、未运行 GPU、未改生产。",
+      "color": "4"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e001",
+      "fromNode": "root",
+      "fromSide": "bottom",
+      "toNode": "base",
+      "toSide": "top"
+    },
+    {
+      "id": "e002",
+      "fromNode": "root",
+      "fromSide": "bottom",
+      "toNode": "pi",
+      "toSide": "top",
+      "label": "首要新增"
+    },
+    {
+      "id": "e003",
+      "fromNode": "root",
+      "fromSide": "bottom",
+      "toNode": "editor",
+      "toSide": "top"
+    },
+    {
+      "id": "e004",
+      "fromNode": "base",
+      "fromSide": "bottom",
+      "toNode": "draft",
+      "toSide": "top",
+      "label": "基线"
+    },
+    {
+      "id": "e005",
+      "fromNode": "pi",
+      "fromSide": "bottom",
+      "toNode": "draft",
+      "toSide": "top",
+      "label": "快速草稿"
+    },
+    {
+      "id": "e006",
+      "fromNode": "editor",
+      "fromSide": "bottom",
+      "toNode": "gate",
+      "toSide": "top"
+    },
+    {
+      "id": "e007",
+      "fromNode": "draft",
+      "fromSide": "right",
+      "toNode": "gate",
+      "toSide": "left",
+      "label": "验收"
+    },
+    {
+      "id": "e008",
+      "fromNode": "draft",
+      "fromSide": "bottom",
+      "toNode": "later",
+      "toSide": "top",
+      "label": "稳定出片后"
+    },
+    {
+      "id": "e009",
+      "fromNode": "draft",
+      "fromSide": "bottom",
+      "toNode": "merge",
+      "toSide": "top",
+      "label": "后续实验"
+    },
+    {
+      "id": "e010",
+      "fromNode": "later",
+      "fromSide": "bottom",
+      "toNode": "done",
+      "toSide": "top"
+    },
+    {
+      "id": "e011",
+      "fromNode": "merge",
+      "fromSide": "bottom",
+      "toNode": "done",
+      "toSide": "top"
+    },
+    {
+      "id": "e012",
+      "fromNode": "gate",
+      "fromSide": "bottom",
+      "toNode": "done",
+      "toSide": "top"
+    }
+  ]
+}
