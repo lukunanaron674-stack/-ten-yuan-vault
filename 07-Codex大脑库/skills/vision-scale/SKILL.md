@@ -1,7 +1,7 @@
 ---
 name: vision-scale
 description: 通用视野系统；用户要求文字树、扩大、缩小、同层级视野、改变观察尺度、跳出个人项目看外部或探索未知时使用。独立于问题和工单系统。
-version: 0.1.5
+version: 0.1.6
 status: pilot
 linear: 674-148
 ---
@@ -65,6 +65,6 @@ USER要求V0、V+1、V−1可以有多个并列内容。V标记观察范围，�
 ## GitHub视野｜内部路径与外部开源探索
 - 内部frame=github:owner/repo@commit:paths；先读取实际默认分支头或用户指定提交，用Git Trees读取真实层级，检查truncated；截断则逐子树补齐并核对，否则标PARTIAL。仓库L0，目录/文件L=路径深度；任一路径独立V0，V+1实际母目录，V−1实际子项，V0横向同父。同仓库多路径可并列主次；不同仓库需要共同目标和比较框架，不能伪造文件包含。文件的理论/执行权力仍由AGENTS和权力地图决定，不由路径L或I推断。
 - 外部frame=github:research:<goal>：V0找外部同类仓库，V+1找更广的技术生态和方法，V−1深入实际模块、源码、测试、接口与实现边界。每层区分主次并给I/来源，明确前人做了什么、可吸收什么、不能直接移植什么。优先README、原始代码、测试、许可、版本，stars仅候选筛选，不能替代价值与证据。用户说「X GitHub视野」默认外部同类搜索；「GitHub仓库文字树」「某目录GitHub内部视野扩大/缩小N级」走内部路径；仓库URL/路径明确则以该对象为原点。
-- 现有独立应用文件：[[07-Codex大脑库/skills/vision-scale/GitHub视野文字树|GitHub视野文字树]]、同目录 GitHub视野索引.json、github-vision.mjs、vision-focus.mjs。GitHub索引固定于实际提交 d34531377232249e11feb761ea56581a450e76d7，8847个跟踪节点/1023目录/7824文件/最深8层；不包含后来新增的交付文件、其他分支或本地未跟踪文件。查询前按需要刷新，不将快照冒充实时事实；只写独立衍生索引，不改仓库原始层级。
+- 现有独立应用文件：[[07-Codex大脑库/skills/vision-scale/GitHub视野文字树|GitHub视野文字树]]、同目录 GitHub视野索引.json、github-vision.mjs、vision-focus.mjs。GitHub索引更新至实际提交 15f812d54bc2aae81445a74e556847df3302e601，8851个跟踪节点/1023目录/7828文件/最深8层；不包含该提交之后的交付文件、其他分支或本地未跟踪文件。查询前按需要刷新，不将快照冒充实时事实；只写独立衍生索引，不改仓库原始层级。
 - CLI例：node github-vision.mjs "07-Codex大脑库/skills/vision-scale" up 1；node github-vision.mjs "07-Codex大脑库/skills/vision-scale" down 1；node github-vision.mjs "" tree 1。会话内优先直接调用真实GitHub接口。主次排序需调用vision-focus.mjs并输入当轮证据，不默认给8847节点固定I。
 - 前人依据：GitHub Git Trees API（https://docs.github.com/en/rest/git/trees）真实树对象与截断标记；AntV G6（https://github.com/antvis/G6/blob/v5/packages/g6/src/registry/build-in.ts）已有节点/组合展开收起与缩放交互，仅作未来可视化借鉴。本轮全量路径结构、V±1/V0/边界、证据主次及预算16项JS断言通过，Windows宿主与在线自动调度仍未验收。
