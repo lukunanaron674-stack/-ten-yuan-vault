@@ -7883,12 +7883,11 @@
   ],
   "reuse_pool": {
     "version": "1.3",
-    "verified_at": "2026-12-02",
+    "verified_at": "2026-12-03",
     "authority": "674-294",
     "scope": "first six registered candidates; separate from frozen 75-issue audit cohort",
-    "status": "AVAILABLE_REMOTE",
+    "status": "ALLOCATED_LOCAL_ACTIVE",
     "available": [
-      "674-27",
       "674-29",
       "674-128",
       "674-129",
@@ -7916,7 +7915,7 @@
       "674-212",
       "674-285"
     ],
-    "available_count": 27,
+    "available_count": 26,
     "hold": {
       "674-55": "OPEN Q-SYS-001/001.2 still bind old number",
       "674-175": "driver package prepared; OOBE acceptance missing",
@@ -8096,14 +8095,27 @@
         "state": "REFERENCE_ONLY"
       }
     },
-    "gate": "At allocation, re-read current issue and 294; check local-only Vault/runtime references and reserve with unique execution key. Do not overwrite if new active dependency is discovered; preserve prior comments; keep Duplicate until actual allocation.",
-    "limits": "Remote GitHub search and live active descriptions checked; local-only files/runtime not accessible. No issue title/status/relations modified; no deletion or new issue.",
+    "gate": "674-27 allocated after current 674-294 contract reread and local-only reference/runtime preflight. Unique execution key STORAGE-VISION-01; prior route is REFERENCE_ONLY; comments/history preserved.",
+    "limits": "Local metadata-only index is running on C:. Hidden unmounted NTFS volume is outside traversable paths. Local database remains on host; no file contents or paths uploaded.",
     "occupied": {
       "674-148": {
         "title": "通用视野系统｜无向量尺标 V｜跨尺度·跨域观察",
         "status": "In Progress",
         "execution_key": "VISION-SCALE-01",
         "verified_at": "2026-12-02"
+      },
+      "674-27": {
+        "title": "STORAGE-VISION-01｜全电脑存储索引与视野层级管理 V1.0",
+        "status": "In Progress",
+        "execution_key": "STORAGE-VISION-01",
+        "parent": "674-148",
+        "related": [
+          "674-77",
+          "674-315",
+          "674-294"
+        ],
+        "duplicateOf": null,
+        "verified_at": "2026-12-03"
       }
     },
     "paper_archive": {
@@ -8560,6 +8572,17 @@
       "stale": [],
       "local_runtime": "WAIT_ALLOCATION_PREFLIGHT",
       "enabled_automation_count": 5
-    }
+    },
+    "allocations": [
+      {
+        "issue": "674-27",
+        "execution_key": "STORAGE-VISION-01",
+        "contract": "674-294",
+        "parent": "674-148",
+        "activated_at": "2026-12-03",
+        "state": "In Progress",
+        "preflight": "PASS_LOCAL_REFERENCE_AUDIT"
+      }
+    ]
   }
 }
