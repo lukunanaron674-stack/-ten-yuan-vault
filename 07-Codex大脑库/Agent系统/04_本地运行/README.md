@@ -130,4 +130,4 @@ Luna独立队列：359 LUNA-TY（现有R06–R10、TY-Q4/Q6/Q8三档复跑，真
 
 
 ## 2026-12-03｜自主学习筛选裁决
-USER明确淘汰 GTPyhop 与 TaskGraph，不再研究、吸收、实现或派发这两条技术路线。PLAN-METHOD-01混合原型已撤回；原有dispatch_gate与completion_gate保持。Paperclip未被淘汰，但其机制仅保留候选，不宣称本轮已集成。历史提交仅供审计，不作为实施依据。
+USER最新澄清：仅淘汰 TaskGraph（层次任务与依赖管理、依赖合法性检查作为新吸收方向），不再研究、吸收、实现或派发该项目。GTPyhop 的失败回溯/备选路径与 Paperclip 的组织管理机制继续保留为独立学习候选，未部署。此前误将 GTPyhop 一并淘汰，现予纠正。PLAN-METHOD-01 混合原型仍撤回，后续仅在确有增益时独立吸收保留路线，不恢复混合实现；原有 dispatch_gate、completion_gate 和既有依赖安全校验不动。历史提交仅供审计。
