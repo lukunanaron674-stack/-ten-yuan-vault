@@ -33,6 +33,8 @@ Scope routes:
 - Linear 工单执行与交付回执：执行任何 Linear 工单前，先读取该工单最新 CURRENT_SNAPSHOT、依赖与验收条件，并遵守 674-276 WORK-DELIVERY-GOVERNANCE v1.0（https://linear.app/674/issue/674-276/chatgptworker问题系统架构zzxnpath执行反馈总控重构）；派发走 674-77，编号/去重/承接核对 674-294，每小时健康巡检复用 674-116。先通过 READY 合同门（目标、交付物、验收、正本来源、执行主体/端、依赖、风险/回滚、下一动作、产物路径）；每轮留 START/PROGRESS/VERIFY 对应回执。Linear 状态、施工方案或模拟测试不能代替真实运行证据；DONE 必须有任务类型对应的可核验证据；BLOCKED 只限具体子任务并附错误证据和替代路径。此处只规定启动路由，具体任务事实仍以业务工单与 canonical 为准。
 - Canvas 排版与 Obsidian 可视化（CANVAS-DEFAULT-SKILL，USER 2026-11-01 明确要求默认执行）：**任何新建、编辑、补节点、接入素材、更新链接、调整分组或几何的 `.canvas` 任务，均必须主动读取并应用** `07-Codex大脑库/skills/obsidian-canvas-layout/SKILL.md`（现行 v1.5.1）及相关 Linear 674-77/XN-CANVAS-01 规则，**不等用户提醒“使用排版 Skill”**。先检查已有唯一 Canvas、原始节点/边及证据资料；内容修改后自动按布局 Skill 做只读审计、必要时干跑与安全原位调整、文字自适应与多中心排布，最终校验节点ID、颜色、文字、引用、边、分组归属、零越界与零重叠，再 Git SHA 回读；无法安全自动重排则 FAIL CLOSED 并报告阻塞。不得复制第二份 Canvas、不得改变理论正本，不得将程序 PASS 冒充 Windows Obsidian 视觉 PASS（未实屏验收标 WAIT_LOCAL_UI）。独立静态横纵文字构图仍遵守其自身 Skill。
 
+- 软件界面操作默认结构优先（UI-STRUCTURE-FIRST，674-77 已结项能力；全局执行治理见 [674-276](https://linear.app/674/issue/674-276) 的 UI-STRUCTURE-DEFAULT）：Codex、WorkBuddy 及其他本地代理执行任何涉及软件界面识别/操作/验收的任务，必须先加载77已有Skill或适配器，核实当前已授权接口，按 API/内部数据/CLI → DOM/AX/Windows控件树 → 定向截图 的顺序选择；常规查状态、节点/边、坐标、按钮、点击/拖动、保存及回读优先结构数据和前后差量，禁止无理由先截图、重复全屏截图或将图像代替结构断言。仅实际像素/审美/样貌验收、结构不可读或无法确认安全目标时允许最小必要截图，记录原因；无法安全定位则暂停该操作，不猜坐标。每次任务回执记录实际工具、结构调用与截图次数（含0）、例外原因及读回结果；不可观测项如实标未知，不要求Token计量。保留人工停止、授权、预算与隔离边界，不重开77、不新增执行器；342为首个接入验收点，其他UI任务随现有执行路径接入。本条为启动门禁，不代表本机运行器已强制执行。
+
 A task has not started until its registered L1 gate and relevant L2 canon have been read.
 
 ## 2. Authority and Conflict Order
