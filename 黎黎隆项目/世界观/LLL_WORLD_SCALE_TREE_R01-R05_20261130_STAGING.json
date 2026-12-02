@@ -2357,7 +2357,244 @@
         "黎黎隆项目/03_角色/角色库/候选角色/173-02_角色关联区域组织场景_STAGING_20261006.md",
         "黎黎隆项目/01_世界观/07_三色组织与人物关系发散/O1_钢铁教派_组织十元与H3表达_20261009_STAGING.md"
       ],
-      "rule": "不分配SC-19，不挂靠R-01/R-04，不进入正式地图；待作者确认和场景资产核验后再评估。"
+      "rule": "不分配SC-19，不挂靠R-01/R-04，不进入正式地图；待作者确认和场景资产核验后再评估。",
+      "spatial_view_proposal": {
+        "packet_id": "291-P1-QJ-CONNECT-PROPOSAL-20261203",
+        "status": "STAGING_PROPOSAL",
+        "scope": "现有候选场景内部视图；非新正式SC、非平行库",
+        "baseline": {
+          "world_tree_blob": "df46c9fccb884acd9f2bd18682578d397a8ca580",
+          "story_blob": "9357b950f0bf76adc61c45f974ae76db9cebf8dc",
+          "scene_receipt": "https://linear.app/674/issue/674-291#comment-7b8aa89e-5b99-4e21-9d07-d17ea46a2d84",
+          "art_review_receipt": "https://linear.app/674/issue/674-291#comment-6e221ec8-f312-4a26-9966-4ae670217804",
+          "asset_lineage_receipt": "https://linear.app/674/issue/674-293#comment-e855651e-c57c-4bf9-8bee-72063c0d46e9"
+        },
+        "facts": {
+          "scene_ref": "SC-CAND-H06-001",
+          "organization_ref": "O1",
+          "character_ref": "H06",
+          "stable_character_id": null,
+          "event_ref": "EVP-291-005",
+          "scene_region_ref": null,
+          "formal_SC_id": null,
+          "W": null,
+          "P": null,
+          "G": null,
+          "source_note": "场景SHA来自291生成回执，未独立读取PNG字节。H06为角色引用，不是LLL-CHAR。",
+          "user_review": null,
+          "video_authorized": false
+        },
+        "inferences": [
+          "主殿为仪式集结的功能候选，门槛为事件选择边界；并非实测空间连通事实。"
+        ],
+        "proposals": {
+          "coordinate_system": "无量纲示意坐标：+x向外，+y向侧廊；非实际建筑尺寸",
+          "layout": [
+            {
+              "id": "SC-CAND-H06-001/A02",
+              "label": "主殿／仪式中轴",
+              "parent_view_ref": "SC-CAND-H06-001",
+              "xy": [
+                -1,
+                0
+              ],
+              "function": "教义解释、仪式集结、双青镜与主教席",
+              "source_image_sha256": "7b0eb5edb5aa1bd10162c806eb73cf190c08111fae6c2343658e350efc18c431",
+              "image_resolution": [
+                2048,
+                1152
+              ],
+              "asset_id": null,
+              "image_status": "RECEIPT_REPORTED_CANDIDATE",
+              "W": null
+            },
+            {
+              "id": "SC-CAND-H06-001/A03",
+              "label": "门槛／内外转换区",
+              "parent_view_ref": "SC-CAND-H06-001",
+              "xy": [
+                0,
+                0
+              ],
+              "function": "门内等待、向外通行、显化成员选择",
+              "source_image_sha256": "b4cdd5fdc2874e4dde3019b0f9422c459fd943238706c68c5913d2919685db73",
+              "image_resolution": [
+                2048,
+                1152
+              ],
+              "asset_id": null,
+              "image_status": "RECEIPT_REPORTED_CANDIDATE",
+              "W": null
+            },
+            {
+              "id": "SC-CAND-H06-001/A01",
+              "label": "外景／外侧集结台",
+              "parent_view_ref": "SC-CAND-H06-001",
+              "xy": [
+                1,
+                0
+              ],
+              "function": "对外出发、集结与栈桥联系",
+              "source_image_sha256": "3513e708d57d7de037b5d06fa6efc00cff8d899ca18304eb6678e79e25899bb8",
+              "image_resolution": [
+                2048,
+                1152
+              ],
+              "asset_id": null,
+              "image_status": "RECEIPT_REPORTED_CANDIDATE",
+              "W": null
+            },
+            {
+              "id": "SC-CAND-H06-001/A04",
+              "label": "维护侧廊／维护休息区",
+              "parent_view_ref": "SC-CAND-H06-001",
+              "xy": [
+                -1,
+                1
+              ],
+              "function": "工具维护、衣物存放、休息；不占主通道",
+              "source_image_sha256": "fd79d3529727ca20507c133eec338d71c0c1021b45d5666b845ef92fd9d772a9",
+              "image_resolution": [
+                2048,
+                1152
+              ],
+              "asset_id": null,
+              "image_status": "RECEIPT_REPORTED_CANDIDATE",
+              "W": null
+            }
+          ],
+          "containment": [
+            {
+              "from": "SC-CAND-H06-001",
+              "to": "SC-CAND-H06-001/A01",
+              "type": "contains_view",
+              "status": "PROPOSAL"
+            },
+            {
+              "from": "SC-CAND-H06-001",
+              "to": "SC-CAND-H06-001/A02",
+              "type": "contains_view",
+              "status": "PROPOSAL"
+            },
+            {
+              "from": "SC-CAND-H06-001",
+              "to": "SC-CAND-H06-001/A03",
+              "type": "contains_view",
+              "status": "PROPOSAL"
+            },
+            {
+              "from": "SC-CAND-H06-001",
+              "to": "SC-CAND-H06-001/A04",
+              "type": "contains_view",
+              "status": "PROPOSAL"
+            }
+          ],
+          "adjacency": [
+            {
+              "from": "SC-CAND-H06-001/A02",
+              "to": "SC-CAND-H06-001/A03",
+              "type": "walkable_candidate",
+              "bidirectional": true,
+              "condition": "内侧集结区与门槛地面可连续通行",
+              "status": "UNVERIFIED_PROPOSAL"
+            },
+            {
+              "from": "SC-CAND-H06-001/A03",
+              "to": "SC-CAND-H06-001/A01",
+              "type": "walkable_candidate",
+              "bidirectional": true,
+              "condition": "门保持开启且外侧落脚区净空",
+              "status": "UNVERIFIED_PROPOSAL"
+            },
+            {
+              "from": "SC-CAND-H06-001/A02",
+              "to": "SC-CAND-H06-001/A04",
+              "type": "walkable_candidate",
+              "bidirectional": true,
+              "condition": "侧廊入口确有可通行开口；维修用品不得侵入主轴",
+              "status": "UNVERIFIED_PROPOSAL"
+            }
+          ],
+          "visibility": [
+            "A03需同时看见内侧等待区、门槛线、外侧落脚区；主教站位不得遮住跨越者的腿脚。",
+            "A01回望门口应能辨认与A03一致的门框构件和地面接缝；A02与A03共享中轴方向。",
+            "A04保留维修道具与侧廊功能；不假定已有直通室外的门。"
+          ],
+          "invariants": [
+            "同一门框轮廓、承重结构、地面接口在A01/A03一致",
+            "A02/A04原图及全部旧版保留",
+            "没有真实尺寸时不锁定门宽；仅要求能容纳让位与完整跨步",
+            "四图不能单凭相似风格判为连续空间"
+          ],
+          "asset_alternate": {
+            "view_ref": "SC-CAND-H06-001/A04",
+            "asset_id": "AST-SCENE-77812396",
+            "sha256": "77812396a68af6b06b1d48cadf29d373971aaaed95f5731812785357d63130f2",
+            "parent_asset_id": "AST-SCENE-837F2040",
+            "version": "r2",
+            "review": "UNREVIEWED",
+            "note": "独立r2候选；不假设与2048×1152旧A04直接父子关系。"
+          },
+          "refinements": {
+            "A01": {
+              "reference_view": "A01",
+              "additional_reference": "A03（须由本地核原图并真实接入）",
+              "positive": "保留原遗蜕甲壳圣堂整体轮廓、远塔、外伸栈桥、二维手绘材质与冷灰青色。将青钢接管限定在入口承重肋、门框铰接基座及栈桥连接处；原骨白遗蜕纹理与青钢结构应有可读的接缝，青钢构件实际承担桥面与入口荷载，而非装饰。保持原构图，主入口前留连续的平坦集结台，门口和地面连接形态与A03匹配。空场无人，2048×1152。",
+              "negative": "不要现代工业厂房、密集齿轮、霓虹管、巨大新塔、额外门、人物、文字、3D写实，不改变建筑轮廓和主入口位置。",
+              "acceptance": [
+                "至少一处清楚的原遗蜕—青钢承重接管界面",
+                "门口和栈桥间连续落脚面可辨",
+                "与A03同门框及地面接口可对照",
+                "与A02/A04保持统一手绘语言"
+              ]
+            },
+            "A03": {
+              "reference_view": "A03",
+              "additional_reference": "A01（须由本地核原图并真实接入）",
+              "positive": "保留原门槛横向全景、遗蜕拱壳、冷灰青色和二维手绘纹理。青钢接管只强化门框两侧受力肋、基部与地板固定接缝。以侧斜但可读的机位同时展示门内等待区、连续门槛线与门外落脚区，中央保持完整可通行路径，两侧留让位空间；地面不要被台阶、阴影或大型构件遮断。门框轮廓、承重接口、地坪接缝与A01一致。空场无人，2048×1152。",
+              "negative": "不新增门、不移动门槛、不把通道变成深坑或高台阶，不加霓虹、齿轮、仪式光效、角色、文字，不重绘A02/A04。",
+              "acceptance": [
+                "内外区与门槛线可同时辨认",
+                "完整跨步所需的连续地面与脚部可见区不被遮挡",
+                "两侧让位空间与中间通道明确",
+                "A01/A03门框和材料接缝一致"
+              ]
+            }
+          },
+          "event_interface": {
+            "event_ref": "EVP-291-005",
+            "character_ref": "H06",
+            "organization_ref": "O1",
+            "anonymous_actor_ref": "SLOT-EVP-291-005-A",
+            "route": [
+              "A02",
+              "A03",
+              "A01"
+            ],
+            "S04": "仅设计接口：A03群体让出中轴，已有成员从门内经门槛移动至门外；H06保持侧边可见，不阻挡脚部。保留原S04 SOURCE_GEOMETRY_RISK及STOP，不授权渲染。",
+            "start_state": "门内、未跨越、通道尚未让出",
+            "end_state": "门外、通道已打开、群体等待完成",
+            "counterfactual": "移除A03可见门槛线或用H06遮住落脚区，跨越状态差难辨；只是设计反事实，不是真人测试。",
+            "actual_history": false,
+            "human_rating": null,
+            "formal_relation": null
+          }
+        },
+        "unknown": [
+          "精确建筑尺寸、朝向、A02-A04实体开口",
+          "四张源图实际像素一致性",
+          "H06/A01/A03当前本地路径与精确审核",
+          "正式Canon及世界体量数值",
+          "当前本地同步和并行写者状态"
+        ],
+        "next": "在已有291施工会话中按同一门框/地坪接口核原图并精修A01/A03；交293按真实SHA登记候选，保留所有版本；不启动视频。",
+        "validation": {
+          "physical_continuity": "NOT_TESTED",
+          "asset_bytes": "NOT_VERIFIED",
+          "canon": "NOT_PROMOTED",
+          "local_consumer": "WAIT_LOCAL_READBACK"
+        }
+      }
     },
     {
       "id": "SLOT-EVP-291-005-A",
