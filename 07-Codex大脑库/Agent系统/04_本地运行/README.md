@@ -131,3 +131,22 @@ Luna独立队列：359 LUNA-TY（现有R06–R10、TY-Q4/Q6/Q8三档复跑，真
 
 ## 2026-12-03｜自主学习筛选裁决
 USER最新澄清：仅淘汰 TaskGraph（层次任务与依赖管理、依赖合法性检查作为新吸收方向），不再研究、吸收、实现或派发该项目。GTPyhop 的失败回溯/备选路径与 Paperclip 的组织管理机制继续保留为独立学习候选，未部署。此前误将 GTPyhop 一并淘汰，现予纠正。PLAN-METHOD-01 混合原型仍撤回，后续仅在确有增益时独立吸收保留路线，不恢复混合实现；原有 dispatch_gate、completion_gate 和既有依赖安全校验不动。历史提交仅供审计。
+
+
+## 674-276｜AUTO-CLOSE V2：CODEX-HOST-01 宿主集成验收（2026-12-03）
+USER确认执行端高重要性。继承276现有R1 PASS（本机CLI 0.173.0-alpha.4.1、completion_gate 15/15，20:27回执明确R2–R5待接线），本段细化剩余R2/R3，不另立调度器、工单或重开77，不重做纯函数、不恢复PLAN-METHOD-01、不吸收TaskGraph。现行权威276，3消费Hermes能力，116仅巡检，29仍RESERVED_LOCAL_CHECK。先核现有执行器唯一写者和工作树。最新历史占用：C:/work/libtv-studio f110788、3100 WorkBuddy、共享文件有未提交改动；以本机实时检查为准，不接管、不重启、不stash他人改动，不抢GPU。
+### 上游机制与现有宿主的接线
+- [Codex App Server](https://github.com/openai/codex/blob/main/codex-rs/app-server/README.md)：现有HermesAppServerSession优先复用；实际本机版本协议优先，必要时读取本版生成schema。初始化后使用thread/start或thread/resume，turn/start，按threadId+turnId匹配turn/completed及错误事件；按本版支持的thread/read等接口核查在途状态。轮次completed不等于工单DONE；保留原审批处理与turn/interrupt，真实人工中止不自动复活。服务断开/提交结果未知先对账；不因超时直接开新线程、不猜历史ID。首轮仅CPU隔离样本。
+- [Paperclip runtime](https://github.com/paperclipai/paperclip/blob/master/docs/agents-runtime.md) / [core concepts](https://github.com/paperclipai/paperclip/blob/master/docs/start/core-concepts.md)：复用现有持久化库，把(project_id, issue_id, contract_revision, run_id)与thread_id、当前turn_id、workspace、adapter、实际身份绑定；已有同一run接续而非新建。资源占用按实际共享工作区/服务/硬件另做互斥。领取必须由现有宿主事务性CAS或唯一约束落实，不靠Linear评论、提示词、普通文件存在或前端按钮判定。租约包含owner、epoch/fencing token、heartbeat/expiry；过期先查线程/外部副作用，确知无在途并核授权才可接手，旧epoch写回拒绝。若宿主缺可靠原子存储或资源互斥，相关自动领取保持WAIT_RUNTIME，不另起数据库当第二正本。
+- [OpenHands stuck detector](https://github.com/OpenHands/software-agent-sdk/blob/main/openhands-sdk/openhands/sdk/conversation/stuck_detector.py) / [tests](https://github.com/OpenHands/software-agent-sdk/blob/main/tests/cross/test_stuck_detector.py)：同一task与版本内，记录宿主实际工具、规范化参数摘要、错误签名及独立产物/验收增量；连续两次同错误且无实质增量进入DIAGNOSE，最多一次有根据的修复/替代尝试，仍无进展则局部BLOCKED/WAIT并继续其他READY。正常长耗时运行、状态变化、测试因修复而改变不视作卡死；授权、人工停止、预算等待不能自动重试。阈值沿用276有限修复原则，不照搬上游默认值。已提交的外部操作先按持久幂等键查询，无法确认转WAIT_EXTERNAL，不重复渲染/写入。
+- 完成门：宿主冻结合同，模型不能修改checks/权限；每个真实turn结束和最终退出前，由宿主运行既有白名单验收、采集证据构造verified，再调用原completionDecision。CONTINUE续同run，RECONCILE先安全查账再把不可确认项转局部等待，WAIT_DEPENDENCY保留未完成项，PAUSED_*保留用户停止与预算。全合同必需检查才DONE。禁止模型自报PASS或turn/completed直接生成可信证据。现有dispatch_gate与completion_gate保持原版。
+### R2/R3真实宿主验收矩阵（只计真实执行，不计本说明）
+H01 真会话启动：CPU隔离项目实际thread/start、turn/start、获授权只读nonce任务；回读thread/turn/run及实际结果。
+H02 真会话续跑：同run完成两步不同白名单任务，实际恢复原thread；两个不同任务的产物与证据，不重复启动，不把消息数量当执行。
+H03 原子互斥：两现有执行入口并发领取同一隔离任务，只允许一个写者；共享资源冲突同理；实际事务/锁记录及拒绝证据，旧租约写回被拒。
+H04 假DONE负控：模型声称完成但实际文件/验收缺失，必须保持未完成；宿主续下一READY。
+H05 卡死与恢复：安全隔离中注入重复错误，真实检测与诊断；修复有增量不得误判，持续失败局部等待且独立支线完成。
+H06 断点及未知副作用：只在隔离任务中模拟宿主断开、恢复同run/thread，查已提交的外部测试作业回执，不重复提交；无法确认则局部WAIT。
+H07 停止及预算：人工停止后不自动恢复、无权限不执行、额度耗尽安全暂停；负例日志。
+H08 工单闭环：全部必需检查通过才DONE，实际回读唯一Linear回执；342已有READY项仅在原执行者释放或接续同run后作业务试点，禁止重复施工。276既有n8n→293已归档回放不重生图；实际新资产、实时trace另属R4/R5。
+每项记录test_id, run_id, contract_id/revision, workspace, executor/adapter, actual_cli_version, thread_id, turn_id, lease_epoch(不适用null), expected, actual, evidence_ref/hash, exit/status, next, needs_user；缺观测项UNKNOWN，不伪造。保留真实日志并脱敏，不存密钥。H01–H08必须按实际证据逐项核对，分母8，未实测为NOT_RUN，不能以已有15/15或文档替代。唯一派发口令：276 AUTO-CLOSE V2 CODEX-HOST-01。优先由当前276既有Codex会话消费，不新开重复会话。回滚仅针对本次宿主适配的独立diff/配置，保留旧执行器、旧回执与未提交工作。远端本次仅完成真实资料差量与验收合同，Windows源文件不可见，未接线或运行H01–H08。
