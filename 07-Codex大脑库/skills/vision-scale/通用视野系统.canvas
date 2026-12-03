@@ -123,7 +123,7 @@
     {
       "id": "b5",
       "type": "text",
-      "text": "## 674-27｜STORAGE-VISION-01\n674-294 Recover→Reuse PASS；674-27 ACTIVE / In Progress / parent=674-148 / duplicateOf=null。\n用途：把本机存储索引画成可逐层下钻的地图，常用位置可固定为主/次中心。\n\nR04在线路径复验（21:39 CST）：真实节点父子ID从L1电脑→L2 25领域→L3 ComfyUI_portable→L4 ComfyUI_windows_portable→L5 ComfyUI→L6；文件页1,000条、more=true，面包屑匹配、console errors=0。项目语义仍UNKNOWN。\nR06用途句与层级/路径同屏；主/次中心拖放和localStorage刷新回读通过。Canvas主次与浏览器偏好未自动双向同步。\n\nR01 run11：316,800目录/1,715,975文件/333错误/reparse32,193/1,502,076唯一身份/96.3%覆盖估算，complete_with_gaps。248 PermissionError目标stat成功但scandir仍失败；85 FileNotFoundError中41目标stat为目录但scandir仍失败且无present后代，44确缺已标记。\nR02增量/历史/恢复隔离回归通过。\nR03真实HTTP 8765/PID46416物理L6 GET返回57项（25目录+32文件，716ms），FAIL。当前源码B25AF6FA…含文件专用分支、mtime晚于进程启动；当前进程未加载修复为时间差推断。受控reload WAIT_AUTH；未重启服务。\nR05仅点时活动证据通过；重要性/可再生性/风险/完整依赖UNKNOWN。\nR07本地stdio查询通过；Codex agent实际调用/WorkBuddy原生调用未闭。R08仅建议、不清理，释放0B。R09优化部署/重启恢复未验。R01/R03/R05/R07/R09使R01–R09整体PARTIAL。\n总轮次生产证据：674-27-live-physical-l6-recheck-20261203.md（SHA FCDF99C0…）。",
+      "text": "## 674-27｜STORAGE-VISION-01\n674-294 Recover→Reuse PASS；674-27 ACTIVE / In Progress / parent=674-148 / duplicateOf=null。\n一句话用途：按 L1–L6 从存储总览逐层展开到领域、目录和文件，快速定位路径并看清空间分布。\n\nR04真实在线层级：L1本机入口→L2 25领域→L3项目/路径组→L4目录/模块→L5子目录/资源→L6文件元数据；ComfyUI路径真实下钻到1,000文件页（more=true），路径语义未知保持UNKNOWN。\nR06首页实显L1–L6用途，默认直接展示L2的25个本机领域，完整地图按内容展开；浏览器实测查询约752ms。页面中心列表支持主/次卡片拖动，顺序保存在浏览器本地；Canvas展示规则与层级，当前不与浏览器偏好双向同步。\nR07本机stdio MCP实调发现10个工具，storage_tree返回25领域；Codex agent/WorkBuddy宿主调用仍待验证。\nR01 run11仍complete_with_gaps：316,800目录/1,715,975文件/333错误/reparse32,193/1,502,076唯一身份/96.3%覆盖估算；44个已证缺失目录已在活动索引标记，历史扫描缺口保留。\nR03物理L6线上仍混出25目录+32文件；System卷访问拒绝、Reserved无访问路径。R05重要性/可再生性/风险/完整依赖保持UNKNOWN。R08只建议、不清理。R09优化部署/重启恢复未验。R01–R09整体PARTIAL。",
       "x": 2000,
       "y": 610,
       "width": 760,
@@ -159,6 +159,36 @@
       "height": 180,
       "color": "3",
       "text": "# 次中心｜并列视野\n列表后续项显示为次中心。应用内拖动中心卡片即可调整主次，顺序保存在浏览器本地偏好。\nCanvas表示结构与规则；与浏览器本地中心偏好没有自动双向同步。"
+    },
+    {
+      "id": "sv-hierarchy-map",
+      "type": "group",
+      "label": "04｜本机存储层级（R04）",
+      "x": 1580,
+      "y": 1470,
+      "width": 1500,
+      "height": 660,
+      "color": "2"
+    },
+    {
+      "id": "sv-hierarchy-layers",
+      "type": "text",
+      "x": 1650,
+      "y": 1560,
+      "width": 660,
+      "height": 520,
+      "color": "2",
+      "text": "# L1–L6｜本机存储路径地图\n\nL1 电脑｜从本机入口查看索引覆盖范围。\n\nL2 领域｜按本机路径规则划分25个可浏览区域。\n\nL3 项目/路径组｜沿真实路径锚点定位；项目语义未确认时标 UNKNOWN。\n\nL4 目录/模块｜进入索引中实际存在的目录。\n\nL5 子目录/资源｜继续定位模型、图像等文件夹。\n\nL6 文件｜查看具体文件路径与元数据；不读取文件内容。\n\n操作：在 STORAGE-VISION-01 中双击资源逐层下钻、点击已到达层级返回；首开直接展示 L2，完整领域随地图展开。"
+    },
+    {
+      "id": "sv-hierarchy-domains",
+      "type": "text",
+      "x": 2370,
+      "y": 1560,
+      "width": 640,
+      "height": 520,
+      "color": "5",
+      "text": "# L2｜真实本机领域（25）\n\nComfyUI · 安装软件 · Ollama · 用户文件 · 工作区 · Windows系统 · Codex · 应用数据 · WorkBuddy · 回收站 · LibTV · H3 · 黎黎隆 · Obsidian · 新机迁移 · 下载内容 · AI共享 · R4暂存 · 本机应用 · 十元 · Hermes运行时 · 青山 · MSI组件 · 无盘符卷 · 驱动缓存\n\n当前较大的路径分配：ComfyUI 299.6 GiB · 安装软件 238.9 GiB · Ollama 220.0 GiB · 用户文件 178.0 GiB · 工作区 136.6 GiB。\n\n口径：领域按路径归类。跨路径可能出现同一文件身份，分配空间比例仅用于当前地图观察，不代表重要性、内容归属或清理建议。"
     }
   ],
   "edges": [
@@ -233,6 +263,15 @@
       "toSide": "left",
       "label": "应用内拖动卡片调整顺序",
       "color": "5"
+    },
+    {
+      "id": "sv-hierarchy-l2-edge",
+      "fromNode": "sv-hierarchy-layers",
+      "fromSide": "right",
+      "toNode": "sv-hierarchy-domains",
+      "toSide": "left",
+      "label": "L2 展开为25个领域",
+      "color": "2"
     }
   ]
 }
