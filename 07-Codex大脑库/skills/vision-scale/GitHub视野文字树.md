@@ -94,3 +94,24 @@ GitHub外部研究：V0同类仓库，V+1较广方法/生态候选，V−1具体
 ## STORAGE-VISION-01｜674-27 接入状态
 
 本机 Storage Vision 以 SQLite 建立只读物理/逻辑存储视野；GitHub 视野按 `repo@ref:path` 浏览固定远端 tree，并与本机占用分开。远端快照固定于 `main@6daab1175d7a72b7a6cc28c675b816040c5f3dda`（tree `5d48d96f0e84365507308d6f14b24120427c3163`，8,851条，未截断）。R01已完成C:只读盘点并记录已知缺口；R02/R06/R08已有验收回执，R03/R04/R05/R07/R09仍有未关闭边界。本机克隆路径、索引计数和缺口路径不放入共享索引；4080/3070同步由674-315/674-309管理。
+
+
+## 黎黎隆生产恢复｜V0/V±1多对象样本（Linear当轮回读｜2026-12-03）
+
+Frame: `production:lililong:recovery`。V0=黎黎隆生产恢复交付结果；V+1=自动化生产系统/跨项目复用；V−1为五条并列生产流。箭头是生产流或协作，不等于Linear父子/blocks关系。
+
+```text
+V+1 自动化生产系统 / 跨项目复用 [观察框]
+└─ V0 黎黎隆生产恢复 [结果，不是工单]
+   ├─ V−1 知识代理：674-3 Backlog ⇄ 674-298 In Progress
+   ├─ V−1 静态视觉：674-282 In Progress → 674-124 In Progress → 674-293 In Progress
+   ├─ V−1 A/B/C调度：674-116 In Progress → 674-296 Todo；674-29 Duplicate→116
+   ├─ V−1 导演与H3：674-355 Backlog ⇄ 674-341 In Progress ⇄ 674-216 In Progress
+   └─ V−1 视频事实：674-289 In Progress ⇄ 674-76 In Progress
+```
+
+关系语义：生产箭头来自各工单当前职责正文；真实Linear parent/relatedTo/duplicateOf需按工单原件读取，不能由该树推算。样本当轮逐单读取状态、正文和relations；本地宿主/目标Canvas仍WAIT。3为旧代理收口来源，29已Duplicate至116，均不恢复为活动工单。静态素材闭环需保留293来源/SHA/review_scope与173最终用户审核；技术出片不等于USER PASS。H3渲染按341/216实际run复用并交289记录，76保留作品结果主责。
+
+R1旧资料核对→R2单角色闭环→R3有限增量循环→R4扩量：298只做H06/N14/H02最小样本并逐个回读293事实；当前无新USER PASS可升级Canon；116按真实增量处理且每轮有限；341 runtime/adapter、READY输入与视频归档未满足时不扩GPU。主次为本轮职责路由；I v0.1四维分值未齐，故不伪造数值或Linear priority。
+
+差异矩阵与来源链接见总轮次本机回执 `outputs/148-lili-production-recovery-view-20261203.md`（SHA-256 `134E4151D707FF0E519DF634C3293784F576779A4B54F69E602799F61EAFAA71`）。本样本不更改Linear父级、不生成资产、不声称Canvas/宿主或生产闭环通过。
