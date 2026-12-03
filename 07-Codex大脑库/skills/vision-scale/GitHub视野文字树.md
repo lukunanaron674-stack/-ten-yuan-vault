@@ -2,8 +2,6 @@
 
 快照仓库：lukunanaron674-stack/-ten-yuan-vault；基准提交 [6daab1175d7a72b7a6cc28c675b816040c5f3dda](https://github.com/lukunanaron674-stack/-ten-yuan-vault/commit/6daab1175d7a72b7a6cc28c675b816040c5f3dda)。真实 Git Trees recursive=1，truncated=false；tree SHA `5d48d96f0e84365507308d6f14b24120427c3163`。8,851个跟踪节点（1,023目录、7,828文件、0子模块），最深L8。索引按此完整提交快照固定；不含未跟踪本地文件、其他分支、子模块内部。索引为派生结构，不改仓库原始目录/语义/文件权力。
 
-快照仓库：lukunanaron674-stack/-ten-yuan-vault；基准提交 [74908e2e44797b480c62c39ef510e4e958ab83be](https://github.com/lukunanaron674-stack/-ten-yuan-vault/commit/89cc32e2f70ae87ab38d9256ab98eb9de3d2affb)。真实 Git Trees recursive=1，truncated=false；tree SHA `6dd4a3f92ee0da86fda2f1e75a660f6f826bc516`。8,851个跟踪节点（1,023目录、7,828文件、0子模块），最深L8。相对 d345313 快照新增4个已跟踪的视野Skill文件、移除0个路径。不含未跟踪本地文件、其他分支、子模块内部。索引为派生结构，不改仓库原始目录/语义/文件权力。
-
 ## 内部视野
 
 每个 repo@commit:path 都可作为V0。L是实际路径深度，V+1是直接母目录/仓库，V−1是直接子目录/文件，同父同层是横向；不同项目或文件权力等级不由路径推断。外部依赖、Markdown链接、工单关联另记，不伪造父子。查询时优先刷新目标提交，离线索引保留固定快照。根目录全量目录列表（根层文件仍在机器索引）：
