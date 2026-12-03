@@ -1,5 +1,7 @@
 # GitHub视野文字树｜148应用
 
+快照仓库：lukunanaron674-stack/-ten-yuan-vault；基准提交 [6daab1175d7a72b7a6cc28c675b816040c5f3dda](https://github.com/lukunanaron674-stack/-ten-yuan-vault/commit/6daab1175d7a72b7a6cc28c675b816040c5f3dda)。真实 Git Trees recursive=1，truncated=false；tree SHA `5d48d96f0e84365507308d6f14b24120427c3163`。8,851个跟踪节点（1,023目录、7,828文件、0子模块），最深L8。索引按此完整提交快照固定；不含未跟踪本地文件、其他分支、子模块内部。索引为派生结构，不改仓库原始目录/语义/文件权力。
+
 快照仓库：lukunanaron674-stack/-ten-yuan-vault；基准提交 [74908e2e44797b480c62c39ef510e4e958ab83be](https://github.com/lukunanaron674-stack/-ten-yuan-vault/commit/89cc32e2f70ae87ab38d9256ab98eb9de3d2affb)。真实 Git Trees recursive=1，truncated=false；tree SHA `6dd4a3f92ee0da86fda2f1e75a660f6f826bc516`。8,851个跟踪节点（1,023目录、7,828文件、0子模块），最深L8。相对 d345313 快照新增4个已跟踪的视野Skill文件、移除0个路径。不含未跟踪本地文件、其他分支、子模块内部。索引为派生结构，不改仓库原始目录/语义/文件权力。
 
 ## 内部视野
@@ -90,6 +92,7 @@ GitHub外部研究：V0同类仓库，V+1较广方法/生态候选，V−1具体
 本轮16/16真实JS断言：完整树未截断且路径唯一；真实路径逐条匹配；父目录/深度正确；V0原点；V+1实际母目录；V-1真实直接目录项；V0同级不是父子；根的V+1不伪造；叶节点无虚构子层；预算限制；主次外围分离；无来源保持待核；不混V层；部分证据给区间；排序不修改输入；未知原点拒绝。机器索引包含完整快照，每个节点可直接查询，静态文字树按需展开；CLI和通用主次函数源码已交付，本地Windows宿主未加载验收。快照固定于基准提交，后续新增交付文件不计入基准节点数。回读验证见148工单。
 
 
+
 ## STORAGE-VISION-01｜674-27 接入状态
 
-本地 Storage Vision 以 SQLite 建立只读物理/逻辑存储视野；GitHub 视野按 `repo@ref:path` 浏览固定远端 tree，并与本机占用分开。远端快照固定于 `main@89cc32e2f70ae87ab38d9256ab98eb9de3d2affb`（tree `17cfcb374e761279bbf6a29e23a9fdce85673cd5`，8,851条，未截断）。R01已完成C:只读盘点并记录已知缺口；R02/R06/R08已有验收回执，R03/R04/R05/R07/R09仍有未关闭边界。本机克隆路径、索引计数和缺口路径不放入共享索引；4080/3070同步由674-315/674-309管理。
+本机 Storage Vision 以 SQLite 建立只读物理/逻辑存储视野；GitHub 视野按 `repo@ref:path` 浏览固定远端 tree，并与本机占用分开。远端快照固定于 `main@6daab1175d7a72b7a6cc28c675b816040c5f3dda`（tree `5d48d96f0e84365507308d6f14b24120427c3163`，8,851条，未截断）。R01已完成C:只读盘点并记录已知缺口；R02/R06/R08已有验收回执，R03/R04/R05/R07/R09仍有未关闭边界。本机克隆路径、索引计数和缺口路径不放入共享索引；4080/3070同步由674-315/674-309管理。
