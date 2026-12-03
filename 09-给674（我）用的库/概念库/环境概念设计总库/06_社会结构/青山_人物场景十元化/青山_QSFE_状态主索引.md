@@ -208,3 +208,10 @@ date: 2026-11-22
 
 ## 2026-11-25｜USER核心方向修正：APP-STORY-EVENT-001
 十元关系驱动事件生成：角色/场景整体主次候选→按生克补匹配→谁对谁→具体事件表达→变量改变→事件组合。[[09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_人物场景十元化/青山_QSFE_十元关系驱动事件生成_20事件原创实验_20261125]] 已归档20原创事件、三个局部世界、1个组合骨架候选。不覆盖P01–P12、P13计划或独立实证门，不计原著采集。新能力测试NEXT：XN克ZX跨3世界各2事件，预锁、反例、回审。上接Q-GEN-002，AG02/AG01/AG13分权，674-354主应用。
+
+
+## HOT｜2026-12-03｜R10 第二独立完整镜像复核
+
+R10 second independent complete site mirror verified on 2026-12-03. Existing continuous 天天看小说 mirror + 醇厚文学 page 1/2 and 2/2 (ending “本章完”) were cross-checked; the rescue/elm-leaf concealment/cart departure sequence matches the minimum fact card, with safe arrival still unproven. Primary publisher remains locked. This closes the second-mirror subgate only; no new Canon, F3, E, location, sponsor, Ten-Yuan relation, or security outcome is inferred. Local evidence: outputs/674-354-second-mirror-evidence-20261203.md (SHA-256 0801F9F9C19968EE2122E9FFA48E09722A5EE93EC6F82C52D870B1C89CBEFA1F).
+
+判定：第二完整镜像子门PASS。R10源事实核证不再因缺少第二镜像而PARTIAL；章节出版源仍锁，不能据镜像上升Canon或补全动作链以外结论。
