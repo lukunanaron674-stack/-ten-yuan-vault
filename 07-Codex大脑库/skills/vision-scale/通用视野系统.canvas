@@ -67,7 +67,7 @@
       "x": 1580,
       "y": 0,
       "width": 1500,
-      "height": 650,
+      "height": 1060,
       "color": "3"
     },
     {
@@ -123,11 +123,11 @@
     {
       "id": "b5",
       "type": "text",
-      "text": "## 674-27｜STORAGE-VISION-01\n674-294 Recover→Reuse PASS；674-27已复用并激活（Linear In Progress，parent=674-148，duplicateOf=null）。\n只读本机存储索引；个人路径与索引计数留在本机。\nR04：L3按明确规则及真实路径锚点列项目/路径组，剩余和最多300项上限明确为UNKNOWN；L4/L5为本机真实目录。25个逻辑领域只读实算后分配空间与SQLite各域合计完全守恒；最慢单域1.4秒。ComfyUI/Codex/WorkBuddy/Windows系统根真实下钻已验。新后端代码已编译，但HTTP PID 46548未重启，线上API尚未载入，R04保持PARTIAL。\nR06：各层一句用途说明已在运行UI实显；多中心主次权重/拖动未实现，其他手势及新后端部署待复验。R01/R03/R05/R07/R08/R09仍有原记录未闭项；R09重启恢复受宿主策略阻断。\n远端Git对象与本机占用分开；4080/3070同步归674-315/674-309。\n本机vision-scale Skill v0.1.6已安装且与GitHub正本SHA一致（545822c249b5ab7bde4294e654342a39cd900757）；宿主加载/调用回读仍WAIT，不报R5 PASS。",
-      "x": 2130,
-      "y": 455,
-      "width": 400,
-      "height": 150,
+      "text": "## 674-27｜STORAGE-VISION-01\n674-294 Recover→Reuse PASS；674-27已复用并激活（Linear In Progress，parent=674-148，duplicateOf=null）。\n只读本机文件元数据；个人路径与本机索引不上传。\nR04 六层逻辑树已部署：L1本机索引→L2 25个领域→L3明确项目/路径锚点及UNKNOWN→L4实际模块目录→L5实际资源子目录→L6文件元数据。25域分配空间与SQLite各域合计守恒；ComfyUI路径全层真实下钻。L6服务端分页：每页1000，浏览器滚动呈现；实测跨页累计2000且仅显示文件。\nR06：每层一句用途说明实显；多中心标出主/次，拖动重排并保存本地视图状态，浏览器实测通过。空格平移、滚轮、Shift框选等手势未在本轮完整复验。\n真实索引run11 complete_with_gaps：1,502,076唯一文件身份，覆盖估算96.3%；333个扫描错误、32,193个重解析目录未跟随。系统卷访问受限、Reserved未挂载，故R01/R03 PARTIAL。归属依据路径；内容语义、重要性/依赖/风险无证据时UNKNOWN，R05 PARTIAL。R07 Codex agent与WorkBuddy原生调用未验证；R08仅提供建议、未执行清理；R09本轮服务重启和UI/API真实索引复核通过，20项隔离回归通过。\n物理占用与逻辑视野分开；远端Git对象不计入本地容量；4080/3070同步仍归674-315/674-309。",
+      "x": 2000,
+      "y": 610,
+      "width": 760,
+      "height": 390,
       "color": "3"
     }
   ],
