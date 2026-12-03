@@ -1,6 +1,6 @@
 # GitHub视野文字树｜148应用
 
-快照仓库：lukunanaron674-stack/-ten-yuan-vault；基准提交 [15f812d54bc2aae81445a74e556847df3302e601](https://github.com/lukunanaron674-stack/-ten-yuan-vault/commit/15f812d54bc2aae81445a74e556847df3302e601)。真实 Git Trees recursive=1，truncated=false。8,851个跟踪节点（1,023目录、7,828文件、0子模块），最深L8。相对 d345313 快照新增4个已跟踪的视野Skill文件、移除0个路径。不含未跟踪本地文件、其他分支、子模块内部。索引为派生结构，不改仓库原始目录/语义/文件权力。
+快照仓库：lukunanaron674-stack/-ten-yuan-vault；基准提交 [33d1e80c7104415f948dba8785cefd7736d18e34](https://github.com/lukunanaron674-stack/-ten-yuan-vault/commit/33d1e80c7104415f948dba8785cefd7736d18e34)。真实 Git Trees recursive=1，truncated=false；tree SHA `90471bad16becde3f366a16e004ff19989a093e3`。8,851个跟踪节点（1,023目录、7,828文件、0子模块），最深L8。相对 d345313 快照新增4个已跟踪的视野Skill文件、移除0个路径。不含未跟踪本地文件、其他分支、子模块内部。索引为派生结构，不改仓库原始目录/语义/文件权力。
 
 ## 内部视野
 
@@ -64,12 +64,16 @@ lukunanaron674-stack/-ten-yuan-vault [L0]
 V0=07-Codex大脑库/skills/vision-scale；V+1=07-Codex大脑库/skills；V−1=7项；V0横向同父=17项。实际文字树：
 ```text
 vision-scale [L3 · 目录]
-├─ 工单视野索引.json [L4 · blob]
+├─ GitHub视野文字树.md [L4 · blob]
+├─ GitHub视野索引.json [L4 · blob]
 ├─ 工单总文字树.md [L4 · blob]
+├─ 工单视野索引.json [L4 · blob]
 ├─ 通用视野系统.canvas [L4 · blob]
 ├─ 验证记录.md [L4 · blob]
-├─ issue-vision.mjs [L4 · blob]
 ├─ SKILL.md [L4 · blob]
+├─ github-vision.mjs [L4 · blob]
+├─ issue-vision.mjs [L4 · blob]
+├─ vision-focus.mjs [L4 · blob]
 └─ vision-scale.mjs [L4 · blob]
 ```
 
@@ -84,3 +88,8 @@ GitHub外部研究：V0同类仓库，V+1较广方法/生态候选，V−1具体
 
 ## 验收
 本轮16/16真实JS断言：完整树未截断且路径唯一；真实路径逐条匹配；父目录/深度正确；V0原点；V+1实际母目录；V-1真实直接目录项；V0同级不是父子；根的V+1不伪造；叶节点无虚构子层；预算限制；主次外围分离；无来源保持待核；不混V层；部分证据给区间；排序不修改输入；未知原点拒绝。机器索引包含完整快照，每个节点可直接查询，静态文字树按需展开；CLI和通用主次函数源码已交付，本地Windows宿主未加载验收。快照固定于基准提交，后续新增交付文件不计入基准节点数。回读验证见148工单。
+
+
+## STORAGE-VISION-01｜674-27 接入状态
+
+本地 Storage Vision 以 SQLite 建立只读物理/逻辑存储视野；新 GitHub 视野按 `repo@ref:path` 浏览固定远端 tree，并与本机占用分开。远端快照固定于 `main@33d1e80c7104415f948dba8785cefd7736d18e34`（tree `90471bad16becde3f366a16e004ff19989a093e3`，8,851条，未截断）。本机克隆路径及机器状态不放入共享索引。R01–R09 的本机验收状态仍以 Linear 674-27 和本地验收记录为准；4080/3070 同步由 674-315/674-309 管理。
