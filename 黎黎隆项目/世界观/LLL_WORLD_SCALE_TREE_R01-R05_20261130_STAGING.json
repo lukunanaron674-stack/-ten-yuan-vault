@@ -15,7 +15,7 @@
     "world_region_index": "黎黎隆项目/世界观/00_世界观总索引.md",
     "current_operational_canvas": "黎黎隆项目/00_世界观发散树.canvas",
     "route_conflict": {
-      "status": "UNRESOLVED",
+      "status": "RESOLVED_BY_ROLE_SPLIT",
       "current_agent_index_and_knowledge_base_point_to": "黎黎隆项目/00_世界观发散树.canvas",
       "global_project_index_also_lists": "黎黎隆项目/01_世界观/黎黎隆_世界观总纲_v2.0.canvas",
       "observed_structures": {
@@ -30,7 +30,45 @@
           "groups": 0
         }
       },
-      "action": "Read-only comparison only; do not write either Canvas until routing is reconciled."
+      "action": "For 291 use the world-Agent Canvas as the operational relationship/map route; use v2.0 as the locked-worldview base. Preserve both files and their distinct roles. This read-only reconciliation does not authorize Canon edits. 291 production data remains R09 STAGING and must pass its own UI/persistence gates.",
+      "reconciled_at": "2026-12-03",
+      "role_map": {
+        "operational_world_agent_canvas": "黎黎隆项目/00_世界观发散树.canvas",
+        "canonical_locked_worldview_base": "黎黎隆项目/01_世界观/黎黎隆_世界观总纲_v2.0.canvas",
+        "291_working_data": "R09 STAGING tree_origin_main.json; neither Canvas is the production database"
+      },
+      "evidence": [
+        {
+          "path": "黎黎隆项目/00_总览/黎黎隆项目_总索引_v1.0.md",
+          "claim": "Lists v2.0 as 正史基座 and canonical total outline."
+        },
+        {
+          "path": "黎黎隆项目/00_总览/黎黎隆_Canvas交接框_v1.0.md",
+          "claim": "Lists v2.0 as the world-view canonical outline."
+        },
+        {
+          "path": "黎黎隆项目/20_Agent系统/05_索引/IDX-07_世界观Agent索引.md",
+          "claim": "Routes the world Agent to 00_世界观发散树.canvas."
+        },
+        {
+          "path": "黎黎隆项目/20_Agent系统/03_知识库/世界观知识库.md",
+          "claim": "Uses 00_世界观发散树.canvas as the world-outline reference alongside the color canon and application lab."
+        }
+      ],
+      "local_readback": {
+        "world_agent_canvas": {
+          "nodes": 77,
+          "edges": 122,
+          "groups": 0,
+          "sha256": "6B04419AD5D98DE837A20C7875DD2172E1F1D7753B30A2B89DC13C908CD27BEC"
+        },
+        "canonical_v2_canvas": {
+          "nodes": 59,
+          "edges": 98,
+          "groups": 0,
+          "sha256": "58C51BAB3A9737D9139A7F22116CCADA682E329CCCD4F92205D398E2DCDBC6ED"
+        }
+      }
     }
   },
   "region_model": {
