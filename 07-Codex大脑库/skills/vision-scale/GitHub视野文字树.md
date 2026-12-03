@@ -1,6 +1,6 @@
 # GitHub视野文字树｜148应用
 
-快照仓库：lukunanaron674-stack/-ten-yuan-vault；基准提交 [33d1e80c7104415f948dba8785cefd7736d18e34](https://github.com/lukunanaron674-stack/-ten-yuan-vault/commit/33d1e80c7104415f948dba8785cefd7736d18e34)。真实 Git Trees recursive=1，truncated=false；tree SHA `90471bad16becde3f366a16e004ff19989a093e3`。8,851个跟踪节点（1,023目录、7,828文件、0子模块），最深L8。相对 d345313 快照新增4个已跟踪的视野Skill文件、移除0个路径。不含未跟踪本地文件、其他分支、子模块内部。索引为派生结构，不改仓库原始目录/语义/文件权力。
+快照仓库：lukunanaron674-stack/-ten-yuan-vault；基准提交 [89cc32e2f70ae87ab38d9256ab98eb9de3d2affb](https://github.com/lukunanaron674-stack/-ten-yuan-vault/commit/89cc32e2f70ae87ab38d9256ab98eb9de3d2affb)。真实 Git Trees recursive=1，truncated=false；tree SHA `17cfcb374e761279bbf6a29e23a9fdce85673cd5`。8,851个跟踪节点（1,023目录、7,828文件、0子模块），最深L8。相对 d345313 快照新增4个已跟踪的视野Skill文件、移除0个路径。不含未跟踪本地文件、其他分支、子模块内部。索引为派生结构，不改仓库原始目录/语义/文件权力。
 
 ## 内部视野
 
@@ -92,4 +92,4 @@ GitHub外部研究：V0同类仓库，V+1较广方法/生态候选，V−1具体
 
 ## STORAGE-VISION-01｜674-27 接入状态
 
-本地 Storage Vision 以 SQLite 建立只读物理/逻辑存储视野；新 GitHub 视野按 `repo@ref:path` 浏览固定远端 tree，并与本机占用分开。远端快照固定于 `main@33d1e80c7104415f948dba8785cefd7736d18e34`（tree `90471bad16becde3f366a16e004ff19989a093e3`，8,851条，未截断）。本机克隆路径及机器状态不放入共享索引。R01–R09 的本机验收状态仍以 Linear 674-27 和本地验收记录为准；4080/3070 同步由 674-315/674-309 管理。
+本地 Storage Vision 以 SQLite 建立只读物理/逻辑存储视野；GitHub 视野按 `repo@ref:path` 浏览固定远端 tree，并与本机占用分开。远端快照固定于 `main@89cc32e2f70ae87ab38d9256ab98eb9de3d2affb`（tree `17cfcb374e761279bbf6a29e23a9fdce85673cd5`，8,851条，未截断）。R01已完成C:只读盘点并记录已知缺口；R02/R06/R08已有验收回执，R03/R04/R05/R07/R09仍有未关闭边界。本机克隆路径、索引计数和缺口路径不放入共享索引；4080/3070同步由674-315/674-309管理。
