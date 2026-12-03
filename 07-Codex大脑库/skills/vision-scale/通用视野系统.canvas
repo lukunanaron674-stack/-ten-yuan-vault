@@ -1,277 +1,59 @@
 {
-  "nodes": [
-    {
-      "id": "g-a",
-      "type": "group",
-      "label": "01｜尺度定义",
-      "x": 0,
-      "y": 0,
-      "width": 1500,
-      "height": 650,
-      "color": "6"
-    },
-    {
-      "id": "a0",
-      "type": "text",
-      "text": "# V｜视野尺标\n相对观察范围；不是体量、包含层级或物理缩放。",
-      "x": 550,
-      "y": 235,
-      "width": 400,
-      "height": 150,
-      "color": "6"
-    },
-    {
-      "id": "a1",
-      "type": "text",
-      "text": "## V−N\n向内：组成、机制、原理。",
-      "x": 45,
-      "y": 100,
-      "width": 400,
-      "height": 120,
-      "color": "5"
-    },
-    {
-      "id": "a2",
-      "type": "text",
-      "text": "## V0\n任意原点＋参考框架。",
-      "x": 45,
-      "y": 400,
-      "width": 400,
-      "height": 120,
-      "color": "5"
-    },
-    {
-      "id": "a3",
-      "type": "text",
-      "text": "## V+N\n向外：同类系统、生态、更广泛范围。",
-      "x": 1055,
-      "y": 100,
-      "width": 400,
-      "height": 140,
-      "color": "4"
-    },
-    {
-      "id": "a4",
-      "type": "text",
-      "text": "## 同尺度横向\n方向单独指定；换领域不必提升V。",
-      "x": 1055,
-      "y": 390,
-      "width": 400,
-      "height": 140,
-      "color": "4"
-    },
-    {
-      "id": "g-b",
-      "type": "group",
-      "label": "02｜探索与回收",
-      "x": 1580,
-      "y": 0,
-      "width": 1500,
-      "height": 1060,
-      "color": "3"
-    },
-    {
-      "id": "b0",
-      "type": "text",
-      "text": "# 148｜独立视野系统\n[[07-Codex大脑库/skills/vision-scale/SKILL|操作Skill]]\n本轮Skill实际调用；自然/软件/电影三域等预算探针完成，R4总体仍PARTIAL；自然域第二个同域重复A/B样本完成（4 queries/arm，3 pages/arm）；盲评/独立评分/可靠耗时与token未验。",
-      "x": 2130,
-      "y": 235,
-      "width": 400,
-      "height": 150,
-      "color": "3"
-    },
-    {
-      "id": "b1",
-      "type": "text",
-      "text": "## 外部探索\n原始来源、同类生态、反例。",
-      "x": 1625,
-      "y": 100,
-      "width": 400,
-      "height": 140,
-      "color": "5"
-    },
-    {
-      "id": "b2",
-      "type": "text",
-      "text": "## 证据门\n缺资料标UNKNOWN；有限预算。",
-      "x": 1625,
-      "y": 390,
-      "width": 400,
-      "height": 140,
-      "color": "5"
-    },
-    {
-      "id": "b3",
-      "type": "text",
-      "text": "## 回到原点\n知识与不确定性；可选交276。",
-      "x": 2635,
-      "y": 100,
-      "width": 400,
-      "height": 140,
-      "color": "4"
-    },
-    {
-      "id": "b4",
-      "type": "text",
-      "text": "## 独立验收\n[[07-Codex大脑库/skills/vision-scale/验证记录|三域样例与限制]]",
-      "x": 2635,
-      "y": 390,
-      "width": 400,
-      "height": 140,
-      "color": "4"
-    },
-    {
-      "id": "b5",
-      "type": "text",
-      "text": "## 674-27｜STORAGE-VISION-01\n674-294 Recover→Reuse PASS；674-27 ACTIVE / In Progress / parent=674-148 / duplicateOf=null。\n一句话用途：按 L1–L6 从存储总览逐层展开到领域、目录和文件，快速定位路径并看清空间分布。\n\nR04真实在线层级：L1本机入口→L2 25领域→L3项目/路径组→L4目录/模块→L5子目录/资源→L6文件元数据；ComfyUI路径真实下钻到1,000文件页（more=true），路径语义未知保持UNKNOWN。\nR06首页实显L1–L6用途，默认直接展示L2的25个本机领域，完整地图按内容展开；浏览器实测查询约752ms。页面中心列表支持主/次卡片拖动，顺序保存在浏览器本地；Canvas展示规则与层级，当前不与浏览器偏好双向同步。\nR07本机stdio MCP实调发现10个工具，storage_tree返回25领域；Codex agent/WorkBuddy宿主调用仍待验证。\nR01 run11仍complete_with_gaps：316,800目录/1,715,975文件/333错误/reparse32,193/1,502,076唯一身份/96.3%覆盖估算；44个已证缺失目录已在活动索引标记，历史扫描缺口保留。\nR03物理L6线上仍混出25目录+32文件；System卷访问拒绝、Reserved无访问路径。R05重要性/可再生性/风险/完整依赖保持UNKNOWN。R08只建议、不清理。R09优化部署/重启恢复未验。R01–R09整体PARTIAL。",
-      "x": 2000,
-      "y": 610,
-      "width": 760,
-      "height": 390,
-      "color": "3"
-    },
-    {
-      "id": "sv-center-order",
-      "type": "group",
-      "label": "03｜主次中心",
-      "x": 1580,
-      "y": 1090,
-      "width": 1500,
-      "height": 350,
-      "color": "5"
-    },
-    {
-      "id": "sv-center-primary",
-      "type": "text",
-      "x": 1650,
-      "y": 1200,
-      "width": 500,
-      "height": 180,
-      "color": "4",
-      "text": "# 主中心｜优先视野\n应用中心列表第 1 项。点击卡片返回该视野；可从当前层级添加。"
-    },
-    {
-      "id": "sv-center-secondary",
-      "type": "text",
-      "x": 2220,
-      "y": 1200,
-      "width": 700,
-      "height": 180,
-      "color": "3",
-      "text": "# 次中心｜并列视野\n列表后续项显示为次中心。应用内拖动中心卡片即可调整主次，顺序保存在浏览器本地偏好。\nCanvas表示结构与规则；与浏览器本地中心偏好没有自动双向同步。"
-    },
-    {
-      "id": "sv-hierarchy-map",
-      "type": "group",
-      "label": "04｜本机存储层级（R04）",
-      "x": 1580,
-      "y": 1470,
-      "width": 1500,
-      "height": 660,
-      "color": "2"
-    },
-    {
-      "id": "sv-hierarchy-layers",
-      "type": "text",
-      "x": 1650,
-      "y": 1560,
-      "width": 660,
-      "height": 520,
-      "color": "2",
-      "text": "# L1–L6｜本机存储路径地图\n\nL1 电脑｜从本机入口查看索引覆盖范围。\n\nL2 领域｜按本机路径规则划分25个可浏览区域。\n\nL3 项目/路径组｜沿真实路径锚点定位；项目语义未确认时标 UNKNOWN。\n\nL4 目录/模块｜进入索引中实际存在的目录。\n\nL5 子目录/资源｜继续定位模型、图像等文件夹。\n\nL6 文件｜查看具体文件路径与元数据；不读取文件内容。\n\n操作：在 STORAGE-VISION-01 中双击资源逐层下钻、点击已到达层级返回；首开直接展示 L2，完整领域随地图展开。"
-    },
-    {
-      "id": "sv-hierarchy-domains",
-      "type": "text",
-      "x": 2370,
-      "y": 1560,
-      "width": 640,
-      "height": 520,
-      "color": "5",
-      "text": "# L2｜真实本机领域（25）\n\nComfyUI · 安装软件 · Ollama · 用户文件 · 工作区 · Windows系统 · Codex · 应用数据 · WorkBuddy · 回收站 · LibTV · H3 · 黎黎隆 · Obsidian · 新机迁移 · 下载内容 · AI共享 · R4暂存 · 本机应用 · 十元 · Hermes运行时 · 青山 · MSI组件 · 无盘符卷 · 驱动缓存\n\n当前较大的路径分配：ComfyUI 299.6 GiB · 安装软件 238.9 GiB · Ollama 220.0 GiB · 用户文件 178.0 GiB · 工作区 136.6 GiB。\n\n口径：领域按路径归类。跨路径可能出现同一文件身份，分配空间比例仅用于当前地图观察，不代表重要性、内容归属或清理建议。"
-    }
-  ],
-  "edges": [
-    {
-      "id": "e1",
-      "fromNode": "a0",
-      "toNode": "a1",
-      "fromSide": "left",
-      "toSide": "right"
-    },
-    {
-      "id": "e2",
-      "fromNode": "a0",
-      "toNode": "a2",
-      "fromSide": "left",
-      "toSide": "right"
-    },
-    {
-      "id": "e3",
-      "fromNode": "a0",
-      "toNode": "a3",
-      "fromSide": "right",
-      "toSide": "left"
-    },
-    {
-      "id": "e4",
-      "fromNode": "a0",
-      "toNode": "a4",
-      "fromSide": "right",
-      "toSide": "left"
-    },
-    {
-      "id": "e5",
-      "fromNode": "b0",
-      "toNode": "b1",
-      "fromSide": "left",
-      "toSide": "right"
-    },
-    {
-      "id": "e6",
-      "fromNode": "b0",
-      "toNode": "b2",
-      "fromSide": "left",
-      "toSide": "right"
-    },
-    {
-      "id": "e7",
-      "fromNode": "b0",
-      "toNode": "b3",
-      "fromSide": "right",
-      "toSide": "left"
-    },
-    {
-      "id": "e8",
-      "fromNode": "b0",
-      "toNode": "b4",
-      "fromSide": "right",
-      "toSide": "left"
-    },
-    {
-      "id": "e9",
-      "fromNode": "b0",
-      "toNode": "b5",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "sv-center-order-edge",
-      "fromNode": "sv-center-primary",
-      "fromSide": "right",
-      "toNode": "sv-center-secondary",
-      "toSide": "left",
-      "label": "应用内拖动卡片调整顺序",
-      "color": "5"
-    },
-    {
-      "id": "sv-hierarchy-l2-edge",
-      "fromNode": "sv-hierarchy-layers",
-      "fromSide": "right",
-      "toNode": "sv-hierarchy-domains",
-      "toSide": "left",
-      "label": "L2 展开为25个领域",
-      "color": "2"
-    }
-  ]
+	"nodes":[
+		{"id":"g-a","type":"group","label":"01｜尺度定义","x":0,"y":0,"width":1500,"height":650,"color":"6"},
+		{"id":"a0","type":"text","text":"# V｜视野尺标\n相对观察范围；不是体量、包含层级或物理缩放。","x":550,"y":235,"width":400,"height":150,"color":"6"},
+		{"id":"a1","type":"text","text":"## V−N\n向内：组成、机制、原理。","x":45,"y":100,"width":400,"height":120,"color":"5"},
+		{"id":"a2","type":"text","text":"## V0\n任意原点＋参考框架。","x":45,"y":400,"width":400,"height":120,"color":"5"},
+		{"id":"a3","type":"text","text":"## V+N\n向外：同类系统、生态、更广泛范围。","x":1055,"y":100,"width":400,"height":140,"color":"4"},
+		{"id":"a4","type":"text","text":"## 同尺度横向\n方向单独指定；换领域不必提升V。","x":1055,"y":390,"width":400,"height":140,"color":"4"},
+		{"id":"g-b","type":"group","label":"02｜探索与回收","x":1580,"y":0,"width":1500,"height":1060,"color":"3"},
+		{"id":"b0","type":"text","text":"# 148｜独立视野系统\n[[07-Codex大脑库/skills/vision-scale/SKILL|操作Skill]]\n本轮Skill实际调用；自然/软件/电影三域等预算探针完成，R4总体仍PARTIAL；自然域第二个同域重复A/B样本完成（4 queries/arm，3 pages/arm）；盲评/独立评分/可靠耗时与token未验。","x":2130,"y":235,"width":400,"height":150,"color":"3"},
+		{"id":"b1","type":"text","text":"## 外部探索\n原始来源、同类生态、反例。","x":1625,"y":100,"width":400,"height":140,"color":"5"},
+		{"id":"b2","type":"text","text":"## 证据门\n缺资料标UNKNOWN；有限预算。","x":1625,"y":390,"width":400,"height":140,"color":"5"},
+		{"id":"b3","type":"text","text":"## 回到原点\n知识与不确定性；可选交276。","x":2635,"y":100,"width":400,"height":140,"color":"4"},
+		{"id":"b4","type":"text","text":"## 独立验收\n[[07-Codex大脑库/skills/vision-scale/验证记录|三域样例与限制]]","x":2635,"y":390,"width":400,"height":140,"color":"4"},
+		{"id":"b5","type":"text","text":"## 674-27｜STORAGE-VISION-01\n674-294 Recover→Reuse PASS；674-27 ACTIVE / In Progress / parent=674-148 / duplicateOf=null。\n一句话用途：按 L1–L6 从存储总览逐层展开到领域、目录和文件，快速定位路径并看清空间分布。\n\nR04真实在线层级：L1本机入口→L2 25领域→L3项目/路径组→L4目录/模块→L5子目录/资源→L6文件元数据；ComfyUI路径真实下钻到1,000文件页（more=true），路径语义未知保持UNKNOWN。\nR06首页实显L1–L6用途，默认直接展示L2的25个本机领域，完整地图按内容展开；浏览器实测查询约752ms。页面中心列表支持主/次卡片拖动，顺序保存在浏览器本地；Canvas展示规则与层级，当前不与浏览器偏好双向同步。\nR07本机stdio MCP实调发现10个工具，storage_tree返回25领域；Codex agent/WorkBuddy宿主调用仍待验证。\nR01 run11仍complete_with_gaps：316,800目录/1,715,975文件/333错误/reparse32,193/1,502,076唯一身份/96.3%覆盖估算；44个已证缺失目录已在活动索引标记，历史扫描缺口保留。\nR03物理L6线上仍混出25目录+32文件；System卷访问拒绝、Reserved无访问路径。R05重要性/可再生性/风险/完整依赖保持UNKNOWN。R08只建议、不清理。R09优化部署/重启恢复未验。R01–R09整体PARTIAL。","x":2000,"y":610,"width":760,"height":390,"color":"3"},
+		{"id":"sv-center-order","type":"group","label":"03｜主次中心","x":1580,"y":1090,"width":1500,"height":350,"color":"5"},
+		{"id":"sv-center-primary","type":"text","x":1650,"y":1200,"width":500,"height":180,"color":"4","text":"# 主中心｜优先视野\n应用中心列表第 1 项。点击卡片返回该视野；可从当前层级添加。"},
+		{"id":"sv-center-secondary","type":"text","x":2220,"y":1200,"width":700,"height":180,"color":"3","text":"# 次中心｜并列视野\n列表后续项显示为次中心。应用内拖动中心卡片即可调整主次，顺序保存在浏览器本地偏好。\nCanvas表示结构与规则；与浏览器本地中心偏好没有自动双向同步。"},
+		{"id":"sv-hierarchy-map","type":"group","label":"04｜本机存储层级（R04）","x":1580,"y":1470,"width":1500,"height":980,"color":"2"},
+		{"id":"46fdc61302c1c352","type":"text","x":1610,"y":1510,"width":1420,"height":100,"text":"# STORAGE-VISION-01｜本机存储索引地图\n\n一句话用途：按 L1→L6 逐层定位本机文件；L2 展示25个真实路径领域。只按路径归类，不推断归属或重要性。","color":"5"},
+		{"id":"7686dd83e226ef89","type":"text","x":1610,"y":1640,"width":220,"height":220,"text":"# L1｜电脑\n\n本机入口\n查看索引覆盖与设备。","color":"4"},
+		{"id":"aef3ca5766f913f6","type":"text","x":1850,"y":1640,"width":220,"height":220,"text":"# L2｜领域\n\n25个路径领域\n进入对应本机路径组。","color":"5"},
+		{"id":"99f4f99eec1378aa","type":"text","x":2090,"y":1640,"width":220,"height":220,"text":"# L3｜项目 / 路径组\n\n沿真实路径锚点\n继续定位。语义未知=UNKNOWN。","color":"4"},
+		{"id":"ce7ad68022dbe5a5","type":"text","x":2330,"y":1640,"width":220,"height":220,"text":"# L4｜目录 / 模块\n\n展开索引中\n真实存在的目录。","color":"4"},
+		{"id":"d550be22db36ea7f","type":"text","x":2570,"y":1640,"width":220,"height":220,"text":"# L5｜子目录 / 资源\n\n定位子文件夹\n与模型、图像等资源。","color":"4"},
+		{"id":"a686e9e27cb00903","type":"text","x":2810,"y":1640,"width":220,"height":220,"text":"# L6｜文件\n\n查看路径与元数据\n不读取文件内容。","color":"2"},
+		{"id":"cae0f83b15316c86","type":"text","x":1610,"y":1900,"width":250,"height":470,"text":"## 01｜空间占用较大\n\n• ComfyUI · 299.6 GiB\n• 安装软件 · 238.9 GiB\n• Ollama · 220.0 GiB\n• 用户文件 · 178.0 GiB\n• 工作区 · 136.6 GiB","color":"6"},
+		{"id":"9524e9dc83c8dd7f","type":"text","x":1884,"y":1900,"width":250,"height":470,"text":"## 02｜系统与开发\n\n• Windows系统\n• Codex\n• 应用数据\n• WorkBuddy\n• 回收站","color":"3"},
+		{"id":"4caa5eca24750b1c","type":"text","x":2158,"y":1900,"width":250,"height":470,"text":"## 03｜创作与知识\n\n• LibTV\n• H3\n• 黎黎隆\n• Obsidian\n• 新机迁移","color":"3"},
+		{"id":"17c7c203793c00c7","type":"text","x":2432,"y":1900,"width":250,"height":470,"text":"## 04｜输入与共享\n\n• 下载内容\n• AI共享\n• R4暂存\n• 本机应用\n• 十元","color":"3"},
+		{"id":"3800681c97496878","type":"text","x":2706,"y":1900,"width":250,"height":470,"text":"## 05｜其他本机路径\n\n• Hermes运行时\n• 青山\n• MSI组件\n• 无盘符卷\n• 驱动缓存","color":"3"}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"a0","toNode":"a1","fromSide":"left","toSide":"right"},
+		{"id":"e2","fromNode":"a0","toNode":"a2","fromSide":"left","toSide":"right"},
+		{"id":"e3","fromNode":"a0","toNode":"a3","fromSide":"right","toSide":"left"},
+		{"id":"e4","fromNode":"a0","toNode":"a4","fromSide":"right","toSide":"left"},
+		{"id":"e5","fromNode":"b0","toNode":"b1","fromSide":"left","toSide":"right"},
+		{"id":"e6","fromNode":"b0","toNode":"b2","fromSide":"left","toSide":"right"},
+		{"id":"e7","fromNode":"b0","toNode":"b3","fromSide":"right","toSide":"left"},
+		{"id":"e8","fromNode":"b0","toNode":"b4","fromSide":"right","toSide":"left"},
+		{"id":"e9","fromNode":"b0","toNode":"b5","fromSide":"bottom","toSide":"top"},
+		{"id":"sv-center-order-edge","fromNode":"sv-center-primary","fromSide":"right","toNode":"sv-center-secondary","toSide":"left","label":"应用内拖动卡片调整顺序","color":"5"},
+		{"id":"6c1aab839f1e02ec","fromNode":"7686dd83e226ef89","fromSide":"right","toNode":"aef3ca5766f913f6","toSide":"left","toEnd":"arrow","color":"4"},
+		{"id":"aa296b86d9f12aae","fromNode":"aef3ca5766f913f6","fromSide":"right","toNode":"99f4f99eec1378aa","toSide":"left","toEnd":"arrow","color":"4"},
+		{"id":"2e4cbf258b93abeb","fromNode":"99f4f99eec1378aa","fromSide":"right","toNode":"ce7ad68022dbe5a5","toSide":"left","toEnd":"arrow","color":"4"},
+		{"id":"f842fa1865d5f1aa","fromNode":"ce7ad68022dbe5a5","fromSide":"right","toNode":"d550be22db36ea7f","toSide":"left","toEnd":"arrow","color":"4"},
+		{"id":"8a05679839ed2402","fromNode":"d550be22db36ea7f","fromSide":"right","toNode":"a686e9e27cb00903","toSide":"left","toEnd":"arrow","color":"4"},
+		{"id":"b7d57d2e2f2bbc59","fromNode":"aef3ca5766f913f6","fromSide":"bottom","toNode":"cae0f83b15316c86","toSide":"top","toEnd":"arrow","color":"5","label":"L2领域"},
+		{"id":"eff6cea9131c223b","fromNode":"aef3ca5766f913f6","fromSide":"bottom","toNode":"9524e9dc83c8dd7f","toSide":"top","toEnd":"arrow","color":"5","label":"L2领域"},
+		{"id":"44f64f575b9d41c1","fromNode":"aef3ca5766f913f6","fromSide":"bottom","toNode":"4caa5eca24750b1c","toSide":"top","toEnd":"arrow","color":"5","label":"L2领域"},
+		{"id":"0316009ac3ae104b","fromNode":"aef3ca5766f913f6","fromSide":"bottom","toNode":"17c7c203793c00c7","toSide":"top","toEnd":"arrow","color":"5","label":"L2领域"},
+		{"id":"48f1ebaacbb2e31e","fromNode":"aef3ca5766f913f6","fromSide":"bottom","toNode":"3800681c97496878","toSide":"top","toEnd":"arrow","color":"5","label":"L2领域"}
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
 }
