@@ -123,12 +123,42 @@
     {
       "id": "b5",
       "type": "text",
-      "text": "## 674-27｜STORAGE-VISION-01\n674-294 Recover→Reuse PASS；674-27 ACTIVE / In Progress / parent=674-148 / duplicateOf=null。\n用途：把本机存储索引画成可逐层下钻的地图，常用位置可固定为主/次中心。\n\nR04逻辑层级：真实本机SQLite在线走通L1电脑→L2 25领域→L3路径组→L4目录→L5子目录→L6文件；ComfyUI样例路径和面包屑逐层对应，L6首屏1000文件可分页。L6小文件占比使用父目录分配量，极小非零值以<0.0001%显示。\nR06：层级编号、用途句、当前/到达状态、实际路径同屏。主/次中心和本地拖动排序已验，顺序写入浏览器本地偏好；该状态与148 Canvas主次位置仍无双向同步。\n\nR01 run11仍complete_with_gaps：316,800目录/1,715,975文件观察、333错误（248 PermissionError、85 FileNotFoundError）、32,193 reparse未跟随；1,502,076唯一身份、覆盖估算96.3%。路径只读复核后安全对账44个父目录可枚举且无present后代的缺失空目录，活动索引现有present目录316,756；历史333错误保留。\nR02增量/历史/恢复隔离回归通过。\nR03物理树仍有缺口：单NVMe四分区，System访问受限、Reserved无挂载。在线物理L6仍返32文件+25目录（57项，约760ms）；当前PID46416未加载物理叶层修复。C:\\根目录旧HTTP曾17.366s；源级只读回放9.52s，未部署。\nR05只更新可证据的点时活动：ComfyUI索引84,709文件/8,237目录，3个可执行文件在其根下、队列0/0；active_score仅表示采样时进程存在，重要性/可再生性/风险/完整依赖仍UNKNOWN。\nR07真实stdio MCP可查本机索引；Codex agent调用未获主机批准。WorkBuddy配置含storage_vision，但08:09工具目录未列出该工具；原生发现/调用未证，未重启有任务运行的WorkBuddy。\nR08仅建议、不清理，释放空间0B。R09 HTTP当前可运行，但优化部署/重启恢复未验；R01/R03/R05/R07/R09使整体R01–R09保持PARTIAL。\n148共享状态卡不包含个人文件路径；本机registry只记录远端Git对象快照，与本机存储占用分账。",
+      "text": "## 674-27｜STORAGE-VISION-01\n674-294 Recover→Reuse PASS；674-27 ACTIVE / In Progress / parent=674-148 / duplicateOf=null。\n用途：把本机存储索引画成可逐层下钻的地图，常用位置可固定为主/次中心。\n\nR04逻辑层级：L2有25个路径领域，当前唯一身份覆盖1,502,076、未分类0；项目语义未知继续单列。真实本机SQLite在线走通L1电脑→L2 25领域→L3路径组→L4目录→L5子目录→L6文件；ComfyUI样例路径和面包屑逐层对应，L6首屏1000文件可分页。L6小文件占比使用父目录分配量，极小非零值以<0.0001%显示。\nR06：层级编号、用途句、当前/到达状态、实际路径同屏。主/次中心和本地拖动排序已验，顺序写入浏览器本地偏好；该状态与148 Canvas主次位置仍无双向同步。\n\nR01 run11仍complete_with_gaps：316,800目录/1,715,975文件观察、333错误（248 PermissionError、85 FileNotFoundError）、32,193 reparse未跟随；1,502,076唯一身份、覆盖估算96.3%。路径只读复核后安全对账44个父目录可枚举且无present后代的缺失空目录，活动索引现有present目录316,756；历史333错误保留。\nR02增量/历史/恢复隔离回归通过。\nR03物理树仍有缺口：单NVMe四分区，System访问受限、Reserved无挂载。在线物理L6仍返32文件+25目录（57项，约760ms）；当前PID46416未加载物理叶层修复。C:\\根目录旧HTTP曾17.366s；源级只读回放9.52s，未部署。\nR05只更新可证据的点时活动：ComfyUI索引84,709文件/8,237目录，3个可执行文件在其根下、队列0/0；active_score仅表示采样时进程存在，重要性/可再生性/风险/完整依赖仍UNKNOWN。\nR07真实stdio MCP可查本机索引；Codex agent调用未获主机批准。WorkBuddy配置含storage_vision，但08:09工具目录未列出该工具；原生发现/调用未证，未重启有任务运行的WorkBuddy。\nR08仅建议、不清理，释放空间0B。R09 HTTP当前可运行，但优化部署/重启恢复未验；R01/R03/R05/R07/R09使整体R01–R09保持PARTIAL。\n148共享状态卡不包含个人文件路径；本机registry只记录远端Git对象快照，与本机存储占用分账。",
       "x": 2000,
       "y": 610,
       "width": 760,
       "height": 390,
       "color": "3"
+    },
+    {
+      "id": "sv-center-order",
+      "type": "group",
+      "label": "03｜主次中心",
+      "x": 1580,
+      "y": 1090,
+      "width": 1500,
+      "height": 350,
+      "color": "5"
+    },
+    {
+      "id": "sv-center-primary",
+      "type": "text",
+      "x": 1650,
+      "y": 1200,
+      "width": 500,
+      "height": 180,
+      "color": "4",
+      "text": "# 主中心｜优先视野\n应用中心列表第 1 项。点击卡片返回该视野；可从当前层级添加。"
+    },
+    {
+      "id": "sv-center-secondary",
+      "type": "text",
+      "x": 2220,
+      "y": 1200,
+      "width": 700,
+      "height": 180,
+      "color": "3",
+      "text": "# 次中心｜并列视野\n列表后续项显示为次中心。应用内拖动中心卡片即可调整主次，顺序保存在浏览器本地偏好。\nCanvas表示结构与规则；与浏览器本地中心偏好没有自动双向同步。"
     }
   ],
   "edges": [
@@ -194,6 +224,15 @@
       "toNode": "b5",
       "fromSide": "bottom",
       "toSide": "top"
+    },
+    {
+      "id": "sv-center-order-edge",
+      "fromNode": "sv-center-primary",
+      "fromSide": "right",
+      "toNode": "sv-center-secondary",
+      "toSide": "left",
+      "label": "应用内拖动卡片调整顺序",
+      "color": "5"
     }
   ]
 }
