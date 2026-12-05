@@ -188,7 +188,7 @@ failure_condition: 见每套预测的证伪条件
 
 ### 后续路线
 
-330继续R4证据缺口审计一致性与313 V4R2双向桥接审计；检查双方自主选择、实际代价、五封谱信如何改变当前行动，以及删去任一桥后因果链是否断裂。当前不再要求用户作R3选择。
+330继续其 **L4角色×主题审计**：以313 V4R2双向桥接与Lucas祖母五封谱信为材料，检查双方自主选择、实际代价、信件如何改变当前行动，以及删去任一桥后因果链是否断裂。R4执行端能力、保留集与跑批已移出330，归EXEC-ENDPOINT-000 / 674-276；本单不再续跑该线。当前不再要求用户作R3选择。
 
 ## 状态
 
@@ -205,7 +205,7 @@ counterevidence: [P1 需跨阶段组织非单次表态, P2 输赢不能证伪, P
 failure_mode: [CHAR-ERR-VISUAL-CANON, CHAR-ERR-ROLE-FUNCTION, CHAR-ERR-THEME-LEAK]
 F1: 有（313 正本 + CASE-ORIG-003）/ F2: 不适用（原创）/ F3: null / USER: AUTHOR_DELEGATED_ACCEPTED_TEST_ONLY（保留事后推翻权）
 status: AUTHOR_PROXY_DECISION_ACCEPTED_TEST_ONLY
-next: R4_AUDIT_CONSISTENCY_AND_V4R2_DUAL_BRIDGE_AUDIT（当前无需用户再裁决；保留用户事后推翻权；不得进入313事件候选池）
+next: L4_V4R2_DUAL_BRIDGE_AND_FIVE_LETTER_EVIDENCE_AUDIT（当前无需用户再裁决；保留用户事后推翻权；不得将Iris隔离测试进入313事件候选池）
 ```
 
 ## 边界
