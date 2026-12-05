@@ -8,7 +8,7 @@ layer_namespace: ROLE-CORE
 case_kind: ORIGINAL_CAST
 character: Claire（《二手书店的时间信封》）
 authority_state: RESEARCH_H
-experiment_state: TEST_PENDING
+experiment_state: DECIDED_PENDING_REVIEW
 blind_holdout: false
 USER_CANON_LOCKED: false
 F1_sources: 674-313 官方故事正本；CASE-ORIG-003《不许让给我》
@@ -143,6 +143,29 @@ failure_condition: 见每套预测的证伪条件
 1. 比赛事件必须与"过去的信"构成因果，不能只是背景装饰。
 2. Claire 的转折必须有外部对手的拒绝，不能写成她自己顿悟。
 3. 她的胜利不能是"赢回来"，只能是"承认想赢 + 允许别人堂堂正正赢"——否则 Z 被满足得太干净，ZN 就成了摆设。
+
+## 2026-12-05｜Chat思考端交叉审计｜与674-313当前故事正本核对
+
+**核对来源**：Linear 674-313 CURRENT（2026-12-03/2026-11-08方向）及 GitHub 当前创作方向 V4R2，文件 `10-创作/二手书店的时间信封/01_任务卡/B1_为目标失序_祖母五封信_三集13卡_新方向_V4_20261031.md`，blob `88d399eb95b828020d6a9ccdea82f5e80d830f57`。该文件状态为 `USER_DIRECTION_UPDATED_SCENE_MIGRATION_PENDING_NO_GPU`。
+
+### 当前313方向的已知约束
+- Lucas带Claire进入真正的公开作品竞赛；Claire本人决定是否提交并承担输赢。
+- Claire带Lucas进入她的大学社交、音乐社团与音乐工作机会；Lucas本人决定取消原音乐比赛并参加校园面试/试奏。
+- 祖母留下的是Lucas的五封音乐谱信；主题方向为「时间克因果、命运架桥」。
+- 当前人物创作指定：Claire＝XN受ZN克制、追求Z；Lucas＝XN＋N；Marcel＝NX；祖母＝XN＋ZX。XZ比赛、NZ陪伴是具体桥接情境，不自动改人物稳定元。
+- 2026-11-08用户明确以双向架桥覆盖旧「Claire与同学争署名」冲突。
+
+### 对R3的审计结论
+1. 本卡的「删Iris署名换晋级」与 CASE-ORIG-003《不许让给我》是**独立压力测试场景**，不是674-313当前故事事件。
+2. β版「Iris祖母当年被同样删署名」不在当前313正本中；当前五封信属于Lucas的祖母，内容核心是音乐、生活代价与自主续写，不是Iris家族署名史。
+3. 因此 `THEMATIC_COUPLING_H` 只在本卡的隔离假设中成立，**不得解释为当前313已经通过主题耦合，也不得把Iris/删署名情节写入313**。当前兼容性：`EXCLUDED_FROM_313`。
+4. 「Claire的ZN需要外部对手拒绝被让才能激发」来自单一平行压力案例，是可证伪H，不是稳定人物规律。要推广，至少还需第二个不同处境，尤其是她独处面对压力时的反例。
+5. R3的P3+β属于 `AUTHOR_INPUT_DELEGATED` 代理裁决，保留用户复核权；不是盲测命中、不是F3、也不能覆盖313现行人物创作指定。
+
+### 处置
+- 保留本卡作为独立的L2压力测试与L4删卡方法样例；不删除、不改写原预注册预测。
+- 从313候选池排除Iris/删署名/旧信情节；不改313正本、不触发GPU。
+- 330后续若要继续验证L2/L4，应以当前V4R2的「Lucas竞赛入口 ↔ Claire大学社交/求职入口」及Lucas祖母五封谱信为材料，分别核对两端自主选择、实际代价、信件如何改变当前行动，以及删去任一桥后因果链是否真的断裂。
 
 ## 状态
 
