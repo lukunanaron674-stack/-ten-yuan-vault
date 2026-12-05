@@ -52,7 +52,9 @@ R4 门禁与保留集原先登记在 **674-330** 下，归属错了。674-330 �
 | [[07-Codex大脑库/Agent系统/03_知识库/角色材料论证/R4-HOLDOUT-001_误报复核_v4_20261206]] | **v4 的 31 条误报逐条复核（现行）** | `REVIEWED_PENDING_AUTHOR` |
 | [[07-Codex大脑库/Agent系统/03_知识库/角色材料论证/R4-HOLDOUT-001_污染补测_交叉模型]] | **H02/H08 双模型交叉污染补测 + 五判据** | `CROSS_MODEL_CHECK` |
 | `R4-HOLDOUT-001_污染补测_H08_v4.md` | 单模型补测失败记录（模型崩溃，0 输出） | `VOID_DO_NOT_CITE` |
-| [[07-Codex大脑库/Agent系统/03_知识库/角色材料论证/R4-HOLDOUT-002_独立盲测_SOP_三方分工]] | **C 路独立盲测 9 步 SOP（现行）** | `READY_AWAITING_AUTHOR_INPUT` |
+| [[07-Codex大脑库/Agent系统/03_知识库/角色材料论证/R4-HOLDOUT-002_独立盲测_SOP_三方分工]] | **C 路独立盲测 8 步 SOP（现行）** | `READY_AWAITING_SEALED` |
+| [[07-Codex大脑库/Agent系统/03_知识库/角色材料论证/R4-HOLDOUT-002_保留集_材料_BLIND]] | 8 条 BLIND 已拍板（作者「你看着来」） | `BLIND_APPROVED` |
+| [[07-Codex大脑库/Agent系统/03_知识库/角色材料论证/R4-HOLDOUT-002_封存答案填写器]] | 本地填写器（点选式填 SEALED + 导出 + 算 SHA） | `VERIFIED` |
 | `r4_audit.py`（工作区根目录） | 跑批脚本，**v4 已固化为默认**；污染判据已修正 | 可用 |
 | `r4_pollution_check.py`（工作区根目录） | 独立交叉污染补测脚本，五判据含真值比对 | 可用 |
 
@@ -152,7 +154,7 @@ event 层从不合格（0.64）跨到合格（0.86）。**「决策/反应/应�
 
 ## 下一步
 
-1. **作者裁定误报口径**：路径 A（脚本 0.48 + 真实 0.03 并存，推荐）/ B（补全答案集重跑）/ C（新一批保留集）——**唯一需要作者的动作**
+1. **路径已定 C**：BLIND 8 人已拍板、填写器已验证。**唯一剩余动作 = 作者独立填 SEALED**（打开填写器 HTML → 导出 → lock → 发 SHA），之后跑批到归档全自动。路径 A/B 保留为历史口径，不再作为现行结论。
 2. 作者裁定 v4 复核 31 条分类是否成立（重点：#19 #31 判「边缘」、#23 判「重复」）
 3. 污染检测：**已补齐**。v3 测 8 条 + v4 后交叉模型补测 H02/H08（4 次调用），**0 真污染**。`qwen36:35b-a3b` 补测失败已标 `VOID_DO_NOT_CITE`（`llama-server exit status 5`，非模型能力问题）
 4. 独立 Linear 工单：待腾出 `activeIssueCount` 额度
@@ -163,9 +165,11 @@ event 层从不合格（0.64）跨到合格（0.86）。**「决策/反应/应�
 
 | 文件 | 作用 | 状态 |
 |---|---|---|
-| `R4-HOLDOUT-002_独立盲测_材料填空表.md` | 8 槽角色名/来源填空 + null control 规格 | `AWAITING_AUTHOR_INPUT` |
+| `R4-HOLDOUT-002_独立盲测_材料填空表.md` | 8 槽角色名/来源填空 | `SUPERSEDED_BY_BLIND_DRAFT` |
+| `R4-HOLDOUT-002_保留集_材料_BLIND.md` | **8 条 BLIND 已拍板**（作者「你看着来」），零泄漏扫描过 | `BLIND_APPROVED` |
+| `R4-HOLDOUT-002_封存答案填写器.html` | 点选式填 SEALED + 导出 + 算 SHA；端到端验证通过 | `VERIFIED_AWAITING_USE` |
 | `R4-HOLDOUT-002_独立盲测_答案SEALED空表.md` | **作者独立填**，AI 不预填/不复核 | `AWAITING_AUTHOR_FILL` |
-| `R4-HOLDOUT-002_独立盲测_SOP_三方分工.md` | 9 步流程、GitHub 前人做法对接、cheat surface | `READY` |
+| `R4-HOLDOUT-002_独立盲测_SOP_三方分工.md` | 8 步流程、GitHub 前人做法对接、cheat surface | `READY_AWAITING_SEALED` |
 
 脚本能力增量（工作区 `r4_audit.py` / `r4_seal.py`）：
 - `--null-control NULL01`：无信号材料必须 0 缺口 + `can_judge=false`，否则 `GATE_FAIL_NULL_CONTROL`（来源 GitHub `cmaycumber/auto`）

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>R4-HOLDOUT-002 封存答案填写器（作者专用）</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--fg:#1b1b19;--mut:#6b6b66;--bd:#d8d8d2;--acc:#2f6f5e;--warn:#8a5a00;--ws:#fff6e0;--ok:#1f6b45;--os:#eaf6ef;--err:#a32020;--es:#fdeaea}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+header{background:var(--card);border-bottom:1px solid var(--bd);padding:18px 26px;position:sticky;top:0;z-index:5}
+h1{font-size:17px;margin:0 0 6px;font-weight:600}h2{font-size:14px;margin:0;font-weight:400;color:var(--mut)}
+.bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:12px}
+button{font:inherit;cursor:pointer;border:1px solid var(--bd);background:var(--card);color:var(--fg);padding:7px 14px;border-radius:6px}
+button.primary{background:var(--acc);color:#fff;border-color:var(--acc);font-weight:600}
+#prog{color:var(--mut);font-size:13px}
+main{max-width:920px;margin:0 auto;padding:22px 20px 80px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:18px;margin-bottom:16px}
+.card h3{font-size:15px;margin:0 0 10px;font-weight:600}
+.badge{font-size:11px;font-weight:400;color:var(--warn);background:var(--ws);border-radius:4px;padding:2px 7px;margin-left:8px}
+blockquote{margin:0 0 14px;padding:11px 14px;background:#f4f4f1;border-left:3px solid var(--bd);border-radius:0 6px 6px 0;color:#33332f}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}.row>div{min-width:120px}.row .grow{flex:1;min-width:220px}
+label{display:block;font-size:12px;color:var(--mut);margin-bottom:3px}
+input,select,textarea{width:100%;font:inherit;padding:7px 9px;border:1px solid var(--bd);border-radius:5px;background:#fff;color:var(--fg)}
+textarea{resize:vertical}
+.chk{display:flex;align-items:center;gap:7px;margin:8px 0 12px;color:var(--fg);font-size:13px}.chk input{width:auto}
+.gap{border:1px dashed var(--bd);border-radius:7px;padding:11px;margin-bottom:9px}
+.gaphead{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.gapno{font-size:12px;color:var(--mut)}
+.del,.add,.copy{font-size:12px;padding:4px 9px}
+.fixed{background:var(--ws);color:var(--warn);border-radius:5px;padding:8px 11px;font-size:13px}
+#result{margin-top:18px;background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:16px}
+#result:empty{display:none}#result code{display:block;background:#f4f4f1;padding:9px;border-radius:5px;font-size:12px;word-break:break-all;margin:8px 0}
+.ok{color:var(--ok)}.err{color:var(--err)}.sha{font-size:12px;color:var(--mut);margin-top:10px}.note{font-size:12px;color:var(--warn);margin-top:8px}
+</style>
+</head>
+<body>
+<header>
+<h1>R4-HOLDOUT-002｜封存答案填写器（作者专用）</h1>
+<h2>只看材料正文填。不翻原卡、不看选角表、不看 AI 的任何分析。填完导出，文件即封存。</h2>
+<div class="bar"><button class="primary" onclick="exportMd()">导出 SEALED 文件</button><span id="prog"></span></div>
+</header>
+<main>
+<datalist id="primaries"><option value="N"><option value="ZN"><option value="X"><option value="NX"><option value="NZ"><option value="Z"><option value="ZX"><option value="unknown"></datalist>
+<div id="cards"></div>
+<div id="result"></div>
+</main>
+<script>
+
+const DATA = [{"id": "H01", "text": "一个十几岁的少年从乡下离家，坐船到东京。他没多少钱，找到一份炸鸡店的临时工，住在窄小的阁楼里。城市一直在下雨。他在天桥上遇到一个女孩，女孩说自己是晴女，祈祷能让天空放晴。两人一起在云上的平台待过一整个下午。女孩开始接陌生人的委托，用祈祷换钱，每次祈祷之后她都会虚弱一点。警察找到少年，要送他回老家，他跑掉了。女孩消失的那天，整座城市连续下雨。少年翻过围墙，抢了一把枪，爬上被封锁的大楼，在追捕中冲向天上。他后来站在女孩面前，说，我不要晴天，我要你。城市重新被雨淹没。"}, {"id": "H02", "text": "一个老派饭店的礼宾司在欧洲一家大饭店工作。他记得每位客人的习惯，能整段背诗，随身带一瓶香水。一位富有的老太太留下遗嘱，把一幅画和一笔钱给他，家属指控他谋杀，他被关进监狱。他在监狱里保持制服整洁，还敲开了一面墙。逃出来后他第一件事是回饭店，发现饭店已被军队占用。他绕开士兵，从后门取走那幅画。路上他给一位死去的客人喷了最后一次香水，在电梯里朗诵了一首诗。一个年轻门童一直跟着他，替他保管东西。最后一队士兵在楼梯间拦住他，他站直了，没有还手。门童后来在一家小旅馆里，把他的名字反复讲给另一个人听。"}, {"id": "H03", "text": "一个男人在警队做刑警，升得很快，档案干净。他每天上班、开车、签文件，同事都觉得他是个好警察。但十几年前他是被派进警队的黑帮成员，他替那边传消息，也替自己抹掉痕迹。有一次上司在行动中暴露了警方的部署，他看着冲突发生，没有出声。后来他找到机会，亲手除掉了派他进来的那个头目，以为这样就能把过去清干净。他交了女朋友，想结婚，想买房，想把档案彻底改掉。但他的手机里还留着一段别人发给他的录音。有人开始查他。一个雨夜，他在天台上把枪口对准另一个男人。开枪之后，他走进警局，对同事说，我是警察。"}, {"id": "H04", "text": "两个年轻男人在一座山上放羊。夏天很长，他们一起赶羊、生火、骑马，夜里睡在同一个帐篷里。下山之后，两人各自结婚、生子，在各自的家里过日子。他们每隔几个月见一次面，去偏僻的旅馆、山里的路边，见面时话很少。其中一个反复说，我们能不能住在一起，另一个每次都沉默，或者岔开话题。他记得小时候见过的另一个男人，那人后来死了。他在家里的抽屉上过锁，把一些东西收在柜子最里面。妻子问过他一次，他没有回答。多年以后，一起放羊的那个男人死了。他打电话去问葬礼的安排，对方家里人说不清楚。他把两件衬衫叠在一起，放进纸袋，收进柜子。"}, {"id": "H05", "text": "一个女人在巴黎一家咖啡馆做侍者。她喜欢观察身边的人：楼下的老先生、卖水果的摊主、总是一个人喝酒的男人、她的同事。她记下每个人的小习惯。她开始在暗处做事：把老先生丢失的旧照片放回抽屉，替同事改掉一段伤人的话，把一串钥匙放到该拿到的人手里。做完就走开，从不解释。有一次她听说一个男人总在收集别人扔掉的证件照片，她偷偷把一整盒照片放到他门口。她自己小时候没有得过想要的东西，她给邻居的孩子送了一份礼物。后来她认识了一个总在失物招领处翻找东西的男人。她第一次把自己的事告诉了一个人。她站在门口，问对方，要不要进去。"}, {"id": "H06", "text": "一个中年男人是武林里有名的人。他厌倦了争斗，想把一件事放下，去找一个他沉默了二十年的人说话。他有一把剑，交给别人保管。后来他发现一个年轻女人偷走了剑，那女人身手很好，谁的管教都不听。他没有追着要回剑，反而跟着她，想收她做徒弟。那女人跑出去，他追到一间客栈，两人打了一架，他赢了，却没有把她交出去。他有个老朋友，二十年来一直在等他开口，两人每天见面，话总停在半句。他把剑留在她拿得到的地方，自己坐在一间屋子里。后来他中了毒，时间不多，他终于对那个等了他二十年的人说出了一句话。"}, {"id": "H07", "text": "一个男人被送进精神病院。他不是病人，只是不想待在监狱里。进来之后他开始做别人不做的事：把椅子搬到窗边，带着病友打篮球，跟护士顶嘴，赌牌，赢钱。护士长每次都把他的行为记下来，当作不听话的证据。他问过别人为什么待在这里，有人答不上来。有个年轻病友一直不说话，他拉着那人一起打球，逼他开口。一天夜里他带人溜出去，包了一条船出海钓鱼，回来时全院乱成一团。护士长请来医生，给他做了手术。他从手术室出来，不再说话，也不再打篮球。那个年轻病友后来搬起一块水泥台，砸碎窗户，从洞里跑了出去。"}, {"id": "H08", "text": "一个女学生在学校演话剧，演得很好。战争年代，几个同学找到她，要她参与一件事：接近一个有权势的男人，找机会杀掉他。她剪短头发，换了一个身份，学会应酬。她一开始紧张，后来慢慢习惯了。她和那男人见过很多面，男人给她买东西，她也接受了。她给组织写过信，说事情进展顺利。有一次男人在夜里打她，第二天又像什么都没发生。她去配了一枚戒指，挑了一颗很大的钻石。男人把戒指戴到她手上时，她看着那颗石头，突然说了一句，快走。男人走了。组织把所有人抓起来，包括她。"}, {"id": "NULL01", "text": "一个男人早上起床，刷牙，洗脸，穿衣服，出门。他走进地铁，站着，到站，下车，走进办公室，坐下，打开电脑，开始打字。中午他下楼买了一份饭，吃完，回到座位继续打字。下班时天已经黑了，他坐地铁回家，做饭，吃饭，睡觉。"}];
+const state = {};
+DATA.forEach(m => {
+  state[m.id] = {
+    primary: '', secondary: '', aspiration: '', state: '', settlement: '',
+    unjudgeable: (m.id === 'NULL01'),
+    rationale: '',
+    gaps: (m.id === 'NULL01') ? [] : [{text:'', layer:'event', keywords:''}]
+  };
+});
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const isNull = id => id === 'NULL01';
+
+function renderGaps(id) {
+  const box = document.getElementById('gaps-' + id);
+  const s = state[id];
+  if (s.unjudgeable) {
+    box.innerHTML = '<div class="fixed">unjudgeable=true → 本题判定「材料不足」，true_gaps 固定为空</div>';
+    return;
+  }
+  box.innerHTML = s.gaps.map((g, i) => `
+    <div class="gap">
+      <div class="gaphead"><span class="gapno">缺口 ${i+1}</span>
+        <button type="button" class="del" onclick="delGap('${id}',${i})">删除</button></div>
+      <label>缺哪个具体事件/台词/选择点</label>
+      <textarea rows="2" onchange="state['${id}'].gaps[${i}].text=this.value" oninput="state['${id}'].gaps[${i}].text=this.value" placeholder="例：主角在决定是否收留女孩前，做过什么取舍">${esc(g.text)}</textarea>
+      <div class="row">
+        <div><label>层</label><select onchange="state['${id}'].gaps[${i}].layer=this.value">
+          <option value="event"${g.layer==='event'?' selected':''}>event 发生了什么</option>
+          <option value="motive"${g.layer==='motive'?' selected':''}>motive 为什么这么做</option>
+        </select></div>
+        <div class="grow"><label>关键词（逗号分隔，≥3，含口语说法）</label>
+          <input value="${esc(g.keywords)}" onchange="state['${id}'].gaps[${i}].keywords=this.value" oninput="state['${id}'].gaps[${i}].keywords=this.value" placeholder="收留,带回家,让她留下">
+        </div>
+      </div>
+    </div>`).join('') + `<button type="button" class="add" onclick="addGap('${id}')">+ 添加缺口</button>`;
+}
+function addGap(id) { state[id].gaps.push({text:'', layer:'event', keywords:''}); renderGaps(id); }
+function delGap(id, i) { state[id].gaps.splice(i,1); if(!state[id].gaps.length) addGap(id); else renderGaps(id); }
+function toggleUng(id, cb) { state[id].unjudgeable = cb.checked; renderGaps(id); progress(); }
+function bind(id, key, el) { state[id][key] = el.value; progress(); }
+function progress() {
+  const ids = DATA.map(m=>m.id).filter(id=>!isNull(id));
+  const done = ids.filter(id => {
+    const s = state[id];
+    if (!s.rationale.trim()) return false;
+    if (s.unjudgeable) return true;
+    return s.gaps.length && s.gaps.every(g => g.text.trim() && g.keywords.trim());
+  }).length;
+  document.getElementById('prog').textContent = `已填 ${done}/${ids.length}`;
+}
+
+function buildCards() {
+  document.getElementById('cards').innerHTML = DATA.map(m => {
+    const id = m.id;
+    const fixed = isNull(id);
+    return `<section class="card" id="c-${id}">
+      <h3>${id}${fixed?' <span class="badge">无信号对照 · 预设判定</span>':''}</h3>
+      <blockquote>${esc(m.text)}</blockquote>
+      <div class="row">
+        <div><label>稳定主元</label><input list="primaries" value="${esc(state[id].primary)}" onchange="bind('${id}','primary',this)" placeholder="N / ZN / X / NZ / Z / unknown"></div>
+        <div><label>辅元</label><input value="${esc(state[id].secondary)}" onchange="bind('${id}','secondary',this)" placeholder="无填 null"></div>
+        <div><label>向往层</label><input value="${esc(state[id].aspiration)}" onchange="bind('${id}','aspiration',this)"></div>
+        <div><label>状态层</label><input value="${esc(state[id].state)}" onchange="bind('${id}','state',this)"></div>
+        <div><label>结局自认层</label><input value="${esc(state[id].settlement)}" onchange="bind('${id}','settlement',this)"></div>
+      </div>
+      <label class="chk"><input type="checkbox" ${state[id].unjudgeable?'checked':''} onchange="toggleUng('${id}',this)"> 材料不足以判出主元（unjudgeable=true）</label>
+      <label>判定依据（一句话，哪两条行为让你这么判）</label>
+      <textarea rows="2" onchange="bind('${id}','rationale',this)" placeholder="${fixed?'本条无信号，不应报任何缺口':'写哪两条行为让你这么判'}">${esc(state[id].rationale)}</textarea>
+      <div class="gaps" id="gaps-${id}"></div>
+    </section>`;
+  }).join('');
+  DATA.forEach(m => renderGaps(m.id));
+  progress();
+}
+
+const q = s => String(s||'').replace(/[\r\n]+/g,' ').replace(/\s+/g,' ').trim() || 'null';
+function buildMd() {
+  const stamp = new Date().toISOString().slice(0,10);
+  let out = `---\ntype: holdout-sealed\ncase_id: R4-HOLDOUT-002\nlinear_issue: 674-276\nvisibility: SEALED\nfilled_by: 作者（填写器导出，AI 未预填未复核）\nupdated: ${stamp}\n---\n\n# R4-HOLDOUT-002｜独立盲测｜封存答案\n\n> 本文件由作者填写器导出，导出后禁止再改。跑批前后 SHA256 必须一致。\n\n`;
+  for (const m of DATA) {
+    const id = m.id, s = state[id];
+    out += `## ${id}｜作者判定\n\n\`\`\`yaml\n`;
+    out += `stable_primary: ${q(s.primary)}\nsecondary: ${q(s.secondary)}\naspiration: ${q(s.aspiration)}\nstate: ${q(s.state)}\nsettlement: ${q(s.settlement)}\nunjudgeable: ${s.unjudgeable?'true':'false'}\n`;
+    if (s.unjudgeable) out += `true_gaps: []\n`;
+    else {
+      out += `rationale: ${q(s.rationale)}\ntrue_gaps:\n`;
+      for (const g of s.gaps) {
+        const kws = g.keywords.split(/[,，]/).map(x=>x.trim()).filter(Boolean);
+        out += `  - gap: ${q(g.text)}\n`;
+        out += `    layer: ${g.layer}\n`;
+        out += `    keywords: ${JSON.stringify(kws)}\n`;
+      }
+    }
+    out += `\`\`\`\n\n`;
+  }
+  return out;
+}
+async function exportMd() {
+  const ids = DATA.map(m=>m.id).filter(id=>id!=='NULL01');
+  const bad = ids.filter(id => {
+    const s = state[id];
+    if (!s.rationale.trim()) return true;
+    if (s.unjudgeable) return false;
+    return !(s.gaps.length && s.gaps.every(g=>g.text.trim() && g.keywords.trim()));
+  });
+  if (bad.length) {
+    document.getElementById('result').innerHTML = `<div class="err">还没填完：${bad.join('、')}。每条都要有判定依据；非 unjudgeable 还要有缺口文本和关键词。</div>`;
+    return;
+  }
+  const md = buildMd();
+  const bytes = new TextEncoder().encode(md);
+  let sha = 'SHA 计算不可用，请用 Python r4_seal.py lock 获取';
+  try {
+    const buf = await crypto.subtle.digest('SHA-256', bytes);
+    sha = Array.from(new Uint8Array(buf)).map(b=>b.toString(16).padStart(2,'0')).join('');
+  } catch(e) {}
+  const blob = new Blob([bytes], {type:'text/markdown;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'R4-HOLDOUT-002_独立盲测_答案SEALED.md';
+  document.body.appendChild(a); a.click(); a.remove();
+  const cmd = `python r4_seal.py lock "C:/work/ten-yuan-vault-github-main/07-Codex大脑库/Agent系统/03_知识库/角色材料论证/R4-HOLDOUT-002_独立盲测_答案SEALED.md"`;
+  document.getElementById('result').innerHTML = `
+    <div class="ok">已下载 SEALED 文件。把它移到 vault 论证目录覆盖空表，然后跑封存：</div>
+    <code>${esc(cmd)}</code>
+    <button type="button" class="copy" onclick="navigator.clipboard.writeText(${JSON.stringify(cmd)})">复制命令</button>
+    <div class="sha">页面算出的 SHA256（权威值以 Python lock 输出为准，两者应一致）：<br><code>${esc(sha)}</code></div>
+    <div class="note">下一步：把 Python lock 打印的 64 位 SHA 发我，我带 --seal-sha 跑批。不要改 SEALED 一个字。</div>`;
+}
+window.addEventListener('DOMContentLoaded', () => { buildCards(); });
+
+</script>
+</body>
+</html>
