@@ -8,7 +8,7 @@ layer_namespace: ROLE-CORE
 case_kind: ORIGINAL_CAST
 character: Claire（《二手书店的时间信封》）
 authority_state: RESEARCH_H
-experiment_state: DECIDED_PENDING_REVIEW
+experiment_state: AUTHOR_PROXY_DECISION_ACCEPTED_TEST_ONLY
 blind_holdout: false
 USER_CANON_LOCKED: false
 F1_sources: 674-313 官方故事正本；CASE-ORIG-003《不许让给我》
@@ -167,6 +167,29 @@ failure_condition: 见每套预测的证伪条件
 - 从313候选池排除Iris/删署名/旧信情节；不改313正本、不触发GPU。
 - 330后续若要继续验证L2/L4，应以当前V4R2的「Lucas竞赛入口 ↔ Claire大学社交/求职入口」及Lucas祖母五封谱信为材料，分别核对两端自主选择、实际代价、信件如何改变当前行动，以及删去任一桥后因果链是否真的断裂。
 
+## 2026-12-05｜代理作者裁决收口｜现行L2兼容性修正
+
+**触发**：USER「不懂 你看着来」，结合此前明确授权 AI 代行作者裁决。此处记为 `AUTHOR_INPUT_DELEGATED`，保留用户事后推翻权；不是独立证据、F3或盲测命中。
+
+### 现行L2口径校正
+
+依据现行《十元体系密度卡总览》及其覆盖规则：
+- **Z**：把某个对象提升为最高中心；「想被认可」只能作为条件子型，不能把所有求认可行为直接等同于Z。需要验证评审/行业是否确实成为Claire选择中的重要中心。
+- **ZN**：保留自己与他者各自独立的意义、选择和成立资格。「不愿踩着别人获胜」只能作为待验证的行为简称；必须看到她是否同时承认Iris的署名/选择权与自己的成立资格。
+- 因此，旧表述「ZN＝私人不可让渡原则」过宽；只守自己的路时应优先检查Z，不能仅凭道德口号锁定ZN。
+
+### 代理裁决
+
+- **保留P3为当前最有解释力的创作压力测试方案**，但精确表述为：Z候选（若认可主体被提升为重要中心）× ZN候选（若选择确实保留双方独立成立资格）。这不是Claire稳定主次十元的定案。
+- **保留β为隔离实验的主题耦合候选**：旧信必须实际改变当前选择的信息与代价；删去信封后主问题塌陷。此结果只对本卡假设成立，不证明313已通过主题耦合。
+- 「Iris拒绝被让位」是本案例的外部关系触发；「Claire必须依赖外部对手才能激活ZN」仍是单案例H，不得推广为稳定人格规律。若她在独处压力下也能自主拒绝，原推论即被证伪。
+- **接受P3+β作为独立压力测试的代理作者裁决**，状态改为 `AUTHOR_PROXY_DECISION_ACCEPTED_TEST_ONLY`，不是PASS、不是F3、不是盲测、不是Canon。
+- `Iris / 删除署名 / Iris祖母旧信` 继续 `EXCLUDED_FROM_313`；不改313 V4R2、不改人物Canon、不触发GPU。
+
+### 后续路线
+
+330继续R4证据缺口审计一致性与313 V4R2双向桥接审计；检查双方自主选择、实际代价、五封谱信如何改变当前行动，以及删去任一桥后因果链是否断裂。当前不再要求用户作R3选择。
+
 ## 状态
 
 ```yaml
@@ -181,8 +204,8 @@ rival: [P1 XN主导, P2 ZX激活, P3 Z×ZN冲突]
 counterevidence: [P1 需跨阶段组织非单次表态, P2 输赢不能证伪, P3 需自我剥夺阶段]
 failure_mode: [CHAR-ERR-VISUAL-CANON, CHAR-ERR-ROLE-FUNCTION, CHAR-ERR-THEME-LEAK]
 F1: 有（313 正本 + CASE-ORIG-003）/ F2: 不适用（原创）/ F3: null / USER: 待裁决
-status: DECIDED_PENDING_REVIEW
-next: USER_CONFIRM（代理裁决 P3+β 已落，等用户复核；确认后才可进 313 事件候选池）
+status: AUTHOR_PROXY_DECISION_ACCEPTED_TEST_ONLY
+next: R4_AUDIT_CONSISTENCY_AND_V4R2_DUAL_BRIDGE_AUDIT（当前无需用户再裁决；保留用户事后推翻权；不得进入313事件候选池）
 ```
 
 ## 边界
