@@ -3,10 +3,14 @@ type: holdout-blind-template
 case_id: R4-HOLDOUT-002
 linear_issue: 674-276
 visibility: BLIND（去标签化后可投喂执行端）
-experiment_state: TEMPLATE_AWAITING_AUTHOR_INPUT
+experiment_state: SUPERSEDED_BY_BLIND_DRAFT
 gate_path: C（换 8 条新保留集，作者独立填 SEALED）
+superseded_by: R4-HOLDOUT-002_保留集_材料_BLIND.md
+note: AI 已代填 8 个角色名 + 去标签化，本表仅留档选角约束；作者改为拍板候选草稿
 updated: 2026-12-06
 ---
+
+> **本表已被 `R4-HOLDOUT-002_保留集_材料_BLIND.md` 取代。** AI 已按约束选 8 人并改写，你不再需要填两列——只需说「就这批」或指出换谁。
 
 # R4-HOLDOUT-002｜独立盲测｜材料填空表
 
