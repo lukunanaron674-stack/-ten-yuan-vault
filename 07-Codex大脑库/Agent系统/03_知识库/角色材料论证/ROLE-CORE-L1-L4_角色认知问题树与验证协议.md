@@ -183,3 +183,13 @@ done_evidence_refs: []
 - 预审结论：时间克因果仍`PARTIAL_H`；谱信/蓝线旧书/A-B-C仅物件与信息桥`THEME_BRIDGE_H`，命运力量本身未独立证明；双向人物桥仍`SUPPORTIVE_H`；作品主导权`UNKNOWN / DOUBLE_LAYER_CANDIDATE`。
 - L4总状态保持`PARTIAL_H_EVIDENCE_GAPS_OPEN`；不改674-313正本、人物Canon、十元锁定或L2冻结。
 - 下一验收门：真实独立AG-09进程先封存输出，再与§14差异比对；不得先读§14结论后声称盲审。
+
+
+## 2026-12-06｜L3关系门禁最新状态指针（CHAT_PROXY，不是AG-02签核）
+
+- 唯一案例卡已追加 §15「AG-02严格关系门禁协议预审」。
+- 本轮状态：`CHAT_PROXY_REVIEW_ONLY / AG02_RUNTIME_UNAVAILABLE`；未发生AG-02独立进程调用。
+- 预审结论：严格L2通过边=0；Lucas→Claire竞赛入口与Claire→Lucas校园/音乐工作入口均为`SUPPORTIVE_H`，非严格补；祖母谱信/蓝线旧书为物件/信息桥；Marcel为`PLOT_GATE_H`。
+- `Z克NX`仍为`USER_DIRECTION / NOT_ESTABLISHED / FROZEN`；没有解冻关系或新增正式关系卡。
+- L3继续`PARTIAL_H`；人物关系类型总数保持`UNKNOWN`；不改313正本与人物Canon。
+- 下一验收门：真实独立AG-02进程先封存R1–R6逐边判定，再与§15逐项比对。
