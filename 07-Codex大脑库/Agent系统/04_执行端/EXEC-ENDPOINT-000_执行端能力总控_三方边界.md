@@ -52,6 +52,7 @@ R4 门禁与保留集原先登记在 **674-330** 下，归属错了。674-330 �
 | [[07-Codex大脑库/Agent系统/03_知识库/角色材料论证/R4-HOLDOUT-001_误报复核_v4_20261206]] | **v4 的 31 条误报逐条复核（现行）** | `REVIEWED_PENDING_AUTHOR` |
 | [[07-Codex大脑库/Agent系统/03_知识库/角色材料论证/R4-HOLDOUT-001_污染补测_交叉模型]] | **H02/H08 双模型交叉污染补测 + 五判据** | `CROSS_MODEL_CHECK` |
 | `R4-HOLDOUT-001_污染补测_H08_v4.md` | 单模型补测失败记录（模型崩溃，0 输出） | `VOID_DO_NOT_CITE` |
+| [[07-Codex大脑库/Agent系统/03_知识库/角色材料论证/R4-HOLDOUT-002_独立盲测_SOP_三方分工]] | **C 路独立盲测 9 步 SOP（现行）** | `READY_AWAITING_AUTHOR_INPUT` |
 | `r4_audit.py`（工作区根目录） | 跑批脚本，**v4 已固化为默认**；污染判据已修正 | 可用 |
 | `r4_pollution_check.py`（工作区根目录） | 独立交叉污染补测脚本，五判据含真值比对 | 可用 |
 
@@ -155,6 +156,23 @@ event 层从不合格（0.64）跨到合格（0.86）。**「决策/反应/应�
 2. 作者裁定 v4 复核 31 条分类是否成立（重点：#19 #31 判「边缘」、#23 判「重复」）
 3. 污染检测：**已补齐**。v3 测 8 条 + v4 后交叉模型补测 H02/H08（4 次调用），**0 真污染**。`qwen36:35b-a3b` 补测失败已标 `VOID_DO_NOT_CITE`（`llama-server exit status 5`，非模型能力问题）
 4. 独立 Linear 工单：待腾出 `activeIssueCount` 额度
+
+### C 路（独立盲测）脚手架已就绪（2026-12-06）
+
+用户已指向路径 C。脚手架落盘于 `03_知识库/角色材料论证/`：
+
+| 文件 | 作用 | 状态 |
+|---|---|---|
+| `R4-HOLDOUT-002_独立盲测_材料填空表.md` | 8 槽角色名/来源填空 + null control 规格 | `AWAITING_AUTHOR_INPUT` |
+| `R4-HOLDOUT-002_独立盲测_答案SEALED空表.md` | **作者独立填**，AI 不预填/不复核 | `AWAITING_AUTHOR_FILL` |
+| `R4-HOLDOUT-002_独立盲测_SOP_三方分工.md` | 9 步流程、GitHub 前人做法对接、cheat surface | `READY` |
+
+脚本能力增量（工作区 `r4_audit.py` / `r4_seal.py`）：
+- `--null-control NULL01`：无信号材料必须 0 缺口 + `can_judge=false`，否则 `GATE_FAIL_NULL_CONTROL`（来源 GitHub `cmaycumber/auto`）
+- `--seal-sha`：SEALED SHA256 不匹配即拒绝跑批（来源 GitHub `bhaskarjha-dev/Holdout`）
+- `r4_seal.py lock/check`：封存与校验工具
+
+**仍需作者的两项物理输入**：① 8 个角色名+来源 ② 独立填 SEALED。这两项 AI 不能代做——代做就回到「出题人=复核人」自证循环。补完后链路全自动。**统计边界**：n=8 不做 bootstrap CI、不做判官 kappa（无第二判官），结论只写「在本 8 条保留集上」，不得称泛化准确率。
 
 ## v4 跑批回执（2026-12-06）
 
