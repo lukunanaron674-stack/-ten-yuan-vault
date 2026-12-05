@@ -193,3 +193,12 @@ done_evidence_refs: []
 - `Z克NX`仍为`USER_DIRECTION / NOT_ESTABLISHED / FROZEN`；没有解冻关系或新增正式关系卡。
 - L3继续`PARTIAL_H`；人物关系类型总数保持`UNKNOWN`；不改313正本与人物Canon。
 - 下一验收门：真实独立AG-02进程先封存R1–R6逐边判定，再与§15逐项比对。
+
+
+## 2026-12-06｜L2选择预测最新状态指针（POSTHOC_GATE）
+
+- 唯一案例卡已追加 §16「AG-11选择预测准入审计」。
+- 当前V4R2结局已暴露；RC-CREATE-001为作者代理裁决测试专用；RC-CAL-001为答案已泄露的L1校准；RC-IMG-003为未获USER批准且结局同文档可见的H候选。上述样本均不得计入新的L2盲测。
+- 本轮状态：`RC-L2-PREDICTION=NOT_RUN / HOLDOUT_REQUIRED`；未伪造命中率，不把后验分析冒充预测。
+- 真正下一门：新且未泄题的行为样本＋独立AG-11运行＋事前封存选择/代价预测；当前无可用Linear Agent Skill/独立AG-11运行凭证。
+- L2继续`TEST_PENDING`；不改角色Canon、313正本或L2关系冻结。
