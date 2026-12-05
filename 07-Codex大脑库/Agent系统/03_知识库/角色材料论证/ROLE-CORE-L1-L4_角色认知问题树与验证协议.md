@@ -175,3 +175,11 @@ done_evidence_refs: []
 - L3 AG-13动态事件链 / AG-02严格机制审查：[[07-Codex大脑库/Agent系统/01_Agent库/AG-13_十元链Agent]]
 - L4 AG-09五维主题反审：[[07-Codex大脑库/Agent系统/01_Agent库/AG-09_主题Agent]]
 - 原视觉生产实验：Linear 674-280 / 674-282；项目视觉角色Canon/H3门禁仍属《黎黎隆》。
+
+## 2026-12-06｜L4最新状态指针（CHAT_PROXY，不是AG-09签核）
+
+- 唯一案例卡已追加 §14「AG-09主题协议预审」：[CASE-L4-313-001](CASE-L4-313-001_二手书店时间信封_V4R2主题耦合审计.md)。
+- 本轮状态：`CHAT_PROXY_REVIEW_ONLY / AG09_RUNTIME_UNAVAILABLE`；Linear Agent Skills 当前为空，未发生AG-09独立进程调用。
+- 预审结论：时间克因果仍`PARTIAL_H`；谱信/蓝线旧书/A-B-C仅物件与信息桥`THEME_BRIDGE_H`，命运力量本身未独立证明；双向人物桥仍`SUPPORTIVE_H`；作品主导权`UNKNOWN / DOUBLE_LAYER_CANDIDATE`。
+- L4总状态保持`PARTIAL_H_EVIDENCE_GAPS_OPEN`；不改674-313正本、人物Canon、十元锁定或L2冻结。
+- 下一验收门：真实独立AG-09进程先封存输出，再与§14差异比对；不得先读§14结论后声称盲审。
