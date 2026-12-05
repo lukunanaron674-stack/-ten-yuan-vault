@@ -205,7 +205,7 @@ counterevidence: [P1 需跨阶段组织非单次表态, P2 输赢不能证伪, P
 failure_mode: [CHAR-ERR-VISUAL-CANON, CHAR-ERR-ROLE-FUNCTION, CHAR-ERR-THEME-LEAK]
 F1: 有（313 正本 + CASE-ORIG-003）/ F2: 不适用（原创）/ F3: null / USER: AUTHOR_DELEGATED_ACCEPTED_TEST_ONLY（保留事后推翻权）
 status: AUTHOR_PROXY_DECISION_ACCEPTED_TEST_ONLY
-next: L4_V4R2_DUAL_BRIDGE_AND_FIVE_LETTER_EVIDENCE_AUDIT（当前无需用户再裁决；保留用户事后推翻权；不得将Iris隔离测试进入313事件候选池）
+next: R3_ISOLATED_CASE_CLOSED; 313_L4_AUDIT_TRACKED_IN_CASE-L4-313-001（R3不再续跑；保留用户事后推翻权；Iris隔离测试不得进入313事件候选池）
 ```
 
 ## 边界
