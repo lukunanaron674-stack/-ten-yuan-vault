@@ -110,7 +110,7 @@ failure_condition: 见每套预测的证伪条件
 
 **R3 对 313 的可执行建议只有一条**：比赛事件必须挂在"过去的信"上，否则它就是通用道德剧，不该进正本。这不是风格偏好，是删卡测试的硬结果。
 
-## 作者裁决｜2026-12-05（AUTHOR_INPUT_DELEGATED，待用户复核）
+## 代理作者裁决记录｜2026-12-05（AUTHOR_INPUT_DELEGATED；当时待复核，后续已收口）
 
 > 用户授权 AI 代行需要作者拍板的裁决（原话：「你来 我审核要我的都过」），保留事后复核权。
 > **本条属于 AUTHOR_INPUT，不是独立证据**；若用户复核后改判，本段记录为被推翻的代理裁决，不覆盖原预测。
@@ -160,7 +160,7 @@ failure_condition: 见每套预测的证伪条件
 2. β版「Iris祖母当年被同样删署名」不在当前313正本中；当前五封信属于Lucas的祖母，内容核心是音乐、生活代价与自主续写，不是Iris家族署名史。
 3. 因此 `THEMATIC_COUPLING_H` 只在本卡的隔离假设中成立，**不得解释为当前313已经通过主题耦合，也不得把Iris/删署名情节写入313**。当前兼容性：`EXCLUDED_FROM_313`。
 4. 「Claire的ZN需要外部对手拒绝被让才能激发」来自单一平行压力案例，是可证伪H，不是稳定人物规律。要推广，至少还需第二个不同处境，尤其是她独处面对压力时的反例。
-5. R3的P3+β属于 `AUTHOR_INPUT_DELEGATED` 代理裁决，保留用户复核权；不是盲测命中、不是F3、也不能覆盖313现行人物创作指定。
+5. R3的P3+β最初属于 `AUTHOR_INPUT_DELEGATED` 代理裁决；后续USER授权Chat代行并收口为 `AUTHOR_PROXY_DECISION_ACCEPTED_TEST_ONLY`，仍保留用户事后推翻权；不是盲测命中、不是F3、也不能覆盖313现行人物创作指定。
 
 ### 处置
 - 保留本卡作为独立的L2压力测试与L4删卡方法样例；不删除、不改写原预注册预测。
@@ -203,7 +203,7 @@ independent_prediction: P1/P2/P3 已封存，未看作者裁决
 rival: [P1 XN主导, P2 ZX激活, P3 Z×ZN冲突]
 counterevidence: [P1 需跨阶段组织非单次表态, P2 输赢不能证伪, P3 需自我剥夺阶段]
 failure_mode: [CHAR-ERR-VISUAL-CANON, CHAR-ERR-ROLE-FUNCTION, CHAR-ERR-THEME-LEAK]
-F1: 有（313 正本 + CASE-ORIG-003）/ F2: 不适用（原创）/ F3: null / USER: 待裁决
+F1: 有（313 正本 + CASE-ORIG-003）/ F2: 不适用（原创）/ F3: null / USER: AUTHOR_DELEGATED_ACCEPTED_TEST_ONLY（保留事后推翻权）
 status: AUTHOR_PROXY_DECISION_ACCEPTED_TEST_ONLY
 next: R4_AUDIT_CONSISTENCY_AND_V4R2_DUAL_BRIDGE_AUDIT（当前无需用户再裁决；保留用户事后推翻权；不得进入313事件候选池）
 ```
