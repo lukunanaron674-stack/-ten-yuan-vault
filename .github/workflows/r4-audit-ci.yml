@@ -1,0 +1,31 @@
+name: R4 evidence audit tests
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "07-Codex大脑库/Agent系统/03_知识库/角色材料论证/r4_audit.py"
+      - "tests/test_r4_audit.py"
+      - ".github/workflows/r4-audit-ci.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "07-Codex大脑库/Agent系统/03_知识库/角色材料论证/r4_audit.py"
+      - "tests/test_r4_audit.py"
+      - ".github/workflows/r4-audit-ci.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  test-r4-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile audit runner
+        run: python -m py_compile "07-Codex大脑库/Agent系统/03_知识库/角色材料论证/r4_audit.py"
+      - name: Run R4 audit unit tests
+        run: python -m unittest discover -s tests -p "test_r4_audit.py" -v
