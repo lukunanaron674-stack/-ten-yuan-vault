@@ -833,6 +833,70 @@
    "y": 7760,
    "width": 400,
    "height": 300
+  },
+  {
+   "id": "cb604b7e8c8a14ce",
+   "type": "text",
+   "text": "## ⑬ 342｜六层视野窗口改两档 + 关系语义分组（SIXLAYER-R1）\n\n2026-12-06｜构建 `0.3.5+20261206-SIXLAYER-R1`｜用户拍板：窗口三档改两档、只用显式包含边、深度不足就承认。窗口规则 6/6 PASS，B-UI-4OF4 四项回归 4/4 PASS。",
+   "x": 0,
+   "y": 8210,
+   "width": 3400,
+   "height": 160,
+   "color": "4"
+  },
+  {
+   "id": "4dacb2970aa19f55",
+   "type": "text",
+   "text": "### 纠错：之前做的是验收项，不是目标\n\n工单唯一问题是「怎样在 Obsidian 里观察世界的层级与关系」，动词是**观察**。前四轮交付的两层下钻/多中心/空格平移/分组框是 B-UI-4OF4 的门槛，门槛过了但目标没动。\n\n实测缺口：`visible_depth`/`active_depth`/`focus_scope`/`min(k` 在代码里 **0 命中**；47 种关系共用一条线；`visibleWindow` 写死 `min(k+2,4)`。",
+   "x": 0,
+   "y": 8380,
+   "width": 400,
+   "height": 320
+  },
+  {
+   "id": "f76f4d45b0254b71",
+   "type": "text",
+   "text": "### 1｜窗口改两档 PASS（6/6）\n\n`visible_depth = min(k+1, 6)`：L1→L1–L2、L2→L2–L3、L3→L3–L4、L4→L4–L5、L5→L5–L6、L6→L6。\n\n真实青山只到 L2，界面明示「真实深度 2 层 · L3–L6 无数据」，不拿 W 补层。L3–L6 用标注夹具验证（6 档全 PASS）。\n\n顺带修：下钻后代展开上限原先写死 `+2`，改跟随窗口上限。",
+   "x": 420,
+   "y": 8380,
+   "width": 400,
+   "height": 320
+  },
+  {
+   "id": "15ca7a8bd09bceb3",
+   "type": "text",
+   "text": "### 2｜层级口径修正\n\n上轮把 `within-polity`（机构→政体）方向当反，宁朝被算成 31 个机构的子节点。已按显式包含边重推。\n\n新增 5 类被丢弃的显式包含：`administers-or-internal-of`（司礼监→密谍司）、`operational-subunit-of`（主刑司→鱼龙卫）、`unit-formation-of`（备倭军→四营）、`faction-of`（陈家→二房）、`has-site`（武庙→山门）。\n\n`隶属`/`上下级`/`从属` 一律不参与层级——否则人物会变成机构子节点。",
+   "x": 840,
+   "y": 8380,
+   "width": 400,
+   "height": 320
+  },
+  {
+   "id": "5c802f5688e5ab24",
+   "type": "text",
+   "text": "### 3｜关系语义分组 PASS（5/5）\n\n47 种 type → 6 组，颜色取 **JSON Canvas 1.0 预设 6 色槽**（1红/2橙/3黄/4绿/5青/6紫，规范刻意不定义具体值）：\n\n包含(紫实线) / 统辖(红实线) / 隶属(橙实线) / 驻地(青点线) / 合作(绿实线) / 候选存疑(黄虚线)。\n\n颜色+线型双重编码，不只靠颜色；门到图例，图例只统计本屏可见边，不是全量。实屏 0 未分类。",
+   "x": 1260,
+   "y": 8380,
+   "width": 400,
+   "height": 320
+  },
+  {
+   "id": "ea8d3a12fc297ca0",
+   "type": "text",
+   "text": "### 4｜两档权重 + 几个实测坑\n\nd=0 当前层：强调色 2px 边框 + 标题 1rem；d=1 下一层：虚线边框 + .86rem + opacity .82；未归组(wn) 不参与分级。\n\n**不用 transform:scale**——它让卡片偏离布局坐标并压小文字。\n\n坑1：图例原统计全量 82 条 → 改本屏可见。\n坑2：连线标签 18px 互相压 → 12px 且只留具体 type。\n坑3：工具栏浮层挡画布 → 可收起。",
+   "x": 1680,
+   "y": 8380,
+   "width": 400,
+   "height": 320
+  },
+  {
+   "id": "41dfd0ea6a3cf99d",
+   "type": "text",
+   "text": "### 证据与边界\n\n- 构建 `0.3.5+20261206-SIXLAYER-R1`；隔离库提交 `cd5d591`\n- `b4of4_evidence/SIXLAYER_ACCEPTANCE.json`（夹具 6 档窗口）、`SIXLAYER_REAL.json`（真实 2 层）、`30-two-tier-L1.png`\n- 回归：`B4OF4_ACCEPTANCE.json` 4/4 PASS（multiCenter -436/273 精确、spacePan 179.8/119.6）\n- 未动 291/298/293/173 正本、未采集 353/334、未重算 W、未开 GPU\n- L3–L6 只有夹具证据，**不冒充青山数据**",
+   "x": 0,
+   "y": 8740,
+   "width": 2080,
+   "height": 220
   }
  ],
  "edges": [
@@ -1140,6 +1204,48 @@
    "fromNode": "b1dae3f7751922cb",
    "fromSide": "bottom",
    "toNode": "002cebcd30744e1a",
+   "toSide": "top"
+  },
+  {
+   "id": "c23d6c916337aa2e",
+   "fromNode": "cb604b7e8c8a14ce",
+   "fromSide": "bottom",
+   "toNode": "4dacb2970aa19f55",
+   "toSide": "top"
+  },
+  {
+   "id": "844b9f46a97ed416",
+   "fromNode": "cb604b7e8c8a14ce",
+   "fromSide": "bottom",
+   "toNode": "f76f4d45b0254b71",
+   "toSide": "top"
+  },
+  {
+   "id": "9c54cbc3e92b4332",
+   "fromNode": "cb604b7e8c8a14ce",
+   "fromSide": "bottom",
+   "toNode": "15ca7a8bd09bceb3",
+   "toSide": "top"
+  },
+  {
+   "id": "4c14382e336d2720",
+   "fromNode": "cb604b7e8c8a14ce",
+   "fromSide": "bottom",
+   "toNode": "5c802f5688e5ab24",
+   "toSide": "top"
+  },
+  {
+   "id": "2f243cf8a3770a11",
+   "fromNode": "cb604b7e8c8a14ce",
+   "fromSide": "bottom",
+   "toNode": "ea8d3a12fc297ca0",
+   "toSide": "top"
+  },
+  {
+   "id": "b52879ca9004a51f",
+   "fromNode": "cb604b7e8c8a14ce",
+   "fromSide": "bottom",
+   "toNode": "41dfd0ea6a3cf99d",
    "toSide": "top"
   }
  ]
