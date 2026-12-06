@@ -40,7 +40,10 @@
       "Canceled": 13,
       "Done": 38,
       "Todo": 5
-    }
+    },
+    "workload_marker": 279,
+    "active_numeric_WD": 78,
+    "historical_markers": 201
   },
   "roots": [
     "674-2",
@@ -166,6 +169,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 41
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 35,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": 250,
+        "W_scope_legacy_status": "ESTIMATED"
       }
     },
     "674-27": {
@@ -200,6 +218,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": 250,
+        "W_scope_legacy_status": "ESTIMATED"
       }
     },
     "674-298": {
@@ -232,6 +265,94 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 35,
+        "W_round_status": "AI_ESTIMATE_AFTER_16_GRID_SCOPE_CHANGE",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_AFTER_16_GRID_SCOPE_CHANGE",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": 250,
+        "W_scope_legacy_status": "ESTIMATED",
+        "prior_workbook_estimate": {
+          "W_round": 35,
+          "D_round": 8,
+          "status": "SUPERSEDED_SCOPE_AFTER_16_GRID_DIRECTION"
+        },
+        "current_scope": {
+          "id": "AVATAR-16GRID",
+          "label": "16宫格头像方向",
+          "W_round": 35,
+          "W_range": [
+            30,
+            40
+          ],
+          "D_round": 7,
+          "D_range": [
+            6,
+            7
+          ],
+          "Z_candidate": null,
+          "Z_status": "NEEDS_USER_CALIBRATION",
+          "status": "AI_ESTIMATE_NOT_USER_CONFIRMED",
+          "note": "最新用户纠正回到16宫格；不继承已退役四头像独立造型题的Z≈130。"
+        },
+        "historical_subrounds": [
+          {
+            "id": "M03",
+            "label": "红布1/2/3色局部对照",
+            "W": 1,
+            "W_status": "USER_CALIBRATED",
+            "status": "HISTORICAL_COMPLETED",
+            "source": "674-128 comment 7266ebde-4362-40f0-b891-70d56c066049"
+          },
+          {
+            "id": "M04",
+            "label": "同一线条冷灰/烟紫灰",
+            "W": null,
+            "W_status": "NO_USER_W_VALUE",
+            "status": "HISTORICAL_COMPLETED",
+            "source": "674-298 comment 43e12c96-e295-474a-b3ca-90cd3e838428"
+          },
+          {
+            "id": "M05",
+            "label": "四材质×三档整板对照",
+            "W": 3,
+            "W_status": "USER_CALIBRATED",
+            "status": "HISTORICAL_COMPLETED",
+            "source": "674-128 comment 7266ebde-4362-40f0-b891-70d56c066049"
+          },
+          {
+            "id": "HEAD-TRANSFER-W10-R1",
+            "label": "人物与造型转移",
+            "W": 10,
+            "W_status": "USER_SPECIFIED",
+            "status": "EXECUTED_THEN_RETIRED",
+            "source": "674-298 comment 295d0f5c-dbbc-4cff-9408-5785d766b4ae"
+          },
+          {
+            "id": "HEAD-TRANSFER-W10-R2",
+            "label": "限色材质",
+            "W": 10,
+            "W_status": "USER_SPECIFIED",
+            "status": "EXECUTED_THEN_RETIRED",
+            "source": "674-298 comment 295d0f5c-dbbc-4cff-9408-5785d766b4ae"
+          },
+          {
+            "id": "HEAD-TRANSFER-W10-R3",
+            "label": "结构线",
+            "W": 10,
+            "W_status": "USER_SPECIFIED",
+            "status": "EXECUTED_THEN_RETIRED",
+            "source": "674-298 comment 295d0f5c-dbbc-4cff-9408-5785d766b4ae"
+          }
+        ]
       }
     },
     "674-128": {
@@ -264,6 +385,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 25,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": 100,
+        "W_scope_legacy_status": "ESTIMATED"
       }
     },
     "674-148": {
@@ -298,6 +434,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 2
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 25,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": 100,
+        "W_scope_legacy_status": "ESTIMATED"
       }
     },
     "674-355": {
@@ -332,6 +483,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 40,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-277": {
@@ -366,6 +532,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 2
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": 250,
+        "W_scope_legacy_status": "ESTIMATED"
       }
     },
     "674-342": {
@@ -400,6 +581,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 2
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 40,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": 250,
+        "W_scope_legacy_status": "ESTIMATED"
       }
     },
     "674-124": {
@@ -440,6 +636,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 6
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 6,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-331": {
@@ -475,6 +686,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-294": {
@@ -511,6 +737,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 2
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 20,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 5,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": 100,
+        "W_scope_legacy_status": "ESTIMATED"
       }
     },
     "674-118": {
@@ -565,6 +806,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 22
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 25,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-282": {
@@ -603,6 +859,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 2
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-216": {
@@ -645,6 +916,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 8
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-213": {
@@ -681,6 +967,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-341": {
@@ -717,6 +1014,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 16
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 45,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 9,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": 250,
+        "W_scope_legacy_status": "ESTIMATED"
       }
     },
     "674-357": {
@@ -749,6 +1061,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 25,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-156": {
@@ -794,6 +1121,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 9
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-167": {
@@ -831,6 +1169,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-77": {
@@ -872,6 +1221,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 40
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-4": {
@@ -904,6 +1264,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 35,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-359": {
@@ -939,6 +1314,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 35,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": 250,
+        "W_scope_legacy_status": "ESTIMATED"
       }
     },
     "674-172": {
@@ -975,6 +1365,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 25,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-291": {
@@ -1007,6 +1412,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-293": {
@@ -1042,6 +1462,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 3
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 25,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 6,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-330": {
@@ -1078,6 +1513,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 2
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-117": {
@@ -1112,6 +1562,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-116": {
@@ -1179,6 +1640,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 34
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 25,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-353": {
@@ -1213,6 +1689,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-347": {
@@ -1248,6 +1735,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-313": {
@@ -1287,6 +1789,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 7
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 35,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-93": {
@@ -1327,6 +1844,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 21
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 25,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-354": {
@@ -1361,6 +1893,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-356": {
@@ -1397,6 +1944,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 2
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 35,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-76": {
@@ -1436,6 +1998,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 8
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 45,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 9,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": 100,
+        "W_scope_legacy_status": "ESTIMATED"
       }
     },
     "674-289": {
@@ -1470,6 +2047,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 20,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 5,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-296": {
@@ -1504,6 +2096,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 25,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-315": {
@@ -1536,6 +2143,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 35,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-270": {
@@ -1570,6 +2192,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 2
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 35,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-303": {
@@ -1604,6 +2241,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 6,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-120": {
@@ -1636,6 +2288,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-286": {
@@ -1668,6 +2331,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 35,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-299": {
@@ -1703,6 +2381,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 25,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-304": {
@@ -1737,6 +2430,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-29": {
@@ -1769,6 +2477,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-314": {
@@ -1804,6 +2523,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 35,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-309": {
@@ -1838,6 +2572,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 15,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 5,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-115": {
@@ -1874,6 +2623,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 2
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 25,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 6,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-326": {
@@ -1909,6 +2673,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 20,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": 100,
+        "W_scope_legacy_status": "ESTIMATED"
       }
     },
     "674-81": {
@@ -1943,6 +2722,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-306": {
@@ -1978,6 +2768,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-297": {
@@ -2015,6 +2820,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 3
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-305": {
@@ -2050,6 +2870,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 25,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-332": {
@@ -2085,6 +2920,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 20,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 5,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-333": {
@@ -2120,6 +2970,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 25,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-318": {
@@ -2154,6 +3019,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 15,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 5,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-352": {
@@ -2188,6 +3068,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 15,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 4,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-106": {
@@ -2226,6 +3121,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 6
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-334": {
@@ -2268,6 +3178,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 11
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-351": {
@@ -2302,6 +3227,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 15,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 4,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-19": {
@@ -2334,6 +3274,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-348": {
@@ -2369,6 +3320,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 3
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 15,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 4,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-169": {
@@ -2406,6 +3372,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-3": {
@@ -2440,6 +3417,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 35,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-173": {
@@ -2484,6 +3476,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 12
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 15,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-105": {
@@ -2525,6 +3532,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 8
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 9,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-288": {
@@ -2557,6 +3579,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "ARCHIVED_NOT_ACTIVE",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "ARCHIVED_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-192": {
@@ -2592,6 +3625,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-324": {
@@ -2629,6 +3673,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 2
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-316": {
@@ -2661,6 +3716,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 20,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 6,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-104": {
@@ -2695,6 +3765,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 9,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-275": {
@@ -2729,6 +3814,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-280": {
@@ -2763,6 +3859,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-49": {
@@ -2795,6 +3902,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-295": {
@@ -2832,6 +3950,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-320": {
@@ -2866,6 +3999,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 35,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-321": {
@@ -2900,6 +4048,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 35,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-322": {
@@ -2934,6 +4097,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 35,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-323": {
@@ -2968,6 +4146,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 35,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-319": {
@@ -3002,6 +4195,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 35,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-2": {
@@ -3034,6 +4242,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-310": {
@@ -3066,6 +4289,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-308": {
@@ -3098,6 +4336,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 20,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-344": {
@@ -3130,6 +4383,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-329": {
@@ -3162,6 +4430,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-312": {
@@ -3194,6 +4477,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 20,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 6,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-317": {
@@ -3229,6 +4527,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 35,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-327": {
@@ -3261,6 +4574,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 25,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 6,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-278": {
@@ -3293,6 +4621,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 25,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-343": {
@@ -3325,6 +4668,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 20,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 6,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-345": {
@@ -3357,6 +4715,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 25,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-362": {
@@ -3389,6 +4762,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 20,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 6,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-302": {
@@ -3423,6 +4811,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 2
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 25,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 6,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-301": {
@@ -3455,6 +4858,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 30,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 8,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-272": {
@@ -3491,6 +4909,21 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 4
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": 25,
+        "W_round_status": "AI_ESTIMATE_FROM_128_WORKBOOK",
+        "D_round": 7,
+        "D_round_status": "AI_ESTIMATE_1_TO_10",
+        "W_basis": "典型一轮，不是总工单工作量或剩余工作量",
+        "D_basis": "多变量/依赖/判断复杂度体感候选",
+        "W_remaining": null,
+        "W_remaining_status": "NOT_MEASURED_FROM_CURRENT_EXECUTION_EVIDENCE",
+        "marker_status": "ACTIVE_NUMERIC_WD",
+        "round_inheritance": "工单内部显式轮次默认继承本单W_round/D_round；用户单独校准时以子轮值覆盖。",
+        "W_scope_legacy": null,
+        "W_scope_legacy_status": "NEEDS_SCOPE"
       }
     },
     "674-1": {
@@ -3525,6 +4958,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "ARCHIVED_NOT_ACTIVE",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "ARCHIVED_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-68": {
@@ -3557,6 +5001,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-125": {
@@ -3591,6 +5046,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-258": {
@@ -3626,6 +5092,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-96": {
@@ -3677,6 +5154,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 25
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-307": {
@@ -3709,6 +5197,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-358": {
@@ -3741,6 +5240,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-346": {
@@ -3773,6 +5283,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "ARCHIVED_NOT_ACTIVE",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "ARCHIVED_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-335": {
@@ -3807,6 +5328,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-340": {
@@ -3841,6 +5373,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-339": {
@@ -3875,6 +5418,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-338": {
@@ -3909,6 +5463,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-337": {
@@ -3943,6 +5508,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-336": {
@@ -3977,6 +5553,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-203": {
@@ -4014,6 +5601,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 2
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-328": {
@@ -4046,6 +5644,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-325": {
@@ -4082,6 +5691,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-102": {
@@ -4117,6 +5737,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-7": {
@@ -4149,6 +5780,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-94": {
@@ -4184,6 +5826,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 5
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-99": {
@@ -4218,6 +5871,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-100": {
@@ -4255,6 +5919,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 3
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-101": {
@@ -4290,6 +5965,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-38": {
@@ -4322,6 +6008,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-311": {
@@ -4354,6 +6051,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "ARCHIVED_NOT_ACTIVE",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "ARCHIVED_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-264": {
@@ -4388,6 +6096,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-300": {
@@ -4420,6 +6139,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-204": {
@@ -4455,6 +6185,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-283": {
@@ -4487,6 +6228,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-212": {
@@ -4519,6 +6271,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-85": {
@@ -4556,6 +6319,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 4
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-257": {
@@ -4591,6 +6365,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-271": {
@@ -4625,6 +6410,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-149": {
@@ -4660,6 +6456,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-64": {
@@ -4696,6 +6503,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 2
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-70": {
@@ -4728,6 +6546,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-157": {
@@ -4762,6 +6591,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-259": {
@@ -4799,6 +6639,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-290": {
@@ -4834,6 +6685,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-66": {
@@ -4868,6 +6730,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-65": {
@@ -4904,6 +6777,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 2
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-55": {
@@ -4936,6 +6820,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-57": {
@@ -4968,6 +6863,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-292": {
@@ -5002,6 +6908,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-127": {
@@ -5036,6 +6953,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-71": {
@@ -5068,6 +6996,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-218": {
@@ -5103,6 +7042,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-89": {
@@ -5141,6 +7091,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-95": {
@@ -5177,6 +7138,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-261": {
@@ -5211,6 +7183,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-268": {
@@ -5245,6 +7228,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-145": {
@@ -5279,6 +7273,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-190": {
@@ -5314,6 +7319,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-139": {
@@ -5348,6 +7364,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-112": {
@@ -5383,6 +7410,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-185": {
@@ -5418,6 +7456,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-217": {
@@ -5450,6 +7499,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-67": {
@@ -5482,6 +7542,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-82": {
@@ -5516,6 +7587,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-178": {
@@ -5552,6 +7634,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-133": {
@@ -5586,6 +7679,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-151": {
@@ -5622,6 +7726,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-56": {
@@ -5654,6 +7769,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-208": {
@@ -5689,6 +7815,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-135": {
@@ -5723,6 +7860,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-136": {
@@ -5757,6 +7905,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-197": {
@@ -5792,6 +7951,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-121": {
@@ -5824,6 +7994,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-182": {
@@ -5859,6 +8040,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-181": {
@@ -5894,6 +8086,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-107": {
@@ -5929,6 +8132,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-141": {
@@ -5963,6 +8177,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-154": {
@@ -6001,6 +8226,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 2
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-214": {
@@ -6035,6 +8271,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-284": {
@@ -6067,6 +8314,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-80": {
@@ -6101,6 +8359,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-193": {
@@ -6136,6 +8405,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-194": {
@@ -6171,6 +8451,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-210": {
@@ -6206,6 +8497,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-266": {
@@ -6240,6 +8542,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-255": {
@@ -6277,6 +8590,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-269": {
@@ -6311,6 +8635,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-119": {
@@ -6345,6 +8680,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 2
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-168": {
@@ -6382,6 +8728,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-285": {
@@ -6416,6 +8773,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-184": {
@@ -6451,6 +8819,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-51": {
@@ -6483,6 +8862,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-256": {
@@ -6520,6 +8910,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-59": {
@@ -6552,6 +8953,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-263": {
@@ -6586,6 +8998,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-287": {
@@ -6618,6 +9041,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-281": {
@@ -6653,6 +9087,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-54": {
@@ -6687,6 +9132,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-177": {
@@ -6722,6 +9178,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-179": {
@@ -6758,6 +9225,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-143": {
@@ -6792,6 +9270,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-176": {
@@ -6824,6 +9313,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-86": {
@@ -6856,6 +9356,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-140": {
@@ -6890,6 +9401,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-206": {
@@ -6925,6 +9447,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-187": {
@@ -6960,6 +9493,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-180": {
@@ -6996,6 +9540,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-72": {
@@ -7031,6 +9586,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-75": {
@@ -7063,6 +9629,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-207": {
@@ -7098,6 +9675,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-144": {
@@ -7132,6 +9720,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-188": {
@@ -7167,6 +9766,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-273": {
@@ -7201,6 +9811,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-211": {
@@ -7236,6 +9857,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-205": {
@@ -7271,6 +9903,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-191": {
@@ -7306,6 +9949,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-196": {
@@ -7341,6 +9995,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-61": {
@@ -7373,6 +10038,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-152": {
@@ -7409,6 +10085,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-195": {
@@ -7444,6 +10131,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-183": {
@@ -7480,6 +10178,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-142": {
@@ -7514,6 +10223,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-138": {
@@ -7548,6 +10268,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-252": {
@@ -7584,6 +10315,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-175": {
@@ -7616,6 +10358,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-73": {
@@ -7648,6 +10401,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-147": {
@@ -7682,6 +10446,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-58": {
@@ -7714,6 +10489,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-137": {
@@ -7748,6 +10534,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-267": {
@@ -7782,6 +10579,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-254": {
@@ -7819,6 +10627,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-155": {
@@ -7855,6 +10674,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-78": {
@@ -7889,6 +10719,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-171": {
@@ -7923,6 +10764,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-146": {
@@ -7957,6 +10809,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-279": {
@@ -7994,6 +10857,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-129": {
@@ -8028,6 +10902,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-131": {
@@ -8062,6 +10947,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-202": {
@@ -8097,6 +10993,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-50": {
@@ -8133,6 +11040,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 4
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-153": {
@@ -8168,6 +11086,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-199": {
@@ -8203,6 +11132,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-174": {
@@ -8235,6 +11175,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-79": {
@@ -8269,6 +11220,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-150": {
@@ -8304,6 +11266,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-132": {
@@ -8338,6 +11311,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-52": {
@@ -8372,6 +11356,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-200": {
@@ -8407,6 +11402,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-262": {
@@ -8439,6 +11445,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-260": {
@@ -8475,6 +11492,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 2
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-123": {
@@ -8507,6 +11535,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-134": {
@@ -8541,6 +11580,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-253": {
@@ -8576,6 +11626,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-274": {
@@ -8610,6 +11671,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-74": {
@@ -8642,6 +11714,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-231": {
@@ -8674,6 +11757,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-189": {
@@ -8709,6 +11803,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-265": {
@@ -8743,6 +11848,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-186": {
@@ -8778,6 +11894,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-201": {
@@ -8813,6 +11940,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-113": {
@@ -8847,6 +11985,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-62": {
@@ -8879,6 +12028,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-198": {
@@ -8914,6 +12074,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-209": {
@@ -8949,6 +12120,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-215": {
@@ -8983,6 +12165,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-170": {
@@ -9020,6 +12213,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-130": {
@@ -9054,6 +12258,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-60": {
@@ -9086,6 +12301,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-53": {
@@ -9120,6 +12346,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-91": {
@@ -9155,6 +12392,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-87": {
@@ -9193,6 +12441,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 3
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-114": {
@@ -9227,6 +12486,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-110": {
@@ -9263,6 +12533,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-98": {
@@ -9299,6 +12580,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-109": {
@@ -9333,6 +12625,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-97": {
@@ -9369,6 +12672,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-90": {
@@ -9404,6 +12718,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-126": {
@@ -9438,6 +12763,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-88": {
@@ -9477,6 +12813,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 2
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-83": {
@@ -9511,6 +12858,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-219": {
@@ -9546,6 +12904,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-69": {
@@ -9581,6 +12950,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-108": {
@@ -9616,6 +12996,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-84": {
@@ -9655,6 +13046,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 32
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-122": {
@@ -9687,6 +13089,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-111": {
@@ -9722,6 +13135,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-92": {
@@ -9754,6 +13178,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-63": {
@@ -9790,6 +13225,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 6
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     },
     "674-103": {
@@ -9824,6 +13270,17 @@
         "branch_Z_status": "ESTIMATED_NONADDITIVE",
         "native_estimate": null,
         "subtree_nodes": 1
+      },
+      "workload": {
+        "version": "128-WD-ROUND-COVERAGE-v0.2",
+        "W_round": null,
+        "W_round_status": "HISTORICAL_NO_ACTIVE_ROUND",
+        "D_round": null,
+        "D_round_status": "NOT_APPLICABLE_UNLESS_REOPENED",
+        "W_remaining": 0,
+        "W_remaining_status": "NO_ACTIVE_WORK_IN_THIS_ISSUE",
+        "marker_status": "HISTORICAL_MARKED",
+        "note": "历史/归档标识不表示原任务总工作量为0。"
       }
     }
   },
@@ -9870,13 +13327,21 @@
         "pass": true
       }
     ],
-    "execution": "Live Linear metadata + JS reference checks; not local host"
+    "execution": "Live Linear metadata + JS reference checks; not local host",
+    "workload_marker_coverage": {
+      "total": 279,
+      "marked": 279,
+      "active_numeric_WD": 78,
+      "historical": 201,
+      "rounds_with_WD": 5,
+      "status": "PASS_DERIVED_INDEX"
+    }
   },
   "scale": {
     "authority": "674-128",
     "version": "128-Z-ANCHOR-CANDIDATE-v0.1",
-    "status": "PROVISIONAL_NOT_USER_CALIBRATED",
-    "rule": "Z粗粒度体感锚点，标题候选非逐单正文审计；已知12单按现有语境估计。W/D未知不编造。层体量表示分布而非数学加总。",
+    "status": "Z_PROVISIONAL_WD_ACTIVE_NUMERIC_FULL_MARKER_COVERAGE",
+    "rule": "Z为问题本身体量候选；W_round为一个典型、可独立验收轮次的工作体感估值，不等于总工单W、剩余W、图片数或耗时；D_round为1-10难度候选。活跃78单按128校准工作簿标数，201历史/归档节点标记无活动轮次，不用0冒充总工作量。工单内显式子轮默认继承本单W_round/D_round，用户单独校准时以子轮覆盖。M管理、C端容量、I重要性、L层级、V视野分别记录。父子/共享工作不加总。",
     "bands": {
       "5": "微动作",
       "15": "小操作",
@@ -9891,7 +13356,7 @@
         "count": 85,
         "active": 36,
         "z_marked": 85,
-        "w_marked": 8,
+        "w_marked": 36,
         "bands": {
           "40": 2,
           "100": 59,
@@ -9902,13 +13367,17 @@
         "typical_Z": 100,
         "max_Z": 850,
         "layer_aggregate_Z": null,
-        "layer_aggregate_reason": "同层节点跨独立问题，不进行数学加总"
+        "layer_aggregate_reason": "同层节点跨独立问题，不进行数学加总",
+        "d_marked": 36,
+        "w_marker_coverage": 85,
+        "d_marker_coverage": 85,
+        "historical_marker_count": 49
       },
       "2": {
         "count": 97,
         "active": 27,
         "z_marked": 97,
-        "w_marked": 2,
+        "w_marked": 27,
         "bands": {
           "40": 4,
           "100": 80,
@@ -9918,13 +13387,17 @@
         "typical_Z": 100,
         "max_Z": 600,
         "layer_aggregate_Z": null,
-        "layer_aggregate_reason": "同层节点跨独立问题，不进行数学加总"
+        "layer_aggregate_reason": "同层节点跨独立问题，不进行数学加总",
+        "d_marked": 27,
+        "w_marker_coverage": 97,
+        "d_marker_coverage": 97,
+        "historical_marker_count": 70
       },
       "3": {
         "count": 66,
         "active": 12,
         "z_marked": 66,
-        "w_marked": 2,
+        "w_marked": 12,
         "bands": {
           "40": 2,
           "100": 53,
@@ -9934,13 +13407,17 @@
         "typical_Z": 100,
         "max_Z": 600,
         "layer_aggregate_Z": null,
-        "layer_aggregate_reason": "同层节点跨独立问题，不进行数学加总"
+        "layer_aggregate_reason": "同层节点跨独立问题，不进行数学加总",
+        "d_marked": 12,
+        "w_marker_coverage": 66,
+        "d_marker_coverage": 66,
+        "historical_marker_count": 54
       },
       "4": {
         "count": 19,
         "active": 2,
         "z_marked": 19,
-        "w_marked": 0,
+        "w_marked": 2,
         "bands": {
           "40": 1,
           "100": 15,
@@ -9950,13 +13427,17 @@
         "typical_Z": 100,
         "max_Z": 600,
         "layer_aggregate_Z": null,
-        "layer_aggregate_reason": "同层节点跨独立问题，不进行数学加总"
+        "layer_aggregate_reason": "同层节点跨独立问题，不进行数学加总",
+        "d_marked": 2,
+        "w_marker_coverage": 19,
+        "d_marker_coverage": 19,
+        "historical_marker_count": 17
       },
       "5": {
         "count": 11,
         "active": 1,
         "z_marked": 11,
-        "w_marked": 0,
+        "w_marked": 1,
         "bands": {
           "100": 10,
           "600": 1
@@ -9964,7 +13445,11 @@
         "typical_Z": 100,
         "max_Z": 600,
         "layer_aggregate_Z": null,
-        "layer_aggregate_reason": "同层节点跨独立问题，不进行数学加总"
+        "layer_aggregate_reason": "同层节点跨独立问题，不进行数学加总",
+        "d_marked": 1,
+        "w_marker_coverage": 11,
+        "d_marker_coverage": 11,
+        "historical_marker_count": 10
       },
       "6": {
         "count": 1,
@@ -9977,7 +13462,11 @@
         "typical_Z": 40,
         "max_Z": 40,
         "layer_aggregate_Z": null,
-        "layer_aggregate_reason": "同层节点跨独立问题，不进行数学加总"
+        "layer_aggregate_reason": "同层节点跨独立问题，不进行数学加总",
+        "d_marked": 0,
+        "w_marker_coverage": 1,
+        "d_marker_coverage": 1,
+        "historical_marker_count": 1
       }
     },
     "workspace": {
@@ -9994,74 +13483,76 @@
       "supervise_read": 13,
       "rework": 10,
       "summarize": 4,
-      "full_cycle": 48
+      "full_cycle": 48,
+      "status": "USER_CALIBRATED_V02",
+      "note": "完整轮次管理闭环48为独立综合锚点，覆盖旧30–40；不得与各动作简单相加，也不得与项目W相加。"
     },
     "pilot": {
       "status": "PARTIAL_EVIDENCE_BACKFILL",
       "issue_298": {
         "source": "https://linear.app/674/issue/674-298",
         "Z_candidate": 600,
-        "scope": "母单角色库治理，HEAD-DRAW-01仅当前子研究",
-        "subtree": {
-          "id": "HEAD-DRAW-01",
-          "Z_candidate": 100,
-          "W_candidate": 40,
-          "D_candidate": "高：限色/作者画法迁移",
-          "children": [
-            {
-              "id": "L1",
-              "title": "形与身份",
-              "Z_candidate": 15,
-              "status": "同人身份可辨，不代表画风通过"
-            },
-            {
-              "id": "L2",
-              "title": "严格限色",
-              "Z_candidate": 40,
-              "status": "待固定真实色卡样本核验"
-            },
-            {
-              "id": "L3",
-              "title": "材质取舍",
-              "Z_candidate": 40,
-              "status": "M03/M05局部候选，不是严格限色通过"
-            },
-            {
-              "id": "L4",
-              "title": "手绘动画线",
-              "Z_candidate": 40,
-              "status": "M04不采纳借色；起压收待验"
-            }
-          ]
-        },
-        "evidence": [
+        "current_scope": "16宫格头像方向",
+        "current_scope_W_round": 35,
+        "current_scope_D_round": 7,
+        "current_scope_status": "AI_ESTIMATE_NOT_USER_CONFIRMED",
+        "retired_scope": "四头像2×2独立画法研究/HEAD-TRANSFER-W10",
+        "retired_Z_candidate": 130,
+        "retired_Z_transfer": "PROHIBITED",
+        "historical_subrounds": [
           {
             "id": "M03",
-            "reported_imagegen_calls": 2,
-            "W_candidate": 15,
-            "result": "暂选主面+深折，未证反光临界",
-            "url": "https://linear.app/674/issue/674-298#comment-b48bd562-9637-4d33-b7fc-b748a62dcaec"
+            "label": "红布1/2/3色局部对照",
+            "W": 1,
+            "W_status": "USER_CALIBRATED",
+            "status": "HISTORICAL_COMPLETED",
+            "source": "674-128 comment 7266ebde-4362-40f0-b891-70d56c066049"
           },
           {
             "id": "M04",
-            "reported_imagegen_calls": 1,
-            "W_candidate": 15,
-            "result": "保留原冷灰，借色未增益",
-            "url": "https://linear.app/674/issue/674-298#comment-43e12c96-e295-474a-b3ca-90cd3e838428"
+            "label": "同一线条冷灰/烟紫灰",
+            "W": null,
+            "W_status": "NO_USER_W_VALUE",
+            "status": "HISTORICAL_COMPLETED",
+            "source": "674-298 comment 43e12c96-e295-474a-b3ca-90cd3e838428"
           },
           {
             "id": "M05",
-            "reported_imagegen_calls": 2,
-            "W_candidate": 40,
-            "result": "四材质三档，未证严格限色",
-            "url": "https://linear.app/674/issue/674-298#comment-8ef4e566-6390-4041-b0ed-055029a780aa"
+            "label": "四材质×三档整板对照",
+            "W": 3,
+            "W_status": "USER_CALIBRATED",
+            "status": "HISTORICAL_COMPLETED",
+            "source": "674-128 comment 7266ebde-4362-40f0-b891-70d56c066049"
+          },
+          {
+            "id": "HEAD-TRANSFER-W10-R1",
+            "label": "人物与造型转移",
+            "W": 10,
+            "W_status": "USER_SPECIFIED",
+            "status": "EXECUTED_THEN_RETIRED",
+            "source": "674-298 comment 295d0f5c-dbbc-4cff-9408-5785d766b4ae"
+          },
+          {
+            "id": "HEAD-TRANSFER-W10-R2",
+            "label": "限色材质",
+            "W": 10,
+            "W_status": "USER_SPECIFIED",
+            "status": "EXECUTED_THEN_RETIRED",
+            "source": "674-298 comment 295d0f5c-dbbc-4cff-9408-5785d766b4ae"
+          },
+          {
+            "id": "HEAD-TRANSFER-W10-R3",
+            "label": "结构线",
+            "W": 10,
+            "W_status": "USER_SPECIFIED",
+            "status": "EXECUTED_THEN_RETIRED",
+            "source": "674-298 comment 295d0f5c-dbbc-4cff-9408-5785d766b4ae"
           }
         ],
         "M_actual": null,
-        "M_reference": 48,
         "C_run": null,
         "C_hour": null,
-        "limitation": "读回Linear执行端记录，未独立打开原图，不将历史运行计本轮生产。W/Z为本轮候选，未相加。"
+        "limitation": "四头像R1-R3真实产物保留历史；后续用户纠正取消该研究方向。16宫格为新方向，Z待校准，W/D仅AI候选。"
       },
       "issue_148": {
         "source": "https://linear.app/674/issue/674-148",
@@ -10074,8 +13565,126 @@
         "M_actual": null,
         "C_run": null,
         "C_hour": null,
-        "limitation": "远端本会话工具执行，不等于Windows或五端容量实测"
+        "limitation": "远端本会话工具执行，不等于Windows或五端容量实测",
+        "workload_rounds": "R1-R5 each carry independent W/D estimates; see top-level workload_rounds",
+        "workload_marker_coverage": "279/279",
+        "active_numeric_WD": "78/78",
+        "historical_marker": "201/201"
+      },
+      "issue_277": {
+        "source": "https://linear.app/674/issue/674-277",
+        "current_scope": "16宫格头像问题树",
+        "current_Z_candidate": null,
+        "current_Z_status": "NEEDS_USER_CALIBRATION",
+        "prior_four_avatar_Z_candidate": 130,
+        "prior_four_avatar_status": "RETIRED_BY_LATEST_USER_CORRECTION",
+        "rule": "旧Z不转给16宫格新问题；W/D引用128，不接管298业务证据。"
       }
+    },
+    "workload_version": "128-WD-ROUND-COVERAGE-v0.2",
+    "legacy_scope_estimate_count": 12,
+    "active_workload_estimate_count": 78,
+    "workload_coverage": {
+      "total_nodes": 279,
+      "marker_nodes": 279,
+      "marker_coverage": "279/279",
+      "active_nodes": 78,
+      "active_numeric_WD": 78,
+      "active_numeric_coverage": "78/78",
+      "historical_nodes": 201,
+      "historical_marker_nodes": 201,
+      "archived_included": 4,
+      "historical_rule": "W/轮=历史或归档；D=不适用；不代表原任务总W为0",
+      "source": "674-128_无向量尺表_校准V0.1.xlsx / 78张工单 / 典型一轮W与D（AI候选）",
+      "confidence": "AI_INITIAL_ESTIMATE_NOT_USER_CONFIRMED"
+    },
+    "endpoint_capacity": {
+      "status": "NOT_MEASURED_0_OF_5",
+      "endpoints": [
+        {
+          "name": "网页定时任务",
+          "candidate_start_W": 20,
+          "stable_single_W": null,
+          "max_stable_W": null,
+          "hourly_effective_W": null,
+          "status": "CANDIDATE_NOT_MEASURED"
+        },
+        {
+          "name": "Chat",
+          "candidate_start_W": 25,
+          "stable_single_W": null,
+          "max_stable_W": null,
+          "hourly_effective_W": null,
+          "status": "CANDIDATE_NOT_MEASURED"
+        },
+        {
+          "name": "Work",
+          "candidate_start_W": 35,
+          "stable_single_W": null,
+          "max_stable_W": null,
+          "hourly_effective_W": null,
+          "status": "CANDIDATE_NOT_MEASURED"
+        },
+        {
+          "name": "Codex",
+          "candidate_start_W": 35,
+          "stable_single_W": null,
+          "max_stable_W": null,
+          "hourly_effective_W": null,
+          "status": "CANDIDATE_NOT_MEASURED"
+        },
+        {
+          "name": "本地生图",
+          "candidate_start_W": 35,
+          "stable_single_W": null,
+          "max_stable_W": null,
+          "hourly_effective_W": null,
+          "status": "CANDIDATE_NOT_MEASURED"
+        }
+      ],
+      "note": "起测候选来自旧工作簿，不是稳定容量、最大容量或实测吞吐。"
     }
-  }
+  },
+  "workload_rounds": [
+    {
+      "id": "R1",
+      "name": "真实树结构盘点",
+      "W_estimate": 30,
+      "D_estimate": 6,
+      "status": "PASS_REUSED_LIVE_EVIDENCE",
+      "basis": "Linear全量279张；85根/194父子边/6层；缺父0/循环0。W/D为AI体感估值，非实测。"
+    },
+    {
+      "id": "R2",
+      "name": "全节点W/D体量标记",
+      "W_estimate": 100,
+      "D_estimate": 8,
+      "status": "PASS_REMOTE_DATA_COVERAGE",
+      "basis": "78个非归档活跃节点逐单W/轮与D有数；201个历史/归档节点明确标记无活动轮次。"
+    },
+    {
+      "id": "R3",
+      "name": "原文字树与查询器显示接入",
+      "W_estimate": 35,
+      "D_estimate": 8,
+      "status": "PASS_REMOTE_RENDERER",
+      "basis": "沿用既有issue-vision.mjs；每个节点显示Z、W/轮、D、状态；未更改parentId。"
+    },
+    {
+      "id": "R4",
+      "name": "真实样本回填与五端容量映射",
+      "W_estimate": 45,
+      "D_estimate": 9,
+      "status": "PARTIAL_WAIT_RUNTIME_CAPACITY",
+      "basis": "298历史R1-R3每轮W=10，M03=1/M05=3；非图像27典型轮W≈30/D≈7。M实际日志缺，五端容量实测0/5。"
+    },
+    {
+      "id": "R5",
+      "name": "全覆盖审计与远端读回",
+      "W_estimate": 30,
+      "D_estimate": 7,
+      "status": "PASS_REMOTE_READBACK_WAIT_LOCAL_HOST",
+      "basis": "279/279节点有W状态标识；78/78活跃节点有数值W/D；五轮均有W/D；Windows本机CLI/Canvas/折叠彩色宿主仍待实机。"
+    }
+  ]
 }
