@@ -9898,7 +9898,11 @@
           "250": 8,
           "600": 14,
           "850": 2
-        }
+        },
+        "typical_Z": 100,
+        "max_Z": 850,
+        "layer_aggregate_Z": null,
+        "layer_aggregate_reason": "同层节点跨独立问题，不进行数学加总"
       },
       "2": {
         "count": 97,
@@ -9910,7 +9914,11 @@
           "100": 80,
           "250": 8,
           "600": 5
-        }
+        },
+        "typical_Z": 100,
+        "max_Z": 600,
+        "layer_aggregate_Z": null,
+        "layer_aggregate_reason": "同层节点跨独立问题，不进行数学加总"
       },
       "3": {
         "count": 66,
@@ -9922,7 +9930,11 @@
           "100": 53,
           "250": 9,
           "600": 2
-        }
+        },
+        "typical_Z": 100,
+        "max_Z": 600,
+        "layer_aggregate_Z": null,
+        "layer_aggregate_reason": "同层节点跨独立问题，不进行数学加总"
       },
       "4": {
         "count": 19,
@@ -9934,7 +9946,11 @@
           "100": 15,
           "250": 2,
           "600": 1
-        }
+        },
+        "typical_Z": 100,
+        "max_Z": 600,
+        "layer_aggregate_Z": null,
+        "layer_aggregate_reason": "同层节点跨独立问题，不进行数学加总"
       },
       "5": {
         "count": 11,
@@ -9944,7 +9960,11 @@
         "bands": {
           "100": 10,
           "600": 1
-        }
+        },
+        "typical_Z": 100,
+        "max_Z": 600,
+        "layer_aggregate_Z": null,
+        "layer_aggregate_reason": "同层节点跨独立问题，不进行数学加总"
       },
       "6": {
         "count": 1,
@@ -9953,7 +9973,11 @@
         "w_marked": 0,
         "bands": {
           "40": 1
-        }
+        },
+        "typical_Z": 40,
+        "max_Z": 40,
+        "layer_aggregate_Z": null,
+        "layer_aggregate_reason": "同层节点跨独立问题，不进行数学加总"
       }
     },
     "workspace": {
@@ -9971,6 +9995,87 @@
       "rework": 10,
       "summarize": 4,
       "full_cycle": 48
+    },
+    "pilot": {
+      "status": "PARTIAL_EVIDENCE_BACKFILL",
+      "issue_298": {
+        "source": "https://linear.app/674/issue/674-298",
+        "Z_candidate": 600,
+        "scope": "母单角色库治理，HEAD-DRAW-01仅当前子研究",
+        "subtree": {
+          "id": "HEAD-DRAW-01",
+          "Z_candidate": 100,
+          "W_candidate": 40,
+          "D_candidate": "高：限色/作者画法迁移",
+          "children": [
+            {
+              "id": "L1",
+              "title": "形与身份",
+              "Z_candidate": 15,
+              "status": "同人身份可辨，不代表画风通过"
+            },
+            {
+              "id": "L2",
+              "title": "严格限色",
+              "Z_candidate": 40,
+              "status": "待固定真实色卡样本核验"
+            },
+            {
+              "id": "L3",
+              "title": "材质取舍",
+              "Z_candidate": 40,
+              "status": "M03/M05局部候选，不是严格限色通过"
+            },
+            {
+              "id": "L4",
+              "title": "手绘动画线",
+              "Z_candidate": 40,
+              "status": "M04不采纳借色；起压收待验"
+            }
+          ]
+        },
+        "evidence": [
+          {
+            "id": "M03",
+            "reported_imagegen_calls": 2,
+            "W_candidate": 15,
+            "result": "暂选主面+深折，未证反光临界",
+            "url": "https://linear.app/674/issue/674-298#comment-b48bd562-9637-4d33-b7fc-b748a62dcaec"
+          },
+          {
+            "id": "M04",
+            "reported_imagegen_calls": 1,
+            "W_candidate": 15,
+            "result": "保留原冷灰，借色未增益",
+            "url": "https://linear.app/674/issue/674-298#comment-43e12c96-e295-474a-b3ca-90cd3e838428"
+          },
+          {
+            "id": "M05",
+            "reported_imagegen_calls": 2,
+            "W_candidate": 40,
+            "result": "四材质三档，未证严格限色",
+            "url": "https://linear.app/674/issue/674-298#comment-8ef4e566-6390-4041-b0ed-055029a780aa"
+          }
+        ],
+        "M_actual": null,
+        "M_reference": 48,
+        "C_run": null,
+        "C_hour": null,
+        "limitation": "读回Linear执行端记录，未独立打开原图，不将历史运行计本轮生产。W/Z为本轮候选，未相加。"
+      },
+      "issue_148": {
+        "source": "https://linear.app/674/issue/674-148",
+        "Z_candidate": 600,
+        "task": "逐层体量索引及文字树远端接入",
+        "W_candidate": 40,
+        "D_candidate": "中：结构迁移/兼容",
+        "actual_outputs": 4,
+        "readback": "4个GitHub原文件逐字回读",
+        "M_actual": null,
+        "C_run": null,
+        "C_hour": null,
+        "limitation": "远端本会话工具执行，不等于Windows或五端容量实测"
+      }
     }
   }
 }
