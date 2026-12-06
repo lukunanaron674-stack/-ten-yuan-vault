@@ -620,6 +620,219 @@
    "width": 2080,
    "height": 180,
    "color": "4"
+  },
+  {
+   "id": "view-head",
+   "type": "text",
+   "x": 0,
+   "y": 5250,
+   "width": 2080,
+   "height": 110,
+   "color": "5",
+   "text": "## ⑨ 六层视野｜STAGING（342 工单·2026-12-02）\n\n不是六张画布/六层平铺，是随当前层 k 移动的可见窗口；本分区为需求与设计登记，非本地 PASS。"
+  },
+  {
+   "id": "view-window",
+   "type": "text",
+   "x": 0,
+   "y": 5380,
+   "width": 480,
+   "height": 380,
+   "color": "6",
+   "text": "### 窗口规则\n\n`visible_depth = min(k+2, 6)`\n\n| k | 可见 |\n|---|---|\n| L1 | L1–L3 |\n| L2 | L2–L4 |\n| L3 | L3–L5 |\n| L4 | L4–L6 |\n| L5 | L5–L6 |\n| L6 | L6 |\n\n超窗真实关系只留可跳转边界提示。"
+  },
+  {
+   "id": "view-weight",
+   "type": "text",
+   "x": 560,
+   "y": 5380,
+   "width": 480,
+   "height": 380,
+   "color": "3",
+   "text": "### 三级权重（离散语义缩放）\n\n- **d=0 当前层**：多个体量中心，主中心最强、主角略大\n- **d=1 下一层**：次级局部展开，可折叠\n- **d=2 再下一层**：最弱，默认可视可折叠\n- **d>2 超窗**：不做完整节点，仅边界代理跳转\n\n同层多中心等权，不把别层中心与当前层并列。"
+  },
+  {
+   "id": "view-sep",
+   "type": "text",
+   "x": 1120,
+   "y": 5380,
+   "width": 480,
+   "height": 380,
+   "color": "1",
+   "text": "### 三维度严格分离（用户明令）\n\n1. **包含深度** L1–L6：来自 291 真实包含关系\n2. **关系跳数**：一跳默认、二跳按需，与深度无关\n3. **人物主次**：场景内职责（主要/次要/未定），≠ 全局主角等级\n\n禁止因关系线或角色等级把人物自动变成地理/组织包含子节点。"
+  },
+  {
+   "id": "view-state",
+   "type": "text",
+   "x": 1680,
+   "y": 5380,
+   "width": 480,
+   "height": 380,
+   "color": "4",
+   "text": "### 状态模型 + NX\n\n独立保存、不改 291 事实层级：\n- `focus_scope` 当前作用域\n- `active_depth` 当前层 k\n- `visible_depth` 派生 = min(k+2,6)\n- `layout_state` 每层坐标/缩放/展开/自由拖动\n\n可见节点 = f(唯一事实源, k, 窗口, 展开集, 跳数)。\n\n**NX**：隔离 companion 实现派生函数+三级权重，A1–A11 实屏验收。未实测=WAIT_LOCAL_UI。"
+  },
+  {
+   "id": "4793e15e2dfab5f9",
+   "type": "text",
+   "text": "## ⑩ 342 TY-COLOR-01 关系视图｜Canvas 落地（2026-12-05）\n\n**STAGING · NON_AUTHORITATIVE · UNREVIEWED · WAIT_LOCAL_UI**\n\n本分区只登记本轮实际动作与结论，不改 291/298/293/173 正本，不写正式 Vault。\n",
+   "x": 0,
+   "y": 5900,
+   "width": 2080,
+   "height": 110
+  },
+  {
+   "id": "402b3e250f714ddf",
+   "type": "text",
+   "text": "### 根因｜UI 门不是指针失败，是目标缺失\n\n上一轮 B342 回执把状态记为 `WAIT_NATIVE_POINTER / WAIT_TARGET_VIEW`，实测打开的是「人物索引」Markdown 页。\n\n真实根因：**TY-COLOR-01 从来没有产出过 `.canvas` 文件**。隔离目录里只有 `relation-weaver-projection.staging.json`。目标 Canvas 不存在，指针门当然打不开。\n\n本轮动作：把该投影落成真实 JSON Canvas 1.0 文件，并注册为隔离 vault 的 active leaf。",
+   "x": 0,
+   "y": 6050,
+   "width": 400,
+   "height": 560
+  },
+  {
+   "id": "e6841262dfc0ac2f",
+   "type": "text",
+   "text": "### 本轮实际产出\n\n- 生成器 `build-ty-color-canvas.mjs`\n- 画布 `rw-test-vault-isolated/674-342-canvas-test/B342-TY-COLOR-01_关系视图_STAGING.canvas`\n  SHA-256 `16ce6751af865c87ece788eab1b55797e230d7750848fc0217b9c279bcd2bbac`\n- id 映射 `ty-color-canvas-idmap.json`\n  SHA-256 `fb24dcb314c70f993cf3ed55dc0bdc4c4e3806b0dbf908d6cbf1c1aa3387799b`\n- 结构：11 节点 / 12 有向边 / 10 实体 + 1 说明卡\n- 隔离 workspace 新增 leaf `342tyc0105a01` 并设为 active（改前已备份）",
+   "x": 420,
+   "y": 6050,
+   "width": 400,
+   "height": 560
+  },
+  {
+   "id": "633093dec6be8468",
+   "type": "text",
+   "text": "### 结构验收（脚本可复跑）\n\n自建校验：0 重叠 / 0 悬空边 / 0 自环 / 0 非 10 倍数坐标 / 实体 ID 与 label 全部守恒。\n\n官方排版 Skill 独立复核\n`obsidian-canvas-layout/scripts/layout.py --audit-only`\n→ `cardOverlaps=[] crossCenterEdges=[] groupOverlaps=[]`\n\n`ungroupedNodes` 属预期：本画布是单中心 hub 布局，未使用 group。",
+   "x": 840,
+   "y": 6050,
+   "width": 400,
+   "height": 560
+  },
+  {
+   "id": "d1730f42b936b011",
+   "type": "text",
+   "text": "### 颜色边界（硬）\n\n**全部 UNMAPPED，零 hex。**\n\n青山 QSLAB 样本不适用黎黎隆 P00 五色。节点与边均不写 `color` 字段，卡面显式标注「颜色映射：UNMAPPED」。\n\n十元字段只有 QSP-0010 小满带 `X并Z / N`，证据等级 `AUTHORIZED_WHAT_IF`，不进 Canon；其余全 UNKNOWN。",
+   "x": 1260,
+   "y": 6050,
+   "width": 400,
+   "height": 560
+  },
+  {
+   "id": "86bb80d5624d7a99",
+   "type": "text",
+   "text": "### 下一动作（唯一）\n\nObsidian 当前未运行。workspace 已把目标 Canvas 设为 active leaf。\n\n在已授权的 `rw-test-vault-isolated` 窗口启动 Obsidian → 直接落在该 Canvas → 执行\n**打开 → 保存 → 关闭 → 重开 → 读回**。\n\n未做这一步之前，UI 状态一律 `WAIT_LOCAL_UI`，不得记实屏 PASS。不操作系统安全提示。",
+   "x": 1680,
+   "y": 6050,
+   "width": 400,
+   "height": 560
+  },
+  {
+   "id": "aa4ef8196dbd047b",
+   "type": "text",
+   "text": "## ⑪ 342 接管续验｜UI 闭环 PASS × GitHub 归档缺口（2026-12-05）\n\n**STAGING · NON_AUTHORITATIVE · UNREVIEWED · ARCHIVE_WAIT_GITHUB_WRITE**\n\n只登记本轮实际动作；不重跑已通过测试，不改 291/298/293/173 正本。\n",
+   "x": 0,
+   "y": 6750,
+   "width": 2080,
+   "height": 110
+  },
+  {
+   "id": "4988cc483f9773a6",
+   "type": "text",
+   "text": "### 继承核对｜5/6 SHA 一致\n\n生成器 `44ac5ff6…`、idmap `fb24dcb3…`、canvas `e3ffc946…`、UI 回执 `72512e7f…`、实屏 `d3a778c6…` 全部一致。\n\nreceipt 实测 `dac910b0…` ≠ 评论旧记 `eb74c5de…`：上轮补正生成器 SHA 后重写文件，评论沿用旧值。非损坏，以磁盘为准。",
+   "x": 0,
+   "y": 6900,
+   "width": 400,
+   "height": 560
+  },
+  {
+   "id": "bd800828718ffb8e",
+   "type": "text",
+   "text": "### REOPEN：PARTIAL → PASS\n\n根因：短生命周期 shell 的子进程被回收，非 crashpad 噪声。\n\n修复：detached process 启动 `obsidian://open?vault=rw-test-vault-isolated`，pid 34480，1s 内 4 进程稳定。\n\n结构证据：窗口标题命中目标 Canvas，hwnd 920378（674-77 结构优先）。",
+   "x": 420,
+   "y": 6900,
+   "width": 400,
+   "height": 560
+  },
+  {
+   "id": "66aaa23f223a171d",
+   "type": "text",
+   "text": "### 结构回读\n\ncanvas SHA `e3ffc946…` 与原生保存一致；11 节点 / 12 边；实体 ID 零缺失；零着色；目标 leaf `342tyc0105a01` 仍在。\n\n实屏 `B342_OBSIDIAN_REOPEN_R2` SHA `4a9738d6…`，面包屑与边标签可见，无安全提示。\n\n整体验收 `OPEN/SAVE/CLOSE/REOPEN/READBACK ALL PASS`。",
+   "x": 840,
+   "y": 6900,
+   "width": 400,
+   "height": 560
+  },
+  {
+   "id": "32ab2cf57f75583b",
+   "type": "text",
+   "text": "### GitHub 归档｜WAIT_GITHUB_WRITE\n\n代码搜索 0 命中、无 342 分支 —— 从未归档。\n\n建分支与提交均 403（集成 token 只读）。已备本地包 `B342-TY-COLOR-01-GITHUB-ARCHIVE/`（manifest `3dec2df2…`、一键脚本 `106273da…`）。\n\nNX：给集成写权限，或在写凭证 clone 跑 `commit_archive.sh` 后 push 开 PR。",
+   "x": 1260,
+   "y": 6900,
+   "width": 400,
+   "height": 560
+  },
+  {
+   "id": "ee4377a5d15faf93",
+   "type": "text",
+   "text": "### 观察项（非 FAIL）\n\n`workspace.json` 落盘 active = `f77290581e12bef2`（my-char-view），但实屏窗口标题命中目标 Canvas。按 77 以标题树为实屏真相，记 `OBSERVED_ACTIVE_DRIFT`。\n\nUIA `CUIAutomation8` 本机未注册（0x80040154），结构走 Win32 标题树 + JSON 读回，UIA 标 UNKNOWN。",
+   "x": 1680,
+   "y": 6900,
+   "width": 400,
+   "height": 560
+  },
+  {
+   "id": "b1dae3f7751922cb",
+   "type": "text",
+   "text": "## ⑫ 342｜B 界面 4/4 实屏通过（B-UI-4OF4-R1）\n\n2026-12-06｜构建 `0.3.5+20261206-B4OF4R2`｜同一青山隔离样本 `qingshan-r24-w-readonly-sample`｜四项逐条 PASS，证据 10 张实屏图 + `B4OF4_ACCEPTANCE.json`。",
+   "x": 0,
+   "y": 7610,
+   "width": 3400,
+   "height": 150,
+   "color": "6"
+  },
+  {
+   "id": "d1c885af8179b739",
+   "type": "text",
+   "text": "### 真实缺口：V3 没接父子关系\n\n青山样本 `structuralParentId` 全空，V3 画布空白。不是青山没资料（角色见 353、体量树见 334）。\n\n只用已核 **32 条 within-polity** 边投影「政体 → 机构」两层；没父级的保留未归组，不拿 W 猜层级。结果 L1=2（宁朝/景朝）、L2=31。",
+   "x": 0,
+   "y": 7760,
+   "width": 400,
+   "height": 300
+  },
+  {
+   "id": "d6df01307c750e3f",
+   "type": "text",
+   "text": "### 1｜两层 PASS\n\n总览 → 宁朝「以此聚焦」→ L2（同屏只摆它自己的 5 个下属机构）→ 返回。\n\n层级回到 L1、焦点/中心/缩放/滚动全部还原，屏上最大层级=2，**无第三层**。\n\n修法：drill 原先把 `activeLevel` 设成节点自身层级，根节点点了等于没进；改为进入「下一层」，且下层无节点时不进入。",
+   "x": 420,
+   "y": 7760,
+   "width": 400,
+   "height": 300
+  },
+  {
+   "id": "86bff5f3a7189f31",
+   "type": "text",
+   "text": "### 2｜多中心 PASS\n\n同屏宁朝 + 景朝，向外拖宁朝：位移 -633/+396 画布像素（= -240/+150 屏幕 ÷ zoom），景朝位移 **0/0**。\n\n12 条边 0 脱靶，端点全部落在正确卡片/代理中心。\n\n修法：拖动时冻结可见节点集合，禁止每帧重算 `visibleEntities`，否则布局归属会被重建、别的组被抢成员。",
+   "x": 840,
+   "y": 7760,
+   "width": 400,
+   "height": 300
+  },
+  {
+   "id": "a330fa30457ad621",
+   "type": "text",
+   "text": "### 3｜空格平移 PASS\n\n按空格后画布进入 pan 就绪态，拖空白 180×120：滚动量 179.8×119.6，**所有节点坐标逐字节不变**，12 条边完全一致。\n\n原有实现已在 0.3.4，本轮实测确认，只补了焦点获取路径。",
+   "x": 1260,
+   "y": 7760,
+   "width": 400,
+   "height": 300
+  },
+  {
+   "id": "002cebcd30744e1a",
+   "type": "text",
+   "text": "### 4｜分组框 PASS\n\n两组框带左上角标签（宁朝 7 成员 / 景朝 5 成员），成员全在自家框内，零串框。\n\n拖宁朝后：景朝框 **完全不动**（像素级一致），归属稳定，12 条边 0 脱靶，框 `pointer-events:none` 不挡操作。\n\n实现对齐 LibTV 355 接入侧 `.creative-zone`（16px 圆角 / 1.5px 实边 / 7% 淡填充 / 左上角标签），不是另造一套。",
+   "x": 1680,
+   "y": 7760,
+   "width": 400,
+   "height": 300
   }
  ],
  "edges": [
@@ -758,6 +971,176 @@
    "fromSide": "bottom",
    "toSide": "top",
    "label": "定母图后派生四场景"
+  },
+  {
+   "id": "e-s4next-view",
+   "fromNode": "s4-next",
+   "toNode": "view-head",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": "需求登记"
+  },
+  {
+   "id": "e-view-window",
+   "fromNode": "view-head",
+   "toNode": "view-window",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-view-weight",
+   "fromNode": "view-head",
+   "toNode": "view-weight",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-view-sep",
+   "fromNode": "view-head",
+   "toNode": "view-sep",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-view-state",
+   "fromNode": "view-head",
+   "toNode": "view-state",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "36f2821880be19b3",
+   "fromNode": "view-state",
+   "fromSide": "bottom",
+   "toNode": "4793e15e2dfab5f9",
+   "toSide": "top",
+   "label": "342 UI 门解阻"
+  },
+  {
+   "id": "75b093526df9adec",
+   "fromNode": "4793e15e2dfab5f9",
+   "fromSide": "bottom",
+   "toNode": "402b3e250f714ddf",
+   "toSide": "top"
+  },
+  {
+   "id": "02490e15cacf8fbd",
+   "fromNode": "402b3e250f714ddf",
+   "fromSide": "right",
+   "toNode": "e6841262dfc0ac2f",
+   "toSide": "left",
+   "label": "本轮施工"
+  },
+  {
+   "id": "0842d54fd51734a3",
+   "fromNode": "e6841262dfc0ac2f",
+   "fromSide": "right",
+   "toNode": "633093dec6be8468",
+   "toSide": "left",
+   "label": "机检"
+  },
+  {
+   "id": "fe631c80ce55687a",
+   "fromNode": "633093dec6be8468",
+   "fromSide": "right",
+   "toNode": "d1730f42b936b011",
+   "toSide": "left",
+   "label": "边界"
+  },
+  {
+   "id": "403ad4c768818486",
+   "fromNode": "d1730f42b936b011",
+   "fromSide": "right",
+   "toNode": "86bb80d5624d7a99",
+   "toSide": "left",
+   "label": "唯一 NX"
+  },
+  {
+   "id": "b32869a692477a00",
+   "fromNode": "4793e15e2dfab5f9",
+   "fromSide": "bottom",
+   "toNode": "aa4ef8196dbd047b",
+   "toSide": "top",
+   "label": "接管续验"
+  },
+  {
+   "id": "5be1c87ca5a450bc",
+   "fromNode": "aa4ef8196dbd047b",
+   "fromSide": "right",
+   "toNode": "4988cc483f9773a6",
+   "toSide": "left",
+   "label": "继承"
+  },
+  {
+   "id": "0a8d3347b6a72a9c",
+   "fromNode": "4988cc483f9773a6",
+   "fromSide": "right",
+   "toNode": "bd800828718ffb8e",
+   "toSide": "left",
+   "label": "唯一缺口"
+  },
+  {
+   "id": "8cea7c62b36e2aa8",
+   "fromNode": "bd800828718ffb8e",
+   "fromSide": "right",
+   "toNode": "66aaa23f223a171d",
+   "toSide": "left",
+   "label": "回读"
+  },
+  {
+   "id": "d8eaa74fe6d2d396",
+   "fromNode": "66aaa23f223a171d",
+   "fromSide": "right",
+   "toNode": "32ab2cf57f75583b",
+   "toSide": "left",
+   "label": "归档"
+  },
+  {
+   "id": "7687b7d976606454",
+   "fromNode": "32ab2cf57f75583b",
+   "fromSide": "right",
+   "toNode": "ee4377a5d15faf93",
+   "toSide": "left",
+   "label": "观察"
+  },
+  {
+   "id": "20158495d4db7cb7",
+   "fromNode": "b1dae3f7751922cb",
+   "fromSide": "bottom",
+   "toNode": "d1c885af8179b739",
+   "toSide": "top"
+  },
+  {
+   "id": "fe5a85178b74479b",
+   "fromNode": "b1dae3f7751922cb",
+   "fromSide": "bottom",
+   "toNode": "d6df01307c750e3f",
+   "toSide": "top"
+  },
+  {
+   "id": "8c37b9a22258c492",
+   "fromNode": "b1dae3f7751922cb",
+   "fromSide": "bottom",
+   "toNode": "86bff5f3a7189f31",
+   "toSide": "top"
+  },
+  {
+   "id": "cf54051fafe3f44e",
+   "fromNode": "b1dae3f7751922cb",
+   "fromSide": "bottom",
+   "toNode": "a330fa30457ad621",
+   "toSide": "top"
+  },
+  {
+   "id": "67fe4e4ea9ec157e",
+   "fromNode": "b1dae3f7751922cb",
+   "fromSide": "bottom",
+   "toNode": "002cebcd30744e1a",
+   "toSide": "top"
   }
  ]
 }
