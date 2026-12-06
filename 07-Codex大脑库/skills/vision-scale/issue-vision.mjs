@@ -9,7 +9,7 @@ export function view(index,origin,delta=0,mode="vertical"){
  if(!Number.isInteger(delta))throw Error("INVALID_DELTA");
  if(!["vertical","peers","same-depth"].includes(mode))throw Error("INVALID_MODE");
  if(mode!=="vertical"&&delta!==0)throw Error("HORIZONTAL_REQUIRES_V0");
- const node=id=>id==="WORKSPACE"?{id,title:"674 工单工作区（虚拟根）",L:0,V:n.L}:({id,title:m[id].title,L:m[id].L,V:n.L-m[id].L,status:m[id].status,archived:!!m[id].archived_at,parent:m[id].parent,project:m[id].project});
+ const node=id=>id==="WORKSPACE"?{id,title:"674 工单工作区（虚拟根）",L:0,V:n.L,scale:index.scale?.workspace??null,levels:index.scale?.levels??null}:({id,title:m[id].title,L:m[id].L,V:n.L-m[id].L,status:m[id].status,archived:!!m[id].archived_at,parent:m[id].parent,project:m[id].project,scale:m[id].scale??null});
  let ids=[];
  if(mode==="peers"){ids=origin==="WORKSPACE"?[]:(n.parent?m[n.parent].children:index.roots).filter(id=>id!==origin)}
  else if(mode==="same-depth"){ids=Object.values(m).filter(x=>x.L===n.L&&x.id!==origin).map(x=>x.id)}
@@ -23,7 +23,7 @@ export function renderTree(index,origin="WORKSPACE",maxDepth=Infinity,activeOnly
  if(!(maxDepth===Infinity||Number.isInteger(maxDepth)&&maxDepth>=0))throw Error("INVALID_DEPTH");
  const active=x=>!x.archived_at&&["In Progress","Todo","Backlog","Triage","Blocked"].includes(x.status);
  function visible(id){return !activeOnly||active(m[id])||m[id].children.some(visible)}
- const lines=[];const label=id=>id==="WORKSPACE"?"674｜工单工作区（虚拟根 L0）":id+"｜"+m[id].title+" [L"+m[id].L+" · "+m[id].status+(m[id].archived_at?" · 归档":"")+"]"+(activeOnly&&!active(m[id])?"（保留路径）":"");
+ const lines=[];const label=id=>id==="WORKSPACE"?"674｜工单工作区（虚拟根 L0）"+(index.scale?.workspace?` [Z≈${index.scale.workspace.Z}（候选）]`:""):id+"｜"+m[id].title+" [L"+m[id].L+" · "+m[id].status+(m[id].archived_at?" · 归档":"")+"]"+(activeOnly&&!active(m[id])?"（保留路径）":"")+(m[id].scale?` [Z≈${m[id].scale.Z}${m[id].scale.confidence==="low"?"?":""} · W=${m[id].scale.W??"待核"} · D=${m[id].scale.D??"待核"}]`:"");
  function walk(id,prefix,last,level){lines.push((level?prefix+(last?"└─ ":"├─ "):"")+label(id));if(level>=maxDepth)return;const ids=(id==="WORKSPACE"?index.roots:m[id].children).filter(visible);ids.forEach((c,i)=>walk(c,level?prefix+(last?"   ":"│  "):"",i===ids.length-1,level+1))}
  walk(origin,"",true,0);return lines.join("\n");
 }
