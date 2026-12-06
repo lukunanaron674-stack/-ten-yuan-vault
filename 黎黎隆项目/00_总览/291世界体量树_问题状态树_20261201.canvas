@@ -934,6 +934,43 @@
    "y": 9650,
    "width": 2000,
    "height": 200
+  },
+  {
+   "id": "305c59f4894dbae1",
+   "type": "text",
+   "text": "## ⑮ 342｜R3：空格平移改按鼠标位置判定\n\n2026-12-06｜构建 `0.3.5+20261206-SIXLAYER-R3`｜R2 只修了「点画布后」的场景，用户反馈仍会往下滚。根因是焦点不在本视图时守卫早退。",
+   "x": 0,
+   "y": 10000,
+   "width": 3400,
+   "height": 130,
+   "color": "1"
+  },
+  {
+   "id": "608431215382e75f",
+   "type": "text",
+   "text": "### 根因：判据用错了\n\nR2 判据是「焦点/事件在视图内 **或** 叶子 active」。但真实场景是**焦点在别的 leaf**（刚点过笔记/侧栏），鼠标停在画布上按空格 → 三个条件全不满足 → 早退 → 不 preventDefault → **滚的是整个页面**，画布被整体推下去。\n\n之前测不出来，因为我每次都用 `setActiveLeaf` 或命令面板打开，焦点永远在画布。\n\n修法：主判据改为**鼠标是否停在画布矩形内**（`pointermove` 记录坐标），与焦点解耦。",
+   "x": 0,
+   "y": 10160,
+   "width": 660,
+   "height": 310
+  },
+  {
+   "id": "5d949f92eeabfafa",
+   "type": "text",
+   "text": "### 实现三处\n\n1. 监听上移到 **window 捕获阶段**，`preventDefault + stopPropagation + stopImmediatePropagation` 三重拦截，压住 Obsidian keymap。\n2. 鼠标位置追踪：`pointermove` 记 `lastPointer`，命中 `.rwp4-scroll` 矩形即视为在画布上。\n3. **中键拖动平移**兜底：空格被输入法吃掉时还有路可走；同时 `auxclick` 禁止浏览器自动滚动。\n\n另：`event.isComposing` 为真（输入法组词）时放行，否则中文打不出空格；`window blur` 主动解锁，避免 keyup 丢失后卡在就绪态。",
+   "x": 680,
+   "y": 10160,
+   "width": 660,
+   "height": 310
+  },
+  {
+   "id": "e21a797cdc2297d1",
+   "type": "text",
+   "text": "### 验收（三场景）\n\n| 场景 | 结果 |\n|---|---|\n| 焦点在 body、鼠标在画布上按空格 | `armed=true`，滚动量 **214 → 214（0 变化）** |\n| 点画布后空格拖 160×96 | 位移 **159.75 / 95.85**（精确），无尖峰 |\n| 中键拖 90×60 | 位移 **90.37 / 60.25**，可用 |\n\n回归：窗口 6/6 PASS，B-UI-4OF4 4/4 PASS（spacePan 179.8/119.6）。\n\n代码：隔离库 `3413d4a`。未动 291/298/293/173 正本、未开 GPU。",
+   "x": 0,
+   "y": 10500,
+   "width": 1360,
+   "height": 240
   }
  ],
  "edges": [
@@ -1304,6 +1341,27 @@
    "fromNode": "3e3cdd73ef167e5e",
    "fromSide": "bottom",
    "toNode": "965771c2c54b306e",
+   "toSide": "top"
+  },
+  {
+   "id": "fa318ff3b7c09da1",
+   "fromNode": "305c59f4894dbae1",
+   "fromSide": "bottom",
+   "toNode": "608431215382e75f",
+   "toSide": "top"
+  },
+  {
+   "id": "3dbcf15c366f4343",
+   "fromNode": "305c59f4894dbae1",
+   "fromSide": "bottom",
+   "toNode": "5d949f92eeabfafa",
+   "toSide": "top"
+  },
+  {
+   "id": "0a299df6452fbc6a",
+   "fromNode": "305c59f4894dbae1",
+   "fromSide": "bottom",
+   "toNode": "e21a797cdc2297d1",
    "toSide": "top"
   }
  ]
