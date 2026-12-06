@@ -897,6 +897,43 @@
    "y": 8740,
    "width": 2080,
    "height": 220
+  },
+  {
+   "id": "3e3cdd73ef167e5e",
+   "type": "text",
+   "text": "## ⑭ 342｜R2 修复：空格跳动画布 + 层按钮不显眼\n\n2026-12-06｜构建 `0.3.5+20261206-SIXLAYER-R2`｜用户实机反馈两条：「空格会猛地往下」「两层按钮要明显」。窗口 6/6、四项回归 4/4 仍全过。",
+   "x": 0,
+   "y": 9110,
+   "width": 3400,
+   "height": 140,
+   "color": "1"
+  },
+  {
+   "id": "22493d610849c271",
+   "type": "text",
+   "text": "### 1｜空格猛地往下：根因是守卫早退，不是双键位\n\n`.rwp4-scroll` 没有 `tabindex` → 点画布不会把叶子设为 active → `handleSpaceKeyDown` 里 `activeLeaf.view !== this` 直接 return，**没执行 preventDefault** → 浏览器默认滚动把画布推一整屏。\n\n测试里一直用 `setActiveLeaf` 打开视图，所以从没复现。\n\n修法三处：① 画布加 `tabindex=0` 可聚焦（点画布即成为活动叶）；② 守卫改为「焦点在视图内 **或** 叶子是 active」；③ keydown/keyup 都 `stopPropagation`，挡 Obsidian 自己的空格处理。\n\n实测：点画布 → activeLeaf 变为本视图、画布获焦、按空格前后滚动量 **逐字节相同（320.417/367.886 三次采样一致）**。",
+   "x": 0,
+   "y": 9280,
+   "width": 660,
+   "height": 330
+  },
+  {
+   "id": "004daaa6f6290b9a",
+   "type": "text",
+   "text": "### 2｜层按钮改显式一排\n\n原先是 `<select>` 下拉，藏起来看不见。改为 6 个按钮 `L1…L6`，三列网格：\n\n- 当前层实心高亮（accent 填充）\n- 窗口内加描边\n- 无数据层变淡（青山 L3–L6），hover 提示「真实深度 2 层」\n\n「窗口」徽标改为 **两层窗口 · L1–L2**，左侧 accent 竖条。\n\n顺带修：`.rwp4-root` 缺 `position:relative`，绝对定位的工具栏锚到页面 → 跑到右下角被裁。已补；工具栏改右上角起排。容器断点 900→700，常规窄窗不再把侧栏叠到画布上方。",
+   "x": 680,
+   "y": 9280,
+   "width": 660,
+   "height": 330
+  },
+  {
+   "id": "965771c2c54b306e",
+   "type": "text",
+   "text": "### 3｜验收\n\n- 空格：`jumpOnSpaceDown=false`、`jumpOnSpaceUp=false`、`scrollElFocused=true`\n- 层按钮：L1 当前+窗口内、L2 窗口内、L3–L6 无数据\n- 窗口 6 档：6/6 PASS（L1–L2 / L2–L3 / L3–L4 / L4–L5 / L5–L6 / L6–L6）\n- 四项回归：4/4 PASS（multiCenter -436/273 精确、spacePan 179.8/119.6、ctxOk=true）\n- 证据：`b4of4_evidence/41-levels-toolbar.png`、`40-space-fix-levels.png`\n- 代码：隔离库 `b52d88b`；未动 291/298/293/173 正本、未开 GPU",
+   "x": 0,
+   "y": 9650,
+   "width": 2000,
+   "height": 200
   }
  ],
  "edges": [
@@ -1246,6 +1283,27 @@
    "fromNode": "cb604b7e8c8a14ce",
    "fromSide": "bottom",
    "toNode": "41dfd0ea6a3cf99d",
+   "toSide": "top"
+  },
+  {
+   "id": "40f6721e41719190",
+   "fromNode": "3e3cdd73ef167e5e",
+   "fromSide": "bottom",
+   "toNode": "22493d610849c271",
+   "toSide": "top"
+  },
+  {
+   "id": "fa25b905dcb28a20",
+   "fromNode": "3e3cdd73ef167e5e",
+   "fromSide": "bottom",
+   "toNode": "004daaa6f6290b9a",
+   "toSide": "top"
+  },
+  {
+   "id": "cc8724ac884f192c",
+   "fromNode": "3e3cdd73ef167e5e",
+   "fromSide": "bottom",
+   "toNode": "965771c2c54b306e",
    "toSide": "top"
   }
  ]
