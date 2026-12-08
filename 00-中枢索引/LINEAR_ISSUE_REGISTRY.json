@@ -8633,7 +8633,7 @@
         "receipt_sha256": "279C88BE5C67FBBBBB72D2C806C838171D2ACD3CFE1729D130593D3D5F6E6B20",
         "linear_parent_issue": "674-148",
         "linear_comment_id": "f319b013-1c15-4fb6-a6de-13888d494319",
-        "verification_status": "CANVAS_R4_R03_SAMPLE_READ_BACK; R07_SOURCE_PATCH_7_OF_7; PATCHED_SOURCE_REAL_CPU_MODEL_SYNTHETIC_COUNT_PASS; RUNTIME_RELOAD_PENDING",
+        "verification_status": "CANVAS_R4_R03_SAMPLE_READ_BACK; R07_SOURCE_PATCH_7_OF_7; PATCHED_SOURCE_REAL_CPU_MODEL_SYNTHETIC_COUNT_PASS; RUNTIME_RELOAD_PENDING; R07_CANVAS_R6_READBACK_EXACT",
         "limitations": [
           "run14_nonterminal",
           "R01-R09_overall_partial",
@@ -8645,8 +8645,8 @@
         ],
         "canvas_path": "07-Codex大脑库/skills/vision-scale/通用视野系统.canvas",
         "canvas_base_commit": "ff07b287b49570a8cb7b0d5fadfefc19d2d2767f",
-        "canvas_commit": "76d2a682870326b698cc0d5b615ac36fb8b8c743",
-        "canvas_blob_sha": "fd0f9d21c12717c75f736f509bcc4cf5ee732295",
+        "canvas_commit": "f54bbadf68b3125e79acdce9efaf2c40786eba8f",
+        "canvas_blob_sha": "2c8c17564f4300c6d85be6439ca97ac05288cd9e",
         "canvas_candidate_path": "outputs/STORAGE-VISION-01/work/canvas-r5-r4-merge-candidate-20261208/merged-r03-update.canvas",
         "canvas_candidate_sha256": "FB980B61CB11B70E0F9E137325F1D154E92F416C58C3597919934D4FF53B58A4",
         "canvas_receipt_path": "outputs/STORAGE-VISION-01/work/canvas-r5-r4-merge-candidate-20261208/receipt.json",
@@ -8686,6 +8686,20 @@
           ],
           "sqliteUnchanged": true,
           "fullR03": "PARTIAL"
+        },
+        "canvas_r07_update": {
+          "node_id": "b5",
+          "previous_blob_sha": "b3b80e7a086debe8a3f8ccd1662c5590cf404755",
+          "commit_sha": "f54bbadf68b3125e79acdce9efaf2c40786eba8f",
+          "blob_sha": "2c8c17564f4300c6d85be6439ca97ac05288cd9e",
+          "nodes": 31,
+          "edges": 17,
+          "readback_exact": true,
+          "preserved_other_nodes": true,
+          "preserved_edges": true,
+          "receipt_path": "outputs/STORAGE-VISION-01/work/27-r07-domain-count-r1-20261208/receipt-r6.json",
+          "receipt_sha256": "482DE42C997CC25317503FA16A715AAD596E38869F364E6D25B472CFAE13B2DB",
+          "runtime_status": "PATCH_NOT_LOADED_IN_EXISTING_SERVICE"
         }
       },
       "latest_r07_evidence": {
