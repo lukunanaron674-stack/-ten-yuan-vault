@@ -7890,7 +7890,6 @@
     "available": [
       "674-29",
       "674-128",
-      "674-129",
       "674-130",
       "674-131",
       "674-132",
@@ -7914,7 +7913,7 @@
       "674-80",
       "674-212"
     ],
-    "available_count": 25,
+    "available_count": 24,
     "hold": {
       "674-55": "OPEN Q-SYS-001/001.2 still bind old number",
       "674-175": "driver package prepared; OOBE acceptance missing",
@@ -8598,6 +8597,16 @@
         "preflight": "WAIT_LOCAL_REFERENCE_AUDIT",
         "reserved_at": "2026-12-08",
         "note": "旧VOID研究合同冷档已核验；尚未清除旧parentId=674-119及duplicateOf=674-118，须先完成本机Vault/Canvas/脚本/运行器引用只读审计。"
+      },
+      {
+        "issue": "674-129",
+        "execution_key": "GOLDFISH-PET-01",
+        "contract": "674-294",
+        "state": "RESERVED_LOCAL_CHECK",
+        "preflight": "WAIT_LOCAL_REFERENCE_AUDIT",
+        "reserved_at": "2026-12-08",
+        "note": "原P-02仍属历史代，本步不改Linear原生状态；核对现行Windows引用后激活。",
+        "receipt": "https://linear.app/674/issue/674-294#comment-f4de12f2-aba2-4259-b082-cc5710bc3a10"
       }
     ]
   },
