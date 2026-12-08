@@ -7912,10 +7912,9 @@
       "674-78",
       "674-79",
       "674-80",
-      "674-212",
-      "674-285"
+      "674-212"
     ],
-    "available_count": 26,
+    "available_count": 25,
     "hold": {
       "674-55": "OPEN Q-SYS-001/001.2 still bind old number",
       "674-175": "driver package prepared; OOBE acceptance missing",
@@ -8582,10 +8581,26 @@
         "activated_at": "2026-12-03",
         "state": "In Progress",
         "preflight": "PASS_LOCAL_REFERENCE_AUDIT"
+      },
+      {
+        "issue": "674-285",
+        "execution_key": "T-MASTER-01",
+        "contract": "674-294",
+        "parent": null,
+        "related": [
+          "674-276",
+          "674-277",
+          "674-128",
+          "674-148",
+          "674-93"
+        ],
+        "state": "RESERVED_LOCAL_CHECK",
+        "preflight": "WAIT_LOCAL_REFERENCE_AUDIT",
+        "reserved_at": "2026-12-08",
+        "note": "旧VOID研究合同冷档已核验；尚未清除旧parentId=674-119及duplicateOf=674-118，须先完成本机Vault/Canvas/脚本/运行器引用只读审计。"
       }
     ]
-  }
-,
+  },
   "post_snapshot_registration_deltas": [
     {
       "execution_key": "STORAGE-VISION-01",
