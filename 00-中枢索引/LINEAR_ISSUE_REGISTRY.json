@@ -8633,20 +8633,21 @@
         "receipt_sha256": "279C88BE5C67FBBBBB72D2C806C838171D2ACD3CFE1729D130593D3D5F6E6B20",
         "linear_parent_issue": "674-148",
         "linear_comment_id": "f319b013-1c15-4fb6-a6de-13888d494319",
-        "verification_status": "CANVAS_R4_UPDATED_AND_READ_BACK; LIVE_READ_ONLY_8765_VERIFIED",
+        "verification_status": "CANVAS_R4_AND_R03_SAMPLE_READ_BACK; LIVE_READ_ONLY_8765_VERIFIED",
         "limitations": [
           "run14_nonterminal",
           "R01-R09_overall_partial",
+          "R03_only_two-page-sample",
           "AI_model_not_called",
           "browser_screenshot_local_only",
           "service_not_registered_for_autostart"
         ],
         "canvas_path": "07-Codex大脑库/skills/vision-scale/通用视野系统.canvas",
         "canvas_base_commit": "ff07b287b49570a8cb7b0d5fadfefc19d2d2767f",
-        "canvas_commit": "ec885f3f268c0cd45a786b1dda517f81bd7100d4",
-        "canvas_blob_sha": "7eac2887f137ef7e9098c83bc27406dd454fb09c",
-        "canvas_candidate_path": "outputs/STORAGE-VISION-01/work/canvas-r5-r4-merge-candidate-20261208/merged.canvas",
-        "canvas_candidate_sha256": "35A5B1EA84034588B1207B41571911A37BA3EE46BF9847B089EC8ECB4ED45CA7",
+        "canvas_commit": "76d2a682870326b698cc0d5b615ac36fb8b8c743",
+        "canvas_blob_sha": "fd0f9d21c12717c75f736f509bcc4cf5ee732295",
+        "canvas_candidate_path": "outputs/STORAGE-VISION-01/work/canvas-r5-r4-merge-candidate-20261208/merged-r03-update.canvas",
+        "canvas_candidate_sha256": "FB980B61CB11B70E0F9E137325F1D154E92F416C58C3597919934D4FF53B58A4",
         "canvas_receipt_path": "outputs/STORAGE-VISION-01/work/canvas-r5-r4-merge-candidate-20261208/receipt.json",
         "canvas_receipt_sha256": "803B8389BC62038E30258BEBCA5311B31C73A713F84436C82C9C1047CB2BF524",
         "canvas_local_backup_sha256": "1B752F0D59B8E211E91DAF0AAE1207417B8998BD3A6DA408E67143BA163CA53B",
@@ -8668,7 +8669,23 @@
         "local_index_unchanged": true,
         "linear_canvas_comment_id": "afaa8c93-67a5-4a58-b60e-048f17e9abee",
         "linear_276_comment_id": "91132b44-99c2-43f9-a893-a5fa206b8e86",
-        "linear_27_comment_write": "TRANSPORT_ERROR_NO_RETRY"
+        "linear_27_comment_write": "TRANSPORT_ERROR_NO_RETRY",
+        "r03_http_receipt_path": "outputs/STORAGE-VISION-01/work/27-r03-http-physical-l6-r1-20261208/receipt.json",
+        "r03_http_receipt_sha256": "CFF2DA3F37EB6DD634B4AF782D482D3C8988427C964177E7B18CB9CE2C8743C5",
+        "r03_physical_l6_sample": {
+          "status": "PASS_SAMPLE_ONLY",
+          "parent": "ComfyUI_portable",
+          "pages": 2,
+          "pageSize": 25,
+          "uniqueFileLeaves": 50,
+          "allFileLeaves": true,
+          "latencyMs": [
+            617.92,
+            368.07
+          ],
+          "sqliteUnchanged": true,
+          "fullR03": "PARTIAL"
+        }
       }
     }
   ]
