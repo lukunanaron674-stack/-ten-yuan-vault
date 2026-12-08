@@ -8633,12 +8633,39 @@
         "receipt_sha256": "279C88BE5C67FBBBBB72D2C806C838171D2ACD3CFE1729D130593D3D5F6E6B20",
         "linear_parent_issue": "674-148",
         "linear_comment_id": "f319b013-1c15-4fb6-a6de-13888d494319",
-        "verification_status": "LINKED_AND_READ_BACK",
+        "verification_status": "CANVAS_R4_UPDATED_AND_READ_BACK; LIVE_READ_ONLY_8765_VERIFIED",
         "limitations": [
           "run14_nonterminal",
-          "canonical_canvas_version_decision_pending",
-          "production_8765_not_loaded"
-        ]
+          "R01-R09_overall_partial",
+          "AI_model_not_called",
+          "browser_screenshot_local_only",
+          "service_not_registered_for_autostart"
+        ],
+        "canvas_path": "07-Codex大脑库/skills/vision-scale/通用视野系统.canvas",
+        "canvas_base_commit": "ff07b287b49570a8cb7b0d5fadfefc19d2d2767f",
+        "canvas_commit": "ec885f3f268c0cd45a786b1dda517f81bd7100d4",
+        "canvas_blob_sha": "7eac2887f137ef7e9098c83bc27406dd454fb09c",
+        "canvas_candidate_path": "outputs/STORAGE-VISION-01/work/canvas-r5-r4-merge-candidate-20261208/merged.canvas",
+        "canvas_candidate_sha256": "35A5B1EA84034588B1207B41571911A37BA3EE46BF9847B089EC8ECB4ED45CA7",
+        "canvas_receipt_path": "outputs/STORAGE-VISION-01/work/canvas-r5-r4-merge-candidate-20261208/receipt.json",
+        "canvas_receipt_sha256": "803B8389BC62038E30258BEBCA5311B31C73A713F84436C82C9C1047CB2BF524",
+        "canvas_local_backup_sha256": "1B752F0D59B8E211E91DAF0AAE1207417B8998BD3A6DA408E67143BA163CA53B",
+        "canvas_readback_exact": true,
+        "live_service_receipt_path": "outputs/STORAGE-VISION-01/work/readonly-service-8765-r1-20261208.receipt.json",
+        "live_service_receipt_sha256": "117DABCDBF29A861C9FE99E6F486E85BD80AE3F141FBEBDF8668FFDD9997911B",
+        "live_service_source_sha256": "86829FD2545007DD582EEEC39538C1D4D5ECDD217830A90860D060E4CEEB358D",
+        "live_service_observed_utc": "2026-12-08T05:30:36.613Z",
+        "live_service_mode": "serve --read-only",
+        "live_service_address": "127.0.0.1:8765",
+        "live_read_status": {
+          "root": 200,
+          "status": 200,
+          "tree": 200,
+          "scan_post": 403,
+          "console_errors": 0,
+          "tree_latency_ms": 333.04
+        },
+        "local_index_unchanged": true
       }
     }
   ]
