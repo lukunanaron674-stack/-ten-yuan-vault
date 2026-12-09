@@ -1,0 +1,46 @@
+name: conversation-ledger-ci
+
+on:
+  pull_request:
+    paths:
+      - "04-F12总控载体/extension-v0.7/**"
+      - "07-Codex大脑库/skills/conversation-linear-ledger/**"
+      - "00-中枢索引/LINEAR_ISSUE_REGISTRY.json"
+      - "AGENTS.md"
+  push:
+    branches: [main]
+    paths:
+      - "04-F12总控载体/extension-v0.7/**"
+      - "07-Codex大脑库/skills/conversation-linear-ledger/**"
+      - "00-中枢索引/LINEAR_ISSUE_REGISTRY.json"
+      - "AGENTS.md"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 04-F12总控载体/extension-v0.7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Syntax checks
+        run: |
+          node --check local-bridge/server.js
+          node --check local-bridge/conversation-ledger.js
+          node --check local-bridge/cli.js
+          node --check background.js
+          node --check content.js
+      - name: Conversation ledger tests
+        run: npm run test:conversation-ledger
+      - name: Validate JSON registries
+        working-directory: .
+        run: |
+          node -e "JSON.parse(require('fs').readFileSync('04-F12总控载体/extension-v0.7/manifest.json','utf8'))"
+          node -e "JSON.parse(require('fs').readFileSync('04-F12总控载体/extension-v0.7/package.json','utf8'))"
+          node -e "JSON.parse(require('fs').readFileSync('00-中枢索引/LINEAR_ISSUE_REGISTRY.json','utf8'))"
