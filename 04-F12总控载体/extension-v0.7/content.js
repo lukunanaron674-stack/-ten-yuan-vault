@@ -43,6 +43,12 @@
   let lastError = '';
   let completionMode = 'text';
   let imageWaitMs = 120000;
+  let conversationCaptureObserver = null;
+  let conversationCaptureDebounce = null;
+  let conversationCaptureRoutePoll = null;
+  let conversationCaptureLastId = '';
+  let conversationCaptureLastHash = '';
+  let conversationCaptureBusy = false;
 
   sessionStorage.setItem('TY_F12_AGENT_TAB_ID', agentTabId);
   const agentChannel = safeBroadcastChannel(CHANNEL_NAME);
@@ -2605,6 +2611,9 @@
 
   function destroy() {
     destroyed = true;
+    if (conversationCaptureObserver) { conversationCaptureObserver.disconnect(); conversationCaptureObserver = null; }
+    if (conversationCaptureDebounce) { clearTimeout(conversationCaptureDebounce); conversationCaptureDebounce = null; }
+    if (conversationCaptureRoutePoll) { clearInterval(conversationCaptureRoutePoll); conversationCaptureRoutePoll = null; }
     stopAgent();
     if (heartbeatTimer) {
       clearInterval(heartbeatTimer);
@@ -2664,8 +2673,154 @@
     }
   });
 
+  function currentConversationId() {
+    if (siteKind() !== 'chatgpt') return '';
+    const match = location.pathname.match(/^\/c\/([a-f0-9-]{36})(?:\/|$)/i);
+    return match ? match[1].toLowerCase() : '';
+  }
+
+  function conversationHash(value) {
+    let hash = 2166136261;
+    const text = String(value || '');
+    for (let i = 0; i < text.length; i += 1) {
+      hash ^= text.charCodeAt(i);
+      hash = Math.imul(hash, 16777619);
+    }
+    return (hash >>> 0).toString(16);
+  }
+
+  function collectConversationSnapshot() {
+    const conversationId = currentConversationId();
+    if (!conversationId) return null;
+
+    const nodes = [...document.querySelectorAll(
+      '[data-message-author-role="user"], [data-message-author-role="assistant"]'
+    )];
+    const messages = [];
+    const seen = new Set();
+
+    nodes.forEach((node, index) => {
+      if (!visible(node) || !notKernel(node)) return;
+      const role = String(node.getAttribute('data-message-author-role') || '').toLowerCase();
+      if (role !== 'user' && role !== 'assistant') return;
+
+      const text = textOf(node).trim();
+      if (!text) return;
+
+      const wrapper = node.closest('[data-message-id]') ||
+        node.closest('article[data-testid*="conversation-turn"]') ||
+        node;
+      const stablePart = wrapper.getAttribute('data-message-id') ||
+        node.getAttribute('data-message-id') ||
+        wrapper.getAttribute('data-testid') ||
+        ('fallback-' + index + '-' + conversationHash(role + '\n' + text));
+      const id = role + '-' + stablePart;
+      if (seen.has(id)) return;
+      seen.add(id);
+
+      const attachments = [...node.querySelectorAll('img[alt]')]
+        .map(img => String(img.getAttribute('alt') || '').trim())
+        .filter(Boolean)
+        .slice(0, 20);
+
+      messages.push({ id, role, text, domIndex: index, attachments });
+    });
+
+    if (!messages.length) return null;
+    const url = location.origin + location.pathname;
+    const title = document.title || '未命名对话';
+    const fingerprint = conversationHash(JSON.stringify({
+      conversationId,
+      url,
+      title,
+      messages: messages.map(message => [message.id, message.text, message.domIndex])
+    }));
+
+    return {
+      conversationId,
+      url,
+      title,
+      source: 'chatgpt-web',
+      capturedAt: new Date().toISOString(),
+      messages,
+      fingerprint
+    };
+  }
+
+  async function flushConversationSnapshot() {
+    if (destroyed || conversationCaptureBusy) return;
+    const snapshot = collectConversationSnapshot();
+    if (!snapshot || snapshot.fingerprint === conversationCaptureLastHash) return;
+
+    conversationCaptureBusy = true;
+    try {
+      const result = await chrome.runtime.sendMessage({
+        type: 'CONVERSATION_SNAPSHOT',
+        snapshot: {
+          conversationId: snapshot.conversationId,
+          url: snapshot.url,
+          title: snapshot.title,
+          source: snapshot.source,
+          capturedAt: snapshot.capturedAt,
+          messages: snapshot.messages
+        }
+      });
+      if (result && result.ok) {
+        conversationCaptureLastId = snapshot.conversationId;
+        conversationCaptureLastHash = snapshot.fingerprint;
+      } else {
+        console.warn('[F12 conversation ledger] snapshot not saved:', result?.error || 'unknown');
+      }
+    } catch (error) {
+      console.warn('[F12 conversation ledger] bridge unavailable:', error?.message || error);
+    } finally {
+      conversationCaptureBusy = false;
+    }
+  }
+
+  function scheduleConversationSnapshot(delay = 2200) {
+    if (destroyed || siteKind() !== 'chatgpt') return;
+    if (conversationCaptureDebounce) clearTimeout(conversationCaptureDebounce);
+    conversationCaptureDebounce = setTimeout(() => {
+      conversationCaptureDebounce = null;
+      flushConversationSnapshot().catch(error => console.warn('[F12 conversation ledger]', error));
+    }, delay);
+  }
+
+  function startConversationCapture() {
+    if (siteKind() !== 'chatgpt' || conversationCaptureObserver) return;
+    conversationCaptureLastId = currentConversationId();
+    conversationCaptureObserver = new MutationObserver(mutations => {
+      const relevant = mutations.some(mutation => {
+        const target = mutation.target?.nodeType === 1
+          ? mutation.target
+          : mutation.target?.parentElement;
+        return !target?.closest?.('#' + CAPSULE_ID + ', #' + PANEL_ID);
+      });
+      if (relevant) scheduleConversationSnapshot();
+    });
+    conversationCaptureObserver.observe(document.documentElement, {
+      childList: true,
+      subtree: true,
+      characterData: true
+    });
+    scheduleConversationSnapshot(1800);
+
+    conversationCaptureRoutePoll = setInterval(() => {
+      const nextId = currentConversationId();
+      if (nextId && nextId !== conversationCaptureLastId) {
+        conversationCaptureLastId = nextId;
+        conversationCaptureLastHash = '';
+        scheduleConversationSnapshot(900);
+      } else if (nextId && !conversationCaptureLastHash && !conversationCaptureBusy) {
+        scheduleConversationSnapshot(4000);
+      }
+    }, 5000);
+  }
+
   createCapsule();
   updateCapsule('dormant', 'Dormant');
+  startConversationCapture();
 
   chrome.runtime.sendMessage({
     type: 'WORKER_READY',
