@@ -354,6 +354,45 @@ function listPendingLinear(options) {
     .slice(0, Number(options.limit || 100));
 }
 
+function classifyConversation(options) {
+  const archiveRoot = path.resolve(options.archiveRoot);
+  const ledgerRoot = path.join(archiveRoot, '_ledger');
+  const conversationId = safeText(options.conversationId, 80).toLowerCase();
+  if (!/^[a-f0-9]{8}-[a-f0-9]{4}-[1-8][a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/.test(conversationId)) {
+    throw new Error('INVALID_CONVERSATION_ID');
+  }
+  const disposition = safeText(options.disposition, 40).toUpperCase();
+  if (!['PENDING_TRIAGE', 'LOW_VALUE_ARCHIVE_ONLY'].includes(disposition)) {
+    throw new Error('INVALID_CONVERSATION_DISPOSITION');
+  }
+  const ledgerPath = path.join(ledgerRoot, conversationId + '.json');
+  const record = readJson(ledgerPath, null);
+  if (!record) throw new Error('CONVERSATION_NOT_FOUND');
+  if (record.linear?.status === 'LINKED') throw new Error('ALREADY_LINKED');
+  const reason = safeText(options.reason || '', 1000).trim();
+  if (disposition === 'LOW_VALUE_ARCHIVE_ONLY' && !reason) throw new Error('CLASSIFICATION_REASON_REQUIRED');
+  const classifiedAt = new Date().toISOString();
+  record.linear = {
+    status: disposition,
+    issueId: null,
+    issueUrl: null,
+    reason,
+    verifiedBy: safeText(options.verifiedBy || 'conversation-triage-worker', 100),
+    classifiedAt
+  };
+  record.updatedAt = classifiedAt;
+  const archivePath = path.join(archiveRoot, 'chat-' + conversationId + '.md');
+  atomicWrite(ledgerPath, JSON.stringify(record, null, 2) + '\\n');
+  atomicWrite(archivePath, renderConversationMarkdown(record));
+  updateIndex(ledgerRoot, record, path.relative(archiveRoot, archivePath).replace(/\\\\/g, '/'));
+  return {
+    ok: true,
+    conversationId,
+    disposition,
+    archivePath: path.relative(archiveRoot, archivePath).replace(/\\\\/g, '/')
+  };
+}
+
 function linkConversationToLinear(options) {
   const archiveRoot = path.resolve(options.archiveRoot);
   const ledgerRoot = path.join(archiveRoot, '_ledger');
@@ -409,5 +448,6 @@ module.exports = {
   renderConversationMarkdown,
   upsertConversationSnapshot,
   listPendingLinear,
+  classifyConversation,
   linkConversationToLinear
 };
