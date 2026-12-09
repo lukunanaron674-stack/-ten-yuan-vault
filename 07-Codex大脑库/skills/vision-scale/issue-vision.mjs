@@ -7,7 +7,7 @@ import { resolve, dirname } from "node:path";
 // Internal aliases are labels inside a canonical Linear issue, never Linear IDs.
 export function parseIssueReference(raw, registry) {
  const token=String(raw??"").trim().toUpperCase();
- const m=token.match(/^(?:(\\d+)-)?(\\d+)(?:-([A-Z]+))?$/);
+ const m=token.match(/^(?:(\d+)-)?(\d+)(?:-([A-Z]+))?$/);
  if(!m) return {status:"INVALID_REFERENCE",input:raw};
  const nativeNumber=m[2], suffix=m[3]??"";
  const nativeIssue="674-"+nativeNumber;
