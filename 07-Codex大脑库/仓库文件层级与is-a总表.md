@@ -1141,7 +1141,7 @@ archive_source:
 - 工单号候选：无（非归属裁决）。
 
 ### `07-Codex大脑库/_brain-map/sub-母型.canvas`
-- blob `a4e1a10c8c1b7e8908b8bf1bec9936ca0f8268f8`；6节点/2边；类型 text:5,file:1；重复ID 0；悬空边 0。
+- blob `a4e1a10c8c1b7e8908b8bf1bec9936ca0f8266f8`；6节点/2边；类型 text:5,file:1；重复ID 0；悬空边 0。
 - V4 IDs：`d1`、`d4`、`d5`、`d6`、`d3`、`d2`。
 - 工单号候选：无（非归属裁决）。
 
