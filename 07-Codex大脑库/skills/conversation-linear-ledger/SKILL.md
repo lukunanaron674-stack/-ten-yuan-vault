@@ -87,9 +87,10 @@ authority: 674-77 / 674-294 / 674-276
 
 - npm run test:conversation-ledger
 - npm run f12 -- conversation-pending 100
+- npm run f12 -- conversation-archive-only <conversationId> <reason>
 - npm run f12 -- conversation-link <conversationId> <674-issueId> <issueUrl>
 
-conversation-pending 只读列出待路由对话。
+conversation-pending 只读列出待路由对话。经判断仅为问候或简单确认、没有独立问题/成果的会话，可用 conversation-archive-only 记录原因并从 Linear 待路由队列移出；原始归档仍保留。
 
 conversation-link 只写本地映射；它不会创建或验证 Linear 工单。必须先由已授权的 Linear worker 完成真实读回。
 
