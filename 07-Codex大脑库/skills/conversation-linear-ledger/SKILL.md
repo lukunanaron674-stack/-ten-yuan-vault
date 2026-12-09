@@ -90,7 +90,7 @@ authority: 674-77 / 674-294 / 674-276
 - npm run f12 -- conversation-archive-only <conversationId> <reason>
 - npm run f12 -- conversation-link <conversationId> <674-issueId> <issueUrl>
 
-conversation-pending 只读列出待路由对话。经判断仅为问候或简单确认、没有独立问题/成果的会话，可用 conversation-archive-only 记录原因并从 Linear 待路由队列移出；原始归档仍保留。
+conversation-pending 只读列出 PENDING_TRIAGE 和 NEEDS_SYNC：前者等待首次路由，后者表示已关联的对话出现新内容、需要更新同一主工单。经判断仅为问候或简单确认、没有独立问题/成果的会话，可用 conversation-archive-only 记录原因并从 Linear 待路由队列移出；原始归档仍保留。
 
 conversation-link 只写本地映射；它不会创建或验证 Linear 工单。必须先由已授权的 Linear worker 完成真实读回。
 
@@ -102,6 +102,7 @@ conversation-link 只写本地映射；它不会创建或验证 Linear 工单。
 
 - LINKED：归档存在，Linear 主工单已写入来源评论并真实读回。
 - PENDING_TRIAGE：归档存在，但尚未确定唯一主工单。
+- NEEDS_SYNC：已有关联主工单，但新快照出现新内容，等待同一工单增量更新。
 - ARCHIVE_FAILED：采集或持久化失败，必须修复或明确阻塞。
 - LOW_VALUE_ARCHIVE_ONLY：只有问候、简单确认等无独立问题/成果的低价值会话；不创建 Linear 工单。
 
@@ -117,6 +118,7 @@ conversation-link 只写本地映射；它不会创建或验证 Linear 工单。
 - 非 ChatGPT 来源、URL ID 不匹配、非法 Linear URL：拒绝写入。
 - 待路由队列：只列出尚未绑定的对话。
 - Linear 未真实读回：禁止 LINKED。
+- LINKED 后追加消息：必须回到 NEEDS_SYNC；不允许静默认为 Linear 已包含新内容。
 - 浏览器重启/同一 Chat 重开：仍使用 conversation_id，不能按 tabId 新建副本。
 - 长对话虚拟化：显式标记覆盖未知，不伪造完整转录。
 
