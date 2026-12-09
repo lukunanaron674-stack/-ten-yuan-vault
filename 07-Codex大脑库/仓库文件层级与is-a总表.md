@@ -1157,3 +1157,46 @@ archive_source:
 
 本批成功7/7，208节点/179边；重复ID 0；悬空边 0。
 <!-- CANVAS-V4-BATCH-06A-05-END -->
+
+
+## Canvas V4 节点定位增量｜2026-12-09 R06-A06
+<!-- CANVAS-V4-BATCH-06A-06 -->
+冻结 Canvas 源树 `4a5c18e3a561cf1fc9ec9c811875b733bae75db1`；本批读取7个唯一blob，成功7/7；原始Canvas只读。工单号仅为文本线索。
+
+### `09-给674（我）用的库/09-方法论与工作流/AI合作.canvas`
+- blob `de74db48c0857b4e5a477d090097b09bde272886`；7节点/0边；类型 text:7；重复ID 0；悬空边 0。
+- V4 IDs：`0c44828a451eaa25`、`fff79508b9bc2cc7`、`95015303f0979de7`、`d760e16ed224ea1e`、`5c616d70357dd9a5`、`b3a841bcf24f6f19`、`fb5efe8d79e7b062`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/09-方法论与工作流/学Codex发散树.canvas`
+- blob `343bd54a25de113d9f9413c52cea75578fd78347`；17节点/16边；类型 group:4,text:12,file:1；重复ID 0；悬空边 0。
+- V4 IDs：`grp3`、`grp1`、`grp2`、`grp4`、`g3_1`、`g3_3`、`g3_2n`、`root`、`g1_1`、`g1_2`、`g1_3`、`g4_1`、`g4_2`、`g2_1`、`g2_2`、`g2_3`、`g2_4`。
+- 工单号候选：674-342（非归属裁决）。
+
+### `09-给674（我）用的库/09-方法论与工作流/学Codex发散树_03_子代理.canvas`
+- blob `62eba512a65729d422f1310679d1f97fcbce3d42`；3节点/2边；类型 text:3；重复ID 0；悬空边 0。
+- V4 IDs：`ag_root`、`ag_how`、`ag_flow`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/assets/未命名/未命名 1/AI_Almost_Anything_Knowledge_Map.canvas`
+- blob `d7522836e3d69780b33c896b697abbaeac31f835`；14节点/7边；类型 text:11,file:3；重复ID 0；悬空边 0。
+- V4 IDs：`multimodal`、`foundation`、`generation`、`detail_md`、`glossary`、`center`、`348781129590825d`、`research`、`data`、`search_map`、`mapping`、`read_order`、`agent`、`architecture`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/assets/未命名/未命名/赛博朋克美学.canvas`
+- blob `54ef70edc67697edaa6d075058f4f0b6bdd72793`；8节点/5边；类型 text:1,file:7；重复ID 0；悬空边 0。
+- V4 IDs：`topic`、`concepts`、`works`、`visuals`、`refs`、`questions`、`images`、`local_image_demo`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/npr.canvas`
+- blob `84c2526ba7c1ee016f854121e0e77d99174c61e3`；9节点/2边；类型 text:8,file:1；重复ID 0；悬空边 0。
+- V4 IDs：`adf57317760b36d4`、`4169d38a2b5c30e8`、`360ff79235719d06`、`d5af3dae6d214885`、`60c767c617c168cf`、`9323a19f544bf380`、`a9890b133d62c430`、`ca782164ee998a7b`、`f9bcfe75c948822b`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/三元理论/五行十元/三元.canvas`
+- blob `9da0e4938ebcf97aab7eaebf8b9c4bd7f9a9a981`；21节点/15边；类型 text:15,file:6；重复ID 0；悬空边 0。
+- V4 IDs：`aeda7c21ebd274ce`、`7337d606ca53c39d`、`a29eed421ad66192`、`3151b8dcea3d57aa`、`c1f99b46184508ee`、`e2f581200b3f5b0e`、`6c8b1eb92b4ff117`、`28ce29e81498efbb`、`ed4834d9aa4a2dbd`、`92f8a6bdbeb44f75`、`cea1bd6f0d5d7ca4`、`b8914c11bc39a01b`、`1f1d678e33ba4318`、`a71e6694e20bdb5d`、`0e32b23740862645`、`e742c29f284d4240`、`9c2144c02bed431d`、`f51770b4276ee541`、`8a2eb43fae067620`、`538173b7503ed057`、`fa9d5f72d7953aa7`。
+- 工单号候选：无（非归属裁决）。
+
+本批成功7/7，79节点/47边；重复ID 0；悬空边 0。
+<!-- CANVAS-V4-BATCH-06A-06-END -->
