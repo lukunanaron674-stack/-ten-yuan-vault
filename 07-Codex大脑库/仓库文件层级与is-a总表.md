@@ -2066,3 +2066,76 @@ archive_source:
 
 本批7/7唯一blob、24路径、63节点/21边；重复ID 0；悬空边 0。
 <!-- CANVAS-V4-BATCH-06A-23-END -->
+
+
+## Canvas V4 节点定位增量｜2026-12-09 R06-A24
+<!-- CANVAS-V4-BATCH-06A-24 -->
+冻结 Canvas 源树 `4a5c18e3a561cf1fc9ec9c811875b733bae75db1`；本批读取7/7个唯一blob，展开13条路径；同blob缓存复用，逐路径登记身份。原始Canvas只读。
+
+### `14-角色库/01_发型/刘海98种/01_十元分布统计与映射纠偏.canvas`
+- blob `6cdfb2bd498c3ab3e7a299b75a9d91cec19ddbff`；7节点/6边；类型 text:7；重复ID 0；悬空边 0。
+- V4 IDs：`audit_title`、`audit_raw`、`audit_corrected`、`audit_corrections_a`、`audit_corrections_b`、`audit_rules`、`audit_skills`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/01_发型/刘海98种/02_五行十元重组/00_五行总索引.canvas`
+- blob `da721a5c0d7aadf8ce0f5da5e46e36d3063020e3`；7节点/6边；类型 text:7；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`wood`、`fire`、`earth`、`metal`、`water`、`rules`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/刘海98种/02_五行十元重组/00_五行总索引.canvas`
+- blob `da721a5c0d7aadf8ce0f5da5e46e36d3063020e3`；7节点/6边；类型 text:7；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`wood`、`fire`、`earth`、`metal`、`water`、`rules`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/01_发型/刘海98种/02_五行十元重组/01_十元相近相远总图.canvas`
+- blob `c300fb734e055e9ae1c0902bc859ecd6b1df8246`；11节点/15边；类型 text:11；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`zx`、`z`、`zn`、`nz`、`n`、`nx`、`xn`、`x`、`xz`、`xbz`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/刘海98种/02_五行十元重组/01_十元相近相远总图.canvas`
+- blob `c300fb734e055e9ae1c0902bc859ecd6b1df8246`；11节点/15边；类型 text:11；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`zx`、`z`、`zn`、`nz`、`n`、`nx`、`xn`、`x`、`xz`、`xbz`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/01_发型/刘海98种/02_五行十元重组/五行库/土/土_n-x并z.canvas`
+- blob `812a539940d3f3f3ed592a39308c4363172a0fc7`；36节点/2边；类型 text:34,group:2；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group-阳`、`item-03`、`item-11`、`item-14`、`item-15`、`item-16`、`item-22`、`item-25`、`item-26`、`item-29`、`item-33`、`item-37`、`item-43`、`item-59`、`item-64`、`item-68`、`item-78`、`item-79`、`item-81`、`item-84`、`item-90`、`item-92`、`group-阴`、`item-06`、`item-09`、`item-31`、`item-35`、`item-39`、`item-41`、`item-55`、`item-77`、`item-82`、`item-87`、`item-95`、`item-96`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/刘海98种/02_五行十元重组/五行库/土/土_n-x并z.canvas`
+- blob `812a539940d3f3f3ed592a39308c4363172a0fc7`；36节点/2边；类型 text:34,group:2；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group-阳`、`item-03`、`item-11`、`item-14`、`item-15`、`item-16`、`item-22`、`item-25`、`item-26`、`item-29`、`item-33`、`item-37`、`item-43`、`item-59`、`item-64`、`item-68`、`item-78`、`item-79`、`item-81`、`item-84`、`item-90`、`item-92`、`group-阴`、`item-06`、`item-09`、`item-31`、`item-35`、`item-39`、`item-41`、`item-55`、`item-77`、`item-82`、`item-87`、`item-95`、`item-96`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/01_发型/刘海98种/02_五行十元重组/五行库/木/木_zx-nx.canvas`
+- blob `89b945c4835484c773ddc20f058050f09e4b0b5a`；22节点/2边；类型 group:2,text:19,file:1；重复ID 0；悬空边 0。
+- V4 IDs：`group-阴`、`group-阳`、`item-01`、`item-04`、`item-07`、`item-18`、`item-27`、`item-32`、`item-46`、`item-52`、`item-58`、`title`、`item-67`、`item-21`、`item-36`、`item-63`、`item-69`、`item-80`、`item-83`、`b27daaa22cee617b`、`item-98`、`item-49`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/刘海98种/02_五行十元重组/五行库/木/木_zx-nx.canvas`
+- blob `89b945c4835484c773ddc20f058050f09e4b0b5a`；22节点/2边；类型 group:2,text:19,file:1；重复ID 0；悬空边 0。
+- V4 IDs：`group-阴`、`group-阳`、`item-01`、`item-04`、`item-07`、`item-18`、`item-27`、`item-32`、`item-46`、`item-52`、`item-58`、`title`、`item-67`、`item-21`、`item-36`、`item-63`、`item-69`、`item-80`、`item-83`、`b27daaa22cee617b`、`item-98`、`item-49`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/01_发型/刘海98种/02_五行十元重组/五行库/水/水_xz-nz.canvas`
+- blob `ce622b2398bcc7a5e25919328f276c797bf33109`；35节点/24边；类型 group:4,text:31；重复ID 0；悬空边 0。
+- V4 IDs：`group-阳`、`group-阴`、`title`、`item-02`、`item-19`、`item-23`、`item-40`、`item-44`、`item-57`、`item-48`、`item-61`、`item-86`、`item-97`、`supp-xz-group`、`supp-nz-group`、`supp-xz01`、`supp-xz02`、`supp-xz03`、`supp-xz04`、`supp-xz05`、`supp-xz06`、`supp-xz07`、`supp-xz08`、`supp-xz09`、`supp-xz10`、`supp-nz01`、`supp-nz02`、`supp-nz03`、`supp-nz04`、`supp-nz05`、`supp-nz06`、`supp-nz07`、`supp-nz08`、`supp-nz09`、`supp-nz10`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/刘海98种/02_五行十元重组/五行库/水/水_xz-nz.canvas`
+- blob `ce622b2398bcc7a5e25919328f276c797bf33109`；35节点/24边；类型 group:4,text:31；重复ID 0；悬空边 0。
+- V4 IDs：`group-阳`、`group-阴`、`title`、`item-02`、`item-19`、`item-23`、`item-40`、`item-44`、`item-57`、`item-48`、`item-61`、`item-86`、`item-97`、`supp-xz-group`、`supp-nz-group`、`supp-xz01`、`supp-xz02`、`supp-xz03`、`supp-xz04`、`supp-xz05`、`supp-xz06`、`supp-xz07`、`supp-xz08`、`supp-xz09`、`supp-xz10`、`supp-nz01`、`supp-nz02`、`supp-nz03`、`supp-nz04`、`supp-nz05`、`supp-nz06`、`supp-nz07`、`supp-nz08`、`supp-nz09`、`supp-nz10`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/01_发型/刘海98种/02_五行十元重组/五行库/火/火_zn-x.canvas`
+- blob `16e51f59b0da684b131ce26cda9fdc36c0ee1278`；22节点/2边；类型 group:2,text:20；重复ID 0；悬空边 0。
+- V4 IDs：`group-阴`、`group-阳`、`item-65`、`item-70`、`item-89`、`item-91`、`item-20`、`item-30`、`title`、`item-85`、`item-54`、`item-60`、`item-71`、`item-72`、`item-73`、`item-42`、`item-53`、`item-74`、`item-75`、`item-93`、`item-51`、`item-12`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/刘海98种/02_五行十元重组/五行库/火/火_zn-x.canvas`
+- blob `16e51f59b0da684b131ce26cda9fdc36c0ee1278`；22节点/2边；类型 group:2,text:20；重复ID 0；悬空边 0。
+- V4 IDs：`group-阴`、`group-阳`、`item-65`、`item-70`、`item-89`、`item-91`、`item-20`、`item-30`、`title`、`item-85`、`item-54`、`item-60`、`item-71`、`item-72`、`item-73`、`item-42`、`item-53`、`item-74`、`item-75`、`item-93`、`item-51`、`item-12`。
+- 工单号候选：无（非归属裁决）。
+
+本批7/7唯一blob、13路径、140节点/57边；重复ID 0；悬空边 0。
+<!-- CANVAS-V4-BATCH-06A-24-END -->
