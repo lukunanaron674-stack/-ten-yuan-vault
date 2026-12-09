@@ -389,7 +389,7 @@ function classifyConversation(options) {
     ok: true,
     conversationId,
     disposition,
-    archivePath: path.relative(archiveRoot, archivePath).replace(/\\\\/g, '/')
+    archivePath: path.relative(archiveRoot, archivePath).replace(/\\/g, '/')
   };
 }
 
