@@ -134,6 +134,8 @@ function mergeConversation(previous, snapshot) {
   record.lastSeenAt = snapshot.capturedAt;
   record.coverage = snapshot.coverage;
   record.messages = record.messages || {};
+  const previousLastHash = previous?.snapshots?.[previous.snapshots.length - 1]?.hash || null;
+  const snapshotChanged = !previous || previousLastHash !== snapshot.snapshotHash;
 
   for (const message of snapshot.messages) {
     const existing = record.messages[message.id];
@@ -177,6 +179,24 @@ function mergeConversation(previous, snapshot) {
     });
     if (record.snapshots.length > MAX_SNAPSHOTS) {
       record.snapshots = record.snapshots.slice(-MAX_SNAPSHOTS);
+    }
+  }
+
+  if (previous && snapshotChanged) {
+    const priorLinear = previous.linear || {};
+    if (priorLinear.status === 'LINKED' || priorLinear.status === 'NEEDS_SYNC') {
+      record.linear = {
+        ...priorLinear,
+        status: 'NEEDS_SYNC',
+        reason: 'New conversation content captured after the previous Linear sync'
+      };
+    } else if (priorLinear.status === 'LOW_VALUE_ARCHIVE_ONLY') {
+      record.linear = {
+        status: 'PENDING_TRIAGE',
+        issueId: null,
+        issueUrl: null,
+        reason: 'New content arrived after archive-only classification; triage reopened'
+      };
     }
   }
 
@@ -349,7 +369,7 @@ function listPendingLinear(options) {
   const ledgerRoot = path.join(archiveRoot, '_ledger');
   const index = readJson(path.join(ledgerRoot, 'index.json'), { conversations: {} });
   return Object.values(index.conversations || {})
-    .filter(item => !item.linearIssueId && item.linearStatus === 'PENDING_TRIAGE')
+    .filter(item => item.linearStatus === 'PENDING_TRIAGE' || item.linearStatus === 'NEEDS_SYNC')
     .sort((a, b) => String(a.firstSeenAt).localeCompare(String(b.firstSeenAt)))
     .slice(0, Number(options.limit || 100));
 }
@@ -368,7 +388,7 @@ function classifyConversation(options) {
   const ledgerPath = path.join(ledgerRoot, conversationId + '.json');
   const record = readJson(ledgerPath, null);
   if (!record) throw new Error('CONVERSATION_NOT_FOUND');
-  if (record.linear?.status === 'LINKED') throw new Error('ALREADY_LINKED');
+  if (record.linear?.issueId || record.linear?.status === 'LINKED' || record.linear?.status === 'NEEDS_SYNC') throw new Error('ALREADY_LINKED');
   const reason = safeText(options.reason || '', 1000).trim();
   if (disposition === 'LOW_VALUE_ARCHIVE_ONLY' && !reason) throw new Error('CLASSIFICATION_REASON_REQUIRED');
   const classifiedAt = new Date().toISOString();
@@ -416,6 +436,7 @@ function linkConversationToLinear(options) {
   const ledgerPath = path.join(ledgerRoot, conversationId + '.json');
   const record = readJson(ledgerPath, null);
   if (!record) throw new Error('CONVERSATION_NOT_FOUND');
+  if (record.linear?.issueId && record.linear.issueId !== issueId) throw new Error('PRIMARY_ISSUE_CONFLICT');
 
   record.linear = {
     status: 'LINKED',
