@@ -6098,3 +6098,229 @@ archive_source:
 - MARKDOWN_REFS: 。
 - ISSUE_TEXT_REFS（非归属裁决）: 。
 <!-- CANVAS-V4-STRUCTURE-B09-END -->
+
+## Canvas V4 完整原生结构索引｜B10（154–170/374）
+<!-- CANVAS-V4-STRUCTURE-B10-BEGIN -->
+按唯一blob读取，全部别名路径保留；原Canvas只读。结构审计按现有layout.py validate()/audit()规则做远端只读等价计算，不代表执行本机脚本或Windows视觉验收。group为几何容器，边为原始方向，不自动升级语义关系。批次成功 17/17；节点 239；边 195；结构PASS 17；几何布局可运行候选 0。
+
+### blob `7c882d3db2aeb16bb122175e3f23907aa43a9bdc`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_秘术学院.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_xn`、`ty_zn`、`ty_nx`、`ty_xbz`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_xn`、`e2:root>ty_zn`、`e3:root>ty_nx`、`e4:root>ty_xbz`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `b48dbafd54d3d1fb2f1d1ba6894c1d997c8841fc`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_精灵森林.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`zn`、`n`、`nz`、`xz`、`lotr_elf`、`mononoke`、`darksouls_fair`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>zn`、`e2:root>n`、`e3:root>nz`、`e4:root>xz`、`e5:zn>lotr_elf`、`e6:n>mononoke`、`e7:nz>darksouls_fair`、`e8:lotr_elf>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `12c5a2d46c0e49b2b80f7a3d2db1bdc6a6a4e2bb`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_自然之灵.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_zn`、`ty_nz`、`ty_n`、`ty_xz`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_zn`、`e2:root>ty_nz`、`e3:root>ty_n`、`e4:root>ty_xz`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `3fcd4cb36d5beba3845a7b0d7a7d0e97b802aa46`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_血源诅咒.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_x`、`ty_nx`、`ty_zn`、`ty_xz`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_x`、`e2:root>ty_nx`、`e3:root>ty_zn`、`e4:root>ty_xz`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `9b90b62a754376d5b5b57dfee3618420d22a7930`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_远古创世.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_zn`、`ty_xz`、`ty_z`、`ty_n`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_zn`、`e2:root>ty_xz`、`e3:root>ty_z`、`e4:root>ty_n`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `d33153525f3008b13ba3aba7105d51fb7a888735`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_骑士王国.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_zx`、`ty_xn`、`ty_zn`、`ty_nx`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_zx`、`e2:root>ty_xn`、`e3:root>ty_zn`、`e4:root>ty_nx`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `401012e3a6a6ee080af527515b0bd255d2ad9391`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_魂系.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_xz`、`ty_n`、`ty_zx`、`ty_nz`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_xz`、`e2:root>ty_n`、`e3:root>ty_zx`、`e4:root>ty_nz`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `15a3d737ff1a962f1a108c385676f2b32b5b174a`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_龙与魔法.canvas。
+- COUNTS: 13节点/12边；TYPES {text:13}。
+- NODE_IDS: `root`、`zn`、`zx`、`x`、`n`、`xz`、`lotr`、`asong`、`witcher`、`darksouls`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>zn`、`e2:root>zx`、`e3:root>x`、`e4:root>n`、`e5:root>xz`、`e6:zn>lotr`、`e7:x>asong`、`e8:xz>witcher`、`e9:xz>darksouls`、`e10:lotr>principle`、`e11:principle>trap`、`e12:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=13；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `86891c5cc57b8576894dce1ae3fe866633676574`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/环境_城市聚落.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_xn`、`ty_nx`、`ty_zx`、`ty_xbz`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_xn`、`e2:root>ty_nx`、`e3:root>ty_zx`、`e4:root>ty_xbz`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `5006011cbc49e4df4e17bc5657b1cfd695582d35`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/环境_幻想异界.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_xz`、`ty_zn`、`ty_n`、`ty_x`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_xz`、`e2:root>ty_zn`、`e3:root>ty_n`、`e4:root>ty_x`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `5b825f6ced5506a5e700946c1ad8065a661abbce`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/环境_废墟遗迹.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_xz`、`ty_n`、`ty_nz`、`ty_nx`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_xz`、`e2:root>ty_n`、`e3:root>ty_nz`、`e4:root>ty_nx`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `3303e3c9e02f0418bfd094e97e8039b70209dc69`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/环境_秘境圣所.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_zn`、`ty_n`、`ty_xz`、`ty_nx`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_zn`、`e2:root>ty_n`、`e3:root>ty_xz`、`e4:root>ty_nx`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `9df4fa3b039d1fe5ffb45d4f68396c15328de49e`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/环境_自然环境.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_n`、`ty_zn`、`ty_nz`、`ty_xz`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_n`、`e2:root>ty_zn`、`e3:root>ty_nz`、`e4:root>ty_xz`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `a9b2c4373f4b27ed7dec2cd4836f3aee45dbebcb`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/环境概念设计_五维分类.canvas。
+- COUNTS: 13节点/12边；TYPES {text:13}。
+- NODE_IDS: `title`、`dim1`、`dim1_sub`、`dim2`、`dim2_sub`、`dim3`、`dim3_sub`、`dim4`、`dim4_sub`、`dim5`、`dim5_sub`、`note`、`seal`。
+- EDGE_MAP: `e1:title>dim1`、`e2:title>dim2`、`e3:title>dim3`、`e4:title>dim4`、`e5:title>dim5`、`e6:dim1>dim1_sub`、`e7:dim2>dim2_sub`、`e8:dim3>dim3_sub`、`e9:dim4>dim4_sub`、`e10:dim5>dim5_sub`、`e11:title>note`、`e12:note>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=13；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: dim2_sub→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `3bd71b290d209c47a2c77a707c2df2723b7d8235`
+- PATHS: 09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/角色心理与行为库_R7运行总览.canvas。
+- COUNTS: 26节点/20边；TYPES {text:22,file:4}。
+- NODE_IDS: `hdr`、`mainfile`、`interface`、`table`、`method`、`s0`、`s1`、`s2`、`s3`、`s4`、`s5`、`s6`、`s7`、`psy`、`motive`、`event`、`variable`、`ty`、`graph`、`arc`、`baseline`、`eventcard`、`pressure`、`tencard`、`arccard`、`warn`。
+- EDGE_MAP: `e01:s0>s1`、`e12:s1>s2`、`e23:s2>s3`、`e34:s3>s4`、`e45:s4>s5`、`e56:s5>s6`、`e67:s6>s7`、`epsy:s0>psy`、`emotive:s1>motive`、`eevent:s2>event`、`evar:s4>variable`、`ety:s5>ty`、`egraph:s6>graph`、`earc:s7>arc`、`efeedback:s7>s0`、`ebase:psy>baseline`、`eeventcard:event>eventcard`、`epressure:motive>pressure`、`etencard:ty>tencard`、`earccard:arc>arccard`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=26；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: mainfile→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/角色心理与行为库.md；interface→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/07_逐章十元规整/角色心理与行为库_十元规整.md；table→01-十元系统/十元生补克表.md；method→08-生克补动态链研究/生克补动态链方法修正_v2.1_2026-07-28.md。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `c9d105b238503952e4f1ba6cb90ee649b1dce171`
+- PATHS: 09-给674（我）用的库/漫画理论/韩国漫画大学课程库/专业课程_R6_C模式运行工作台.canvas。
+- COUNTS: 21节点/16边；TYPES {text:16,file:2,group:3}。
+- NODE_IDS: `root`、`main`、`spec`、`selectG`、`chapter`、`object`、`rel`、`trigger`、`runG`、`nodes`、`relation`、`conditions`、`action`、`cost`、`next`、`gate`、`outG`、`output`、`theme`、`proof`、`guard`。
+- EDGE_MAP: `e1:main>root`、`e2:root>spec`、`e3:chapter>object`、`e4:object>rel`、`e5:rel>trigger`、`e6:trigger>nodes`、`e7:nodes>relation`、`e8:relation>conditions`、`e9:conditions>action`、`e10:action>cost`、`e11:cost>next`、`e12:next>gate`、`e13:gate>output`、`e14:output>theme`、`e15:theme>proof`、`e16:proof>guard`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=3；ungrouped=3；crossCenterEdges=[e6,e13；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: main→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/专业课程_R6全量十元知识主工作台.canvas；spec→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/01_课程总纲/R6全量十元知识化规范.md。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `a01734125d9cc070483cd337257f26159bcdedd7`
+- PATHS: 09-给674（我）用的库/漫画理论/韩国漫画大学课程库/专业课程_R6全量十元知识主工作台.canvas。
+- COUNTS: 34节点/15边；TYPES {text:7,file:22,group:5}。
+- NODE_IDS: `root`、`entry`、`spec`、`canon`、`backup`、`readme`、`g1`、`world`、`psy`、`story`、`genre`、`g1note`、`g2`、`obj`、`beh`、`resp`、`chain`、`g2note`、`g3`、`board`、`draw`、`color`、`anim`、`g3note`、`g4`、`hist`、`platform`、`ai`、`industry`、`g4note`、`out`、`accept`、`runtime`、`final`。
+- EDGE_MAP: `e1:entry>root`、`e2:root>spec`、`e3:spec>canon`、`e4:backup>readme`、`e5:world>psy`、`e6:story>genre`、`e7:obj>beh`、`e8:resp>chain`、`e9:board>draw`、`e10:color>anim`、`e11:hist>platform`、`e12:ai>industry`、`e13:readme>chain`、`e14:chain>runtime`、`e15:runtime>final`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=5；ungrouped=6；crossCenterEdges=[e13,e14；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: entry→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/00_总入口.md；spec→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/01_课程总纲/R6全量十元知识化规范.md；canon→01-十元系统/十元生补克表.md；backup→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/99_归档/2026-07-23_R6全量十元知识化原版备份.md；readme→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/README_知识模块说明.md；world→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/世界观与资料调查.md；psy→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/角色心理与行为库.md；story→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/故事写作知识体系.md；genre→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/类型故事课程.md；obj→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/对象库深层结构.md；beh→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/人物行为库深层结构.md；resp→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/回应代价与关系状态机.md；chain→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/内容行为动态链与训练.md；board→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/漫画分镜与Webtoon演出.md；draw→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/绘画人体与背景.md；color→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/色彩字体与拟声词.md；anim→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/动画原理表演与声音.md；hist→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/漫画史美学与批评.md；platform→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/Webtoon编辑平台与读者数据.md；ai→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/AI辅助与创作伦理.md；industry→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/制作产业与版权.md；runtime→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/专业课程_R6_C模式运行工作台.canvas。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+<!-- CANVAS-V4-STRUCTURE-B10-END -->
