@@ -7680,3 +7680,229 @@ archive_source:
 - MARKDOWN_REFS: 。
 - ISSUE_TEXT_REFS（非归属裁决）: 。
 <!-- CANVAS-V4-STRUCTURE-B16-END -->
+
+## Canvas V4 完整原生结构索引｜B17（273–289/374）
+<!-- CANVAS-V4-STRUCTURE-B17-BEGIN -->
+按唯一blob读取，全部别名路径保留；原Canvas只读。结构审计按现有layout.py validate()/audit()规则做远端只读等价计算，不代表执行本机脚本或Windows视觉验收。group为几何容器，边为原始方向，不自动升级语义关系。批次成功 17/17；节点 268；边 259；结构PASS 17；几何布局可运行候选 0。
+
+### blob `57e0f2ed61f15cdcc68f72adfabf21f0026a93b2`
+- PATHS: AI问题解决Canvas/主观感受_第三解释路线_四轮中控台.canvas。
+- COUNTS: 12节点/9边；TYPES {text:12}。
+- NODE_IDS: `hub`、`round1`、`round2`、`round3`、`round4`、`boundary`、`refs`、`absorb7_20261008`、`knowledge_r1_terms_20261008`、`knowledge_r2_context_20261008`、`knowledge_r3_mixed_20261008`、`knowledge_r4_animation_20261008`。
+- EDGE_MAP: `edge0:hub>round1`、`edge1:hub>round2`、`edge2:hub>round3`、`edge3:hub>round4`、`edge_absorb7:absorb7_20261008>hub`、`knowledge_edge_1:hub>knowledge_r1_terms_20261008`、`knowledge_edge_2:hub>knowledge_r2_context_20261008`、`knowledge_edge_3:hub>knowledge_r3_mixed_20261008`、`knowledge_edge_4:hub>knowledge_r4_animation_20261008`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=12；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: knowledge_r1_terms_20261008→感受三元论文_L1_MD库/18_主观感受吸收_R1_名词多感受来源_大白话；knowledge_r2_context_20261008→感受三元论文_L1_MD库/19_主观感受吸收_R2_意境选择与语义激活_大白话；knowledge_r3_mixed_20261008→感受三元论文_L1_MD库/20_主观感受吸收_R3_混合竞争与转义_大白话；knowledge_r4_animation_20261008→感受三元论文_L1_MD库/21_主观感受吸收_R4_动画表达与制作规则_大白话。
+- MARKDOWN_REFS: round1→感受三元论文_L1_MD库/13_主观感受_第1轮_概念边界与第一人称方法_大白话.md；round2→感受三元论文_L1_MD库/14_主观感受_第2轮_构成拆解与十元候选编码_大白话.md；round3→感受三元论文_L1_MD库/15_主观感受_第3轮_轮盘与表达工具比较_大白话.md；round4→感受三元论文_L1_MD库/16_主观感受_第4轮_反例盲测与理论验收门槛_大白话.md；refs→感受三元论文_L1_MD库/11_第三解释路线_主观感受构成_R0_大白话.md；refs→感受三元论文_L1_MD库/12_主观感受构成_R1_开题报告与文献_大白话.md；absorb7_20261008→感受三元论文_L1_MD库/17_主观感受外部知识吸收_第一批七项_大白话.md。
+- ISSUE_TEXT_REFS（非归属裁决）: 674-283、674-297。
+
+### blob `db079af7d717b329c5e44b208242d314d61b0e9b`
+- PATHS: AI问题解决Canvas/五行十元研究/R2_感受模型影响面盘点_20261007.canvas。
+- COUNTS: 7节点/8边；TYPES {text:7}。
+- NODE_IDS: `title`、`count`、`keep`、`rewrite`、`down`、`block`、`r3`。
+- EDGE_MAP: `e1:title>count`、`e2:title>keep`、`e3:title>rewrite`、`e4:count>down`、`e5:keep>block`、`e6:rewrite>r3`、`e7:down>block`、`e8:block>r3`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=7；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `b3e6086466130835d65b328012f0df126bc774ce`
+- PATHS: AI问题解决Canvas/五行十元研究/R5_五行与中国传统理论网络.canvas。
+- COUNTS: 13节点/15边；TYPES {text:13}。
+- NODE_IDS: `root`、`qi`、`yy`、`wuxing`、`yijing`、`ganying`、`taiji`、`conf`、`dao`、`tcm`、`rule1`、`rule2`、`summary`。
+- EDGE_MAP: `e_qi_yy:qi>yy`、`e_yy_wx:yy>wuxing`、`e_qi_wx:qi>wuxing`、`e_yi_wx:yijing>wuxing`、`e_wx_ganying:wuxing>ganying`、`e_taiji_yy:taiji>yy`、`e_taiji_wx:taiji>wuxing`、`e_wx_conf:wuxing>conf`、`e_wx_dao:wuxing>dao`、`e_wx_tcm:wuxing>tcm`、`e_qi_tcm:qi>tcm`、`e_yy_tcm:yy>tcm`、`e_rules_root:rule1>root`、`e_rule2_root:rule2>root`、`e_summary_wx:summary>wuxing`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=13；crossCenterEdges=[；multiOwner=[；cardOverlaps=2（root~wuxing,root~ganying）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `1079585913707dd9510d8d7767cb62675e483e18`
+- PATHS: AI问题解决Canvas/五行十元研究/R6.1_现代概念是什么与十元位置.canvas。
+- COUNTS: 18节点/15边；TYPES {text:17,file:1}。
+- NODE_IDS: `root`、`philosophy`、`process`、`ontology`、`representation`、`relation`、`kr`、`system`、`systems`、`feedback`、`formal`、`sd`、`dyn`、`ladder`、`identity`、`next`、`answer`、`r62`。
+- EDGE_MAP: `e1:root>philosophy`、`e2:root>representation`、`e3:root>system`、`e4:root>formal`、`e5:process>relation`、`e6:relation>kr`、`e7:relation>systems`、`e8:systems>feedback`、`e9:feedback>sd`、`e10:sd>dyn`、`e11:kr>identity`、`e12:dyn>ladder`、`e13:ladder>next`、`e14:answer>next`、`e_r62:root>r62`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=18；crossCenterEdges=[；multiOwner=[；cardOverlaps=6（root~relation,root~kr,root~systems,root~feedback,sd~answer,dyn~answer）；groupOverlaps=[。
+- FILE_REFS: r62→AI问题解决Canvas/五行十元研究/R6.2_十元映射理论核心纠偏.canvas。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `1849b2c10905cce45a39387edcce0db55c094f2b`
+- PATHS: AI问题解决Canvas/五行十元研究/R6.2_十元映射理论核心纠偏.canvas。
+- COUNTS: 12节点/10边；TYPES {text:11,file:1}。
+- NODE_IDS: `root`、`all`、`combo`、`wuxing`、`deep`、`domain`、`claim`、`wrong`、`modern`、`rounds`、`next`、`modern_r1`。
+- EDGE_MAP: `e1:all>combo`、`e2:combo>wuxing`、`e3:wuxing>deep`、`e4:deep>domain`、`e5:domain>claim`、`e6:root>wrong`、`e7:claim>modern`、`e8:modern>rounds`、`e9:rounds>next`、`e_modern_r1:next>modern_r1`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=12；crossCenterEdges=[；multiOwner=[；cardOverlaps=2（root~deep,root~claim）；groupOverlaps=[。
+- FILE_REFS: modern_r1→AI问题解决Canvas/五行十元研究/现代理论与十元/R1_十元映射链的现代身份.canvas。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `cd194988026444769ddf209b8607dce7ce2644e2`
+- PATHS: AI问题解决Canvas/五行十元研究/R6_五行与现代关系系统网络理论.canvas。
+- COUNTS: 15节点/14边；TYPES {text:14,file:1}。
+- NODE_IDS: `root`、`process`、`relations`、`graph`、`network`、`systems`、`feedback`、`sd`、`dyn`、`ontology`、`kr`、`ladder`、`boundary`、`next`、`r61`。
+- EDGE_MAP: `e1:root>process`、`e2:root>relations`、`e3:relations>graph`、`e4:graph>network`、`e5:root>systems`、`e6:systems>feedback`、`e7:feedback>sd`、`e8:sd>dyn`、`e9:root>ontology`、`e10:relations>kr`、`e11:graph>ladder`、`e12:dyn>boundary`、`e13:boundary>next`、`e_r61:next>r61`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=15；crossCenterEdges=[；multiOwner=[；cardOverlaps=2（root~network,root~feedback）；groupOverlaps=[。
+- FILE_REFS: r61→AI问题解决Canvas/五行十元研究/R6.1_现代概念是什么与十元位置.canvas。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `da19cb21933fdecc46ad480808cfab1436db3289`
+- PATHS: AI问题解决Canvas/五行十元研究/R7_五行到十元来源审计.canvas。
+- COUNTS: 10节点/9边；TYPES {text:10}。
+- NODE_IDS: `root`、`trad`、`trans`、`new`、`themes`、`relation`、`chain`、`blood`、`claim`、`test`。
+- EDGE_MAP: `e1:trad>trans`、`e2:trans>new`、`e3:new>themes`、`e4:trad>relation`、`e5:relation>chain`、`e6:root>blood`、`e7:blood>claim`、`e8:claim>test`、`e9:themes>test`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=10；crossCenterEdges=[；multiOwner=[；cardOverlaps=1（root~relation）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `156f0401aa08d9edac170bf4515c52299acfcbef`
+- PATHS: AI问题解决Canvas/五行十元研究/R8_最终理论定位与验证边界.canvas。
+- COUNTS: 10节点/10边；TYPES {text:10}。
+- NODE_IDS: `root`、`source`、`model`、`evidence`、`no`、`yes`、`experiment`、`outcome`、`culture`、`final`。
+- EDGE_MAP: `e1:source>model`、`e2:model>evidence`、`e3:root>source`、`e4:root>model`、`e5:root>evidence`、`e6:no>final`、`e7:yes>final`、`e8:experiment>outcome`、`e9:outcome>final`、`e10:culture>final`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=10；crossCenterEdges=[；multiOwner=[；cardOverlaps=1（root~yes）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 674-284。
+
+### blob `a5f2b24a885b5346bac570a11507b623c8414745`
+- PATHS: AI问题解决Canvas/五行十元研究/五行十元研究总图_L1.canvas。
+- COUNTS: 28节点/27边；TYPES {text:15,file:13}。
+- NODE_IDS: `root`、`A`、`R1`、`R2`、`R3`、`R4`、`B`、`R5`、`R6`、`C`、`R7`、`R8`、`sources`、`rules`、`sot`、`R1_file`、`R2_file`、`R3_file`、`R4_file`、`R5_file`、`R5_network`、`R5_canvas`、`R6_file`、`R6_canvas`、`R7_file`、`R7_canvas`、`R8_file`、`R8_canvas`。
+- EDGE_MAP: `e_root_A:root>A`、`e_A_R1:A>R1`、`e_R1_R2:R1>R2`、`e_A_R3:A>R3`、`e_R3_R4:R3>R4`、`e_A_B:A>B`、`e_B_R5:B>R5`、`e_R5_R6:R5>R6`、`e_B_C:B>C`、`e_C_R7:C>R7`、`e_R7_R8:R7>R8`、`e_sources_root:sources>root`、`e_rules_root:rules>root`、`e_R8_sot:R8>sot`、`e_R1_file:R1>R1_file`、`e_R2_file:R2>R2_file`、`e_R3_file:R3>R3_file`、`e_R4_file:R4>R4_file`、`e_R5_file:R5>R5_file`、`e_R5_network:R5>R5_network`、`e_R5_canvas:R5>R5_canvas`、`e_R6_file:R6>R6_file`、`e_R6_canvas:R6>R6_canvas`、`e_R7_file:R7>R7_file`、`e_R7_canvas:R7>R7_canvas`、`e_R8_file:R8>R8_file`、`e_R8_canvas:R8>R8_canvas`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=28；crossCenterEdges=[；multiOwner=[；cardOverlaps=9（root~R6,A~R3,A~R4,B~R5,C~R7,C~R5_network,R7~R5_network,R8~sot,rules~R4_file）；groupOverlaps=[。
+- FILE_REFS: sot→AI问题解决Canvas/五行十元研究/00_五行十元研究总纲.md；R1_file→AI问题解决Canvas/五行十元研究/R1_五行是什么_概念词义与早期材料.md；R2_file→AI问题解决Canvas/五行十元研究/R2_五行怎样运作_生克循环方向与条件.md；R3_file→AI问题解决Canvas/五行十元研究/R3_五行怎样发展_从分类到相关宇宙论.md；R4_file→AI问题解决Canvas/五行十元研究/R4_五行批判_任意配属不可证伪与认识论边界.md；R5_file→AI问题解决Canvas/五行十元研究/R5_五行与中国传统理论网络.md；R5_canvas→AI问题解决Canvas/五行十元研究/R5_五行与中国传统理论网络.canvas；R6_file→AI问题解决Canvas/五行十元研究/R6_五行与现代关系系统网络理论.md；R6_canvas→AI问题解决Canvas/五行十元研究/R6_五行与现代关系系统网络理论.canvas；R7_file→AI问题解决Canvas/五行十元研究/R7_五行到十元来源审计.md；R7_canvas→AI问题解决Canvas/五行十元研究/R7_五行到十元来源审计.canvas；R8_file→AI问题解决Canvas/五行十元研究/R8_最终理论定位与验证边界.md；R8_canvas→AI问题解决Canvas/五行十元研究/R8_最终理论定位与验证边界.canvas。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 674-284。
+
+### blob `fadb41c8c043a9eed715a67aa9ddca2d5a3f0443`
+- PATHS: AI问题解决Canvas/五行十元研究/十元审美构成研究/R1_审美变量与实验语法冻结.canvas。
+- COUNTS: 12节点/13边；TYPES {text:12}。
+- NODE_IDS: `root`、`core`、`modules`、`conditions`、`phases`、`blind`、`controls`、`stimulus`、`schema`、`prediction`、`bend`、`next`。
+- EDGE_MAP: `e1:root>core`、`e2:core>modules`、`e3:root>conditions`、`e4:conditions>phases`、`e5:root>blind`、`e6:blind>controls`、`e7:conditions>stimulus`、`e8:stimulus>schema`、`e9:conditions>prediction`、`e10:blind>bend`、`e11:phases>next`、`e12:controls>next`、`e13:bend>next`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=12；crossCenterEdges=[；multiOwner=[；cardOverlaps=2（root~phases,root~controls）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `e9b809a6a330af1335d0dc877936a6b7dc950a5c`
+- PATHS: AI问题解决Canvas/五行十元研究/十元审美构成研究/R2_同型统一与关系对折最小实验.canvas。
+- COUNTS: 12节点/11边；TYPES {text:12}。
+- NODE_IDS: `root`、`why`、`matrix`、`stage0`、`random`、`stimuli`、`measure`、`viewer`、`hypotheses`、`results`、`status`、`next`。
+- EDGE_MAP: `e1:root>why`、`e2:why>matrix`、`e3:matrix>stage0`、`e4:stage0>random`、`e5:random>stimuli`、`e6:stimuli>measure`、`e7:measure>viewer`、`e8:viewer>hypotheses`、`e9:hypotheses>results`、`e10:results>status`、`e11:status>next`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=12；crossCenterEdges=[；multiOwner=[；cardOverlaps=2（root~random,root~measure）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `6a694819be95b7fbe2de5e4d48ca39bcb2794af0`
+- PATHS: AI问题解决Canvas/五行十元研究/十元审美构成研究/R3_动态链魅力实验协议.canvas。
+- COUNTS: 13节点/12边；TYPES {text:13}。
+- NODE_IDS: `root`、`target`、`das`、`patterns`、`abl`、`phasea`、`phaseb`、`gate`、`hyp`、`pred`、`matrix`、`split`、`next`。
+- EDGE_MAP: `e1:root>target`、`e2:target>das`、`e3:root>patterns`、`e4:patterns>abl`、`e5:patterns>phasea`、`e6:phasea>phaseb`、`e7:patterns>gate`、`e8:gate>hyp`、`e9:hyp>pred`、`e10:pred>matrix`、`e11:matrix>split`、`e12:split>next`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=13；crossCenterEdges=[；multiOwner=[；cardOverlaps=2（root~abl,root~phaseb）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `dd5453ffe984ea846f5d49ec686dc5874abfbd86`
+- PATHS: AI问题解决Canvas/五行十元研究/十元审美构成研究/十元审美构成研究_L1.canvas。
+- COUNTS: 18节点/19边；TYPES {text:15,file:3}。
+- NODE_IDS: `root`、`a1`、`a2`、`a3`、`a4`、`metrics`、`existing`、`warning`、`r1`、`r2`、`r3`、`r4`、`r5`、`logic`、`next`、`r1_file`、`r2_file`、`r3_file`。
+- EDGE_MAP: `e1:root>a1`、`e2:root>a2`、`e3:root>a3`、`e4:root>a4`、`e5:a1>metrics`、`e6:a2>metrics`、`e7:a3>existing`、`e8:a4>warning`、`e9:metrics>r1`、`e10:r1>r2`、`e11:r2>r3`、`e12:r3>r4`、`e13:r4>r5`、`e14:warning>logic`、`e15:r5>logic`、`e16:logic>next`、`e_r1_file:r1>r1_file`、`e_r2_file:r2>r2_file`、`e_r3_file:r3>r3_file`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=18；crossCenterEdges=[；multiOwner=[；cardOverlaps=4（root~a4,root~existing,r2~r3_file,r3~r3_file）；groupOverlaps=[。
+- FILE_REFS: r1_file→AI问题解决Canvas/五行十元研究/十元审美构成研究/R1_审美变量与实验语法冻结.canvas；r2_file→AI问题解决Canvas/五行十元研究/十元审美构成研究/R2_同型统一与关系对折最小实验.canvas；r3_file→AI问题解决Canvas/五行十元研究/十元审美构成研究/R3_动态链魅力实验协议.canvas。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `b741a2e33e3387c559d2e7904bd00d4039b4f2f1`
+- PATHS: AI问题解决Canvas/五行十元研究/现代理论与十元/R1_十元映射链的现代身份.canvas。
+- COUNTS: 13节点/11边；TYPES {text:12,file:1}。
+- NODE_IDS: `root`、`color`、`abstract`、`composition`、`wuxing`、`relations`、`smt`、`notanalogy`、`math`、`stack`、`conflict`、`next`、`r2_file`。
+- EDGE_MAP: `e1:color>abstract`、`e2:abstract>composition`、`e3:composition>wuxing`、`e4:wuxing>relations`、`e5:relations>smt`、`e6:smt>notanalogy`、`e7:relations>math`、`e8:root>stack`、`e9:conflict>stack`、`e10:stack>next`、`e_r2_file:next>r2_file`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=13；crossCenterEdges=[；multiOwner=[；cardOverlaps=2（root~wuxing,root~smt）；groupOverlaps=[。
+- FILE_REFS: r2_file→AI问题解决Canvas/五行十元研究/现代理论与十元/R2_结构保持判据.canvas。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `4aa8b2a5dfe1fbdc7bd885e1b16380b1295aeb84`
+- PATHS: AI问题解决Canvas/五行十元研究/现代理论与十元/R2.1_五轴跨领域结构保持.canvas。
+- COUNTS: 14节点/18边；TYPES {text:13,file:1}。
+- NODE_IDS: `root`、`wood`、`fire`、`earth`、`metal`、`water`、`axisrule`、`generation`、`overcome`、`crossdomain`、`qaxis`、`correction`、`next`、`aesthetic_branch`。
+- EDGE_MAP: `e1:root>wood`、`e2:root>fire`、`e3:root>earth`、`e4:root>metal`、`e5:root>water`、`e6:wood>axisrule`、`e7:fire>axisrule`、`e8:earth>axisrule`、`e9:metal>axisrule`、`e10:water>axisrule`、`e11:axisrule>generation`、`e12:axisrule>overcome`、`e13:generation>crossdomain`、`e14:overcome>crossdomain`、`e15:crossdomain>qaxis`、`e16:qaxis>correction`、`e17:correction>next`、`e_aesthetic_branch:next>aesthetic_branch`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=14；crossCenterEdges=[；multiOwner=[；cardOverlaps=2（root~metal,root~axisrule）；groupOverlaps=[。
+- FILE_REFS: aesthetic_branch→AI问题解决Canvas/五行十元研究/十元审美构成研究/十元审美构成研究_L1.canvas。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `827bcdfa0d5f66114ec68e51e364af9854ad5fc9`
+- PATHS: AI问题解决Canvas/五行十元研究/现代理论与十元/R2_结构保持判据.canvas。
+- COUNTS: 15节点/13边；TYPES {text:14,file:1}。
+- NODE_IDS: `root`、`episode`、`allow`、`hard1`、`hard2`、`gentner`、`levels`、`false`、`math`、`tsig`、`soft`、`test`、`next`、`five_axis_branch`、`axis_priority_note`。
+- EDGE_MAP: `e1:root>episode`、`e2:episode>hard1`、`e3:hard1>hard2`、`e4:hard2>gentner`、`e5:gentner>levels`、`e6:levels>false`、`e7:hard2>math`、`e8:levels>tsig`、`e9:tsig>test`、`e10:soft>tsig`、`e11:test>next`、`e_five_axis_branch:next>five_axis_branch`、`e_axis_priority_note:five_axis_branch>axis_priority_note`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=15；crossCenterEdges=[；multiOwner=[；cardOverlaps=2（root~hard2,root~levels）；groupOverlaps=[。
+- FILE_REFS: five_axis_branch→AI问题解决Canvas/五行十元研究/现代理论与十元/R2.1_五轴跨领域结构保持.canvas。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `c939f1d7f054352b95fc78e04602dd2277047f31`
+- PATHS: AI问题解决Canvas/创作意图结构化研究_L1.canvas。
+- COUNTS: 46节点/45边；TYPES {text:37,file:9}。
+- NODE_IDS: `root`、`routeA`、`routeB`、`routeC`、`routeD`、`routeE`、`layers`、`tenyuan`、`notnode`、`baseline`、`r1`、`r2`、`r3`、`r4`、`r5`、`routefile`、`three_dirs_context`、`dir1_context`、`dir2_context`、`dir3_context`、`r1_result_file`、`r1_taxonomy`、`r1_tenyuan_gate`、`r2_result_file`、`r2_schema`、`r2_ten_scope`、`r3_result_file`、`r3_corrections`、`r3_layer`、`r3_outscope`、`r3_candidate`、`r4_result_file`、`r4_kill`、`r4_keep`、`r4_bridge`、`r4_tenrole`、`r5_result_file`、`r5_design`、`r5_data`、`r5_stop`、`r5_end`、`teaching_entry`、`teaching_note`、`relation_dependency_correction`、`relation_dependency_rule`、`mapping_first_v2`。
+- EDGE_MAP: `a0:routeA>layers`、`a1:routeB>layers`、`a2:routeC>layers`、`a3:routeD>layers`、`a4:routeE>layers`、`a5:layers>root`、`a6:root>tenyuan`、`a7:tenyuan>notnode`、`a8:notnode>baseline`、`r01:root>r1`、`r12:r1>r2`、`r23:r2>r3`、`r34:r3>r4`、`r45:r4>r5`、`ctx0:three_dirs_context>dir1_context`、`ctx1:dir1_context>dir2_context`、`ctx2:dir2_context>dir3_context`、`ctx3:dir3_context>root`、`r1res:r1>r1_result_file`、`r1tax:r1_result_file>r1_taxonomy`、`r1gate:r1_taxonomy>r1_tenyuan_gate`、`r2file:r2>r2_result_file`、`r2schema:r2_result_file>r2_schema`、`r2scope:r2_schema>r2_ten_scope`、`r3file:r3>r3_result_file`、`r3corr:r3_result_file>r3_corrections`、`r3layer:r3_corrections>r3_layer`、`r3out:r3_layer>r3_outscope`、`r3cand:r3_layer>r3_candidate`、`r4file:r4>r4_result_file`、`r4kill:r4_result_file>r4_kill`、`r4keep:r4_kill>r4_keep`、`r4bridge:r4_keep>r4_bridge`、`r4tenrole:r4_keep>r4_tenrole`、`r5file:r5>r5_result_file`、`r5design:r5_result_file>r5_design`、`r5data:r5_design>r5_data`、`r5stop:r5_design>r5_stop`、`r5end:r5_data>r5_end`、`r5end2:r5_stop>r5_end`、`teach_entry_edge:dir3_context>teaching_entry`、`teach_note_edge:teaching_entry>teaching_note`、`corr_from_r3:r3>relation_dependency_correction`、`corr_rule:relation_dependency_correction>relation_dependency_rule`、`mapping_first_edge:root>mapping_first_v2`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=46；crossCenterEdges=[；multiOwner=[；cardOverlaps=10（routefile~r2_result_file,r1_taxonomy~r2_schema,r1_tenyuan_gate~r2_schema,r1_tenyuan_gate~r2_ten_scope,r1_tenyuan_gate~r3_corrections,r2_schema~r3_result_file,r2_schema~r4_result_file,r2_ten_scope~r4_result_file,r2_ten_scope~r5_result_file,r3_outscope~relation_dependency_rule）；groupOverlaps=[。
+- FILE_REFS: routefile→AI问题解决Canvas/创作意图结构化研究_L1_研究路线.md；r1_result_file→AI问题解决Canvas/创作意图结构化研究_R1_现有方法谱系.md；r2_result_file→AI问题解决Canvas/创作意图结构化研究_R2_Schema字段矩阵.md；r3_result_file→AI问题解决Canvas/创作意图结构化研究_R3_十元逐项映射.md；r4_result_file→AI问题解决Canvas/创作意图结构化研究_R4_GAP新增性审计.md；r5_result_file→AI问题解决Canvas/创作意图结构化研究_R5_B0-B4对照验证设计.md；teaching_entry→AI问题解决Canvas/创作意图论文_大白话教学总图_L1.canvas；relation_dependency_correction→AI问题解决Canvas/创作意图结构化研究_关键纠错_生克补依赖十元端点.md；mapping_first_v2→AI问题解决Canvas/创作意图结构化研究_关键纠错_v2_十元先映射后关系.md。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+<!-- CANVAS-V4-STRUCTURE-B17-END -->
