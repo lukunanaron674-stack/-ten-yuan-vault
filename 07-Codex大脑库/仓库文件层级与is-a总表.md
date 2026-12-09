@@ -2650,3 +2650,46 @@ archive_source:
 
 本批7/7唯一blob、10路径、139节点/146边；重复ID 0；悬空边 0。
 <!-- CANVAS-V4-BATCH-06A-31-END -->
+
+
+## Canvas V4 节点定位增量｜2026-12-09 R06-A32
+<!-- CANVAS-V4-BATCH-06A-32 -->
+冻结 Canvas 源树 `4a5c18e3a561cf1fc9ec9c811875b733bae75db1`；本批读取7/7个唯一blob，展开7条路径；同blob缓存复用，逐路径登记身份。原始Canvas只读。
+
+### `14-角色库/X/X_9种发型.canvas`
+- blob `d58930b437d01805de9483ab6d9147e7884f7bca`；43节点/5边；类型 text:29,group:13,file:1；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group-main`、`x-definition`、`grid-index`、`bang-grid-image`、`why-x-highest`、`group-nine`、`bang-01`、`bang-02`、`bang-03`、`bang-04`、`bang-05`、`bang-06`、`bang-07`、`bang-08`、`bang-09`、`group-extension`、`extension-overview`、`extension-sheng`、`extension-ke`、`extension-bu`、`map-98-title`、`map-group-x`、`map-group-xn`、`map-group-xbz`、`map-group-n`、`map-group-xz`、`map-x`、`map-xn`、`map-xbz`、`map-n`、`map-xz`、`map-group-nz`、`map-group-zx`、`map-group-zn`、`map-group-z`、`map-group-nx`、`map-nz`、`map-zx`、`map-zn`、`map-z`、`map-nx`、`map-98-audit`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/X/未命名 1.canvas`
+- blob `24142678bed7fc2cd3aba1cfd09b42b0fb315c02`；43节点/5边；类型 group:13,text:29,file:1；重复ID 0；悬空边 0。
+- V4 IDs：`1b43ebb1f122e44b`、`01ce0e5f646a4aa6`、`d37fbbe766971983`、`7c9096e1a38ce53b`、`6d8bb234e05e18b2`、`16b1fd47955d8e35`、`d07759a3dae06850`、`922858e66f21b9c3`、`24a917e4b7b9511c`、`a6ec83d16cce6eb8`、`037163a97ac2e05a`、`a528c6e2ebc74c9b`、`4f52063ef89ffdb0`、`ce41508af6ee6d37`、`d315d22d7493364e`、`27da1e0c357c0136`、`bb046e9350886266`、`360adbd7a7123f24`、`4cb40da4da6cbdd4`、`1e5969650db0cde0`、`ded9d580700edbdb`、`951178ebcb6dc88e`、`72dcd68c575e138c`、`cf8a35d11ec9e4a9`、`bcbdcaa3df62c5a5`、`37f2d88beec2d6f0`、`91c410991eeb7940`、`688d7d9af0300e8d`、`fbeef1aaa8327225`、`c402a0bb359c1dd8`、`546463cfbad21303`、`fec9a84914dce21a`、`7462d584fcb22988`、`6e21c4d67096c85e`、`3a883074f6f7ff57`、`0f81fedb6e0ebd38`、`bc3c7a21d4778a96`、`643970eef84286dc`、`6c0acbd8bfd8fbf3`、`fb72a6797674e6da`、`6b3bd53614e697f8`、`e586e807e2844156`、`e5d905aea7037280`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/ZX/ZX_9种发型.canvas`
+- blob `1199ff427355a2f959933c45cdbc50df9e9c15fa`；29节点/9边；类型 text:20,file:9；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`ref-01`、`card-01`、`ref-02`、`card-02`、`ref-03`、`card-03`、`ref-04`、`card-04`、`ref-05`、`card-05`、`ref-06`、`card-06`、`ref-07`、`card-07`、`card-08`、`ref-09`、`card-09`、`note`、`ref-08`、`src-01`、`src-02`、`src-03`、`src-04`、`src-05`、`src-06`、`src-07`、`src-08`、`src-09`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/_待归档/十元发散引擎_发散树_放射 1.canvas`
+- blob `97c7bf29e827863b61c14380525518c106dad169`；34节点/34边；类型 text:34；重复ID 0；悬空边 1。
+- V4 IDs：`no1`、`no3`、`no4`、`no5`、`no6`、`no12`、`no17`、`no18`、`no19`、`no20`、`no21`、`no22`、`no23`、`no16`、`no24`、`no25`、`no7`、`no13`、`no10`、`no11`、`no31`、`no32`、`no33`、`no0`、`no29`、`no26`、`no27`、`no28`、`no30`、`no2`、`no8`、`no9`、`no15`、`no14`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/_待归档/未命名 1_来自X.canvas`
+- blob `36c29ae055b872424844b03ea3c626fe8658ddf7`；43节点/5边；类型 group:13,text:29,file:1；重复ID 0；悬空边 0。
+- V4 IDs：`1b43ebb1f122e44b`、`01ce0e5f646a4aa6`、`d37fbbe766971983`、`7c9096e1a38ce53b`、`6d8bb234e05e18b2`、`16b1fd47955d8e35`、`d07759a3dae06850`、`922858e66f21b9c3`、`24a917e4b7b9511c`、`a6ec83d16cce6eb8`、`037163a97ac2e05a`、`a528c6e2ebc74c9b`、`4f52063ef89ffdb0`、`ce41508af6ee6d37`、`d315d22d7493364e`、`27da1e0c357c0136`、`bb046e9350886266`、`360adbd7a7123f24`、`4cb40da4da6cbdd4`、`1e5969650db0cde0`、`ded9d580700edbdb`、`951178ebcb6dc88e`、`72dcd68c575e138c`、`cf8a35d11ec9e4a9`、`bcbdcaa3df62c5a5`、`37f2d88beec2d6f0`、`91c410991eeb7940`、`688d7d9af0300e8d`、`fbeef1aaa8327225`、`c402a0bb359c1dd8`、`546463cfbad21303`、`fec9a84914dce21a`、`7462d584fcb22988`、`6e21c4d67096c85e`、`3a883074f6f7ff57`、`0f81fedb6e0ebd38`、`bc3c7a21d4778a96`、`643970eef84286dc`、`6c0acbd8bfd8fbf3`、`fb72a6797674e6da`、`6b3bd53614e697f8`、`e586e807e2844156`、`e5d905aea7037280`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/刘海98种/01_十元分布统计与映射纠偏.canvas`
+- blob `a854e92ce8a4276fbd180f61564593cb28638fe2`；7节点/6边；类型 text:7；重复ID 0；悬空边 0。
+- V4 IDs：`audit_title`、`audit_raw`、`audit_corrected`、`audit_corrections_a`、`audit_corrections_b`、`audit_rules`、`audit_skills`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/十元发型Canvas/00_五行十元发型特征总览.canvas`
+- blob `4ff99d478ed03114215f8436cea35c05e0a19d79`；28节点/28边；类型 text:18,group:5,file:5；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`method`、`wood-group`、`wood`、`fire-group`、`fire`、`earth-group`、`earth`、`metal-group`、`metal`、`water-group`、`water`、`zx`、`nx`、`zn`、`x`、`n`、`xbz`、`xn`、`z`、`xz`、`nz`、`wood-ref`、`fire-ref`、`earth-ref`、`metal-ref`、`water-ref`、`compare`。
+- 工单号候选：无（非归属裁决）。
+
+本批7/7唯一blob、7路径、227节点/92边；重复ID 0；悬空边 1。
+<!-- CANVAS-V4-BATCH-06A-32-END -->
