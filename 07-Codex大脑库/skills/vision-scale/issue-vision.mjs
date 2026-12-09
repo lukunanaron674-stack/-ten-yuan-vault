@@ -5,6 +5,25 @@ import { fileURLToPath } from "node:url";
 import { resolve, dirname } from "node:path";
 
 // Internal aliases are labels inside a canonical Linear issue, never Linear IDs.
+export function registerInternalAlias(registry, entry) {
+ const alias=String(entry?.alias??"").trim().toUpperCase();
+ const m=alias.match(/^(\\d+)-([A-Z]+)$/);
+ if(!m) throw Error("INVALID_ALIAS");
+ const nativeIssue="674-"+m[1];
+ if(entry.native_issue!==nativeIssue) throw Error("NATIVE_ISSUE_MISMATCH");
+ if(!String(entry.title??"").trim()||!String(entry.source??"").trim()) throw Error("MISSING_TITLE_OR_SOURCE");
+ const entries=registry?.internal_alias_registry?.entries??[];
+ const existing=entries.find(x=>x.alias===alias);
+ if(existing){
+  if(existing.native_issue===nativeIssue&&existing.title===entry.title&&existing.source===entry.source) return {registry,created:false,status:"ALREADY_REGISTERED"};
+  throw Error("ALIAS_CONFLICT");
+ }
+ const next=structuredClone(registry);
+ next.internal_alias_registry??={version:1,authority:"674-294",scope:"Verified aliases only",unknown_policy:"UNKNOWN_ALIAS",entries:[]};
+ next.internal_alias_registry.entries.push({alias,title:entry.title,native_issue:nativeIssue,parent_alias:entry.parent_alias??null,source:entry.source});
+ return {registry:next,created:true,status:"REGISTERED_PENDING_PERSISTENCE"};
+}
+
 export function parseIssueReference(raw, registry) {
  const token=String(raw??"").trim().toUpperCase();
  const m=token.match(/^(?:(\d+)-)?(\d+)(?:-([A-Z]+))?$/);
