@@ -1114,3 +1114,46 @@ archive_source:
 
 本批新增7个唯一blob，228节点/73边；重复ID 0；悬空边 0。
 <!-- CANVAS-V4-BATCH-06A-04-END -->
+
+
+## Canvas V4 节点定位增量｜2026-12-09 R06-A05
+<!-- CANVAS-V4-BATCH-06A-05 -->
+冻结 Canvas 源树 `4a5c18e3a561cf1fc9ec9c811875b733bae75db1`；本批读取7个唯一blob，成功7/7；原始Canvas只读。工单号仅为文本线索。
+
+### `07-Codex大脑库/Hirayasumi_is-a漫画名词素材库_试作.canvas`
+- blob `4c5a6855720ed3c28e89d9f564b5c6e868d36484`；150节点/149边；类型 text:149,file:1；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`definition`、`legend`、`source_file`、`person_h`、`person_0`、`person_1`、`person_2`、`person_3`、`person_4`、`person_5`、`person_6`、`person_7`、`person_8`、`person_9`、`relation_h`、`relation_0`、`relation_1`、`relation_2`、`relation_3`、`relation_4`、`relation_5`、`relation_6`、`relation_7`、`relation_8`、`relation_9`、`space_h`、`space_0`、`space_1`、`space_2`、`space_3`、`space_4`、`space_5`、`space_6`、`space_7`、`space_8`、`space_9`、`space_10`、`space_11`、`scene_h`、`scene_0`、`scene_1`、`scene_2`、`scene_3`、`scene_4`、`scene_5`、`scene_6`、`scene_7`、`scene_8`、`scene_9`、`scene_10`、`scene_11`、`clothing_h`、`clothing_0`、`clothing_1`、`clothing_2`、`clothing_3`、`clothing_4`、`clothing_5`、`clothing_6`、`clothing_7`、`clothing_8`、`clothing_9`、`prop_h`、`prop_0`、`prop_1`、`prop_2`、`prop_3`、`prop_4`、`prop_5`、`prop_6`、`prop_7`、`prop_8`、`prop_9`、`prop_10`、`prop_11`、`component_h`、`component_0`、`component_1`、`component_2`、`component_3`、`component_4`、`component_5`、`component_6`、`component_7`、`component_8`、`component_9`、`component_10`、`motif_h`、`motif_0`、`motif_1`、`motif_2`、`motif_3`、`motif_4`、`motif_5`、`motif_6`、`motif_7`、`motif_8`、`motif_9`、`motif_10`、`motif_11`、`visual_h`、`visual_0`、`visual_1`、`visual_2`、`visual_3`、`visual_4`、`visual_5`、`visual_6`、`visual_7`、`visual_8`、`visual_9`、`visual_10`、`visual_11`、`shot_h`、`shot_0`、`shot_1`、`shot_2`、`shot_3`、`shot_4`、`shot_5`、`shot_6`、`shot_7`、`shot_8`、`shot_9`、`shot_10`、`shot_11`、`tenyuan_h`、`tenyuan_main`、`tenyuan_second`、`tenyuan_motion`、`exclude`、`test`、`query_h`、`query_cn`、`query_jp`、`query_en`、`creation_h`、`creation_illust`、`creation_storyboard`、`creation_character`、`creation_env`、`boundary`、`source_note`、`story_h`、`story_layers`、`story_formula`、`story_seed`、`story_chapters`、`story_usage`。
+- 工单号候选：无（非归属裁决）。
+
+### `07-Codex大脑库/_brain-map/sub-F12素材.canvas`
+- blob `c9a809bf55af70cda8ab369d5e5731ae756f96c0`；5节点/3边；类型 text:4,file:1；重复ID 0；悬空边 0。
+- V4 IDs：`c1`、`c2`、`c4`、`c5`、`c3`。
+- 工单号候选：无（非归属裁决）。
+
+### `07-Codex大脑库/_brain-map/sub-五大主题.canvas`
+- blob `e317f4d9e60c92b19f10b825795c988fb396d208`；6节点/2边；类型 text:5,file:1；重复ID 0；悬空边 0。
+- V4 IDs：`b1`、`b2`、`b3`、`b4`、`b5`、`b6`。
+- 工单号候选：无（非归属裁决）。
+
+### `07-Codex大脑库/_brain-map/sub-十元语义.canvas`
+- blob `752b67cfb6bfb5b2425d54d910a120f03089590a`；5节点/2边；类型 text:4,file:1；重复ID 0；悬空边 0。
+- V4 IDs：`a1`、`a2`、`a3`、`a4`、`a5`。
+- 工单号候选：无（非归属裁决）。
+
+### `07-Codex大脑库/_brain-map/sub-母型.canvas`
+- blob `a4e1a10c8c1b7e8908b8bf1bec9936ca0f8268f8`；6节点/2边；类型 text:5,file:1；重复ID 0；悬空边 0。
+- V4 IDs：`d1`、`d4`、`d5`、`d6`、`d3`、`d2`。
+- 工单号候选：无（非归属裁决）。
+
+### `07-Codex大脑库/_brain-map/ten-yuan-root.canvas`
+- blob `36f437c44966704600f16462e40fa8cfb71ebc20`；5节点/4边；类型 file:5；重复ID 0；悬空边 0。
+- V4 IDs：`n1`、`n2`、`n3`、`n4`、`n5`。
+- 工单号候选：无（非归属裁决）。
+
+### `07-Codex大脑库/skills/vision-scale/通用视野系统.canvas`
+- blob `2c8c17564f4300c6d85be6439ca97ac05288cd9e`；31节点/17边；类型 group:4,text:27；重复ID 0；悬空边 0。
+- V4 IDs：`g-b`、`sv-hierarchy-map`、`g-a`、`sv-center-order`、`a0`、`a1`、`a2`、`a3`、`a4`、`b0`、`b1`、`b2`、`sv-center-primary`、`sv-center-secondary`、`b3`、`b4`、`b5`、`46fdc61302c1c352`、`7686dd83e226ef89`、`aef3ca5766f913f6`、`99f4f99eec1378aa`、`ce7ad68022dbe5a5`、`a686e9e27cb00903`、`cae0f83b15316c86`、`9524e9dc83c8dd7f`、`4caa5eca24750b1c`、`17c7c203793c00c7`、`3800681c97496878`、`d550be22db36ea7f`、`4f777b2fb28f7025`、`sv-hierarchy-text-tree-20261204`。
+- 工单号候选：674-27、674-294、674-148（非归属裁决）。
+
+本批成功7/7，208节点/179边；重复ID 0；悬空边 0。
+<!-- CANVAS-V4-BATCH-06A-05-END -->
