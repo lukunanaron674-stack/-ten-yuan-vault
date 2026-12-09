@@ -1,6 +1,11 @@
 ﻿const http = require('http');
 const fs = require('fs');
 const path = require('path');
+const {
+  upsertConversationSnapshot,
+  listPendingLinear,
+  linkConversationToLinear
+} = require('./conversation-ledger');
 
 const PORT = Number(process.env.TY_F12_BRIDGE_PORT || 17312);
 const HOST = process.env.TY_F12_BRIDGE_HOST || '127.0.0.1';
@@ -244,6 +249,37 @@ const server = http.createServer(async (req, res) => {
       state.extension = { ...(body.state || {}), source: body.source || 'extension', seenAt: new Date().toISOString() };
       saveState();
       return send(res, 200, { ok: true });
+    }
+
+    if (req.method === 'POST' && url.pathname === '/conversations/snapshot') {
+      const body = await readBody(req);
+      const result = upsertConversationSnapshot({
+        archiveRoot: path.join(VAULT_ROOT, '03-对话归档'),
+        body
+      });
+      return send(res, 200, result);
+    }
+
+    if (req.method === 'GET' && url.pathname === '/conversations/pending-linear') {
+      const limit = Math.max(1, Math.min(500, Number(url.searchParams.get('limit') || 100)));
+      const pending = listPendingLinear({
+        archiveRoot: path.join(VAULT_ROOT, '03-对话归档'),
+        limit
+      });
+      return send(res, 200, { ok: true, count: pending.length, conversations: pending });
+    }
+
+    if (req.method === 'POST' && url.pathname === '/conversations/link-linear') {
+      const body = await readBody(req);
+      const result = linkConversationToLinear({
+        archiveRoot: path.join(VAULT_ROOT, '03-对话归档'),
+        conversationId: body.conversationId,
+        issueId: body.issueId,
+        issueUrl: body.issueUrl,
+        method: body.method,
+        verifiedBy: body.verifiedBy
+      });
+      return send(res, 200, result);
     }
 
     if (req.method === 'POST' && url.pathname === '/commands') {
