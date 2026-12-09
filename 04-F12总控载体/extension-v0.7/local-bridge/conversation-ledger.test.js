@@ -160,3 +160,7 @@ test('Linear linkage requires an exact native issue and matching URL', () => {
   assert.match(markdown, /linear_status: "LINKED"/);
   assert.match(markdown, /674-77/);
 });
+
+test('rejects empty snapshots instead of creating blank archive records', () => {
+  assert.throws(() => normalizeConversationSnapshot(snapshot([])), /EMPTY_CONVERSATION_SNAPSHOT/);
+});
