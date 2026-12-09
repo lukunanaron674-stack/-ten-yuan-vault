@@ -1802,3 +1802,46 @@ archive_source:
 
 本批成功7/7，160节点/153边；重复ID 0；悬空边 0。
 <!-- CANVAS-V4-BATCH-06A-20-END -->
+
+
+## Canvas V4 节点定位增量｜2026-12-09 R06-A21
+<!-- CANVAS-V4-BATCH-06A-21 -->
+冻结 Canvas 源树 `4a5c18e3a561cf1fc9ec9c811875b733bae75db1`；本批读取7个唯一blob，成功7/7；原始Canvas只读。工单号仅为文本线索。
+
+### `10-创作/00_AI漫剧_一级选题总Canvas.canvas`
+- blob `c7b43fc1ab2c879ff78bb429b4c9895ffef01dcb`；47节点/39边；类型 text:37,file:6,group:4；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`tier_top`、`tier_high`、`tier_l2`、`l2_time_envelope`、`l2_brief`、`s3`、`s3_cast`、`s3_plot`、`s3_reuse`、`s3_file`、`s8`、`s8_cast`、`s8_plot`、`s8_reuse`、`s8_file`、`s9`、`s9_cast`、`s9_plot`、`s9_reuse`、`s9_file`、`s6`、`s6_cast`、`s6_plot`、`s6_reuse`、`s6_file`、`s15`、`s15_cast`、`s15_plot`、`s15_reuse`、`s15_file`、`evidence`、`zone_overview`、`zone_vhigh`、`zone_high`、`zone_l2`、`s3_ten`、`s3_dynamic`、`s8_ten`、`s8_dynamic`、`s9_ten`、`s9_dynamic`、`s6_ten`、`s6_dynamic`、`s15_ten`、`s15_dynamic`、`l2_ten_summary`。
+- 工单号候选：674-313（非归属裁决）。
+
+### `10-创作/二手书店的时间信封/00_项目总览.canvas`
+- blob `092ec5415f63031194dec1111e7e31311cae53de`；205节点/196边；类型 text:195,file:3,group:7；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`story`、`movie`、`prod`、`facts`、`characters`、`plot`、`relation313`、`rule`、`film_dearyou`、`film_dearyou_vertical`、`film_dearyou_horizontal`、`film_loveletter`、`film_loveletter_vertical`、`film_loveletter_horizontal`、`film_ilmare`、`film_ilmare_vertical`、`film_ilmare_horizontal`、`transfer`、`assets`、`shotcard`、`deliver`、`todo`、`links`、`film_method_transfer`、`film_method_proof`、`r1_recovered`、`s1s5`、`r2_question`、`story_official_brief`、`leftbank_overview`、`leftbank_reference`、`leftbank_visual`、`leftbank_boundary`、`work-package-20261023`、`l1_parent_canvas`、`characters_ten_dualtrack`、`9e3204b3dbf556a9`、`110ecca7e4c5d7dc`、`3608cd33ef51ceee`、`76a266b0fc3e5b80`、`f51a9fe44bd1ff2d`、`7bad5a76fda8d41f`、`79e70f4ec3501311`、`72cd75e2ea9bbc63`、`886ec4177bd5bb97`、`c3a8e432d20d699a`、`dad7ea3ebb0a7369`、`2f1852fa0438d967`、`82d28895215d7ad7`、`5f45bcdfa9adc8b9`、`a0435b351ee56cef`、`film_dearyou_ten`、`film_dearyou_ten_proof`、`film_timechild`、`film_timechild_vertical`、`film_timechild_horizontal`、`film_timechild_ten`、`film_timechild_transfer`、`d_routes_group`、`d_core`、`d_route1`、`d_route1_char`、`d_route1_pair`、`d_route1_checkpoint`、`d_route2`、`d_route2_letter`、`d_route2_power`、`d_route2_proof`、`d_meet`、`d_beats`、`d_end`、`d10_group`、`d10_root`、`d10_left`、`d10_right`、`d10_case_01`、`d10_case_02`、`d10_case_03`、`d10_case_04`、`d10_case_05`、`d10_case_06`、`d10_case_07`、`d10_case_08`、`d10_case_09`、`d10_case_10`、`d10_evaluate`、`f_music_social_root`、`f_claire_needs`、`f_lucas_needs`、`f_couple_needs`、`f_music_letter`、`f_sources`、`g_second_sources_20261025`、`h_music_story_strong_causality_20261025`、`web_visual_674313`、`i_paris_group`、`i_paris_history_root`、`i_paris_history_early`、`i_paris_history_late`、`i_paris_local_books`、`i_paris_local_housing`、`i_paris_local_music`、`i_paris_local_environment`、`i_paris_causality`、`i_paris_sources`、`j_music_group`、`j_music_root`、`j_music_r1_early`、`j_music_r1_modern`、`j_music_r2_event`、`j_music_r3_social`、`j_music_r3_stories`、`j_music_r4_relations`、`j_music_r4_candidates`、`j_music_sources`、`d_route1_paris_motive`、`k_paris_70s_group`、`k_70s_root`、`k_70s_women`、`k_70s_barbara`、`k_70s_autonomy`、`k_70s_ircam`、`k_70s_halles`、`k_70s_pompidou`、`k_70s_method`、`k_70s_horizontal`、`k_70s_vertical`、`k_70s_sound`、`k_70s_consistency`、`k_70s_sources`、`k_70s_md_file`、`l_user_3eps_group`、`l_user_3eps_root`、`l_user_ep1`、`l_user_ep2`、`l_user_ep3`、`l_user_3eps_notes`、`l_ai_ep1_draft`、`l_ai_ep2_draft`、`l_ai_ep3_draft`、`l_ai_ep_logic`、`l_ep1_production_overview`、`l_ep1_e01`、`l_ep1_e02`、`l_ep1_e03`、`l_ep1_e04`、`l_ep1_e05`、`l_ep1_e06`、`l_ep1_e07`、`l_ep1_e08`、`l_ep1_e09`、`l_ep1_e10`、`l_ep1_e11`、`l_ep1_e12`、`l_ep1_e13`、`l_ep1_e14`、`l_ep2_tree_root`、`l_ep2_tree_a`、`l_ep2_tree_b`、`l_ep2_tree_c`、`l_ep2_tree_2_1`、`l_ep2_tree_2_1a`、`l_ep2_tree_2_2`、`l_ep2_tree_2_2a`、`l_ep2_tree_2_3`、`l_ep2_tree_2_3a`、`l_ep2_tree_2_4`、`l_ep2_tree_2_4a`、`l_ep2_tree_2_5`、`l_ep2_tree_2_5a`、`l_ep2_tree_2_6`、`l_ep2_tree_2_6a`、`l_ep2_tree_review`、`l_envelope_tree_nav`、`m_direction_b_group`、`m_direction_b_root`、`m_direction_b_claire`、`m_direction_b_lucas`、`m_direction_b_letter`、`m_direction_b_story`、`m_direction_b_paired`、`m_direction_b_horizontal`、`m_direction_b_reference`、`m_seed_10_options`、`m_seed_three_selected`、`m_seed_winner_outline`、`m_seed_winner_diagram`、`m_seed_r2_all`、`m_seed_r2_13th_stitch`、`m_seed_r2_audit`、`m_seed_r2_score`、`m_seed_r2_diagram`、`m_rewrite_music_20261028`、`m_rewrite_romance_steps`、`m_rewrite_music_outline`、`m_rewrite_music_diagram`、`m_rewrite_music_score`、`m_music_layer_1`、`m_music_layer_2`、`m_music_layer_3`、`m_music_layer_4`、`m_music_layer_5`、`m_music_layer_6`、`m_life_v05`。
+- 工单号候选：674-313、674-3132026（非归属裁决）。
+
+### `10-创作/二手书店的时间信封/信封发散树.canvas`
+- blob `e7770656b19893f26547d5df557f6ea8d99ee17c`；119节点/51边；类型 group:9,file:55,text:55；重复ID 0；悬空边 0。
+- V4 IDs：`envelope_master`、`envelope_group_1`、`envelope_group_3`、`envelope_group_2`、`6b02969d65554d3a`、`6600cff033d29c05`、`e425b85f7984ccd3`、`ef2f840987b936e8`、`dc49c022c54df7b9`、`8ae32a591becab3e`、`ed825878ed2f058c`、`e8547e24ff2da619`、`f69b78f9d69d8010`、`2f2731d01b75d71e`、`7a85f4450daafde6`、`c789c4169567847b`、`c2261c2f6edd1896`、`1d12d280d477229a`、`e08ab20f1ab0a61a`、`02b7eb8eb92bf708`、`7bac19c394a8bdfa`、`ec9475da6bce2d94`、`60aa027a8ed97abd`、`cb9c9b9d919dd004`、`22ad59ad21413e51`、`3dd8b6067c8c518c`、`envelope_1_1`、`025dbc2dde62c302`、`7eeeb83d9f409b03`、`f8c45da47f73bb25`、`af5c07d22470319d`、`envelope_3_5a`、`2928ea399b324561`、`envelope_2_4`、`1ccdfa29fa9ad2e3`、`0480f77e3e8bbcf8`、`307c1f1f0913b0c7`、`4fcb3b4900dcca01`、`0d9d66d93d75a854`、`envelope_2_2`、`b6f19dea33d5e86d`、`f4b595b9c4f85128`、`envelope_2_0`、`envelope_root`、`0ce1e907e30f42ed`、`envelope_2_3`、`e7aa4ec8d7f5404f`、`fd21196b8dc25ca5`、`a974a5483330a4c5`、`envelope_3_3a`、`e58bcff016ff4730`、`envelope_3_6a`、`envelope_3_5`、`envelope_3_2a`、`envelope_review`、`envelope_3_1a`、`envelope_3_1`、`envelope_3_2`、`envelope_3_4`、`envelope_3_6`、`envelope_3_0`、`envelope_3_4a`、`0a9e63ca10aa9af2`、`envelope_1_3`、`db1a76250ce3c200`、`8b1bb2fae47dc2c8`、`5d11345a250ecaec`、`6ffe148195824ebe`、`envelope_3_7`、`envelope_3_3`、`3d3e18f011fc4c9a`、`5399285e6b8354a6`、`envelope_2_1`、`envelope_1_2`、`428841f64938c297`、`eb8018dd1d1de5fe`、`53112e56bc46770c`、`v_07`、`f68e5b56ca3d4c40`、`v_01`、`v_02`、`v_05`、`v_06`、`v_12`、`v_11`、`v_04`、`b4075d9f33754c67`、`3437ecbd63344b29`、`0bf238f7bf624d2f`、`ep3_v4_cards_group`、`ep3v4_01`、`ep3v4_02`、`ep3v4_03`、`ep3v4_04`、`ep3v4_05`、`ep3_v4_entry`、`five_letters_direction_root`、`fl_group_ep1`、`fl_header_ep1`、`fl_card_EP1_01`、`fl_card_EP1_02_1`、`fl_card_EP1_02_2`、`fl_card_EP1_03`、`fl_note_ep1`、`fl_group_ep2`、`fl_header_ep2`、`fl_card_EP2_01`、`fl_card_EP2_02`、`fl_card_EP2_03`、`fl_card_EP2_04`、`fl_note_ep2`、`fl_group_ep3`、`fl_header_ep3`、`fl_card_EP3_01`、`fl_card_EP3_02`、`fl_card_EP3_03`、`fl_card_EP3_04`、`fl_card_EP3_05`、`fl_note_ep3`。
+- 工单号候选：674-319、674-313、674-320、674-321、674-322、674-323（非归属裁决）。
+
+### `10-创作/二手书店的时间信封/导出/TimeEnvelope_B_Music_Canvas.canvas`
+- blob `911c93c8fd00481d193825dbaf0a233dbbb5a39c`；27节点/18边；类型 group:6,text:21；重复ID 0；悬空边 0。
+- V4 IDs：`g_all`、`root`、`legend`、`g_start`、`s_lucas`、`s_chaos`、`s_claire`、`g_pair1`、`p1_heading`、`p1_claire`、`p1_lucas`、`p1_result`、`g_pair2`、`p2_heading`、`p2_claire`、`p2_marcel`、`p2_lucas`、`p2_result`、`g_ancestry`、`a_gate`、`a_grandma`、`a_evidence`、`a_lucas`、`g_review`、`r_counter`、`r_uncertain`、`r_status`。
+- 工单号候选：无（非归属裁决）。
+
+### `10-创作/二手书店的时间信封/当前工作区_首批/90_历史参考/人物十元主题发散树.canvas`
+- blob `a4bccecef877f714616df6c24ee932ed6c6dd42d`；34节点/39边；类型 text:34；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`rules`、`facts`、`characters`、`claire`、`lucas`、`marcel`、`grandma`、`relations`、`r1`、`r2`、`r3`、`r4`、`themes`、`t1`、`t2`、`t3`、`t4`、`t5`、`t6`、`gate`、`filmhead`、`film_dearyou`、`film_loveletter`、`film_lakehouse`、`film_compare`、`method`、`film1_vertical`、`film1_horizontal`、`film2_vertical`、`film2_horizontal`、`film3_vertical`、`film3_horizontal`、`transfer`。
+- 工单号候选：674-313（非归属裁决）。
+
+### `10-创作/创作模板库/本体类故事库/本体类发散树.canvas`
+- blob `0a4643c7e1e97ceeb51ee0e6b4467ae684d46db0`；23节点/22边；类型 text:23；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`theory`、`rules`、`pool`、`story-01`、`story-02`、`story-03`、`story-04`、`story-05`、`story-06`、`story-07`、`story-08`、`story-09`、`story-10`、`story-11`、`story-12`、`story-13`、`story-14`、`story-15`、`story-16`、`story-17`、`story-18`、`story-19`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/01_发型/X/X_9种发型.canvas`
+- blob `478b0f0d440f35a6de0333bb178d05f83c97f018`；43节点/5边；类型 text:29,group:13,file:1；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group-main`、`x-definition`、`grid-index`、`bang-grid-image`、`why-x-highest`、`group-nine`、`bang-01`、`bang-02`、`bang-03`、`bang-04`、`bang-05`、`bang-06`、`bang-07`、`bang-08`、`bang-09`、`group-extension`、`extension-overview`、`extension-sheng`、`extension-ke`、`extension-bu`、`map-98-title`、`map-group-x`、`map-group-xn`、`map-group-xbz`、`map-group-n`、`map-group-xz`、`map-x`、`map-xn`、`map-xbz`、`map-n`、`map-xz`、`map-group-nz`、`map-group-zx`、`map-group-zn`、`map-group-z`、`map-group-nx`、`map-nz`、`map-zx`、`map-zn`、`map-z`、`map-nx`、`map-98-audit`。
+- 工单号候选：无（非归属裁决）。
+
+本批成功7/7，498节点/370边；重复ID 0；悬空边 0。
+<!-- CANVAS-V4-BATCH-06A-21-END -->
