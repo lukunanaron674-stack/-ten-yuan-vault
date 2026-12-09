@@ -6324,3 +6324,229 @@ archive_source:
 - MARKDOWN_REFS: 。
 - ISSUE_TEXT_REFS（非归属裁决）: 。
 <!-- CANVAS-V4-STRUCTURE-B10-END -->
+
+## Canvas V4 完整原生结构索引｜B11（171–187/374）
+<!-- CANVAS-V4-STRUCTURE-B11-BEGIN -->
+按唯一blob读取，全部别名路径保留；原Canvas只读。结构审计按现有layout.py validate()/audit()规则做远端只读等价计算，不代表执行本机脚本或Windows视觉验收。group为几何容器，边为原始方向，不自动升级语义关系。批次成功 17/17；节点 598；边 556；结构PASS 15；几何布局可运行候选 1。
+
+### blob `e80817b3523db108ba1a8e735141b2337cce3684`
+- PATHS: 09-给674（我）用的库/漫画理论/韩国漫画大学课程库/韩国漫画大学课程库_十元化总览.canvas。
+- COUNTS: 57节点/34边；TYPES {text:10,file:39,group:8}。
+- NODE_IDS: `rootten01`、`index0002`、`tenring01`、`timegrp01`、`timetext1`、`outlineT`、`trainingT`、`platformT`、`matrixT`、`bodygrp01`、`bodytext1`、`psychoB`、`drawB`、`historyB`、`aiB`、`spacegrp1`、`spacetext1`、`worldS`、`boardS`、`colorS`、`animS`、`causegrp1`、`causetext1`、`storyC`、`genreC`、`industryC`、`auditC`、`fategrp01`、`fatetext1`、`schoolcmpF`、`booksF`、`pendingF`、`sourceF`、`schoolgrp2`、`schoolcmp2`、`ck2`、`sj2`、`gj2`、`sc2`、`sm2`、`cj2`、`km2`、`coverS2`、`sourceS2`、`schoolnote`、`evidgrp01`、`evidenceR`、`termsR`、`readmeR`、`booksR`、`pendingR`、`sourceR`、`evidnote`、`chaingrp01`、`chaintext1`、`matrixChain`、`auditChain`。
+- EDGE_MAP: `et01:rootten01>index0002`、`et02:index0002>tenring01`、`et03:tenring01>timetext1`、`et04:tenring01>bodytext1`、`et05:tenring01>spacetext1`、`et06:tenring01>causetext1`、`et07:tenring01>fatetext1`、`ett1:timetext1>outlineT`、`ett2:timetext1>trainingT`、`ett3:timetext1>platformT`、`ett4:timetext1>matrixT`、`etb1:bodytext1>psychoB`、`etb2:bodytext1>drawB`、`etb3:bodytext1>historyB`、`etb4:bodytext1>aiB`、`ets1:spacetext1>worldS`、`ets2:spacetext1>boardS`、`ets3:spacetext1>colorS`、`ets4:spacetext1>animS`、`etc1:causetext1>storyC`、`etc2:causetext1>genreC`、`etc3:causetext1>industryC`、`etc4:causetext1>auditC`、`etf1:fatetext1>schoolcmpF`、`etf2:fatetext1>booksF`、`etf3:fatetext1>pendingF`、`etf4:fatetext1>sourceF`、`etsch1:index0002>schoolcmp2`、`etev1:index0002>evidenceR`、`etch1:tenring01>chaintext1`、`etch2:chaintext1>matrixChain`、`etch3:matrixChain>auditChain`、`etch4:sourceR>auditChain`、`etch5:auditChain>sourceR`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=8；ungrouped=3；crossCenterEdges=[et03,et04,et05,et06,et07,etsch1,etev1,etch1,etch4,etch5；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: index0002→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/00_总入口.md；outlineT→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/01_课程总纲/韩国漫画大学课程总纲.md；trainingT→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/05_训练/四年自学课程与作业.md；platformT→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/Webtoon编辑平台与读者数据.md；matrixT→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/06_矩阵/课程知识作业矩阵.md；psychoB→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/角色心理与行为库.md；drawB→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/绘画人体与背景.md；historyB→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/漫画史美学与批评.md；aiB→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/AI辅助与创作伦理.md；worldS→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/世界观与资料调查.md；boardS→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/漫画分镜与Webtoon演出.md；colorS→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/色彩字体与拟声词.md；animS→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/动画原理表演与声音.md；storyC→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/故事写作知识体系.md；genreC→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/类型故事课程.md；industryC→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/制作产业与版权.md；auditC→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/92_审计/2026-07-23_双角色10轮课程库审计与修复.md；schoolcmpF→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/06_矩阵/学校比较矩阵.md；booksF→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/03_教材与书目/教材书目总表.md；pendingF→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/03_教材与书目/待核实教材队列.md；sourceF→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/90_采集与核验/来源索引与链接健康.md；schoolcmp2→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/06_矩阵/学校比较矩阵.md；ck2→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/02_学校课程/青江文化产业大学_Webtoon漫画内容.md；sj2→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/02_学校课程/世宗大学_漫画动画技术.md；gj2→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/02_学校课程/国立公州大学_卡通漫画与动画.md；sc2→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/02_学校课程/国立顺天大学_漫画动画.md；sm2→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/02_学校课程/祥明大学_动画.md；cj2→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/02_学校课程/清州大学_漫画动画.md；km2→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/02_学校课程/启明文化大学_Webtoon.md；coverS2→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/90_采集与核验/韩国院校覆盖清单.md；sourceS2→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/90_采集与核验/来源索引与链接健康.md；evidenceR→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/91_规范/证据等级与文件规范.md；termsR→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/91_规范/中韩英术语表.md；readmeR→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/README_知识模块说明.md；booksR→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/03_教材与书目/教材书目总表.md；pendingR→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/03_教材与书目/待核实教材队列.md；sourceR→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/90_采集与核验/来源索引与链接健康.md；matrixChain→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/06_矩阵/课程知识作业矩阵.md；auditChain→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/92_审计/2026-07-23_双角色10轮课程库审计与修复.md。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `8301f7aa1da24db017b994da1b918b91709532af`
+- PATHS: 09-给674（我）用的库/漫画理论/韩国漫画大学课程库/韩国漫画大学课程库_总览.canvas。
+- COUNTS: 36节点/32边；TYPES {text:1,file:32,group:3}。
+- NODE_IDS: `root0001`、`index0001`、`outline001`、`matrix0001`、`train00001`、`schoolgrp1`、`schoolcmp1`、`ck000001`、`sj000001`、`gj000001`、`sc000001`、`sm000001`、`cj000001`、`km000001`、`cover0001`、`source001`、`knowgrp01`、`knowread1`、`story001`、`psycho001`、`world001`、`genre001`、`board001`、`draw0001`、`color001`、`anim0001`、`history01`、`ai000001`、`platform1`、`industry1`、`resourceg1`、`books0001`、`pending01`、`evidence1`、`terms0001`、`audit0001`。
+- EDGE_MAP: `e0000001:root0001>index0001`、`e0000002:index0001>outline001`、`e0000003:outline001>matrix0001`、`e0000004:matrix0001>train00001`、`e0000005:index0001>schoolcmp1`、`e0000006:schoolcmp1>ck000001`、`e0000007:schoolcmp1>sj000001`、`e0000008:schoolcmp1>gj000001`、`e0000009:schoolcmp1>sc000001`、`e0000010:schoolcmp1>sm000001`、`e0000011:schoolcmp1>cj000001`、`e0000012:schoolcmp1>km000001`、`e0000013:cover0001>source001`、`e0000014:index0001>knowread1`、`e0000015:knowread1>story001`、`e0000016:knowread1>psycho001`、`e0000017:knowread1>world001`、`e0000018:knowread1>genre001`、`e0000019:knowread1>board001`、`e0000020:knowread1>draw0001`、`e0000021:knowread1>color001`、`e0000022:knowread1>anim0001`、`e0000023:knowread1>history01`、`e0000024:knowread1>ai000001`、`e0000025:knowread1>platform1`、`e0000026:knowread1>industry1`、`e0000027:train00001>books0001`、`e0000028:books0001>pending01`、`e0000029:pending01>evidence1`、`e0000030:books0001>terms0001`、`e0000031:evidence1>audit0001`、`e0000032:source001>audit0001`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=3；ungrouped=5；crossCenterEdges=[e0000005,e0000014,e0000027,e0000032；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[knowgrp01~resourceg1。
+- FILE_REFS: index0001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/00_总入口.md；outline001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/01_课程总纲/韩国漫画大学课程总纲.md；matrix0001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/06_矩阵/课程知识作业矩阵.md；train00001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/05_训练/四年自学课程与作业.md；schoolcmp1→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/06_矩阵/学校比较矩阵.md；ck000001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/02_学校课程/青江文化产业大学_Webtoon漫画内容.md；sj000001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/02_学校课程/世宗大学_漫画动画技术.md；gj000001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/02_学校课程/国立公州大学_卡通漫画与动画.md；sc000001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/02_学校课程/国立顺天大学_漫画动画.md；sm000001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/02_学校课程/祥明大学_动画.md；cj000001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/02_学校课程/清州大学_漫画动画.md；km000001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/02_学校课程/启明文化大学_Webtoon.md；cover0001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/90_采集与核验/韩国院校覆盖清单.md；source001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/90_采集与核验/来源索引与链接健康.md；knowread1→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/README_知识模块说明.md；story001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/故事写作知识体系.md；psycho001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/角色心理与行为库.md；world001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/世界观与资料调查.md；genre001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/类型故事课程.md；board001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/漫画分镜与Webtoon演出.md；draw0001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/绘画人体与背景.md；color001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/色彩字体与拟声词.md；anim0001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/动画原理表演与声音.md；history01→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/漫画史美学与批评.md；ai000001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/AI辅助与创作伦理.md；platform1→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/Webtoon编辑平台与读者数据.md；industry1→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/制作产业与版权.md；books0001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/03_教材与书目/教材书目总表.md；pending01→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/03_教材与书目/待核实教材队列.md；evidence1→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/91_规范/证据等级与文件规范.md；terms0001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/91_规范/中韩英术语表.md；audit0001→09-给674（我）用的库/漫画理论/韩国漫画大学课程库/92_审计/2026-07-23_双角色10轮课程库审计与修复.md。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `fd59cc480beddb10d28e2deee97b87c33f4e9cb0`
+- PATHS: 09-给674（我）用的库/画画理论/个人绘画发展诊断_线稿收束30天计划.canvas。
+- COUNTS: 50节点/34边；TYPES {group:1,text:45,file:4}。
+- NODE_IDS: `f1977a22e7ae48f1`、`strength_2`、`strength_3`、`problem_2`、`problem_3`、`problem_4`、`6cb3689db9071812`、`f8e13af749399966`、`f5717a72751b850a`、`492eebabd53b9f58`、`title`、`main_note`、`teacher_title`、`teacher_primary`、`teacher_secondary`、`teacher_third`、`teacher_avoid`、`teacher_dm`、`teacher_channels`、`daily_rule`、`strength_1`、`week_1`、`week_2`、`week_3`、`week_4`、`acceptance`、`direction`、`first_action`、`reference_map`、`ac1298028a35b564`、`strength_title`、`problem_title`、`problem_1`、`training_title`、`accept_title`、`601fa6c2b444af1e`、`9f79bfe16bb2e0ce`、`644cd89125ca6e2d`、`a1fee2bff0c0d802`、`dcf66d6d30610be2`、`29b2f3e6b0e16a41`、`ab74a419227202b2`、`38685228fa847e04`、`7792f684a88f8562`、`8ed075b88aa03b52`、`501ff45b42d5a3c3`、`6766c3860ccfa2c2`、`fecb57534a61023d`、`474362f5bf440a80`、`8dc8549fa6a6f377`。
+- EDGE_MAP: `e_title_note:title>main_note`、`e_title_strength:title>strength_title`、`e_strength_1:strength_title>strength_1`、`e_strength_2:strength_title>strength_2`、`e_strength_3:strength_title>strength_3`、`e_strength_problem:strength_title>problem_title`、`e_problem_1:problem_title>problem_1`、`e_problem_2:problem_title>problem_2`、`e_problem_3:problem_title>problem_3`、`e_problem_4:problem_title>problem_4`、`e_title_teacher:title>teacher_title`、`e_teacher_primary:teacher_title>teacher_primary`、`e_teacher_secondary:teacher_primary>teacher_secondary`、`e_teacher_third:teacher_secondary>teacher_third`、`e_teacher_avoid:teacher_title>teacher_avoid`、`e_teacher_dm:teacher_primary>teacher_dm`、`e_teacher_channels:teacher_dm>teacher_channels`、`e_problem_training:problem_title>training_title`、`e_daily_week1:daily_rule>week_1`、`e_week1_week2:week_1>week_2`、`e_week2_week3:week_2>week_3`、`e_week3_week4:week_3>week_4`、`e_training_daily:training_title>daily_rule`、`e_training_week1:training_title>week_1`、`e_training_week2:training_title>week_2`、`e_training_week3:training_title>week_3`、`e_training_week4:training_title>week_4`、`e_week4_accept:week_4>accept_title`、`e_acceptance:accept_title>acceptance`、`e_direction:acceptance>direction`、`e_first_action:direction>first_action`、`e_reference_map:first_action>reference_map`、`a8933b17e39a7235:38685228fa847e04>ab74a419227202b2`、`5f774547a5db7f5f:6cb3689db9071812>ab74a419227202b2`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=1；ungrouped=49；crossCenterEdges=[；multiOwner=[；cardOverlaps=6（492eebabd53b9f58~6766c3860ccfa2c2,daily_rule~ac1298028a35b564,week_1~ac1298028a35b564,ac1298028a35b564~training_title,6766c3860ccfa2c2~fecb57534a61023d,6766c3860ccfa2c2~8dc8549fa6a6f377）；groupOverlaps=[。
+- FILE_REFS: main_note→个人绘画发展诊断_线稿收束30天计划.md；reference_map→线稿收束_找老师与参考图谱.canvas；6766c3860ccfa2c2→Pasted image 20260619015556.png；474362f5bf440a80→Pasted image 20260619025331.png。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `b88e69456337c15e8f90260d96dc875205640d2e`
+- PATHS: 09-给674（我）用的库/画画理论/分镜知识_五行十元分析.canvas。
+- COUNTS: 36节点/37边；TYPES {text:36}。
+- NODE_IDS: `title`、`core`、`dim_time`、`dim_onto`、`dim_space`、`dim_cause`、`dim_fate`、`xn`、`z`、`zn`、`x`、`xhz`、`n`、`zx`、`nx`、`xz`、`nz`、`rule`、`k_func`、`k_scale`、`k_comp`、`k_action`、`k_time`、`k_cut`、`k_sound`、`chain_title`、`chain_a`、`chain_b`、`chain_c`、`chain_d`、`chain_e`、`chain_note`、`template`、`production`、`check`、`summary`。
+- EDGE_MAP: `e_title_core:title>core`、`e_dim_time:core>dim_time`、`e_dim_onto:core>dim_onto`、`e_dim_space:core>dim_space`、`e_dim_cause:core>dim_cause`、`e_dim_fate:core>dim_fate`、`e_pair_0:dim_time>xn`、`e_pair_1:dim_time>z`、`e_pair_2:dim_onto>zn`、`e_pair_3:dim_onto>x`、`e_pair_4:dim_space>xhz`、`e_pair_5:dim_space>n`、`e_pair_6:dim_cause>zx`、`e_pair_7:dim_cause>nx`、`e_pair_8:dim_fate>xz`、`e_pair_9:dim_fate>nz`、`e_rule:core>rule`、`e_k_0:dim_cause>k_func`、`e_k_1:dim_onto>k_scale`、`e_k_2:dim_space>k_comp`、`e_k_3:dim_cause>k_action`、`e_k_4:dim_time>k_time`、`e_k_5:dim_time>k_cut`、`e_k_6:dim_fate>k_sound`、`e_ca:chain_title>chain_a`、`e_cb:chain_title>chain_b`、`e_cc:chain_title>chain_c`、`e_cd:chain_title>chain_d`、`e_ce:chain_title>chain_e`、`chain_ab:chain_a>chain_b`、`chain_bc:chain_b>chain_c`、`chain_dc:chain_d>chain_c`、`chain_ce:chain_c>chain_e`、`e_temp:chain_title>template`、`e_prod:chain_title>production`、`e_check:chain_title>check`、`e_sum:chain_title>summary`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=36；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `830f160c110b61a2e0cc2c46e42f6d78dc2dee3b`
+- PATHS: 09-给674（我）用的库/画画理论/帧数节奏_十元克制映射.canvas。
+- COUNTS: 25节点/28边；TYPES {text:25}。
+- NODE_IDS: `title`、`core`、`t1_3`、`t1_3_f`、`t1_3_main`、`t1_3_ex`、`t4_6`、`t4_6_f`、`t4_6_main`、`t4_6_ex`、`t6_10`、`t6_10_f`、`t6_10_main`、`t6_10_ex`、`fps_band`、`fps8`、`fps12`、`fps16`、`fps20`、`fps24`、`fastpath`、`triangle`、`structure30`、`errors`、`seal`。
+- EDGE_MAP: `e1:title>core`、`e2:core>t1_3`、`e3:core>t4_6`、`e4:core>t6_10`、`e5:t1_3>t1_3_f`、`e6:t1_3_f>t1_3_main`、`e7:t1_3_main>t1_3_ex`、`e8:t4_6>t4_6_f`、`e9:t4_6_f>t4_6_main`、`e10:t4_6_main>t4_6_ex`、`e11:t6_10>t6_10_f`、`e12:t6_10_f>t6_10_main`、`e13:t6_10_main>t6_10_ex`、`e14:t1_3>triangle`、`e15:t4_6>triangle`、`e16:t6_10>triangle`、`e17:core>fps_band`、`e18:fps_band>fps8`、`e19:fps8>fps12`、`e20:fps12>fps16`、`e21:fps16>fps20`、`e22:fps20>fps24`、`e23:fps24>fastpath`、`e24:fastpath>triangle`、`e25:t1_3_ex>structure30`、`e26:t4_6_ex>errors`、`e27:errors>seal`、`e28:triangle>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=25；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `c6977e5fe3265da760900c05f7b28571349050aa`
+- PATHS: 09-给674（我）用的库/画画理论/海报构成/海报构成的八项体系.canvas。
+- COUNTS: 33节点/31边；TYPES {text:28,file:5}。
+- NODE_IDS: `root`、`xing`、`yi`、`kong`、`wen`、`shi`、`ceng`、`bu1`、`ke1`、`ke2`、`interact`、`sheng1`、`sheng2`、`adv`、`xingyi`、`tonggou`、`zhengfu`、`tuwen`、`seal`、`b71e29da0044475a`、`jiexing`、`449a2a74f2341a4e`、`zhi`、`formula`、`combo2`、`combo1`、`combo3`、`99c6f75aafbbefec`、`ed0e5ad42301283b`、`00f72e14448c1d07`、`f732d4041b46d62b`、`ae3f0b9d51046f0b`、`xu`。
+- EDGE_MAP: `eroot:root>xing`、`e1:root>yi`、`e2:root>kong`、`e3:root>wen`、`e4:root>shi`、`e5:root>ceng`、`e6:root>zhi`、`e7:root>xu`、`einter:root>interact`、`eadv:root>adv`、`eformula:root>formula`、`es1:interact>sheng1`、`es2:interact>sheng2`、`ek1:interact>ke1`、`ek2:interact>ke2`、`ebu1:interact>bu1`、`ez1:adv>zhengfu`、`et1:adv>tonggou`、`ej1:adv>jiexing`、`ex1:adv>xingyi`、`etw1:adv>tuwen`、`ef1:formula>combo1`、`ef2:formula>combo2`、`ef3:formula>combo3`、`eseal:root>seal`、`a7414e984f29c684:jiexing>ed0e5ad42301283b`、`fe501741bfce9e3f:tonggou>449a2a74f2341a4e`、`dcd57ed1380bde49:adv>b71e29da0044475a`、`1b0cbb92262dd89d:xingyi>ed0e5ad42301283b`、`5b3b9719d0eb2e0e:zhi>99c6f75aafbbefec`、`dd8ba31cca0bacce:xingyi>00f72e14448c1d07`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=33；crossCenterEdges=[；multiOwner=[；cardOverlaps=2（combo1~ae3f0b9d51046f0b,combo3~ae3f0b9d51046f0b）；groupOverlaps=[。
+- FILE_REFS: 449a2a74f2341a4e→Pasted image 20260625094953.png；99c6f75aafbbefec→Pasted image 20260625100241.png；ed0e5ad42301283b→Pasted image 20260625095012.png；00f72e14448c1d07→Pasted image 20260625100211.png；ae3f0b9d51046f0b→Pasted image 20260625101552.png。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `ccc93deae320aa7d28034f6fa877be876b3783a2`
+- PATHS: 09-给674（我）用的库/画画理论/版式/B_结构对齐_十元映射与参考图谱.canvas。
+- COUNTS: 15节点/13边；TYPES {text:9,file:1,link:5}。
+- NODE_IDS: `title`、`note`、`grid`、`edge`、`perspective`、`architecture`、`module`、`grid_ref`、`edge_ref`、`perspective_ref`、`architecture_ref`、`module_ref`、`workflow`、`choose`、`image_style`。
+- EDGE_MAP: `e_title_note:title>note`、`e_grid_edge:grid>edge`、`e_edge_perspective:edge>perspective`、`e_perspective_architecture:perspective>architecture`、`e_architecture_module:architecture>module`、`e_grid_ref:grid>grid_ref`、`e_edge_ref:edge>edge_ref`、`e_perspective_ref:perspective>perspective_ref`、`e_architecture_ref:architecture>architecture_ref`、`e_module_ref:module>module_ref`、`e_workflow_choose:workflow>choose`、`e_choose_style:choose>image_style`、`e_title_workflow:title>workflow`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=15；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: note→B_结构对齐_十元映射与参考图谱.md。
+- URL_REFS: grid_ref→https://www.behance.net/search/projects/editorial%20grid%20layout；edge_ref→https://www.google.com/search?q=edge+aligned+typography+poster+architecture+border+composition&tbm=isch；perspective_ref→https://www.studentartguide.com/articles/one-point-perspective-drawing；architecture_ref→https://www.google.com/search?q=architectural+line+composition+poster&tbm=isch；module_ref→https://mobbin.com/browse/web/apps。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `e33c3b7a9d1d6ec61357f4d7d90148094fd441a1`
+- PATHS: 09-给674（我）用的库/画画理论/版式/字体设计的十元总树.canvas。
+- COUNTS: 48节点/25边；TYPES {text:41,file:7}。
+- NODE_IDS: `root`、`seal`、`role`、`type`、`shape`、`size`、`weight`、`spacing`、`direction`、`align`、`process`、`image`、`material`、`risk`、`role_d`、`type_d`、`shape_d`、`size_d`、`weight_d`、`spacing_d`、`direction_d`、`align_d`、`process_d`、`image_d`、`material_d`、`risk_d`、`8b4133caab755436`、`f9b0bb66b7298712`、`2c59351c54799b17`、`0e890f87253da39c`、`92b239251e82a159`、`b6f9f3dda79e3815`、`7d099f5c76a559e7`、`f_hei`、`f_yuan`、`f_song`、`f_fangsong`、`f_kai`、`f_li`、`f_zhuan`、`f_xing`、`f_cao`、`f_weibei`、`f_dengxian`、`f_xiangsu`、`f_shouxie`、`f_meishu`、`f_gote`。
+- EDGE_MAP: `eroot_role:root>role`、`eroot_type:root>type`、`eroot_shape:root>shape`、`eroot_size:root>size`、`eroot_weight:root>weight`、`eroot_spacing:root>spacing`、`eroot_dir:root>direction`、`eroot_align:root>align`、`eroot_proc:root>process`、`eroot_img:root>image`、`eroot_mat:root>material`、`eroot_risk:root>risk`、`erole_d:role>role_d`、`etype_d:type>type_d`、`eshape_d:shape>shape_d`、`esize_d:size>size_d`、`eweight_d:weight>weight_d`、`espacing_d:spacing>spacing_d`、`edir_d:direction>direction_d`、`ealign_d:align>align_d`、`eproc_d:process>process_d`、`eimg_d:image>image_d`、`emat_d:material>material_d`、`erisk_d:risk>risk_d`、`eseal:root>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=48；crossCenterEdges=[；multiOwner=[；cardOverlaps=1（f9b0bb66b7298712~2c59351c54799b17）；groupOverlaps=[。
+- FILE_REFS: 8b4133caab755436→09-给674（我）用的库/未命名 1/Pasted image 20260618024453.png；f9b0bb66b7298712→09-给674（我）用的库/未命名 1/Pasted image 20260618025033.png；2c59351c54799b17→09-给674（我）用的库/未命名 1/Pasted image 20260618025108.png；0e890f87253da39c→Pasted image 20260622175127.png；92b239251e82a159→# 常用字体的十元 + 五大主题强度映射.md；b6f9f3dda79e3815→Pasted image 20260623090334.png；7d099f5c76a559e7→Untitled.md。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `28811acd67a89172aeeefecd5eca4dae453dd491`
+- PATHS: 09-给674（我）用的库/画画理论/版式/对齐的n+xn骨架系统.canvas。
+- COUNTS: 61节点/47边；TYPES {text:29,file:32}。
+- NODE_IDS: `types`、`t7_break`、`t6_edge`、`7b0a816ea167bbca`、`t1_center`、`root`、`t5_bottom`、`t3_right`、`t2_left`、`4d97c0d3be509aef`、`176bc7fe3d3653f9`、`76218ed17eb865ee`、`dc576ce14c584c46`、`aec36fc21f7bc409`、`ff94f4e583815c02`、`fa4fbdfb6485d82a`、`980219623536432e`、`375fc4e8d7ae3dd7`、`d1_weak`、`d2_strong`、`d3_just`、`seal`、`control`、`50279f22cc5b48cc`、`01c353d903343b8c`、`ed01891fa52de1f9`、`8880b617f1851817`、`7bb09fd7a91e65d3`、`9ab835d2b11fd3cf`、`b17139d798faa356`、`t4_top`、`eabb73f89d1ac2c0`、`32e6be08920fa0f3`、`33d7cf973d6869ef`、`a0aad29c5105dc14`、`93b8f9fb510c3ab5`、`ddc7b9d08de7b043`、`e18dbf35f2345673`、`570ace003b210b55`、`c94421e7cb492774`、`ae95c5217c30e2c4`、`2019ce75d9b93c44`、`69c11c56fea9dd61`、`zn_axis`、`x_fake`、`x_destroy`、`xz_break`、`zx_drive`、`nz_soft`、`n_carry`、`xn_rule`、`nx_hide`、`z_visible`、`core`、`66ed6fc20127ca0a`、`6cfd9e6f4c89e119`、`21f42acd3c3afbf3`、`96be7ae1fb3ea2e6`、`cfda1cabb892bce6`、`b8d7af5384bd8d7c`、`276b9ad8049473dd`。
+- EDGE_MAP: `e1:root>core`、`e2:root>types`、`e3:root>control`、`en1:core>n_carry`、`en2:core>xn_rule`、`en3:core>nx_hide`、`en4:core>z_visible`、`en5:core>zn_axis`、`en6:core>xz_break`、`en7:core>x_fake`、`en8:core>zx_drive`、`en9:core>x_destroy`、`en10:core>nz_soft`、`et1:types>t1_center`、`et2:types>t2_left`、`et3:types>t3_right`、`et4:types>t4_top`、`et5:types>t5_bottom`、`et6:types>t6_edge`、`et7:types>t7_break`、`ed1:control>d1_weak`、`ed2:control>d2_strong`、`ed3:control>d3_just`、`eseal:root>seal`、`d111bc4ecbdd4a53:t7_break>9ab835d2b11fd3cf`、`102c8fde608bc1b3:t1_center>7b0a816ea167bbca`、`8be7ece4626ea6cb:t4_top>50279f22cc5b48cc`、`615b7e73d035f22a:t5_bottom>375fc4e8d7ae3dd7`、`e2132be59940b902:t7_break>276b9ad8049473dd`、`fb540907473dd8b3:276b9ad8049473dd>4d97c0d3be509aef`、`dd6b0fb74e166767:t6_edge>176bc7fe3d3653f9`、`2f7c9a79ea1eecad:t1_center>fa4fbdfb6485d82a`、`37a86f8e8e6f7e47:t3_right>ed01891fa52de1f9`、`d9006fa587dd4fb6:t4_top>ed01891fa52de1f9`、`bca77fa5a00c856b:t4_top>8880b617f1851817`、`f3db7bd9af433899:ed01891fa52de1f9>7bb09fd7a91e65d3`、`d0c066323da0b4be:7b0a816ea167bbca>76218ed17eb865ee`、`e7e08b8bd99c5b31:t1_center>33d7cf973d6869ef`、`2b672950d962474d:t4_top>b17139d798faa356`、`fc2f23314da8170f:980219623536432e>32e6be08920fa0f3`、`95ffcca61c2b01c5:33d7cf973d6869ef>32e6be08920fa0f3`、`39a5cfab87f79edb:375fc4e8d7ae3dd7>a0aad29c5105dc14`、`6261634e7f6494f3:7b0a816ea167bbca>93b8f9fb510c3ab5`、`a17f6affb71ea14c:375fc4e8d7ae3dd7>ddc7b9d08de7b043`、`1599a054bbf96837:276b9ad8049473dd>69c11c56fea9dd61`、`62dab39a846bcac8:t2_left>69c11c56fea9dd61`、`33d7427ffb5d3994:t2_left>66ed6fc20127ca0a`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=61；crossCenterEdges=[；multiOwner=[；cardOverlaps=5（4d97c0d3be509aef~b8d7af5384bd8d7c,76218ed17eb865ee~eabb73f89d1ac2c0,9ab835d2b11fd3cf~b8d7af5384bd8d7c,e18dbf35f2345673~570ace003b210b55,6cfd9e6f4c89e119~21f42acd3c3afbf3）；groupOverlaps=[。
+- FILE_REFS: 7b0a816ea167bbca→09-给674（我）用的库/未命名 1/Pasted image 20260617093806.png；176bc7fe3d3653f9→09-给674（我）用的库/未命名 1/Pasted image 20260617111541.png；76218ed17eb865ee→09-给674（我）用的库/未命名 1/Pasted image 20260617111803.png；dc576ce14c584c46→09-给674（我）用的库/未命名 1/Pasted image 20260617111834.png；aec36fc21f7bc409→09-给674（我）用的库/未命名 1/Pasted image 20260617111910.png；ff94f4e583815c02→09-给674（我）用的库/未命名 1/Pasted image 20260617111925.png；fa4fbdfb6485d82a→09-给674（我）用的库/未命名 1/Pasted image 20260617141512.png；980219623536432e→09-给674（我）用的库/未命名 1/Pasted image 20260617170940.png；375fc4e8d7ae3dd7→09-给674（我）用的库/未命名 1/Pasted image 20260617094414.png；50279f22cc5b48cc→09-给674（我）用的库/未命名 1/Pasted image 20260617094114.png；01c353d903343b8c→09-给674（我）用的库/未命名 1/Pasted image 20260617155759.png；ed01891fa52de1f9→09-给674（我）用的库/未命名 1/Pasted image 20260617155716.png；8880b617f1851817→09-给674（我）用的库/未命名 1/Pasted image 20260618002452.png；7bb09fd7a91e65d3→09-给674（我）用的库/未命名 1/Pasted image 20260618002513.png；9ab835d2b11fd3cf→09-给674（我）用的库/未命名 1/Pasted image 20260617093645.png；b17139d798faa356→09-给674（我）用的库/未命名 1/Pasted image 20260618002913.png；eabb73f89d1ac2c0→09-给674（我）用的库/未命名 1/Pasted image 20260618002958.png；32e6be08920fa0f3→09-给674（我）用的库/未命名 1/Pasted image 20260618003710.png；33d7cf973d6869ef→09-给674（我）用的库/未命名 1/Pasted image 20260618002546.png；a0aad29c5105dc14→09-给674（我）用的库/未命名 1/Pasted image 20260618003804.png；93b8f9fb510c3ab5→09-给674（我）用的库/未命名 1/Pasted image 20260618003911.png；ddc7b9d08de7b043→09-给674（我）用的库/未命名 1/Pasted image 20260618003945.png；e18dbf35f2345673→09-给674（我）用的库/未命名 1/Pasted image 20260618004008.png；ae95c5217c30e2c4→09-给674（我）用的库/未命名 1/Pasted image 20260618004720.png；2019ce75d9b93c44→09-给674（我）用的库/未命名 1/Pasted image 20260618004813.png；69c11c56fea9dd61→09-给674（我）用的库/未命名 1/Pasted image 20260617111815.png；66ed6fc20127ca0a→09-给674（我）用的库/未命名 1/Pasted image 20260617112209.png；6cfd9e6f4c89e119→09-给674（我）用的库/未命名 1/Pasted image 20260618005203.png；96be7ae1fb3ea2e6→09-给674（我）用的库/未命名 1/Pasted image 20260618023504.png；cfda1cabb892bce6→09-给674（我）用的库/未命名 1/Pasted image 20260617160854.png；b8d7af5384bd8d7c→Pasted image 20260622103133.png；276b9ad8049473dd→09-给674（我）用的库/未命名 1/Pasted image 20260617093944.png。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `f028cfc25fcb2f1c815e4ccb4054cdd2258adf62`
+- PATHS: 09-给674（我）用的库/画画理论/版式/版式设计的十元大全景.canvas。
+- COUNTS: 30节点/30边；TYPES {text:30}。
+- NODE_IDS: `root`、`align`、`white`、`contrast`、`hierarchy`、`repeat`、`balance`、`interact`、`style`、`check`、`sheng1`、`sheng2`、`ke1`、`ke2`、`bu1`、`modern`、`gothic`、`swiss`、`archive`、`wabi`、`cyber`、`punk`、`pop`、`check1`、`check2`、`check3`、`check4`、`check5`、`check6`、`seal`。
+- EDGE_MAP: `eroot:root>align`、`e1:root>white`、`e2:root>contrast`、`e3:root>hierarchy`、`e4:root>repeat`、`e5:root>balance`、`einter:root>interact`、`estyle:root>style`、`echeck:root>check`、`es1:interact>sheng1`、`es2:interact>sheng2`、`ek1:interact>ke1`、`ek2:interact>ke2`、`eb1:interact>bu1`、`em1:style>modern`、`em2:style>gothic`、`em3:style>swiss`、`em4:style>archive`、`em5:style>wabi`、`em6:style>cyber`、`em7:style>punk`、`em8:style>pop`、`ec1:check>check1`、`ec2:check>check2`、`ec3:check>check3`、`ec4:check>check4`、`ec5:check>check5`、`ec6:check>check6`、`eseal:root>seal`、`ealign:align>sheng1`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=30；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `38887576d6fffdd7c68ba95b37731b9ce6def1ab`
+- PATHS: 09-给674（我）用的库/画画理论/版式/留白的n+nx呼吸系统.canvas。
+- COUNTS: 25节点/24边；TYPES {text:25}。
+- NODE_IDS: `root`、`core`、`types`、`quality`、`n`、`nx`、`z`、`zn`、`xn`、`xz`、`nz`、`x_dark`、`t1`、`t2`、`t3`、`t4`、`t5`、`t6`、`t7`、`c1_ratio`、`c2_less`、`c3_more`、`c4_check`、`template`、`seal`。
+- EDGE_MAP: `eroot:root>core`、`eroot2:root>types`、`eroot3:root>quality`、`ec1:core>n`、`ec2:core>nx`、`ec3:core>z`、`ec4:core>zn`、`ec5:core>xn`、`ec6:core>xz`、`ec7:core>nz`、`ec8:core>x_dark`、`et1:types>t1`、`et2:types>t2`、`et3:types>t3`、`et4:types>t4`、`et5:types>t5`、`et6:types>t6`、`et7:types>t7`、`eq1:quality>c1_ratio`、`eq2:quality>c2_less`、`eq3:quality>c3_more`、`eq4:quality>c4_check`、`etemp:types>template`、`eseal:root>seal`。
+- STRUCTURE: WAIT；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[zn。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: WAIT_STRUCTURAL_PREREQUISITE；topGroups=0；ungrouped=0；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `e650683f3fa6454401df7ed15b5016f0dd44b1dc`
+- PATHS: 09-给674（我）用的库/画画理论/线稿/线稿收束_找老师与参考图谱.canvas。
+- COUNTS: 20节点/21边；TYPES {text:19,file:1}。
+- NODE_IDS: `title`、`note_file`、`teacher_title`、`teacher_1`、`teacher_2`、`teacher_3`、`teacher_keywords`、`teacher_test`、`teacher_dm`、`artist_title`、`inoue`、`yoshida`、`murata`、`terada`、`shinkawa`、`kim`、`four_layers`、`three_questions`、`not_now`、`one_sentence`。
+- EDGE_MAP: `e_title_note:title>note_file`、`e_title_teacher:title>teacher_title`、`e_teacher_1:teacher_title>teacher_1`、`e_teacher_2:teacher_1>teacher_2`、`e_teacher_3:teacher_2>teacher_3`、`e_teacher_keywords:teacher_1>teacher_keywords`、`e_teacher_test:teacher_keywords>teacher_test`、`e_teacher_dm:teacher_test>teacher_dm`、`e_title_artist:title>artist_title`、`e_artist_inoue:artist_title>inoue`、`e_inoue_yoshida:inoue>yoshida`、`e_yoshida_murata:yoshida>murata`、`e_inoue_terada:inoue>terada`、`e_yoshida_shinkawa:yoshida>shinkawa`、`e_murata_kim:murata>kim`、`e_layers_questions:four_layers>three_questions`、`e_questions_notnow:three_questions>not_now`、`e_notnow_sentence:not_now>one_sentence`、`e_inoue_sentence:inoue>one_sentence`、`e_yoshida_sentence:yoshida>one_sentence`、`e_murata_sentence:murata>one_sentence`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=20；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: note_file→线稿收束_找老师与参考图谱.md。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `7fca5a448a895853182abf0dd99192f578b72c01`
+- PATHS: 09-给674（我）用的库/画画理论/绘画基础误区与解决方案.canvas。
+- COUNTS: 17节点/16边；TYPES {text:16,file:1}。
+- NODE_IDS: `title`、`source_note`、`misconception_title`、`mis_1`、`mis_2`、`mis_3`、`chain_title`、`perspective`、`copy_accuracy`、`analysis`、`sketch`、`composition`、`hair`、`advanced_shape`、`practice_path`、`checklist`、`one_sentence`。
+- EDGE_MAP: `e_title_source:title>source_note`、`e_title_mis:title>misconception_title`、`e_mis_1:misconception_title>mis_1`、`e_mis_2:misconception_title>mis_2`、`e_mis_3:misconception_title>mis_3`、`e_title_chain:title>chain_title`、`e_chain_p:chain_title>perspective`、`e_p_copy:perspective>copy_accuracy`、`e_copy_analysis:copy_accuracy>analysis`、`e_analysis_sketch:analysis>sketch`、`e_sketch_comp:sketch>composition`、`e_chain_hair:perspective>hair`、`e_comp_advanced:composition>advanced_shape`、`e_advanced_path:advanced_shape>practice_path`、`e_path_check:practice_path>checklist`、`e_check_sentence:checklist>one_sentence`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=17；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: source_note→绘画基础误区与解决方案.md。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `732b29d3cda9a8ceadebf20698a7fa3871495ed2`
+- PATHS: 09-给674（我）用的库/画画理论/镜头时间感.canvas。
+- COUNTS: 20节点/24边；TYPES {text:20}。
+- NODE_IDS: `root`、`core-formula`、`t1_3`、`t1_3_main`、`t1_3_sub`、`t1_3_example`、`t4_6`、`t4_6_main`、`t4_6_sub`、`t4_6_role`、`t6_10`、`t6_10_main`、`t6_10_sub`、`t6_10_xn_trap`、`errors`、`seal`、`balance`、`30s_general`、`xn_music_source`、`triangle`。
+- EDGE_MAP: `e1:root>core-formula`、`e2:core-formula>t1_3`、`e3:core-formula>t4_6`、`e4:core-formula>t6_10`、`e5:t1_3>t1_3_main`、`e6:t1_3_main>t1_3_sub`、`e7:t1_3_sub>t1_3_example`、`e8:t4_6>t4_6_main`、`e9:t4_6_main>t4_6_sub`、`e10:t4_6_sub>t4_6_role`、`e11:t6_10>t6_10_main`、`e12:t6_10_main>t6_10_sub`、`e13:t6_10_sub>t6_10_xn_trap`、`e14:t1_3>triangle`、`e15:t4_6>triangle`、`e16:t6_10>triangle`、`e17:triangle>balance`、`e18:balance>30s_general`、`e20:t1_3_example>errors`、`e21:t4_6_role>errors`、`e22:t6_10_xn_trap>errors`、`e23:errors>seal`、`e24:balance>seal`、`e25:triangle>xn_music_source`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=20；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `8c71bf5fb64fd50153570542cfd72b98f807ffd1`
+- PATHS: 09-给674（我）用的库/竞技游戏运营与上分/LOL_高级运营与上分_研究总图.canvas。
+- COUNTS: 26节点/12边；TYPES {group:9,file:11,text:6}。
+- NODE_IDS: `grp-knowledge`、`grp-know-wave`、`grp-know-map`、`node-hub`、`node-r1`、`node-r2`、`node-r3`、`node-r4`、`grp-practice`、`grp-prac-macro`、`grp-prac-review`、`node-focus`、`node-r5`、`node-adv-example`、`node-r6`、`node-template`、`node-role-specific`、`node-pro-evidence`、`grp-wr`、`grp-wr-macro`、`grp-wr-fight`、`node-wr-hub`、`node-wr-specialist`、`node-wr-convert`、`node-wr-team`、`node-wr-test`。
+- EDGE_MAP: `e-hub-r1:node-hub>node-r1`、`e-hub-r3:node-hub>node-r3`、`e-r1-r2:node-r1>node-r2`、`e-r3-r4:node-r3>node-r4`、`e-r5-example:node-r5>node-adv-example`、`e-r6-template:node-r6>node-template`、`e-adv-role:node-adv-example>node-role-specific`、`e-review-cases:node-template>node-pro-evidence`、`e-wr-hub-doc:node-wr-hub>node-wr-specialist`、`e-wr-hub-team:node-wr-hub>node-wr-team`、`e-wr-doc-convert:node-wr-specialist>node-wr-convert`、`e-wr-team-test:node-wr-team>node-wr-test`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_ONLY_ELIGIBLE；topGroups=3；ungrouped=0；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: node-hub→09-给674（我）用的库/竞技游戏运营与上分/LOL_研究总纲.md；node-r1→09-给674（我）用的库/竞技游戏运营与上分/R1_胜利条件与基线.md；node-r2→09-给674（我）用的库/竞技游戏运营与上分/R2_兵线回城与节奏.md；node-r3→09-给674（我）用的库/竞技游戏运营与上分/R3_地图信息与野区联动.md；node-r4→09-给674（我）用的库/竞技游戏运营与上分/R4_目标控制与资源交换.md；node-r5→09-给674（我）用的库/竞技游戏运营与上分/R5_中后期分推与终结.md；node-r6→09-给674（我）用的库/竞技游戏运营与上分/R6_实战复盘与上分验证.md；node-template→09-给674（我）用的库/竞技游戏运营与上分/实战复盘模板.md；node-role-specific→09-给674（我）用的库/竞技游戏运营与上分/五路高阶运营_低配合决策卡.md；node-pro-evidence→09-给674（我）用的库/竞技游戏运营与上分/职业比赛实证_DK逆转与GenG滚雪球.md；node-wr-specialist→09-给674（我）用的库/竞技游戏运营与上分/手游_宗师提莫中路_优势转胜势.md。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 674-316。
+
+### blob `d1d8b0316f13696e1d84ef7fa250cd4c334728f7`
+- PATHS: 09-给674（我）用的库/黎黎隆_问题系统_Canvas_v1 1.canvas。
+- COUNTS: 22节点/26边；TYPES {text:22}。
+- NODE_IDS: `root`、`qpipe001`、`qpipe008`、`qpipe009`、`qasset001`、`qchar001`、`qchar002`、`qchar003`、`qchar004`、`qchar005`、`qpipe003`、`qpipe004`、`qpipe005`、`qpipe006`、`qpipe007`、`qasset002`、`qasset003`、`qscene001`、`qh3001`、`qshot001`、`lifecycle`、`scale`。
+- EDGE_MAP: `e_root_1:root>qpipe001`、`e_root_2:root>qpipe008`、`e_root_3:root>qpipe009`、`e_root_4:root>qasset001`、`e_char_1:qasset001>qchar001`、`e_char_2:qchar001>qchar002`、`e_char_3:qchar002>qchar003`、`e_char_4:qchar003>qchar004`、`e_char_5:qchar004>qchar005`、`e_pipe_1:qpipe008>qpipe003`、`e_pipe_2:qpipe003>qpipe004`、`e_pipe_3:qpipe004>qpipe005`、`e_pipe_4:qpipe005>qpipe006`、`e_pipe_5:qpipe006>qpipe007`、`e_asset_1:qasset001>qasset002`、`e_asset_2:qasset002>qasset003`、`e_asset_3:qasset003>qscene001`、`e_h3_1:qpipe007>qshot001`、`e_h3_2:qscene001>qh3001`、`e_h3_3:qh3001>qshot001`、`e_life_1:qpipe001>lifecycle`、`e_life_2:qpipe009>lifecycle`、`e_life_3:qchar005>lifecycle`、`e_life_4:qpipe007>lifecycle`、`e_life_5:qshot001>lifecycle`、`e_scale:qpipe009>scale`。
+- STRUCTURE: WAIT；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[qpipe001,qpipe008,qpipe009,qasset001,qchar001,qchar002,qchar003,qchar004,qchar005,qpipe003,qpipe004,qpipe005,qpipe006,qpipe007,qasset002,qasset003,qscene001,qh3001,qshot001。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: WAIT_STRUCTURAL_PREREQUISITE；topGroups=0；ungrouped=0；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `b11940d809fe76c3f9d90f0c403a8306a10f0d8d`
+- PATHS: 黎黎隆项目/00_世界观发散树.canvas。
+- COUNTS: 77节点/122边；TYPES {text:73,file:4}。
+- NODE_IDS: `root`、`canon_lock`、`world_formula`、`old_direction_cut`、`visual`、`palette`、`color_logic`、`render_style`、`shape_grammar`、`materials`、`lighting`、`anti_visual`、`nature`、`species`、`fantasy_ecology`、`body_civ`、`tech`、`near_future`、`clothing`、`organs`、`interfaces`、`external_brain_work_window`、`history`、`era1`、`era2`、`era3`、`era4`、`return_breakpoint_civ`、`spaces`、`city`、`street_joint`、`street_threshold`、`street_service_strip`、`street_rest_docks`、`street_market_spine`、`street_counter_stack`、`street_weather_rig`、`street_delivery_window`、`space_rule`、`tavern_new`、`clinic_new`、`workshop_new`、`transit_new`、`frontier`、`institutions`、`culture`、`scene_priority`、`visual_test`、`characters_anchor`、`lili`、`tatin`、`tail`、`lili_route_authority`、`lili_tatin_return_lock`、`chimera_return_mimic`、`plot_reentry_transfer`、`visual_dual_rights`、`ai_structural_auditor`、`borrowed_motion_creature`、`noble_world_v01`、`noble_lineage`、`noble_ecology`、`noble_civic`、`noble_trade`、`noble_frontier`、`noble_relic`、`noble_character_anchor`、`noble_social`、`noble_costume`、`noble_costume_variations_a`、`noble_costume_variations_b`、`noble_source_guide`、`noble_img_01`、`noble_img_02`、`noble_img_03`、`noble_img_04`、`cyan_native_supply_grid`。
+- EDGE_MAP: `e_root_formula:root>world_formula`、`e_root_visual:root>visual`、`e_root_cut:root>old_direction_cut`、`e_root_canon:root>canon_lock`、`e_root_nature:root>nature`、`e_root_body:root>body_civ`、`e_root_history:root>history`、`e_root_spaces:root>spaces`、`e_root_frontier:root>frontier`、`e_root_chars:root>characters_anchor`、`e_visual_palette:visual>palette`、`e_visual_style:visual>render_style`、`e_visual_shape:visual>shape_grammar`、`e_visual_material:visual>materials`、`e_visual_light:visual>lighting`、`e_visual_anti:visual>anti_visual`、`e_palette_logic:palette>color_logic`、`e_nature_species:nature>species`、`e_nature_ecology:nature>fantasy_ecology`、`e_species_body:species>body_civ`、`e_ecology_tech:fantasy_ecology>tech`、`e_body_tech:body_civ>tech`、`e_tech_organs:tech>organs`、`e_tech_interfaces:tech>interfaces`、`e_tech_future:tech>near_future`、`e_future_clothing:near_future>clothing`、`e_interfaces_clothing:interfaces>clothing`、`e_organs_external_brain:organs>external_brain_work_window`、`e_shape_external_brain:shape_grammar>external_brain_work_window`、`e_external_brain_rest:external_brain_work_window>street_rest_docks`、`e_external_brain_test:external_brain_work_window>visual_test`、`e_history_1:history>era1`、`e_era1_2:era1>era2`、`e_era2_3:era2>era3`、`e_era3_4:era3>era4`、`e_era3_return_breakpoint:era3>return_breakpoint_civ`、`e_return_breakpoint_era4:return_breakpoint_civ>era4`、`e_return_breakpoint_interfaces:return_breakpoint_civ>interfaces`、`e_return_breakpoint_clinic:return_breakpoint_civ>clinic_new`、`e_return_breakpoint_transit:return_breakpoint_civ>transit_new`、`e_return_breakpoint_institutions:return_breakpoint_civ>institutions`、`e_era4_chars:era4>characters_anchor`、`e_spaces_city:spaces>city`、`e_city_street_joint:city>street_joint`、`e_species_street_joint:species>street_joint`、`e_street_joint_threshold:street_joint>street_threshold`、`e_threshold_service:street_threshold>street_service_strip`、`e_service_rest:street_service_strip>street_rest_docks`、`e_rest_market:street_rest_docks>street_market_spine`、`e_market_counter:street_market_spine>street_counter_stack`、`e_species_counter:species>street_counter_stack`、`e_market_weather:street_market_spine>street_weather_rig`、`e_counter_delivery:street_counter_stack>street_delivery_window`、`e_weather_delivery:street_weather_rig>street_delivery_window`、`e_delivery_rule:street_delivery_window>space_rule`、`e_rest_space_rule:street_rest_docks>space_rule`、`e_city_rule:city>space_rule`、`e_rule_tavern:space_rule>tavern_new`、`e_rule_clinic:space_rule>clinic_new`、`e_rule_workshop:space_rule>workshop_new`、`e_rule_transit:space_rule>transit_new`、`e_nearfuture_city:near_future>city`、`e_organs_clinic:organs>clinic_new`、`e_interfaces_workshop:interfaces>workshop_new`、`e_frontier_institutions:frontier>institutions`、`e_body_culture:body_civ>culture`、`e_spaces_priority:spaces>scene_priority`、`e_priority_test:scene_priority>visual_test`、`e_canon_lili:canon_lock>lili`、`e_canon_tatin:canon_lock>tatin`、`e_char_lili:characters_anchor>lili`、`e_char_tatin:characters_anchor>tatin`、`e_lili_tail:lili>tail`、`e_tail_route_authority:tail>lili_route_authority`、`e_frontier_route_authority:frontier>lili_route_authority`、`e_lili_route_return_lock:lili_route_authority>lili_tatin_return_lock`、`e_tatin_return_lock:tatin>lili_tatin_return_lock`、`e_frontier_return_lock:frontier>lili_tatin_return_lock`、`e_ecology_chimera_mimic:fantasy_ecology>chimera_return_mimic`、`e_route_chimera_mimic:lili_route_authority>chimera_return_mimic`、`e_return_chimera_mimic:lili_tatin_return_lock>chimera_return_mimic`、`e_frontier_chimera_mimic:frontier>chimera_return_mimic`、`e_route_plot:lili_route_authority>plot_reentry_transfer`、`e_lock_plot:lili_tatin_return_lock>plot_reentry_transfer`、`e_breakpoint_plot:return_breakpoint_civ>plot_reentry_transfer`、`e_plot_visual_dual:plot_reentry_transfer>visual_dual_rights`、`e_route_visual_dual:lili_route_authority>visual_dual_rights`、`e_return_visual_dual:lili_tatin_return_lock>visual_dual_rights`、`e_visual_dual_test:visual_dual_rights>visual_test`、`e_visual_test_auditor:visual_test>ai_structural_auditor`、`e_dual_auditor:visual_dual_rights>ai_structural_auditor`、`e_route_auditor:lili_route_authority>ai_structural_auditor`、`e_ecology_borrowed_motion:fantasy_ecology>borrowed_motion_creature`、`e_frontier_borrowed_motion:frontier>borrowed_motion_creature`、`e_borrowed_motion_auditor:borrowed_motion_creature>ai_structural_auditor`、`e_visual_chars:visual>characters_anchor`、`e_palette_city:palette>city`、`e_style_priority:render_style>scene_priority`、`e_noble_culture_noble_world_v01:culture>noble_world_v01`、`e_noble_nature_noble_ecology:nature>noble_ecology`、`e_noble_noble_world_v01_noble_lineage:noble_world_v01>noble_lineage`、`e_noble_noble_world_v01_noble_ecology:noble_world_v01>noble_ecology`、`e_noble_noble_world_v01_noble_civic:noble_world_v01>noble_civic`、`e_noble_noble_world_v01_noble_trade:noble_world_v01>noble_trade`、`e_noble_noble_world_v01_noble_frontier:noble_world_v01>noble_frontier`、`e_noble_noble_world_v01_noble_relic:noble_world_v01>noble_relic`、`e_noble_noble_world_v01_noble_character_anchor:noble_world_v01>noble_character_anchor`、`e_noble_noble_world_v01_noble_social:noble_world_v01>noble_social`、`e_noble_clothing_noble_costume:clothing>noble_costume`、`e_noble_noble_character_anchor_noble_costume:noble_character_anchor>noble_costume`、`e_noble_noble_costume_noble_costume_variations_a:noble_costume>noble_costume_variations_a`、`e_noble_noble_costume_noble_costume_variations_b:noble_costume>noble_costume_variations_b`、`e_noble_palette_noble_img_03:palette>noble_img_03`、`e_noble_noble_source_guide_noble_img_01:noble_source_guide>noble_img_01`、`e_noble_noble_source_guide_noble_img_02:noble_source_guide>noble_img_02`、`e_noble_noble_source_guide_noble_img_03:noble_source_guide>noble_img_03`、`e_noble_noble_source_guide_noble_img_04:noble_source_guide>noble_img_04`、`e_noble_noble_img_01_noble_character_anchor:noble_img_01>noble_character_anchor`、`e_ecology_cyan_native_supply:fantasy_ecology>cyan_native_supply_grid`、`e_body_civ_cyan_native_supply:body_civ>cyan_native_supply_grid`、`e_tech_cyan_native_supply:tech>cyan_native_supply_grid`、`e_cyan_native_supply_city:cyan_native_supply_grid>city`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=77；crossCenterEdges=[；multiOwner=[；cardOverlaps=21（visual~shape_grammar,body_civ~street_joint,body_civ~street_threshold,tech~street_threshold,tech~street_service_strip,near_future~street_service_strip,near_future~street_rest_docks,clothing~street_rest_docks,clothing~street_market_spine,organs~street_threshold,organs~street_service_strip,interfaces~street_service_strip）；groupOverlaps=[。
+- FILE_REFS: noble_img_01→黎黎隆项目/assets/refs/贵族/NOB_01_贵族角色原稿.jpg；noble_img_02→黎黎隆项目/assets/refs/贵族/NOB_02_用户角色群像色彩参考.jpg；noble_img_03→黎黎隆项目/assets/refs/贵族/NOB_03_探索用限定色卡.svg；noble_img_04→黎黎隆项目/assets/refs/贵族/NOB_04_原稿在角色群像中的位置.jpg。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+<!-- CANVAS-V4-STRUCTURE-B11-END -->
