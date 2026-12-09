@@ -4,6 +4,7 @@ const path = require('path');
 const {
   upsertConversationSnapshot,
   listPendingLinear,
+  classifyConversation,
   linkConversationToLinear
 } = require('./conversation-ledger');
 
@@ -278,6 +279,18 @@ const server = http.createServer(async (req, res) => {
         limit
       });
       return send(res, 200, { ok: true, count: pending.length, conversations: pending });
+    }
+
+    if (req.method === 'POST' && url.pathname === '/conversations/classify') {
+      const body = await readBody(req);
+      const result = classifyConversation({
+        archiveRoot: path.join(VAULT_ROOT, '03-对话归档'),
+        conversationId: body.conversationId,
+        disposition: body.disposition,
+        reason: body.reason,
+        verifiedBy: body.verifiedBy
+      });
+      return send(res, 200, result);
     }
 
     if (req.method === 'POST' && url.pathname === '/conversations/link-linear') {
