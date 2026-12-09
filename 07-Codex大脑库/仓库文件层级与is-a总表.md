@@ -1716,3 +1716,46 @@ archive_source:
 
 本批成功7/7，198节点/139边；重复ID 0；悬空边 0。
 <!-- CANVAS-V4-BATCH-06A-18-END -->
+
+
+## Canvas V4 节点定位增量｜2026-12-09 R06-A19
+<!-- CANVAS-V4-BATCH-06A-19 -->
+冻结 Canvas 源树 `4a5c18e3a561cf1fc9ec9c811875b733bae75db1`；本批读取7个唯一blob，成功7/7；原始Canvas只读。工单号仅为文本线索。
+
+### `09-给674（我）用的库/画画理论/个人绘画发展诊断_线稿收束30天计划.canvas`
+- blob `fd59cc480beddb10d28e2deee97b87c33f4e9cb0`；50节点/34边；类型 group:1,text:45,file:4；重复ID 0；悬空边 0。
+- V4 IDs：`f1977a22e7ae48f1`、`strength_2`、`strength_3`、`problem_2`、`problem_3`、`problem_4`、`6cb3689db9071812`、`f8e13af749399966`、`f5717a72751b850a`、`492eebabd53b9f58`、`title`、`main_note`、`teacher_title`、`teacher_primary`、`teacher_secondary`、`teacher_third`、`teacher_avoid`、`teacher_dm`、`teacher_channels`、`daily_rule`、`strength_1`、`week_1`、`week_2`、`week_3`、`week_4`、`acceptance`、`direction`、`first_action`、`reference_map`、`ac1298028a35b564`、`strength_title`、`problem_title`、`problem_1`、`training_title`、`accept_title`、`601fa6c2b444af1e`、`9f79bfe16bb2e0ce`、`644cd89125ca6e2d`、`a1fee2bff0c0d802`、`dcf66d6d30610be2`、`29b2f3e6b0e16a41`、`ab74a419227202b2`、`38685228fa847e04`、`7792f684a88f8562`、`8ed075b88aa03b52`、`501ff45b42d5a3c3`、`6766c3860ccfa2c2`、`fecb57534a61023d`、`474362f5bf440a80`、`8dc8549fa6a6f377`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/画画理论/分镜知识_五行十元分析.canvas`
+- blob `b88e69456337c15e8f90260d96dc875205640d2e`；36节点/37边；类型 text:36；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`core`、`dim_time`、`dim_onto`、`dim_space`、`dim_cause`、`dim_fate`、`xn`、`z`、`zn`、`x`、`xhz`、`n`、`zx`、`nx`、`xz`、`nz`、`rule`、`k_func`、`k_scale`、`k_comp`、`k_action`、`k_time`、`k_cut`、`k_sound`、`chain_title`、`chain_a`、`chain_b`、`chain_c`、`chain_d`、`chain_e`、`chain_note`、`template`、`production`、`check`、`summary`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/画画理论/帧数节奏_十元克制映射.canvas`
+- blob `830f160c110b61a2e0cc2c46e42f6d78dc2dee3b`；25节点/28边；类型 text:25；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`core`、`t1_3`、`t1_3_f`、`t1_3_main`、`t1_3_ex`、`t4_6`、`t4_6_f`、`t4_6_main`、`t4_6_ex`、`t6_10`、`t6_10_f`、`t6_10_main`、`t6_10_ex`、`fps_band`、`fps8`、`fps12`、`fps16`、`fps20`、`fps24`、`fastpath`、`triangle`、`structure30`、`errors`、`seal`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/画画理论/海报构成/海报构成的八项体系.canvas`
+- blob `c6977e5fe3265da760900c05f7b28571349050aa`；33节点/31边；类型 text:28,file:5；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`xing`、`yi`、`kong`、`wen`、`shi`、`ceng`、`bu1`、`ke1`、`ke2`、`interact`、`sheng1`、`sheng2`、`adv`、`xingyi`、`tonggou`、`zhengfu`、`tuwen`、`seal`、`b71e29da0044475a`、`jiexing`、`449a2a74f2341a4e`、`zhi`、`formula`、`combo2`、`combo1`、`combo3`、`99c6f75aafbbefec`、`ed0e5ad42301283b`、`00f72e14448c1d07`、`f732d4041b46d62b`、`ae3f0b9d51046f0b`、`xu`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/画画理论/版式/B_结构对齐_十元映射与参考图谱.canvas`
+- blob `ccc93deae320aa7d28034f6fa877be876b3783a2`；15节点/13边；类型 text:9,file:1,link:5；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`note`、`grid`、`edge`、`perspective`、`architecture`、`module`、`grid_ref`、`edge_ref`、`perspective_ref`、`architecture_ref`、`module_ref`、`workflow`、`choose`、`image_style`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/画画理论/版式/字体设计的十元总树.canvas`
+- blob `e33c3b7a9d1d6ec61357f4d7d90148094fd441a1`；48节点/25边；类型 text:41,file:7；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`seal`、`role`、`type`、`shape`、`size`、`weight`、`spacing`、`direction`、`align`、`process`、`image`、`material`、`risk`、`role_d`、`type_d`、`shape_d`、`size_d`、`weight_d`、`spacing_d`、`direction_d`、`align_d`、`process_d`、`image_d`、`material_d`、`risk_d`、`8b4133caab755436`、`f9b0bb66b7298712`、`2c59351c54799b17`、`0e890f87253da39c`、`92b239251e82a159`、`b6f9f3dda79e3815`、`7d099f5c76a559e7`、`f_hei`、`f_yuan`、`f_song`、`f_fangsong`、`f_kai`、`f_li`、`f_zhuan`、`f_xing`、`f_cao`、`f_weibei`、`f_dengxian`、`f_xiangsu`、`f_shouxie`、`f_meishu`、`f_gote`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/画画理论/版式/对齐的n+xn骨架系统.canvas`
+- blob `28811acd67a89172aeeefecd5eca4dae453dd491`；61节点/47边；类型 text:29,file:32；重复ID 0；悬空边 0。
+- V4 IDs：`types`、`t7_break`、`t6_edge`、`7b0a816ea167bbca`、`t1_center`、`root`、`t5_bottom`、`t3_right`、`t2_left`、`4d97c0d3be509aef`、`176bc7fe3d3653f9`、`76218ed17eb865ee`、`dc576ce14c584c46`、`aec36fc21f7bc409`、`ff94f4e583815c02`、`fa4fbdfb6485d82a`、`980219623536432e`、`375fc4e8d7ae3dd7`、`d1_weak`、`d2_strong`、`d3_just`、`seal`、`control`、`50279f22cc5b48cc`、`01c353d903343b8c`、`ed01891fa52de1f9`、`8880b617f1851817`、`7bb09fd7a91e65d3`、`9ab835d2b11fd3cf`、`b17139d798faa356`、`t4_top`、`eabb73f89d1ac2c0`、`32e6be08920fa0f3`、`33d7cf973d6869ef`、`a0aad29c5105dc14`、`93b8f9fb510c3ab5`、`ddc7b9d08de7b043`、`e18dbf35f2345673`、`570ace003b210b55`、`c94421e7cb492774`、`ae95c5217c30e2c4`、`2019ce75d9b93c44`、`69c11c56fea9dd61`、`zn_axis`、`x_fake`、`x_destroy`、`xz_break`、`zx_drive`、`nz_soft`、`n_carry`、`xn_rule`、`nx_hide`、`z_visible`、`core`、`66ed6fc20127ca0a`、`6cfd9e6f4c89e119`、`21f42acd3c3afbf3`、`96be7ae1fb3ea2e6`、`cfda1cabb892bce6`、`b8d7af5384bd8d7c`、`276b9ad8049473dd`。
+- 工单号候选：无（非归属裁决）。
+
+本批成功7/7，268节点/215边；重复ID 0；悬空边 0。
+<!-- CANVAS-V4-BATCH-06A-19-END -->
