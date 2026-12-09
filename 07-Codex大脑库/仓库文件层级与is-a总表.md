@@ -4968,3 +4968,229 @@ archive_source:
 - MARKDOWN_REFS: 。
 - ISSUE_TEXT_REFS（非归属裁决）: 。
 <!-- CANVAS-V4-STRUCTURE-B04-END -->
+
+## Canvas V4 完整原生结构索引｜B05（069–085/374）
+<!-- CANVAS-V4-STRUCTURE-B05-BEGIN -->
+按唯一blob读取，全部别名路径保留；原Canvas只读。结构审计按现有layout.py validate()/audit()规则做远端只读等价计算，不代表执行本机脚本或Windows视觉验收。group为几何容器，边为原始方向，不自动升级语义关系。批次成功 17/17；节点 431；边 265；结构PASS 16；几何布局可运行候选 1。
+
+### blob `ec92606efd73417ae4562d7e2edc96491aab825c`
+- PATHS: 14-角色库/04_发散引擎/发散引擎/十元发散操作表_发散树_放射.canvas。
+- COUNTS: 12节点/10边；TYPES {text:12}。
+- NODE_IDS: `no0`、`no1`、`no2`、`no3`、`no4`、`no5`、`no6`、`no7`、`no8`、`no9`、`no10`、`no11`。
+- EDGE_MAP: `e0:no0>no1`、`e1:no0>no2`、`e2:no0>no3`、`e3:no0>no4`、`e4:no0>no5`、`e5:no0>no6`、`e6:no0>no7`、`e7:no0>no8`、`e8:no0>no9`、`e9:no0>no10`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=12；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `2bed084de580fb15aa565a07c992fb7418246c5d`
+- PATHS: 14-角色库/04_发散引擎/发散引擎/角色设计_拆解发散引擎_放射版.canvas。
+- COUNTS: 38节点/34边；TYPES {text:38}。
+- NODE_IDS: `n0`、`n1`、`n4`、`n7`、`n9`、`n10`、`n15`、`n18`、`n26`、`n33`、`n2`、`n3`、`n5`、`n6`、`dc1b5e57e3e5e8a0`、`n11`、`n16`、`n12`、`n17`、`n20`、`n21`、`n32`、`n31`、`n30`、`n29`、`n34`、`4f573d9ab0b72845`、`n24`、`n25`、`n27`、`n28`、`n23`、`n22`、`n19`、`43dcbe222b663ed6`、`n8`、`n13`、`n14`。
+- EDGE_MAP: `e0:n0>n1`、`e1:n1>n2`、`e2:n1>n3`、`e3:n1>n4`、`e4:n1>n5`、`e5:n1>n6`、`e6:n0>n7`、`e7:n7>n8`、`e8:n7>n9`、`e9:n7>n10`、`e10:n7>n11`、`e11:n7>n12`、`e12:n7>n13`、`e13:n7>n14`、`e14:n7>n15`、`e15:n7>n16`、`e16:n7>n17`、`e17:n0>n18`、`e18:n18>n19`、`e19:n18>n20`、`e20:n18>n21`、`e21:n18>n22`、`e22:n18>n23`、`e23:n0>n24`、`e24:n24>n25`、`e25:n24>n26`、`e26:n24>n27`、`e27:n24>n28`、`e28:n0>n29`、`e29:n29>n30`、`e30:n29>n31`、`e31:n29>n32`、`e32:n29>n33`、`e33:n29>n34`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=38；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `fc47f245cb4ec7df157e22ce3a884360e4594110`
+- PATHS: 14-角色库/05_体态库/体态库Canvas.canvas。
+- COUNTS: 22节点/0边；TYPES {group:4,file:14,text:4}。
+- NODE_IDS: `2b18f4c097274d7f`、`958387bd639c4240`、`da510c5b082b4076`、`20bb5423f1fd4e0e`、`ddf70b7d916b4596`、`f9e8e6bcb1454554`、`7da404da2a0b4294`、`43c0d930c6ce479c`、`ee703ce07a204eda`、`1b609d134ba94d06`、`0a921c0408de4854`、`3fe6e2b3b51e4eb4`、`b54d25c7383b45b7`、`a1e52fcf55e84158`、`d1be1b6f747543a9`、`26001ac34a3c4e36`、`c65de98c6d4e4661`、`66f2ce7f6ba44b21`、`85e59b56cddd4918`、`beab148556114350`、`98f2689e29d24032`、`2201224bd1794b2f`。
+- EDGE_MAP: `[]`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_ONLY_ELIGIBLE；topGroups=4；ungrouped=0；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: ddf70b7d916b4596→14-角色库/05_体态库/水/assets/853nz_体态集_多姿势_v1.jpg；f9e8e6bcb1454554→14-角色库/05_体态库/水/assets/xz-nz_应用示例_龙影重装战士_v1.jpg；7da404da2a0b4294→14-角色库/05_体态库/水/assets/xz-zx_应用示例_龙影男角色_v1.jpg；43c0d930c6ce479c→14-角色库/05_体态库/金/assets/Z系_8变体谱系_灵活到舞台_v1.jpg；ee703ce07a204eda→14-角色库/05_体态库/金/assets/复合比_应用示例_龙影兽装战士_v1.jpg；1b609d134ba94d06→14-角色库/05_体态库/金/assets/复合比_应用示例_黑袍大剑骑士_v1.jpg；0a921c0408de4854→14-角色库/05_体态库/体型模板_十元体型发散/体型模板_01_男女体型十元发散_16格_CANDIDATE.png；3fe6e2b3b51e4eb4→14-角色库/05_体态库/比例研究/用户角色比例样本_20261026/角色比例样本_用户修订稿_高清_2x.png；b54d25c7383b45b7→14-角色库/05_体态库/水/assets/278xz_体态模板_女性三视图_v1.jpg；a1e52fcf55e84158→14-角色库/05_体态库/水/assets/xz-nz_体态模板_壮硕男体三视图_v1.jpg；d1be1b6f747543a9→14-角色库/05_体态库/水/assets/xz-zx_体态模板_男体三视图_v1.jpg；26001ac34a3c4e36→14-角色库/05_体态库/金/assets/上xn-下x_体态模板_纤瘦女体三视图_v1.jpg；c65de98c6d4e4661→14-角色库/05_体态库/金/assets/XN系_8变体谱系_圣职到都市_v1.jpg；66f2ce7f6ba44b21→14-角色库/05_体态库/比例研究/用户角色比例样本_20261026/角色比例样本_用户原稿_20261026.png。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `d58930b437d01805de9483ab6d9147e7884f7bca`
+- PATHS: 14-角色库/X/X_9种发型.canvas。
+- COUNTS: 43节点/5边；TYPES {text:29,group:13,file:1}。
+- NODE_IDS: `title`、`group-main`、`x-definition`、`grid-index`、`bang-grid-image`、`why-x-highest`、`group-nine`、`bang-01`、`bang-02`、`bang-03`、`bang-04`、`bang-05`、`bang-06`、`bang-07`、`bang-08`、`bang-09`、`group-extension`、`extension-overview`、`extension-sheng`、`extension-ke`、`extension-bu`、`map-98-title`、`map-group-x`、`map-group-xn`、`map-group-xbz`、`map-group-n`、`map-group-xz`、`map-x`、`map-xn`、`map-xbz`、`map-n`、`map-xz`、`map-group-nz`、`map-group-zx`、`map-group-zn`、`map-group-z`、`map-group-nx`、`map-nz`、`map-zx`、`map-zn`、`map-z`、`map-nx`、`map-98-audit`。
+- EDGE_MAP: `edge-main-image:x-definition>bang-grid-image`、`edge-image-why:bang-grid-image>why-x-highest`、`edge-ext-sheng:extension-overview>extension-sheng`、`edge-ext-ke:extension-sheng>extension-ke`、`edge-ext-bu:extension-ke>extension-bu`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=13；ungrouped=3；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: bang-grid-image→14-角色库/X/assets/x_bangs_9_grid.png。
+- URL_REFS: 。
+- WIKILINKS: extension-overview→01-十元系统/十元生补克表。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `24142678bed7fc2cd3aba1cfd09b42b0fb315c02`
+- PATHS: 14-角色库/X/未命名 1.canvas。
+- COUNTS: 43节点/5边；TYPES {group:13,text:29,file:1}。
+- NODE_IDS: `1b43ebb1f122e44b`、`01ce0e5f646a4aa6`、`d37fbbe766971983`、`7c9096e1a38ce53b`、`6d8bb234e05e18b2`、`16b1fd47955d8e35`、`d07759a3dae06850`、`922858e66f21b9c3`、`24a917e4b7b9511c`、`a6ec83d16cce6eb8`、`037163a97ac2e05a`、`a528c6e2ebc74c9b`、`4f52063ef89ffdb0`、`ce41508af6ee6d37`、`d315d22d7493364e`、`27da1e0c357c0136`、`bb046e9350886266`、`360adbd7a7123f24`、`4cb40da4da6cbdd4`、`1e5969650db0cde0`、`ded9d580700edbdb`、`951178ebcb6dc88e`、`72dcd68c575e138c`、`cf8a35d11ec9e4a9`、`bcbdcaa3df62c5a5`、`37f2d88beec2d6f0`、`91c410991eeb7940`、`688d7d9af0300e8d`、`fbeef1aaa8327225`、`c402a0bb359c1dd8`、`546463cfbad21303`、`fec9a84914dce21a`、`7462d584fcb22988`、`6e21c4d67096c85e`、`3a883074f6f7ff57`、`0f81fedb6e0ebd38`、`bc3c7a21d4778a96`、`643970eef84286dc`、`6c0acbd8bfd8fbf3`、`fb72a6797674e6da`、`6b3bd53614e697f8`、`e586e807e2844156`、`e5d905aea7037280`。
+- EDGE_MAP: `ca3267dc4d6d6e35:cf8a35d11ec9e4a9>37f2d88beec2d6f0`、`ad5ac16536af7c28:37f2d88beec2d6f0>91c410991eeb7940`、`9f431bb58bbea0d2:688d7d9af0300e8d>fbeef1aaa8327225`、`f75cecf33c8d410e:fbeef1aaa8327225>c402a0bb359c1dd8`、`d58fb89ce7c6a26a:c402a0bb359c1dd8>546463cfbad21303`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=13；ungrouped=3；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 37f2d88beec2d6f0→14-角色库/X/assets/x_bangs_9_grid.png。
+- URL_REFS: 。
+- WIKILINKS: 688d7d9af0300e8d→01-十元系统/十元生补克表。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `1199ff427355a2f959933c45cdbc50df9e9c15fa`
+- PATHS: 14-角色库/ZX/ZX_9种发型.canvas。
+- COUNTS: 29节点/9边；TYPES {text:20,file:9}。
+- NODE_IDS: `title`、`ref-01`、`card-01`、`ref-02`、`card-02`、`ref-03`、`card-03`、`ref-04`、`card-04`、`ref-05`、`card-05`、`ref-06`、`card-06`、`ref-07`、`card-07`、`card-08`、`ref-09`、`card-09`、`note`、`ref-08`、`src-01`、`src-02`、`src-03`、`src-04`、`src-05`、`src-06`、`src-07`、`src-08`、`src-09`。
+- EDGE_MAP: `e01:ref-01>card-01`、`e02:ref-02>card-02`、`e03:ref-03>card-03`、`e04:ref-04>card-04`、`e05:ref-05>card-05`、`e06:ref-06>card-06`、`e07:ref-07>card-07`、`e08:ref-08>card-08`、`e09:ref-09>card-09`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=29；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: ref-01→14-角色库/ZX/assets/refs/zx_01_battle_high_ponytail.jpg；ref-02→14-角色库/ZX/assets/refs/zx_02_boxer_braids.jpg；ref-03→14-角色库/ZX/assets/refs/zx_03_modern_pixie.jpg；ref-04→14-角色库/ZX/assets/refs/zx_04_faux_mohawk.jpg；ref-05→14-角色库/ZX/assets/refs/zx_05_slick_undercut.jpg；ref-06→14-角色库/ZX/assets/refs/zx_06_graduated_bob.jpg；ref-07→14-角色库/ZX/assets/refs/zx_07_high_top_knot.jpg；ref-09→14-角色库/ZX/assets/refs/zx_09_mixie_cut.jpg；ref-08→14-角色库/ZX/assets/refs/zx_08_slicked_back.jpg。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: src-01→https://www.allure.com/story/kate-middleton-wimbledon-high-ponytail；src-02→https://www.allure.com/gallery/box-braids-hair-inspiration；src-03→https://www.allure.com/story/pixie-haircut；src-04→https://www.allure.com/story/miley-cyrus-1980s-fauxhawk-hairstyle；src-05→https://www.allure.com/gallery/undercut-hairstyle-ideas；src-06→https://www.elle.com/beauty/hair/a65352286/graduated-bob-hairstyles/；src-07→https://www.allure.com/story/gabrielle-union-big-braided-bun-2023；src-08→https://www.vogue.com/slideshow/how-to-perfect-slicked-back-hair；src-09→https://www.allure.com/story/mixie-mullet-pixie-haircut-trend。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `97c7bf29e827863b61c14380525518c106dad169`
+- PATHS: 14-角色库/_待归档/十元发散引擎_发散树_放射 1.canvas。
+- COUNTS: 34节点/34边；TYPES {text:34}。
+- NODE_IDS: `no1`、`no3`、`no4`、`no5`、`no6`、`no12`、`no17`、`no18`、`no19`、`no20`、`no21`、`no22`、`no23`、`no16`、`no24`、`no25`、`no7`、`no13`、`no10`、`no11`、`no31`、`no32`、`no33`、`no0`、`no29`、`no26`、`no27`、`no28`、`no30`、`no2`、`no8`、`no9`、`no15`、`no14`。
+- EDGE_MAP: `e0:no0>no1`、`e1:no1>no2`、`e2:no1>no3`、`e3:no1>no4`、`e4:no1>no5`、`e5:no0>no6`、`e6:no6>no7`、`e7:no6>no8`、`e8:no6>no9`、`e9:no6>no10`、`e10:no6>no11`、`e11:no0>no12`、`e12:no12>no13`、`e13:no12>no14`、`e14:no12>no15`、`e15:no0>no16`、`e16:no16>no17`、`e17:no16>no18`、`e18:no16>no19`、`e19:no16>no20`、`e20:no16>no21`、`e21:no16>no22`、`e22:no16>no23`、`e23:no16>no24`、`e24:no16>no25`、`e25:no16>no26`、`e26:no16>no27`、`e27:no0>no28`、`e28:no28>no29`、`e29:no28>no30`、`e30:no0>no31`、`e31:no31>no32`、`e32:no31>no33`、`be5fbed2a613b55d:no14>bbf8c00143b6f3d9`。
+- STRUCTURE: WAIT；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[be5fbed2a613b55d:no14>bbf8c00143b6f3d9；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: WAIT_INVALID_GEOMETRY；topGroups=0；ungrouped=0；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `36c29ae055b872424844b03ea3c626fe8658ddf7`
+- PATHS: 14-角色库/_待归档/未命名 1_来自X.canvas。
+- COUNTS: 43节点/5边；TYPES {group:13,text:29,file:1}。
+- NODE_IDS: `1b43ebb1f122e44b`、`01ce0e5f646a4aa6`、`d37fbbe766971983`、`7c9096e1a38ce53b`、`6d8bb234e05e18b2`、`16b1fd47955d8e35`、`d07759a3dae06850`、`922858e66f21b9c3`、`24a917e4b7b9511c`、`a6ec83d16cce6eb8`、`037163a97ac2e05a`、`a528c6e2ebc74c9b`、`4f52063ef89ffdb0`、`ce41508af6ee6d37`、`d315d22d7493364e`、`27da1e0c357c0136`、`bb046e9350886266`、`360adbd7a7123f24`、`4cb40da4da6cbdd4`、`1e5969650db0cde0`、`ded9d580700edbdb`、`951178ebcb6dc88e`、`72dcd68c575e138c`、`cf8a35d11ec9e4a9`、`bcbdcaa3df62c5a5`、`37f2d88beec2d6f0`、`91c410991eeb7940`、`688d7d9af0300e8d`、`fbeef1aaa8327225`、`c402a0bb359c1dd8`、`546463cfbad21303`、`fec9a84914dce21a`、`7462d584fcb22988`、`6e21c4d67096c85e`、`3a883074f6f7ff57`、`0f81fedb6e0ebd38`、`bc3c7a21d4778a96`、`643970eef84286dc`、`6c0acbd8bfd8fbf3`、`fb72a6797674e6da`、`6b3bd53614e697f8`、`e586e807e2844156`、`e5d905aea7037280`。
+- EDGE_MAP: `ca3267dc4d6d6e35:cf8a35d11ec9e4a9>37f2d88beec2d6f0`、`ad5ac16536af7c28:37f2d88beec2d6f0>91c410991eeb7940`、`9f431bb58bbea0d2:688d7d9af0300e8d>fbeef1aaa8327225`、`f75cecf33c8d410e:fbeef1aaa8327225>c402a0bb359c1dd8`、`d58fb89ce7c6a26a:c402a0bb359c1dd8>546463cfbad21303`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=13；ungrouped=3；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 37f2d88beec2d6f0→14-角色库/01_发型/X/assets/x_bangs_9_grid.png。
+- URL_REFS: 。
+- WIKILINKS: 688d7d9af0300e8d→01-十元系统/十元生补克表。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `a854e92ce8a4276fbd180f61564593cb28638fe2`
+- PATHS: 14-角色库/刘海98种/01_十元分布统计与映射纠偏.canvas。
+- COUNTS: 7节点/6边；TYPES {text:7}。
+- NODE_IDS: `audit_title`、`audit_raw`、`audit_corrected`、`audit_corrections_a`、`audit_corrections_b`、`audit_rules`、`audit_skills`。
+- EDGE_MAP: `ae1:audit_title>audit_raw`、`ae2:audit_title>audit_corrected`、`ae3:audit_title>audit_corrections_a`、`ae4:audit_title>audit_corrections_b`、`ae5:audit_corrected>audit_rules`、`ae6:audit_corrections_b>audit_skills`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=7；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: audit_title→01_十元分布统计与映射纠偏；audit_title→14-角色库/刘海98种/SKILL；audit_skills→14-角色库/刘海98种/skills/S级_真实参考图片采集/SKILL；audit_skills→Skill评价等级。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `4ff99d478ed03114215f8436cea35c05e0a19d79`
+- PATHS: 14-角色库/十元发型Canvas/00_五行十元发型特征总览.canvas。
+- COUNTS: 28节点/28边；TYPES {text:18,group:5,file:5}。
+- NODE_IDS: `title`、`method`、`wood-group`、`wood`、`fire-group`、`fire`、`earth-group`、`earth`、`metal-group`、`metal`、`water-group`、`water`、`zx`、`nx`、`zn`、`x`、`n`、`xbz`、`xn`、`z`、`xz`、`nz`、`wood-ref`、`fire-ref`、`earth-ref`、`metal-ref`、`water-ref`、`compare`。
+- EDGE_MAP: `e-method-wood:method>wood`、`e-method-fire:method>fire`、`e-method-earth:method>earth`、`e-method-metal:method>metal`、`e-method-water:method>water`、`e-wood-zx:wood>zx`、`e-wood-nx:wood>nx`、`e-fire-zn:fire>zn`、`e-fire-x:fire>x`、`e-earth-n:earth>n`、`e-earth-xbz:earth>xbz`、`e-metal-xn:metal>xn`、`e-metal-z:metal>z`、`e-water-xz:water>xz`、`e-water-nz:water>nz`、`e-zx-ref:zx>wood-ref`、`e-nx-ref:nx>wood-ref`、`e-zn-ref:zn>fire-ref`、`e-x-ref:x>fire-ref`、`e-n-ref:n>earth-ref`、`e-xbz-ref:xbz>earth-ref`、`e-xn-ref:xn>metal-ref`、`e-z-ref:z>metal-ref`、`e-xz-ref:xz>water-ref`、`e-nz-ref:nz>water-ref`、`e-title-method:title>method`、`e-earth-compare:earth-ref>compare`、`e-metal-compare:metal-ref>compare`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=5；ungrouped=3；crossCenterEdges=[e-method-wood,e-method-fire,e-method-earth,e-method-metal,e-method-water,e-earth-compare,e-metal-compare；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: wood-ref→14-角色库/刘海98种/02_五行十元重组/五行库/木/木_zx-nx.canvas；fire-ref→14-角色库/刘海98种/02_五行十元重组/五行库/火/火_zn-x.canvas；earth-ref→14-角色库/刘海98种/02_五行十元重组/五行库/土/土_n-x并z.canvas；metal-ref→14-角色库/刘海98种/02_五行十元重组/五行库/金/金_xn-z.canvas；water-ref→14-角色库/刘海98种/02_五行十元重组/五行库/水/水_xz-nz.canvas。
+- URL_REFS: 。
+- WIKILINKS: title→01-十元系统/05-十元语义空间/狭义视觉库/00_十元形状感受与轴变换上游正本_v0.3.md／形状正本v0.3；title→14-角色库/十元发型Canvas/01_十元形状与轴变换总览.canvas／十元形状Canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `f4d7e18fcdf93519e0ecdb3c3b506e0c08ee057e`
+- PATHS: 14-角色库/十元发型Canvas/01_十元形状与轴变换总览.canvas。
+- COUNTS: 24节点/15边；TYPES {text:14,group:10}。
+- NODE_IDS: `title`、`axis`、`g-x`、`x`、`g-zn`、`zn`、`g-n`、`n`、`g-nx`、`nx`、`g-nz`、`nz`、`g-z`、`z`、`g-zx`、`zx`、`g-xz`、`xz`、`g-xn`、`xn`、`g-xbz`、`xbz`、`danger`、`workflow`。
+- EDGE_MAP: `e-title-x:title>x`、`e-title-zn:title>zn`、`e-title-n:title>n`、`e-title-nx:title>nx`、`e-title-nz:title>nz`、`e-title-z:title>z`、`e-title-zx:title>zx`、`e-title-xz:title>xz`、`e-title-xn:title>xn`、`e-title-xbz:title>xbz`、`e-x-danger:x>danger`、`e-xz-danger:xz>danger`、`e-zx-danger:zx>danger`、`e-nx-workflow:nx>workflow`、`e-xz-workflow:xz>workflow`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=10；ungrouped=4；crossCenterEdges=[e-title-x,e-title-zn,e-title-n,e-title-nx,e-title-nz,e-title-z,e-title-zx,e-title-xz,e-title-xn,e-title-xbz,e-x-danger,e-xz-danger,e-zx-danger,e-nx-workflow,e-xz-workflow；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: title→01-十元系统/05-十元语义空间/狭义视觉库/00_十元形状感受与轴变换上游正本_v0.3.md／形状上游正本；title→01-十元系统/05-十元语义空间/狭义视觉库/README_狭义视觉库总索引_v0.1.md／狭义视觉库总索引；workflow→01-十元系统/05-十元语义空间/狭义视觉库/发型98种十元形状映射接口_v0.2.md／打开复审接口。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `5e89e3a23934d6ebe9aa64313bc3a1b29637901a`
+- PATHS: 14-角色库/十元发型Canvas/X/X_9种发型_图片定义.canvas。
+- COUNTS: 16节点/0边；TYPES {text:13,group:2,file:1}。
+- NODE_IDS: `title`、`group-main`、`definition`、`image-grid`、`core-proof`、`group-nine`、`item-01`、`item-02`、`item-03`、`item-04`、`item-05`、`item-06`、`item-07`、`item-08`、`item-09`、`audit`。
+- EDGE_MAP: `[]`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=2；ungrouped=2；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: image-grid→14-角色库/X/assets/x_bangs_9_grid.png。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `8f6d6440cbbd8d49b4bac293b0118deea698494e`
+- PATHS: 14-角色库/发散引擎/十元发散引擎.canvas。
+- COUNTS: 51节点/89边；TYPES {text:51}。
+- NODE_IDS: `core`、`rule`、`input`、`lock_problem`、`find_variable`、`single_deep`、`horizontal`、`combine`、`verify`、`outputs`、`zx`、`nx`、`zn`、`x`、`n`、`x_parallel_z`、`xn`、`z`、`xz`、`nz`、`automation_protocol`、`runlog`、`assets`、`x_scope_pending_20260905`、`run_20260905_1632_xscope`、`nz_conflict_repair_20260905`、`run_20260905_1832_nzrepair`、`generator_contract_20260905`、`run_20260905_1933_generator_contract`、`x_protected_range_topology_20260905`、`run_20260905_2034_xprotected`、`xz_nz_false_same_layer_guard_20260905`、`run_20260905_2232_water_guard`、`x_strict_precondition_guard_20260906`、`run_20260906_0033_xstrictguard`、`generator_resolved_request_stability_20260906`、`run_20260906_0130_generator_provenance`、`xz_nz_same_layer_false_convergence_20260906`、`run_20260906_0233_water_same_layer_guard`、`zn_x_strict_cross_mechanism_20260906`、`run_20260906_0432_znx_schindler`、`xz_return_path_decrement_guard_20260906`、`generator_subject_joiner_normalization_20260906`、`run_20260906_0932_backlog_mirror`、`xz_complete_path_audit_guard_20260906`、`x_path_set_exhaustion_positive_20260906`、`run_20260906_1034_pathset_exhaustion`、`generator_malformed_connector_guard_20260906`、`xz_xiapi_complete_path_positive_20260906`、`x_false_exhaustion_tmi_guard_20260906`、`run_20260906_1431_pathset_controls`。
+- EDGE_MAP: `e_input_lock:input>lock_problem`、`e_lock_var:lock_problem>find_variable`、`e_var_core:find_variable>core`、`e_core_single:core>single_deep`、`e_core_horizontal:core>horizontal`、`e_single_combine:single_deep>combine`、`e_horizontal_combine:horizontal>combine`、`e_combine_verify:combine>verify`、`e_verify_output:verify>outputs`、`e_rule_core:rule>core`、`e_core_zx:core>zx`、`e_core_nx:core>nx`、`e_core_zn:core>zn`、`e_core_z:core>z`、`e_core_n:core>n`、`e_core_xpz:core>x_parallel_z`、`e_core_xn:core>xn`、`e_core_x:core>x`、`e_core_xz:core>xz`、`e_core_nz:core>nz`、`e_protocol_runlog:automation_protocol>runlog`、`e_runlog_core:runlog>core`、`e_output_assets:outputs>assets`、`e_x_pending:x>x_scope_pending_20260905`、`e_x_pending_verify:x_scope_pending_20260905>verify`、`e_runlog_20260905:runlog>run_20260905_1632_xscope`、`e_run_xscope:run_20260905_1632_xscope>x_scope_pending_20260905`、`e_nz_conflict_repair:nz>nz_conflict_repair_20260905`、`e_nz_conflict_verify:nz_conflict_repair_20260905>verify`、`e_runlog_nzrepair:runlog>run_20260905_1832_nzrepair`、`e_run_nzrepair:run_20260905_1832_nzrepair>nz_conflict_repair_20260905`、`e_assets_generator_contract:assets>generator_contract_20260905`、`e_generator_contract_verify:generator_contract_20260905>verify`、`e_runlog_generator_contract:runlog>run_20260905_1933_generator_contract`、`e_run_generator_contract:run_20260905_1933_generator_contract>generator_contract_20260905`、`e_x_protected_topology:x>x_protected_range_topology_20260905`、`e_x_protected_verify:x_protected_range_topology_20260905>verify`、`e_runlog_xprotected:runlog>run_20260905_2034_xprotected`、`e_run_xprotected:run_20260905_2034_xprotected>x_protected_range_topology_20260905`、`e_xz_false_same_layer:xz>xz_nz_false_same_layer_guard_20260905`、`e_nz_false_same_layer:nz>xz_nz_false_same_layer_guard_20260905`、`e_false_same_layer_combine:xz_nz_false_same_layer_guard_20260905>combine`、`e_false_same_layer_verify:xz_nz_false_same_layer_guard_20260905>verify`、`e_runlog_water_guard:runlog>run_20260905_2232_water_guard`、`e_run_water_guard:run_20260905_2232_water_guard>xz_nz_false_same_layer_guard_20260905`、`e_x_strict_guard:x>x_strict_precondition_guard_20260906`、`e_x_strict_guard_verify:x_strict_precondition_guard_20260906>verify`、`e_runlog_xstrictguard:runlog>run_20260906_0033_xstrictguard`、`e_run_xstrictguard:run_20260906_0033_xstrictguard>x_strict_precondition_guard_20260906`、`e_assets_resolved_stability:assets>generator_resolved_request_stability_20260906`、`e_resolved_stability_verify:generator_resolved_request_stability_20260906>verify`、`e_runlog_generator_provenance:runlog>run_20260906_0130_generator_provenance`、`e_run_generator_provenance:run_20260906_0130_generator_provenance>generator_resolved_request_stability_20260906`、`e_xz_same_layer_false_convergence:xz>xz_nz_same_layer_false_convergence_20260906`、`e_nz_same_layer_false_convergence:nz>xz_nz_same_layer_false_convergence_20260906`、`e_same_layer_false_convergence_combine:xz_nz_same_layer_false_convergence_20260906>combine`、`e_same_layer_false_convergence_verify:xz_nz_same_layer_false_convergence_20260906>verify`、`e_runlog_same_layer_false_convergence:runlog>run_20260906_0233_water_same_layer_guard`、`e_run_same_layer_false_convergence:run_20260906_0233_water_same_layer_guard>xz_nz_same_layer_false_convergence_20260906`、`e_zn_schindler:zn>zn_x_strict_cross_mechanism_20260906`、`e_x_schindler:x>zn_x_strict_cross_mechanism_20260906`、`e_schindler_combine:zn_x_strict_cross_mechanism_20260906>combine`、`e_schindler_verify:zn_x_strict_cross_mechanism_20260906>verify`、`e_runlog_schindler:runlog>run_20260906_0432_znx_schindler`、`e_run_schindler:run_20260906_0432_znx_schindler>zn_x_strict_cross_mechanism_20260906`、`e_xz_path_decrement_guard:xz>xz_return_path_decrement_guard_20260906`、`e_xz_path_decrement_verify:xz_return_path_decrement_guard_20260906>verify`、`e_assets_subject_joiner:assets>generator_subject_joiner_normalization_20260906`、`e_subject_joiner_verify:generator_subject_joiner_normalization_20260906>verify`、`e_runlog_0932_backlog:runlog>run_20260906_0932_backlog_mirror`、`e_run_0932_xz_guard:run_20260906_0932_backlog_mirror>xz_return_path_decrement_guard_20260906`、`e_run_0932_subject_joiner:run_20260906_0932_backlog_mirror>generator_subject_joiner_normalization_20260906`、`e_xz_complete_path_audit:xz>xz_complete_path_audit_guard_20260906`、`e_complete_path_audit_verify:xz_complete_path_audit_guard_20260906>verify`、`e_x_path_exhaustion_positive:x>x_path_set_exhaustion_positive_20260906`、`e_path_exhaustion_positive_verify:x_path_set_exhaustion_positive_20260906>verify`、`e_runlog_1034_pathset:runlog>run_20260906_1034_pathset_exhaustion`、`e_run_1034_xz_audit:run_20260906_1034_pathset_exhaustion>xz_complete_path_audit_guard_20260906`、`e_run_1034_x_positive:run_20260906_1034_pathset_exhaustion>x_path_set_exhaustion_positive_20260906`、`e_assets_connector_guard:assets>generator_malformed_connector_guard_20260906`、`e_connector_guard_verify:generator_malformed_connector_guard_20260906>verify`、`e_xz_xiapi_positive:xz>xz_xiapi_complete_path_positive_20260906`、`e_xiapi_positive_verify:xz_xiapi_complete_path_positive_20260906>verify`、`e_x_tmi_guard:x>x_false_exhaustion_tmi_guard_20260906`、`e_tmi_guard_verify:x_false_exhaustion_tmi_guard_20260906>verify`、`e_runlog_1431_pathset_controls:runlog>run_20260906_1431_pathset_controls`、`e_run_1431_generator:run_20260906_1431_pathset_controls>generator_malformed_connector_guard_20260906`、`e_run_1431_xiapi:run_20260906_1431_pathset_controls>xz_xiapi_complete_path_positive_20260906`、`e_run_1431_tmi:run_20260906_1431_pathset_controls>x_false_exhaustion_tmi_guard_20260906`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=51；crossCenterEdges=[；multiOwner=[；cardOverlaps=24（verify~xz,verify~nz,xz~x_scope_pending_20260905,nz~x_scope_pending_20260905,nz~nz_conflict_repair_20260905,assets~generator_contract_20260905,nz_conflict_repair_20260905~generator_contract_20260905,nz_conflict_repair_20260905~generator_resolved_request_stability_20260906,run_20260905_1832_nzrepair~generator_resolved_request_stability_20260906,generator_contract_20260905~generator_resolved_request_stability_20260906,run_20260905_1933_generator_contract~generator_resolved_request_stability_20260906,run_20260905_2232_water_guard~xz_nz_same_layer_false_convergence_20260906）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `de74db48c0857b4e5a477d090097b09bde272886`
+- PATHS: 09-给674（我）用的库/09-方法论与工作流/AI合作.canvas。
+- COUNTS: 7节点/0边；TYPES {text:7}。
+- NODE_IDS: `0c44828a451eaa25`、`fff79508b9bc2cc7`、`95015303f0979de7`、`d760e16ed224ea1e`、`5c616d70357dd9a5`、`b3a841bcf24f6f19`、`fb5efe8d79e7b062`。
+- EDGE_MAP: `[]`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=7；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `343bd54a25de113d9f9413c52cea75578fd78347`
+- PATHS: 09-给674（我）用的库/09-方法论与工作流/学Codex发散树.canvas。
+- COUNTS: 17节点/16边；TYPES {group:4,text:12,file:1}。
+- NODE_IDS: `grp3`、`grp1`、`grp2`、`grp4`、`g3_1`、`g3_3`、`g3_2n`、`root`、`g1_1`、`g1_2`、`g1_3`、`g4_1`、`g4_2`、`g2_1`、`g2_2`、`g2_3`、`g2_4`。
+- EDGE_MAP: `e-r-grp1:root>grp1`、`e-r-grp2:root>grp2`、`e-r-grp3:root>grp3`、`e-r-grp4:root>grp4`、`e-g1-1:grp1>g1_1`、`e-g1-2:grp1>g1_2`、`e-g1-3:grp1>g1_3`、`e-g2-1:grp2>g2_1`、`e-g2-2:grp2>g2_2`、`e-g2-3:grp2>g2_3`、`e-g3-1:grp3>g3_1`、`e-g3-3:grp3>g3_3`、`e-g4-1:grp4>g4_1`、`e-g4-2:grp4>g4_2`、`e-g3-2n:grp3>g3_2n`、`e-g2-4:grp2>g2_4`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=4；ungrouped=1；crossCenterEdges=[e-g1-1,e-g1-2,e-g1-3,e-g2-1,e-g2-2,e-g2-3,e-g3-1,e-g3-3,e-g4-1,e-g4-2,e-g3-2n,e-g2-4；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: g3_2n→09-给674（我）用的库/09-方法论与工作流/学Codex发散树_03_子代理.canvas。
+- URL_REFS: 。
+- WIKILINKS: g3_1→学Codex发散树_说明/03a_Skill思维／详解；g3_3→学Codex发散树_说明/03c_Automation／详解；root→学Codex发散树_说明/00_根／根·总览；root→学Codex发散树_说明/01_第一优先级／🥇；root→学Codex发散树_说明/02_第二优先级／🥈；root→学Codex发散树_说明/03_第三优先级／🥉；root→学Codex发散树_说明/04_安全与文件卫生／⚠️；g1_1→学Codex发散树_说明/01a_单线程单任务／详解；g1_2→学Codex发散树_说明/01b_Prompt四要素／详解；g1_3→学Codex发散树_说明/01c_config.toml／详解；g4_1→学Codex发散树_说明/04a_权限与风险／详解；g4_2→学Codex发散树_说明/04b_文件卫生／详解；g2_1→学Codex发散树_说明/02a_Plan模式／详解；g2_2→学Codex发散树_说明/02b_AGENTS.md／详解；g2_3→学Codex发散树_说明/02c_验证习惯／详解。
+- MARKDOWN_REFS: g2_4→https://github.com/MattMagg/ralph-wiggum-codex；g2_4→https://github.com/PageAI-Pro/ralph-loop。
+- ISSUE_TEXT_REFS（非归属裁决）: 674-342。
+
+### blob `62eba512a65729d422f1310679d1f97fcbce3d42`
+- PATHS: 09-给674（我）用的库/09-方法论与工作流/学Codex发散树_03_子代理.canvas。
+- COUNTS: 3节点/2边；TYPES {text:3}。
+- NODE_IDS: `ag_root`、`ag_how`、`ag_flow`。
+- EDGE_MAP: `e-ag-1:ag_root>ag_how`、`e-ag-2:ag_how>ag_flow`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=3；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: ag_root→学Codex发散树_说明/03b_子代理／03b 子代理；ag_how→学Codex发散树_说明/03b1_子代理实操／03b1 实操；ag_flow→学Codex发散树_说明/03b2_发散树出图审核编排／03b2 编排。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `d7522836e3d69780b33c896b697abbaeac31f835`
+- PATHS: 09-给674（我）用的库/assets/未命名/未命名 1/AI_Almost_Anything_Knowledge_Map.canvas。
+- COUNTS: 14节点/7边；TYPES {text:11,file:3}。
+- NODE_IDS: `multimodal`、`foundation`、`generation`、`detail_md`、`glossary`、`center`、`348781129590825d`、`research`、`data`、`search_map`、`mapping`、`read_order`、`agent`、`architecture`。
+- EDGE_MAP: `e-center-research:center>research`、`e-center-data:center>data`、`e-research-data:research>data`、`e-multimodal-foundation:multimodal>foundation`、`e-foundation-generation:foundation>generation`、`e-generation-agent:generation>agent`、`e-agent-human:agent>348781129590825d`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=14；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: detail_md→09-给74用的可视化库/assets/未命名/未命名 1/AI_Almost_Anything_Obsidian_Map.md；glossary→09-给74用的可视化库/assets/未命名/未命名 1/AI_Almost_Anything_Concept_Glossary.md；348781129590825d→Untitled.md。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+<!-- CANVAS-V4-STRUCTURE-B05-END -->
