@@ -5057,7 +5057,7 @@ archive_source:
 - NODE_IDS: `no1`、`no3`、`no4`、`no5`、`no6`、`no12`、`no17`、`no18`、`no19`、`no20`、`no21`、`no22`、`no23`、`no16`、`no24`、`no25`、`no7`、`no13`、`no10`、`no11`、`no31`、`no32`、`no33`、`no0`、`no29`、`no26`、`no27`、`no28`、`no30`、`no2`、`no8`、`no9`、`no15`、`no14`。
 - EDGE_MAP: `e0:no0>no1`、`e1:no1>no2`、`e2:no1>no3`、`e3:no1>no4`、`e4:no1>no5`、`e5:no0>no6`、`e6:no6>no7`、`e7:no6>no8`、`e8:no6>no9`、`e9:no6>no10`、`e10:no6>no11`、`e11:no0>no12`、`e12:no12>no13`、`e13:no12>no14`、`e14:no12>no15`、`e15:no0>no16`、`e16:no16>no17`、`e17:no16>no18`、`e18:no16>no19`、`e19:no16>no20`、`e20:no16>no21`、`e21:no16>no22`、`e22:no16>no23`、`e23:no16>no24`、`e24:no16>no25`、`e25:no16>no26`、`e26:no16>no27`、`e27:no0>no28`、`e28:no28>no29`、`e29:no28>no30`、`e30:no0>no31`、`e31:no31>no32`、`e32:no31>no33`、`be5fbed2a613b55d:no14>bbf8c00143b6f3d9`。
 - STRUCTURE: WAIT；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[be5fbed2a613b55d:no14>bbf8c00143b6f3d9；badType=[；badGeometry=[。
-- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: WAIT_INVALID_GEOMETRY；topGroups=0；ungrouped=0；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: WAIT_STRUCTURAL_PREREQUISITE（dangling edge阻断，几何审计未运行）；topGroups=0；ungrouped=0；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
 - FILE_REFS: 。
 - URL_REFS: 。
 - WIKILINKS: 。
