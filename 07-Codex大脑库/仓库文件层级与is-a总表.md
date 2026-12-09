@@ -1759,3 +1759,46 @@ archive_source:
 
 本批成功7/7，268节点/215边；重复ID 0；悬空边 0。
 <!-- CANVAS-V4-BATCH-06A-19-END -->
+
+
+## Canvas V4 节点定位增量｜2026-12-09 R06-A20
+<!-- CANVAS-V4-BATCH-06A-20 -->
+冻结 Canvas 源树 `4a5c18e3a561cf1fc9ec9c811875b733bae75db1`；本批读取7个唯一blob，成功7/7；原始Canvas只读。工单号仅为文本线索。
+
+### `09-给674（我）用的库/画画理论/版式/版式设计的十元大全景.canvas`
+- blob `f028cfc25fcb2f1c815e4ccb4054cdd2258adf62`；30节点/30边；类型 text:30；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`align`、`white`、`contrast`、`hierarchy`、`repeat`、`balance`、`interact`、`style`、`check`、`sheng1`、`sheng2`、`ke1`、`ke2`、`bu1`、`modern`、`gothic`、`swiss`、`archive`、`wabi`、`cyber`、`punk`、`pop`、`check1`、`check2`、`check3`、`check4`、`check5`、`check6`、`seal`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/画画理论/版式/留白的n+nx呼吸系统.canvas`
+- blob `38887576d6fffdd7c68ba95b37731b9ce6def1ab`；25节点/24边；类型 text:25；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`core`、`types`、`quality`、`n`、`nx`、`z`、`zn`、`xn`、`xz`、`nz`、`x_dark`、`t1`、`t2`、`t3`、`t4`、`t5`、`t6`、`t7`、`c1_ratio`、`c2_less`、`c3_more`、`c4_check`、`template`、`seal`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/画画理论/线稿/线稿收束_找老师与参考图谱.canvas`
+- blob `e650683f3fa6454401df7ed15b5016f0dd44b1dc`；20节点/21边；类型 text:19,file:1；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`note_file`、`teacher_title`、`teacher_1`、`teacher_2`、`teacher_3`、`teacher_keywords`、`teacher_test`、`teacher_dm`、`artist_title`、`inoue`、`yoshida`、`murata`、`terada`、`shinkawa`、`kim`、`four_layers`、`three_questions`、`not_now`、`one_sentence`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/画画理论/绘画基础误区与解决方案.canvas`
+- blob `7fca5a448a895853182abf0dd99192f578b72c01`；17节点/16边；类型 text:16,file:1；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`source_note`、`misconception_title`、`mis_1`、`mis_2`、`mis_3`、`chain_title`、`perspective`、`copy_accuracy`、`analysis`、`sketch`、`composition`、`hair`、`advanced_shape`、`practice_path`、`checklist`、`one_sentence`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/画画理论/镜头时间感.canvas`
+- blob `732b29d3cda9a8ceadebf20698a7fa3871495ed2`；20节点/24边；类型 text:20；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`core-formula`、`t1_3`、`t1_3_main`、`t1_3_sub`、`t1_3_example`、`t4_6`、`t4_6_main`、`t4_6_sub`、`t4_6_role`、`t6_10`、`t6_10_main`、`t6_10_sub`、`t6_10_xn_trap`、`errors`、`seal`、`balance`、`30s_general`、`xn_music_source`、`triangle`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/竞技游戏运营与上分/LOL_高级运营与上分_研究总图.canvas`
+- blob `8c71bf5fb64fd50153570542cfd72b98f807ffd1`；26节点/12边；类型 group:9,file:11,text:6；重复ID 0；悬空边 0。
+- V4 IDs：`grp-knowledge`、`grp-know-wave`、`grp-know-map`、`node-hub`、`node-r1`、`node-r2`、`node-r3`、`node-r4`、`grp-practice`、`grp-prac-macro`、`grp-prac-review`、`node-focus`、`node-r5`、`node-adv-example`、`node-r6`、`node-template`、`node-role-specific`、`node-pro-evidence`、`grp-wr`、`grp-wr-macro`、`grp-wr-fight`、`node-wr-hub`、`node-wr-specialist`、`node-wr-convert`、`node-wr-team`、`node-wr-test`。
+- 工单号候选：674-316（非归属裁决）。
+
+### `09-给674（我）用的库/黎黎隆_问题系统_Canvas_v1 1.canvas`
+- blob `d1d8b0316f13696e1d84ef7fa250cd4c334728f7`；22节点/26边；类型 text:22；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`qpipe001`、`qpipe008`、`qpipe009`、`qasset001`、`qchar001`、`qchar002`、`qchar003`、`qchar004`、`qchar005`、`qpipe003`、`qpipe004`、`qpipe005`、`qpipe006`、`qpipe007`、`qasset002`、`qasset003`、`qscene001`、`qh3001`、`qshot001`、`lifecycle`、`scale`。
+- 工单号候选：无（非归属裁决）。
+
+本批成功7/7，160节点/153边；重复ID 0；悬空边 0。
+<!-- CANVAS-V4-BATCH-06A-20-END -->
