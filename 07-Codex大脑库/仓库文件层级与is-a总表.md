@@ -1071,3 +1071,46 @@ archive_source:
 
 本批新增7个唯一blob，147节点/90边；重复ID 0；悬空边 0。
 <!-- CANVAS-V4-BATCH-06A-03-END -->
+
+
+## Canvas V4 节点定位增量｜2026-12-09 R06-A04
+<!-- CANVAS-V4-BATCH-06A-04 -->
+冻结 Canvas 源树 `4a5c18e3a561cf1fc9ec9c811875b733bae75db1`；本批读取7个唯一blob，成功7/7；原始Canvas只读。工单号仅为文本线索。
+
+### `05-银矿库/角色库/发型库总表/女性发型库总表_定向配图批次06.canvas`
+- blob `97886f9a0833f18c9ea677b94fc7214ee99e92e0`；19节点/6边；类型 text:13,file:6；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`ref-01`、`src-01`、`card-01`、`ref-02`、`src-02`、`card-02`、`ref-03`、`src-03`、`card-03`、`ref-04`、`src-04`、`card-04`、`ref-05`、`src-05`、`card-05`、`ref-06`、`src-06`、`card-06`。
+- 工单号候选：无（非归属裁决）。
+
+### `05-银矿库/角色库/发型库总表/女性发型库总表_本地配图证据批次03.canvas`
+- blob `eaf440737374a111a99763a45e7e9c24e4959cd8`；29节点/9边；类型 text:20,file:9；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`ref-01`、`src-01`、`card-01`、`ref-02`、`src-02`、`card-02`、`ref-03`、`src-03`、`card-03`、`ref-04`、`src-04`、`card-04`、`ref-05`、`src-05`、`card-05`、`ref-06`、`src-06`、`card-06`、`ref-07`、`src-07`、`card-07`、`ref-08`、`src-08`、`card-08`、`ref-09`、`src-09`、`card-09`、`coverage`。
+- 工单号候选：无（非归属裁决）。
+
+### `05-银矿库/角色库/发型库总表/女性发型库总表_本地配图证据批次04.canvas`
+- blob `2aae3242844d45c68302775b415a6f47a8b94aea`；34节点/11边；类型 text:23,file:11；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`ref-01`、`src-01`、`card-01`、`ref-02`、`src-02`、`card-02`、`ref-03`、`src-03`、`card-03`、`ref-04`、`src-04`、`card-04`、`ref-05`、`src-05`、`card-05`、`ref-06`、`src-06`、`card-06`、`ref-07`、`src-07`、`card-07`、`ref-08`、`src-08`、`card-08`、`ref-09`、`src-09`、`card-09`、`ref-10`、`src-10`、`card-10`、`ref-11`、`src-11`、`card-11`。
+- 工单号候选：无（非归属裁决）。
+
+### `05-银矿库/角色库/发型库总表/女性发型库总表_真实网络参考子型批次01.canvas`
+- blob `8da6dc5c7b49e68c8e3587deb9b0cabcbb40617c`；36节点/7边；类型 group:6,text:25,file:5；重复ID 0；悬空边 0。
+- V4 IDs：`group_ponytail_batch01`、`group_short_batch01`、`group_curl_batch01`、`group_hime_batch01`、`group_twintail_batch01`、`group_wolf_batch01`、`title_real_subtypes_batch01`、`img_ponytail_1_batch01`、`img_ponytail_2_batch01`、`img_ponytail_3_batch01`、`summary_ponytail_batch01`、`img_short_1_batch01`、`img_short_2_batch01`、`summary_short_batch01`、`img_short_3_batch01`、`img_curl_1_batch01`、`img_curl_2_batch01`、`img_curl_3_batch01`、`summary_curl_batch01`、`img_hime_1_batch01`、`img_hime_2_batch01`、`img_hime_3_batch01`、`summary_hime_batch01`、`img_twintail_2_batch01`、`img_twintail_3_batch01`、`summary_twintail_batch01`、`audit_batch01`、`790c1e6b51ececc2`、`9771ca863841f4b5`、`66b197c22aa3cf77`、`048cac891b8a7464`、`img_wolf_1_batch01`、`img_wolf_2_batch01`、`summary_wolf_batch01`、`img_wolf_3_batch01`、`da213ab21eaba15e`。
+- 工单号候选：无（非归属裁决）。
+
+### `05-银矿库/角色库/发型库总表/高质量中国女性发型人像图源池.canvas`
+- blob `bb5d2e8b9fe1033c80aa64e89434f2b1768429cb`；28节点/12边；类型 text:14,group:2,file:12；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group-hime`、`group-layer`、`ref-01`、`card-01`、`ref-02`、`card-02`、`ref-03`、`card-03`、`ref-04`、`card-04`、`ref-05`、`card-05`、`ref-07`、`card-07`、`ref-08`、`card-08`、`ref-10`、`card-10`、`ref-11`、`card-11`、`ref-13`、`card-13`、`ref-14`、`card-14`、`ref-15`、`card-15`、`audit`。
+- 工单号候选：无（非归属裁决）。
+
+### `05-银矿库/角色库的/比例风格库/角色比例风格谱系.canvas`
+- blob `fc09bfad0d4926f52b20ed7101e03038888acffa`；54节点/0边；类型 group:15,text:21,link:16,file:2；重复ID 0；悬空边 0。
+- V4 IDs：`g1`、`g2`、`g3`、`g4`、`g5`、`g6`、`g7`、`g8`、`g9`、`g10`、`g11`、`g12`、`header`、`t1`、`t2`、`t3`、`t7`、`l1`、`l2`、`t4`、`l7`、`t10`、`l10`、`l4`、`fbad84d24b6d87ff`、`t5`、`l5`、`t8`、`l8`、`t11`、`l11`、`summary`、`fc5fdee582ec8b50`、`l3`、`t6`、`l6`、`t9`、`l9`、`t12`、`l12`、`ratio-ref-original-group`、`ratio-ref-original-title`、`ratio-reference-candidates`、`ratio-reference-intro`、`ratio-src-01`、`ratio-note-01`、`ratio-src-02`、`ratio-note-02`、`ratio-src-03`、`ratio-note-03`、`ratio-src-04`、`ratio-note-04`、`ratio-ref-workflow`、`ratio-ref-workflow-card`。
+- 工单号候选：无（非归属裁决）。
+
+### `05-银矿库/设计语法库_书籍封面/书籍封面设计语法.canvas`
+- blob `98cc47d5d9a64be70216abd7ac4e0248dc6d92fa`；28节点/28边；类型 text:28；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`branch1`、`branch3`、`branch4`、`whitespace_less`、`whitespace_more`、`colorfill`、`birth`、`pair`、`table`、`focus`、`dotrepeat`、`facesplit`、`dotdisperse`、`dottext`、`point`、`face`、`line`、`linesplit`、`spaceshape`、`facetheme`、`volume`、`mixmode`、`picmode`、`highrate`、`lowrate`、`textmode`、`branch2`。
+- 工单号候选：无（非归属裁决）。
+
+本批新增7个唯一blob，228节点/73边；重复ID 0；悬空边 0。
+<!-- CANVAS-V4-BATCH-06A-04-END -->
