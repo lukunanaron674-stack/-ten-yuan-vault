@@ -24,8 +24,54 @@ export function registerInternalAlias(registry, entry) {
  return {registry:next,created:true,status:"REGISTERED_PENDING_PERSISTENCE"};
 }
 
+// Named routes are a separate namespace from internal aliases and Linear IDs.
+// A route can only resolve through one exact binding and one exact alias row.
+export function resolveRegisteredRoute(raw, registry) {
+ const routeId=String(raw??"").trim().toUpperCase();
+ if(!/^[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)*-\d{2,}$/.test(routeId)) return {status:"INVALID_ROUTE",input:raw};
+ const routeRegistry=registry?.linear_route_bindings;
+ if(!routeRegistry||routeRegistry.authority!=="674-294"||routeRegistry.schema_version!=="1.0"||!Array.isArray(routeRegistry.entries))
+  return {status:"UNKNOWN_ROUTE",input:raw,routeId};
+ const matches=routeRegistry.entries.filter(x=>x?.route_id===routeId);
+ if(matches.length===0) return {status:"UNKNOWN_ROUTE",input:raw,routeId};
+ if(matches.length!==1) return {status:"CONFLICTING_ROUTE",input:raw,routeId};
+ const binding=matches[0], target=binding.target, source=binding.source;
+ if(!target||!source||typeof binding.title!=="string"||!binding.title.trim()||typeof binding.source_section!=="string"||!binding.source_section.trim())
+  return {status:"INVALID_ROUTE_BINDING",input:raw,routeId};
+ const alias=target.alias, nativeIssue=target.issue_id;
+ if(typeof alias!=="string"||typeof nativeIssue!=="string"||!/^674-\d+$/.test(nativeIssue))
+  return {status:"INVALID_ROUTE_BINDING",input:raw,routeId};
+ if(routeRegistry.entries.some(x=>x!==binding&&x?.target?.alias===alias)) return {status:"CONFLICTING_ROUTE",input:raw,routeId};
+ const issueUrlMatches=(url,issueId)=>typeof url==="string"&&url.startsWith(`https://linear.app/674/issue/${issueId}`)&&
+  (url.length===`https://linear.app/674/issue/${issueId}`.length||url[`https://linear.app/674/issue/${issueId}`.length]==="/");
+ if(!issueUrlMatches(target.url,nativeIssue)||source.issue_id!=="674-294"||!issueUrlMatches(source.url,"674-294")||source.field!=="description"||!source.updated_at)
+  return {status:"CONFLICTING_ROUTE",input:raw,routeId};
+ const aliases=registry?.internal_alias_registry?.entries;
+ if(!Array.isArray(aliases)) return {status:"UNKNOWN_ALIAS",input:raw,routeId,alias,nativeIssue};
+ const aliasRows=aliases.filter(x=>x?.alias===alias);
+ if(aliasRows.length===0) return {status:"UNKNOWN_ALIAS",input:raw,routeId,alias,nativeIssue};
+ if(aliasRows.length!==1) return {status:"AMBIGUOUS_ALIAS",input:raw,routeId,alias,nativeIssue};
+ const aliasRow=aliasRows[0];
+ if(aliasRow.native_issue!==nativeIssue||aliasRow.title!==binding.title||!aliasRow.parent_alias||routeId===alias) return {status:"CONFLICTING_ROUTE",input:raw,routeId,alias,nativeIssue};
+ const roundAliases=binding.round_aliases;
+ if(!Array.isArray(roundAliases)||roundAliases.length===0) return {status:"INVALID_ROUTE_BINDING",input:raw,routeId};
+ const seenRounds=new Set(), seenAliases=new Set();
+ for(const round of roundAliases){
+  if(!round||typeof round.round_id!=="string"||typeof round.alias!=="string"||seenRounds.has(round.round_id)||seenAliases.has(round.alias))
+   return {status:"CONFLICTING_ROUTE",input:raw,routeId};
+  seenRounds.add(round.round_id);seenAliases.add(round.alias);
+  const rows=aliases.filter(x=>x?.alias===round.alias);
+  if(rows.length!==1||rows[0].native_issue!==nativeIssue||rows[0].parent_alias!==alias)
+   return {status:"CONFLICTING_ROUTE",input:raw,routeId};
+ }
+ return {status:"ROUTE_RESOLVED",input:raw,routeId,alias,nativeIssue,title:binding.title,
+  parentAlias:aliasRow.parent_alias??null,targetUrl:target.url,targetIssue:target.issue_id,sourceIssue:source.issue_id,sourceUrl:source.url,
+  sourceSection:binding.source_section,roundAliases:roundAliases.map(x=>({...x}))};
+}
+
 export function parseIssueReference(raw, registry) {
  const token=String(raw??"").trim().toUpperCase();
+ if(/^[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)*-\d{2,}$/.test(token)) return resolveRegisteredRoute(token,registry);
  const m=token.match(/^(?:(\d+)-)?(\d+)(?:-([A-Z]+))?$/);
  if(!m) return {status:"INVALID_REFERENCE",input:raw};
  const nativeNumber=m[2], suffix=m[3]??"";
@@ -95,10 +141,14 @@ if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url)){
  const registry=JSON.parse(fs.readFileSync(registryPath,"utf8"));
  const [origin="WORKSPACE",mode="tree",amount="3"]=process.argv.slice(2);
  const ref=parseIssueReference(origin,registry);
+ const namedRouteInput=/^[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)*-\d{2,}$/.test(String(origin).trim().toUpperCase());
+ if(namedRouteInput&&ref.status!=="ROUTE_RESOLVED") throw Error(`${ref.status}: ${origin}`);
  if(ref.status==="UNKNOWN_ALIAS") throw Error("UNKNOWN_ALIAS: "+ref.alias+" (mother issue "+ref.nativeIssue+" exists; internal alias is not registered)");
  if(ref.status==="INVALID_REFERENCE") throw Error("INVALID_REFERENCE: "+origin);
- const id=ref.status==="ALIAS_RESOLVED"?ref.nativeIssue:(/^\d+$/.test(origin)?"674-"+origin:origin),n=Number(amount);
+ let id=ref.status==="ALIAS_RESOLVED"?ref.nativeIssue:(/^\d+$/.test(origin)?"674-"+origin:origin);const n=Number(amount);
+ if(ref.status==="ROUTE_RESOLVED") id=ref.nativeIssue;
  if(ref.status==="ALIAS_RESOLVED") console.error(JSON.stringify({alias:ref.alias,title:ref.title,nativeIssue:ref.nativeIssue,parentAlias:ref.parent_alias,note:"Internal alias resolved to its canonical Linear mother issue; no child issue is fabricated."}));
+ if(ref.status==="ROUTE_RESOLVED") console.error(JSON.stringify({routeId:ref.routeId,alias:ref.alias,title:ref.title,nativeIssue:ref.nativeIssue,parentAlias:ref.parentAlias,sourceIssue:ref.sourceIssue,sourceUrl:ref.sourceUrl,note:"Named route resolves through a separate registry object to an existing internal alias and canonical Linear issue."}));
  if(!Number.isInteger(n)||n<0)throw Error("INVALID_LEVELS");
  if(mode==="tree"||mode==="active")console.log(renderTree(index,id,n,mode==="active"));
  else if(mode==="validate")console.log(JSON.stringify(validateVolumeCoverage(index),null,2));
