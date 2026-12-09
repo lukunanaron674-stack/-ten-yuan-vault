@@ -4019,3 +4019,48 @@ archive_source:
 - URLs: 。
 - 原文工单引用（非归属裁决）: ；group IDs: 48737e7795364009、974f627f4c924d76、023030d7c9a64a79、cd97e49a71af401e、0e59951b010346b7、f92610c673fb4a6f。
 <!-- CANVAS-V4-BATCH-A42-END -->
+
+## Canvas V4 路径别名补齐与错配隔离｜2026-12-09 R06-A43
+<!-- CANVAS-V4-BATCH-A43-BEGIN -->
+本批补齐 4 条此前未命中的精确路径，涉及 4 个已读取内容对象；读取/解析失败 0。旧错配记录保留但不计当前定位： `14-角色库/刘海98种/批次11_宽版与几何切割刘海.canvas` 旧blob `561c99ef3214405af9cd74eae20352eaf1e06f28`，当前blob `e405fff80fc734b253ce73d013b4e573c93748db`；`14-角色库/刘海98种/批次14_复古与造型型刘海.canvas` 旧blob `0deac217351fcc9c9ce4abfb58d320d7170eb132`，当前blob `a37f4e0f9433987c7b676b1c05fe855d61d1d4ff`。这些旧记录不得覆盖当前物理清单的路径/blob配对。
+
+### `14-角色库/刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/批次11_宽版与几何切割刘海.canvas`
+- blob `561c99ef3214405af9cd74eae20352eaf1e06f28`; 9节点/0边；types{group:1,text:8}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `g11`、`c71`、`c72`、`c73`、`c74`、`c75`、`c76`、`c77`、`s11`.
+- V4 edges: ``.
+- File refs: 。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: c71→https://www.allure.com/story/the-best-bangs-tips-ever；c72→https://www.vogue.com/article/u-bangs-universally-flattering-fringe；c73→https://therighthairstyles.com/types-of-bangs/；c74→https://www.byrdie.com/blunt-bang-styles-11811152；c75→https://www.allure.com/story/the-best-bangs-tips-ever；c76→https://www.allure.com/story/the-best-bangs-tips-ever；c77→https://www.allure.com/story/the-best-bangs-tips-ever。
+- 原文工单引用（非归属裁决）: ；group IDs: g11。
+
+### `14-角色库/刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/批次14_复古与造型型刘海.canvas`
+- blob `0deac217351fcc9c9ce4abfb58d320d7170eb132`; 9节点/7边；types{group:1,text:8}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `g14000000000001`、`c1400000000092`、`c1400000000093`、`c1400000000094`、`c1400000000095`、`c1400000000096`、`c1400000000097`、`c1400000000098`、`s14000000000001`.
+- V4 edges: `e1400000000092:g14000000000001>c1400000000092`、`e1400000000093:g14000000000001>c1400000000093`、`e1400000000094:g14000000000001>c1400000000094`、`e1400000000095:g14000000000001>c1400000000095`、`e1400000000096:g14000000000001>c1400000000096`、`e1400000000097:g14000000000001>c1400000000097`、`e1400000000098:g14000000000001>c1400000000098`.
+- File refs: 。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: c1400000000092→https://therighthairstyles.com/bardot-bangs/；c1400000000092→https://www.harpersbazaar.com/beauty/hair/advice/g3770/iconic-bangs/；c1400000000093→https://www.vogue.com/article/micro-bangs-celebrities；c1400000000093→https://www.harpersbazaar.com/beauty/hair/advice/g3770/iconic-bangs/；c1400000000094→https://www.vogue.com/article/micro-bangs-celebrities；c1400000000094→https://www.harpersbazaar.com/beauty/hair/advice/g3770/iconic-bangs/；c1400000000095→https://glamourdaze.com/2019/04/hair-bangs-vintage-1940s-hairstyle-tutorials.html；c1400000000095→https://www.lorealparisusa.com/beauty-magazine/hair-style/hairstyle-trends/1940s-hairstyles；c1400000000096→https://www.vogue.com/article/hailey-bieber-veronica-lake-hair；c1400000000096→https://www.southernliving.com/fashion-beauty/hairstyles/famous-hairstyles；c1400000000097→https://www.vogue.com/article/jean-shrimpton-bombshell-blowout-rollers-tips-how-to；c1400000000097→https://www.harpersbazaar.com/beauty/hair/advice/g3770/iconic-bangs/；c1400000000098→https://www.newbeauty.com/view/feathered-bangs；c1400000000098→https://www.byrdie.com/how-to-farrah-fawcett-hair-5180230。
+- 原文工单引用（非归属裁决）: ；group IDs: g14000000000001。
+
+### `14-角色库/刘海98种/批次11_宽版与几何切割刘海.canvas`
+- blob `e405fff80fc734b253ce73d013b4e573c93748db`; 9节点/0边；types{group:1,text:8}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `g11`、`c71`、`c72`、`c73`、`c74`、`c75`、`c76`、`c77`、`s11`.
+- V4 edges: ``.
+- File refs: 。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: c71→https://www.allure.com/story/the-best-bangs-tips-ever；c72→https://www.vogue.com/article/u-bangs-universally-flattering-fringe；c73→https://therighthairstyles.com/types-of-bangs/；c74→https://www.allure.com/story/gabrielle-union-blunt-bangs-paris-fashion-week-2023；c75→https://www.allure.com/story/the-best-bangs-tips-ever；c76→https://www.allure.com/story/the-best-bangs-tips-ever；c77→https://www.allure.com/story/the-best-bangs-tips-ever。
+- 原文工单引用（非归属裁决）: ；group IDs: g11。
+
+### `14-角色库/刘海98种/批次14_复古与造型型刘海.canvas`
+- blob `a37f4e0f9433987c7b676b1c05fe855d61d1d4ff`; 9节点/7边；types{group:1,text:8}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `g14000000000001`、`c1400000000092`、`c1400000000093`、`c1400000000094`、`c1400000000095`、`c1400000000096`、`c1400000000097`、`c1400000000098`、`s14000000000001`.
+- V4 edges: `e1400000000092:g14000000000001>c1400000000092`、`e1400000000093:g14000000000001>c1400000000093`、`e1400000000094:g14000000000001>c1400000000094`、`e1400000000095:g14000000000001>c1400000000095`、`e1400000000096:g14000000000001>c1400000000096`、`e1400000000097:g14000000000001>c1400000000097`、`e1400000000098:g14000000000001>c1400000000098`.
+- File refs: 。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: c1400000000092→https://therighthairstyles.com/types-of-bangs/；c1400000000092→https://www.harpersbazaar.com/beauty/hair/advice/g3770/iconic-bangs/；c1400000000093→https://www.vogue.com/article/micro-bangs-celebrities；c1400000000093→https://www.harpersbazaar.com/beauty/hair/advice/g3770/iconic-bangs/；c1400000000094→https://www.vogue.com/article/micro-bangs-celebrities；c1400000000094→https://www.harpersbazaar.com/beauty/hair/advice/g3770/iconic-bangs/；c1400000000095→https://glamourdaze.com/2019/04/hair-bangs-vintage-1940s-hairstyle-tutorials.html；c1400000000095→https://www.lorealparisusa.com/beauty-magazine/hair-style/hairstyle-trends/1940s-hairstyles；c1400000000096→https://www.vogue.com/article/hailey-bieber-veronica-lake-hair；c1400000000096→https://www.southernliving.com/fashion-beauty/hairstyles/famous-hairstyles；c1400000000097→https://www.vogue.com/article/jean-shrimpton-bombshell-blowout-rollers-tips-how-to；c1400000000097→https://www.harpersbazaar.com/beauty/hair/advice/g3770/iconic-bangs/；c1400000000098→https://www.newbeauty.com/view/feathered-bangs；c1400000000098→https://www.byrdie.com/how-to-farrah-fawcett-hair-5180230。
+- 原文工单引用（非归属裁决）: ；group IDs: g14000000000001。
+<!-- CANVAS-V4-BATCH-A43-END -->
