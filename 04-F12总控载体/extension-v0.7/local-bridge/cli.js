@@ -46,6 +46,7 @@ Usage:
   npm run f12 -- multi-image <tabId> <output.png>
   npm run f12 -- multi-script <tabId> <script.js>
   npm run f12 -- conversation-pending [limit]
+  npm run f12 -- conversation-archive-only <conversationId> <reason>
   npm run f12 -- conversation-link <conversationId> <674-issueId> <issueUrl>
   npm run f12 -- clear
 `);
@@ -333,6 +334,22 @@ async function main() {
   if (cmd === 'conversation-pending') {
     const limit = Math.max(1, Math.min(500, Number(args[1] || 100)));
     const result = await request('GET', '/conversations/pending-linear?limit=' + limit);
+    console.log(JSON.stringify(result, null, 2));
+    return;
+  }
+
+  if (cmd === 'conversation-archive-only') {
+    const conversationId = args[1];
+    const reason = args.slice(2).join(' ').trim();
+    if (!conversationId || !reason) {
+      throw new Error('Usage: conversation-archive-only <conversationId> <reason>');
+    }
+    const result = await request('POST', '/conversations/classify', {
+      conversationId,
+      disposition: 'LOW_VALUE_ARCHIVE_ONLY',
+      reason,
+      verifiedBy: 'authorized-conversation-triage-worker'
+    });
     console.log(JSON.stringify(result, null, 2));
     return;
   }
