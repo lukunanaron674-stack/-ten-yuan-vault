@@ -2733,7 +2733,7 @@
       conversationId,
       url,
       title,
-      messages: messages.map(message => [message.id, message.text, message.domIndex])
+      messages: messages.map(message => [message.id, message.text, message.domIndex, message.attachments])
     }));
 
     return {
