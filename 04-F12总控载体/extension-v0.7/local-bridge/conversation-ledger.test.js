@@ -10,6 +10,7 @@ const {
   normalizeConversationSnapshot,
   upsertConversationSnapshot,
   listPendingLinear,
+  classifyConversation,
   linkConversationToLinear
 } = require('./conversation-ledger');
 
@@ -163,4 +164,27 @@ test('Linear linkage requires an exact native issue and matching URL', () => {
 
 test('rejects empty snapshots instead of creating blank archive records', () => {
   assert.throws(() => normalizeConversationSnapshot(snapshot([])), /EMPTY_CONVERSATION_SNAPSHOT/);
+});
+
+test('low-value conversations stay archived but leave the Linear routing queue', () => {
+  const archiveRoot = tempArchive();
+  upsertConversationSnapshot({
+    archiveRoot,
+    body: snapshot([{ id: 'u1', role: 'user', text: '只是简单确认', domIndex: 0 }])
+  });
+  assert.equal(listPendingLinear({ archiveRoot }).length, 1);
+
+  const result = classifyConversation({
+    archiveRoot,
+    conversationId: ID,
+    disposition: 'LOW_VALUE_ARCHIVE_ONLY',
+    reason: '只有简单确认，没有新问题、决策或成果',
+    verifiedBy: 'conversation-triage-worker'
+  });
+  assert.equal(result.disposition, 'LOW_VALUE_ARCHIVE_ONLY');
+  assert.equal(listPendingLinear({ archiveRoot }).length, 0);
+
+  const markdown = fs.readFileSync(path.join(archiveRoot, result.archivePath), 'utf8');
+  assert.match(markdown, /linear_status: "LOW_VALUE_ARCHIVE_ONLY"/);
+  assert.match(markdown, /只是简单确认/);
 });
