@@ -1372,3 +1372,46 @@ archive_source:
 
 本批成功7/7，161节点/154边；重复ID 0；悬空边 0。
 <!-- CANVAS-V4-BATCH-06A-10-END -->
+
+
+## Canvas V4 节点定位增量｜2026-12-09 R06-A11
+<!-- CANVAS-V4-BATCH-06A-11 -->
+冻结 Canvas 源树 `4a5c18e3a561cf1fc9ec9c811875b733bae75db1`；本批读取7个唯一blob，成功7/7；原始Canvas只读。工单号仅为文本线索。
+
+### `09-给674（我）用的库/概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/20_哥特奇幻/哥特奇幻_全链总图.canvas`
+- blob `f6b6570968f93754ff72277d9a895b0f30e5865a`；23节点/22边；类型 text:23；重复ID 0；悬空边 0。
+- V4 IDs：`center`、`g0`、`g0c0`、`g0c1`、`g0c2`、`g0c3`、`g0c4`、`g1`、`g1c0`、`g1c1`、`g1c2`、`g1c3`、`g1c4`、`g2`、`g2c0`、`g2c1`、`g2c2`、`g2c3`、`g2c4`、`g3`、`g3c0`、`g3c1`、`g3c2`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/_奇幻20风格全链横向挖总图.canvas`
+- blob `e4e5733973341c68649357232dae4208a913060c`；24节点/23边；类型 text:24；重复ID 0；悬空边 0。
+- V4 IDs：`center`、`g0`、`g0c0`、`g0c1`、`g0c2`、`g0c3`、`g0c4`、`g0c5`、`g1`、`g1c0`、`g1c1`、`g1c2`、`g1c3`、`g1c4`、`g1c5`、`g1c6`、`g2`、`g2c0`、`g2c1`、`g2c2`、`g2c3`、`g2c4`、`g2c5`、`g2c6`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/概念库/奇幻环境分类树_十元映射.canvas`
+- blob `70462521ce6e718d91a93b0cc523eb2134a5766a`；32节点/33边；类型 text:32；重复ID 0；悬空边 0。
+- V4 IDs：`top_艺术`、`top_视觉艺术`、`top_概念设计`、`concept_角色设计`、`concept_生物设计`、`fantasy_精灵/森林`、`concept_道具/武器`、`env_城市/聚落`、`fantasy_矮人/地底`、`fantasy_亡灵/诅咒`、`concept_UI/UX设计`、`env_main`、`concept_关键帧/海报`、`env_幻想/异界`、`env_秘境/圣所`、`fantasy_深渊/混沌`、`fantasy_秘术/学院`、`0e5eec00e5c437c5`、`deep_concept`、`deep_env`、`deep_fantasy`、`deep_dark`、`deep_art`、`dark_洛夫克拉夫特`、`dark_末世废土`、`dark_魂系`、`dark_哥特奇幻`、`dark_血源诅咒`、`dark_main`、`fantasy_main`、`env_自然环境`、`env_废墟/遗迹`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/概念库/巨人山脉_is-a名词素材库.canvas`
+- blob `e17334459068520996072e049e970b01cd318e8b`；92节点/90边；类型 text:92；重复ID 0；悬空边 0。
+- V4 IDs：`n1`、`n2`、`n3`、`n4`、`n5`、`n6`、`n7`、`n8`、`n9`、`n10`、`n11`、`n12`、`n13`、`n14`、`n15`、`n16`、`n17`、`n18`、`n19`、`n20`、`n21`、`n22`、`n23`、`n24`、`n25`、`n26`、`n27`、`n28`、`n29`、`n30`、`n31`、`n32`、`n33`、`n34`、`n35`、`n36`、`n37`、`n38`、`n39`、`n40`、`n41`、`n42`、`n43`、`n44`、`n45`、`n46`、`n47`、`n48`、`n49`、`n50`、`n51`、`n52`、`n53`、`n54`、`n55`、`n56`、`n57`、`n58`、`n59`、`n60`、`n61`、`n62`、`n63`、`n64`、`n65`、`n66`、`n67`、`n68`、`n69`、`n70`、`n71`、`n72`、`n73`、`n74`、`n75`、`n76`、`n77`、`n78`、`n79`、`n80`、`n81`、`n82`、`n83`、`n84`、`n85`、`n86`、`n87`、`n88`、`n89`、`n90`、`n91`、`n92`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/概念库/时间遗迹_is-a名词素材库.canvas`
+- blob `f1c637338d0e725c05d371631baec6cf76adeb7c`；98节点/95边；类型 text:97,group:1；重复ID 0；悬空边 0。
+- V4 IDs：`n1`、`n2`、`n3`、`n4`、`n5`、`n6`、`n7`、`n8`、`n9`、`n10`、`n11`、`n12`、`n13`、`n14`、`n15`、`n16`、`n17`、`n18`、`n19`、`n20`、`n21`、`n22`、`n23`、`n24`、`n25`、`n26`、`n27`、`n28`、`n29`、`n30`、`n31`、`n32`、`n33`、`n34`、`n35`、`n36`、`n37`、`n38`、`n39`、`n40`、`n41`、`n42`、`n43`、`n44`、`n45`、`n46`、`n47`、`n48`、`n49`、`n50`、`n51`、`n52`、`n53`、`n55`、`n56`、`n57`、`n58`、`n59`、`n60`、`n61`、`n62`、`n63`、`n64`、`n65`、`n66`、`n67`、`n68`、`n69`、`n70`、`n71`、`n72`、`n73`、`n74`、`n75`、`n76`、`n77`、`n78`、`n79`、`n80`、`n81`、`n82`、`n83`、`n84`、`n85`、`n86`、`n87`、`n88`、`n89`、`n90`、`n91`、`n92`、`n54`、`grp_time_ruins_scene_refs_b01`、`ref_time_ruins_scene_n38`、`ref_time_ruins_scene_n39`、`ref_time_ruins_scene_n40`、`ref_time_ruins_scene_n41`、`ref_time_ruins_scene_n42`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/概念库/末世废土_is-a名词素材库.canvas`
+- blob `6c45331dcf8588ac373654f79f739d91736bae55`；92节点/90边；类型 text:92；重复ID 0；悬空边 0。
+- V4 IDs：`n1`、`n2`、`n3`、`n4`、`n5`、`n6`、`n7`、`n8`、`n9`、`n10`、`n11`、`n12`、`n13`、`n14`、`n15`、`n16`、`n17`、`n18`、`n19`、`n20`、`n21`、`n22`、`n23`、`n24`、`n25`、`n26`、`n27`、`n28`、`n29`、`n30`、`n31`、`n32`、`n33`、`n34`、`n35`、`n36`、`n37`、`n38`、`n39`、`n40`、`n41`、`n42`、`n43`、`n44`、`n45`、`n46`、`n47`、`n48`、`n49`、`n50`、`n51`、`n52`、`n53`、`n54`、`n55`、`n56`、`n57`、`n58`、`n59`、`n60`、`n61`、`n62`、`n63`、`n64`、`n65`、`n66`、`n67`、`n68`、`n69`、`n70`、`n71`、`n72`、`n73`、`n74`、`n75`、`n76`、`n77`、`n78`、`n79`、`n80`、`n81`、`n82`、`n83`、`n84`、`n85`、`n86`、`n87`、`n88`、`n89`、`n90`、`n91`、`n92`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/概念库/民国_is-a名词素材库.canvas`
+- blob `df320aa77930a2eb301a22fbebc376bfa75e5f2e`；258节点/322边；类型 text:235,file:23；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`def`、`cm`、`am`、`sm`、`com`、`mm`、`ph`、`pe`、`pc`、`tyh`、`tyt`、`note`、`hcm0`、`icm0_0`、`icm0_1`、`icm0_2`、`icm0_3`、`icm0_4`、`icm0_5`、`icm0_6`、`icm0_7`、`icm0_8`、`icm0_9`、`mcm0`、`hcm1`、`icm1_0`、`icm1_1`、`icm1_2`、`icm1_3`、`icm1_4`、`icm1_5`、`icm1_6`、`icm1_7`、`icm1_8`、`icm1_9`、`mcm1`、`hcm2`、`icm2_0`、`icm2_1`、`icm2_2`、`icm2_3`、`icm2_4`、`icm2_5`、`icm2_6`、`icm2_7`、`mcm2`、`hcm3`、`icm3_0`、`icm3_1`、`icm3_2`、`icm3_3`、`icm3_4`、`icm3_5`、`icm3_6`、`icm3_7`、`mcm3`、`hcm4`、`icm4_0`、`icm4_1`、`icm4_2`、`icm4_3`、`icm4_4`、`icm4_5`、`icm4_6`、`icm4_7`、`icm4_8`、`icm4_9`、`mcm4`、`hcm5`、`icm5_0`、`icm5_1`、`icm5_2`、`icm5_3`、`icm5_4`、`icm5_5`、`icm5_6`、`icm5_7`、`mcm5`、`ham0`、`iam0_0`、`iam0_1`、`iam0_2`、`iam0_3`、`iam0_4`、`iam0_5`、`iam0_6`、`iam0_7`、`mam0`、`ham1`、`iam1_0`、`iam1_1`、`iam1_2`、`iam1_3`、`iam1_4`、`iam1_5`、`iam1_6`、`iam1_7`、`mam1`、`ham2`、`iam2_0`、`iam2_1`、`iam2_2`、`iam2_3`、`iam2_4`、`iam2_5`、`mam2`、`ham3`、`iam3_0`、`iam3_1`、`iam3_2`、`iam3_3`、`iam3_4`、`iam3_5`、`iam3_6`、`iam3_7`、`mam3`、`ham4`、`iam4_0`、`iam4_1`、`iam4_2`、`iam4_3`、`iam4_4`、`iam4_5`、`mam4`、`hsm0`、`ism0_0`、`ism0_1`、`ism0_2`、`ism0_3`、`ism0_4`、`ism0_5`、`ism0_6`、`ism0_7`、`msm0`、`hsm1`、`ism1_0`、`ism1_1`、`ism1_2`、`ism1_3`、`ism1_4`、`ism1_5`、`ism1_6`、`ism1_7`、`msm1`、`hsm2`、`ism2_0`、`ism2_1`、`ism2_2`、`ism2_3`、`ism2_4`、`ism2_5`、`msm2`、`hsm3`、`ism3_0`、`ism3_1`、`ism3_2`、`ism3_3`、`ism3_4`、`ism3_5`、`ism3_6`、`ism3_7`、`msm3`、`hsm4`、`ism4_0`、`ism4_1`、`ism4_2`、`ism4_3`、`ism4_4`、`ism4_5`、`msm4`、`hcom0`、`icom0_0`、`icom0_1`、`icom0_2`、`icom0_3`、`icom0_4`、`icom0_5`、`icom0_6`、`icom0_7`、`icom0_8`、`icom0_9`、`mcom0`、`hcom1`、`icom1_0`、`icom1_1`、`icom1_2`、`icom1_3`、`icom1_4`、`icom1_5`、`icom1_6`、`icom1_7`、`icom1_8`、`icom1_9`、`mcom1`、`hmm0`、`imm0_0`、`imm0_1`、`imm0_2`、`imm0_3`、`imm0_4`、`imm0_5`、`imm0_6`、`imm0_7`、`mmm0`、`hmm1`、`imm1_0`、`imm1_1`、`imm1_2`、`imm1_3`、`imm1_4`、`imm1_5`、`mmm1`、`hmm2`、`imm2_0`、`imm2_1`、`imm2_2`、`imm2_3`、`imm2_4`、`imm2_5`、`imm2_6`、`imm2_7`、`imm2_8`、`imm2_9`、`mmm2`、`hmm3`、`imm3_0`、`imm3_1`、`imm3_2`、`imm3_3`、`imm3_4`、`imm3_5`、`imm3_6`、`imm3_7`、`mmm3`、`img_minguo_sheet_01`、`img_minguo_sheet_02`、`img_minguo_sheet_03`、`img_minguo_sheet_04`、`img_minguo_sheet_05`、`img_minguo_sheet_06`、`img_minguo_sheet_07`、`img_minguo_sheet_08`、`img_minguo_sheet_09`、`img_minguo_sheet_10`、`img_minguo_sheet_11`、`img_minguo_sheet_12`、`img_minguo_sheet_13`、`img_minguo_sheet_15`、`img_minguo_sheet_16`、`img_minguo_sheet_17`、`img_minguo_sheet_18`、`img_minguo_sheet_19`、`img_minguo_sheet_20`、`img_minguo_sheet_21`、`img_minguo_sheet_22`、`img_minguo_sheet_14`、`img_minguo_sheet_23`。
+- 工单号候选：无（非归属裁决）。
+
+本批成功7/7，619节点/675边；重复ID 0；悬空边 0。
+<!-- CANVAS-V4-BATCH-06A-11-END -->
