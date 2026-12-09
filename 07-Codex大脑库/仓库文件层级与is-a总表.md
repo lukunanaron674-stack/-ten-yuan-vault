@@ -4290,3 +4290,229 @@ archive_source:
 - MARKDOWN_REFS: 。
 - ISSUE_TEXT_REFS（非归属裁决）: 。
 <!-- CANVAS-V4-STRUCTURE-B01-END -->
+
+## Canvas V4 完整原生结构索引｜B02（018–034/374）
+<!-- CANVAS-V4-STRUCTURE-B02-BEGIN -->
+按唯一blob读取，全部别名路径保留；原Canvas只读。结构审计按现有layout.py validate()/audit()规则做远端只读等价计算，不代表执行本机脚本或Windows视觉验收。group为几何容器，边为原始方向，不自动升级语义关系。批次成功 17/17；节点 353；边 190；结构PASS 17；几何布局可运行候选 0。
+
+### blob `c300fb734e055e9ae1c0902bc859ecd6b1df8246`
+- PATHS: 14-角色库/01_发型/刘海98种/02_五行十元重组/01_十元相近相远总图.canvas；14-角色库/刘海98种/02_五行十元重组/01_十元相近相远总图.canvas。
+- COUNTS: 11节点/15边；TYPES {text:11}。
+- NODE_IDS: `title`、`zx`、`z`、`zn`、`nz`、`n`、`nx`、`xn`、`x`、`xz`、`xbz`。
+- EDGE_MAP: `e1:zx>z`、`e2:z>zn`、`e3:zn>nz`、`e4:nz>n`、`e5:n>nx`、`e6:nx>xn`、`e7:xn>x`、`e8:x>xz`、`e9:xz>xbz`、`e10:xbz>zx`、`o1:zx>nx`、`o2:zn>x`、`o3:n>xbz`、`o4:xn>z`、`o5:xz>nz`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: title→01_98项五行十元分库总表.md。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `812a539940d3f3f3ed592a39308c4363172a0fc7`
+- PATHS: 14-角色库/01_发型/刘海98种/02_五行十元重组/五行库/土/土_n-x并z.canvas；14-角色库/刘海98种/02_五行十元重组/五行库/土/土_n-x并z.canvas。
+- COUNTS: 36节点/2边；TYPES {text:34,group:2}。
+- NODE_IDS: `title`、`group-阳`、`item-03`、`item-11`、`item-14`、`item-15`、`item-16`、`item-22`、`item-25`、`item-26`、`item-29`、`item-33`、`item-37`、`item-43`、`item-59`、`item-64`、`item-68`、`item-78`、`item-79`、`item-81`、`item-84`、`item-90`、`item-92`、`group-阴`、`item-06`、`item-09`、`item-31`、`item-35`、`item-39`、`item-41`、`item-55`、`item-77`、`item-82`、`item-87`、`item-95`、`item-96`。
+- EDGE_MAP: `edge-阳:title>group-阳`、`edge-阴:title>group-阴`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=2；ungrouped=1；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: item-03→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-11→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-14→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-15→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-16→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-22→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-25→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-26→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-29→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-33→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-37→../../../批次06_斜扫刘海_待合并.canvas／打开原研究Canvas；item-43→../../../批次07_中分与长刘海.canvas／打开原研究Canvas；item-59→../../../批次09_碎剪与羽化刘海.canvas／打开原研究Canvas；item-64→../../../批次10_法式与Birkin刘海.canvas／打开原研究Canvas；item-68→../../../批次10_法式与Birkin刘海.canvas／打开原研究Canvas；item-78→../../../批次12_框脸与长侧束刘海.canvas／打开原研究Canvas；item-79→../../../批次12_框脸与长侧束刘海.canvas／打开原研究Canvas；item-81→../../../批次12_框脸与长侧束刘海.canvas／打开原研究Canvas；item-84→../../../批次12_框脸与长侧束刘海.canvas／打开原研究Canvas；item-90→../../../批次13_卷曲与纹理刘海.canvas／打开原研究Canvas；item-92→../../../批次14_复古与造型型刘海.canvas／打开原研究Canvas；item-06→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-09→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-31→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-35→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-39→../../../批次06_斜扫刘海_待合并.canvas／打开原研究Canvas；item-41→../../../批次06_斜扫刘海_待合并.canvas／打开原研究Canvas；item-55→../../../批次08_Baby与Micro刘海.canvas／打开原研究Canvas；item-77→../../../批次11_宽版与几何切割刘海.canvas／打开原研究Canvas；item-82→../../../批次12_框脸与长侧束刘海.canvas／打开原研究Canvas；item-87→../../../批次13_卷曲与纹理刘海.canvas／打开原研究Canvas；item-95→../../../批次14_复古与造型型刘海.canvas／打开原研究Canvas；item-96→../../../批次14_复古与造型型刘海.canvas／打开原研究Canvas。
+- MARKDOWN_REFS: item-03→https://therighthairstyles.com/korean-bangs/；item-11→https://www.byrdie.com/blunt-bang-styles-11811152；item-14→https://www.byrdie.com/blunt-bang-styles-11811152；item-15→https://therighthairstyles.com/curtain-bangs/；item-16→https://therighthairstyles.com/curtain-bangs/；item-22→https://beauty.hotpepper.jp/catalog/style/L181877479.html?storeId=H000651456&styleCategoryCd=SG01；item-25→https://ftnews.jp/_ct/17610444；item-26→https://voh.com.vn/dep/mai-bay-han-quoc-403232.html；item-29→https://www.byrdie.com/bottleneck-bangs-8765309；item-33→https://www.byrdie.com/bottleneck-bangs-8765309；item-37→https://www.byrdie.com/side-swept-bangs-ideas-11903584；item-43→https://www.byrdie.com/celebrity-hairstyles-featuring-fringe-bangs-345692；item-59→https://therighthairstyles.com/feathered-bangs/；item-64→https://therighthairstyles.com/types-of-bangs/；item-68→https://www.vogue.co.uk/gallery/french-bangs-inspiration；item-78→https://www.allure.com/story/chin-bangs-haircut-trend；item-79→https://www.latest-hairstyles.com/bangs/long-side-bangs.html；item-81→https://www.latest-hairstyles.com/bangs/long-side-bangs.html；item-84→https://www.latest-hairstyles.com/bangs/long-side-bangs.html；item-90→https://therighthairstyles.com/wavy-hair-with-bangs/；item-92→https://therighthairstyles.com/types-of-bangs/；item-92→https://www.harpersbazaar.com/beauty/hair/advice/g3770/iconic-bangs/；item-06→https://therighthairstyles.com/korean-bangs/；item-09→https://www.byrdie.com/blunt-bang-styles-11811152；item-31→https://www.byrdie.com/bottleneck-bangs-8765309；item-35→https://www.byrdie.com/bottleneck-bangs-8765309；item-39→https://www.byrdie.com/side-swept-bangs-ideas-11903584；item-41→https://www.byrdie.com/side-swept-bangs-ideas-11903584；item-55→https://www.byrdie.com/ways-to-try-baby-bangs-11813484；item-77→https://www.allure.com/story/the-best-bangs-tips-ever；item-82→https://www.latest-hairstyles.com/bangs/long-side-bangs.html；item-87→https://therighthairstyles.com/wavy-hair-with-bangs/；item-95→https://glamourdaze.com/2019/04/hair-bangs-vintage-1940s-hairstyle-tutorials.html；item-95→https://www.lorealparisusa.com/beauty-magazine/hair-style/hairstyle-trends/1940s-hairstyles；item-96→https://www.vogue.com/article/hailey-bieber-veronica-lake-hair；item-96→https://www.southernliving.com/fashion-beauty/hairstyles/famous-hairstyles。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `89b945c4835484c773ddc20f058050f09e4b0b5a`
+- PATHS: 14-角色库/01_发型/刘海98种/02_五行十元重组/五行库/木/木_zx-nx.canvas；14-角色库/刘海98种/02_五行十元重组/五行库/木/木_zx-nx.canvas。
+- COUNTS: 22节点/2边；TYPES {group:2,text:19,file:1}。
+- NODE_IDS: `group-阴`、`group-阳`、`item-01`、`item-04`、`item-07`、`item-18`、`item-27`、`item-32`、`item-46`、`item-52`、`item-58`、`title`、`item-67`、`item-21`、`item-36`、`item-63`、`item-69`、`item-80`、`item-83`、`b27daaa22cee617b`、`item-98`、`item-49`。
+- EDGE_MAP: `edge-阳:title>group-阳`、`edge-阴:title>group-阴`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=2；ungrouped=2；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: b27daaa22cee617b→3-eyebrow-skimming-korean-bangs.webp。
+- URL_REFS: 。
+- WIKILINKS: item-01→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-04→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-07→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-18→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-27→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-32→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-46→../../../批次07_中分与长刘海.canvas／打开原研究Canvas；item-52→../../../批次08_Baby与Micro刘海.canvas／打开原研究Canvas；item-58→../../../批次09_碎剪与羽化刘海.canvas／打开原研究Canvas；item-67→../../../批次10_法式与Birkin刘海.canvas／打开原研究Canvas；item-21→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-36→../../../批次06_斜扫刘海_待合并.canvas／打开原研究Canvas；item-63→../../../批次09_碎剪与羽化刘海.canvas／打开原研究Canvas；item-69→../../../批次10_法式与Birkin刘海.canvas／打开原研究Canvas；item-80→../../../批次12_框脸与长侧束刘海.canvas／打开原研究Canvas；item-83→../../../批次12_框脸与长侧束刘海.canvas／打开原研究Canvas；item-98→../../../批次14_复古与造型型刘海.canvas／打开原研究Canvas；item-49→../../../批次07_中分与长刘海.canvas／打开原研究Canvas。
+- MARKDOWN_REFS: item-01→https://therighthairstyles.com/korean-bangs/；item-04→https://therighthairstyles.com/korean-bangs/；item-07→https://therighthairstyles.com/korean-bangs/；item-18→https://therighthairstyles.com/curtain-bangs/；item-27→https://voh.com.vn/dep/mai-bay-han-quoc-403232.html；item-32→https://www.byrdie.com/bottleneck-bangs-8765309；item-46→https://www.byrdie.com/celebrity-hairstyles-featuring-fringe-bangs-345692；item-52→https://www.byrdie.com/ways-to-try-baby-bangs-11813484；item-58→https://therighthairstyles.com/feathered-bangs/；item-67→https://www.vogue.co.uk/gallery/french-bangs-inspiration；item-21→https://therighthairstyles.com/curtain-bangs/；item-36→https://www.byrdie.com/side-swept-bangs-ideas-11903584；item-63→https://therighthairstyles.com/feathered-bangs/；item-69→https://www.vogue.co.uk/gallery/french-bangs-inspiration；item-80→https://www.latest-hairstyles.com/bangs/long-side-bangs.html；item-83→https://www.latest-hairstyles.com/bangs/long-side-bangs.html；item-98→https://www.newbeauty.com/view/feathered-bangs；item-98→https://www.byrdie.com/how-to-farrah-fawcett-hair-5180230；item-49→https://www.byrdie.com/celebrity-hairstyles-featuring-fringe-bangs-345692。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `ce622b2398bcc7a5e25919328f276c797bf33109`
+- PATHS: 14-角色库/01_发型/刘海98种/02_五行十元重组/五行库/水/水_xz-nz.canvas；14-角色库/刘海98种/02_五行十元重组/五行库/水/水_xz-nz.canvas。
+- COUNTS: 35节点/24边；TYPES {group:4,text:31}。
+- NODE_IDS: `group-阳`、`group-阴`、`title`、`item-02`、`item-19`、`item-23`、`item-40`、`item-44`、`item-57`、`item-48`、`item-61`、`item-86`、`item-97`、`supp-xz-group`、`supp-nz-group`、`supp-xz01`、`supp-xz02`、`supp-xz03`、`supp-xz04`、`supp-xz05`、`supp-xz06`、`supp-xz07`、`supp-xz08`、`supp-xz09`、`supp-xz10`、`supp-nz01`、`supp-nz02`、`supp-nz03`、`supp-nz04`、`supp-nz05`、`supp-nz06`、`supp-nz07`、`supp-nz08`、`supp-nz09`、`supp-nz10`。
+- EDGE_MAP: `edge-阳:title>group-阳`、`edge-阴:title>group-阴`、`supp-e-title-xz:title>supp-xz01`、`supp-e-title-nz:title>supp-nz01`、`supp-e-xz-01-02:supp-xz01>supp-xz02`、`supp-e-xz-01-03:supp-xz01>supp-xz03`、`supp-e-xz-02-04:supp-xz02>supp-xz04`、`supp-e-xz-03-05:supp-xz03>supp-xz05`、`supp-e-xz-04-06:supp-xz04>supp-xz06`、`supp-e-xz-05-07:supp-xz05>supp-xz07`、`supp-e-xz-06-08:supp-xz06>supp-xz08`、`supp-e-xz-07-09:supp-xz07>supp-xz09`、`supp-e-xz-08-10:supp-xz08>supp-xz10`、`supp-e-nz-01-02:supp-nz01>supp-nz02`、`supp-e-nz-01-03:supp-nz01>supp-nz03`、`supp-e-nz-02-04:supp-nz02>supp-nz04`、`supp-e-nz-03-05:supp-nz03>supp-nz05`、`supp-e-nz-04-06:supp-nz04>supp-nz06`、`supp-e-nz-05-07:supp-nz05>supp-nz07`、`supp-e-nz-06-08:supp-nz06>supp-nz08`、`supp-e-nz-07-09:supp-nz07>supp-nz09`、`supp-e-nz-08-10:supp-nz08>supp-nz10`、`edge-title-supp-xz-group:title>supp-xz-group`、`edge-title-supp-nz-group:title>supp-nz-group`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=4；ungrouped=11；crossCenterEdges=[supp-e-title-xz,supp-e-title-nz,supp-e-xz-01-02,supp-e-nz-01-02；multiOwner=[；cardOverlaps=1（item-44~item-86）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: item-02→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-19→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-23→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-40→../../../批次06_斜扫刘海_待合并.canvas／打开原研究Canvas；item-44→../../../批次07_中分与长刘海.canvas／打开原研究Canvas；item-57→../../../批次09_碎剪与羽化刘海.canvas／打开原研究Canvas；item-48→../../../批次07_中分与长刘海.canvas／打开原研究Canvas；item-61→../../../批次09_碎剪与羽化刘海.canvas／打开原研究Canvas；item-86→../../../批次13_卷曲与纹理刘海.canvas／打开原研究Canvas；item-97→../../../批次14_复古与造型型刘海.canvas／打开原研究Canvas。
+- MARKDOWN_REFS: item-02→https://therighthairstyles.com/korean-bangs/；item-19→https://therighthairstyles.com/curtain-bangs/；item-23→https://walkingonsunshine.sg/pages/perm-bundle；item-40→https://www.byrdie.com/side-swept-bangs-ideas-11903584；item-44→https://www.byrdie.com/celebrity-hairstyles-featuring-fringe-bangs-345692；item-57→https://therighthairstyles.com/feathered-bangs/；item-48→https://www.byrdie.com/celebrity-hairstyles-featuring-fringe-bangs-345692；item-61→https://therighthairstyles.com/feathered-bangs/；item-86→https://therighthairstyles.com/wavy-hair-with-bangs/；item-97→https://www.vogue.com/article/jean-shrimpton-bombshell-blowout-rollers-tips-how-to；item-97→https://www.harpersbazaar.com/beauty/hair/advice/g3770/iconic-bangs/；supp-xz01→https://www.thehairstyler.com/hairstyles/casual/short/straight/pixie-hair-cut；supp-xz02→https://www.thehairstyler.com/hairstyles/alternative/short/straight/short-black-textured-hairstyle-with-blue-highlights；supp-xz03→https://www.thehairstyler.com/hairstyles/formal/short/straight/short-straight-blonde-chic-hairstyle；supp-xz04→https://www.thehairstyler.com/hairstyles/casual/short/straight/pamela-horton；supp-xz05→https://www.latest-hairstyles.com/bobs/asymmetrical-pixie-bobs.html；supp-xz06→https://www.latest-hairstyles.com/bobs/asymmetrical-pixie-bobs.html；supp-xz07→https://www.latest-hairstyles.com/bobs/asymmetrical-pixie-bobs.html；supp-xz08→https://www.latest-hairstyles.com/bobs/asymmetrical-pixie-bobs.html；supp-xz09→https://www.latest-hairstyles.com/bobs/asymmetrical-pixie-bobs.html；supp-xz10→https://hairstylesweekly.com/asymmetric-bob-with-long-bangs/；supp-nz01→https://www.latest-hairstyles.com/bangs/face-framing-curtain-bangs.html；supp-nz02→https://www.latest-hairstyles.com/bangs/face-framing-curtain-bangs.html；supp-nz03→https://www.latest-hairstyles.com/bangs/face-framing-curtain-bangs.html；supp-nz04→https://www.latest-hairstyles.com/bangs/face-framing-curtain-bangs.html；supp-nz05→https://www.latest-hairstyles.com/bangs/face-framing-curtain-bangs.html；supp-nz06→https://www.latest-hairstyles.com/bangs/face-framing-curtain-bangs.html；supp-nz07→https://www.latest-hairstyles.com/bangs/face-framing-curtain-bangs.html；supp-nz08→https://www.latest-hairstyles.com/bangs/face-framing-curtain-bangs.html；supp-nz09→https://www.glamour.com/story/curve-bangs-glamour；supp-nz10→https://flawlesshair.com/nl/meet-the-curve-cut-the-face-framing-style-everyones-talking-about/。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `16e51f59b0da684b131ce26cda9fdc36c0ee1278`
+- PATHS: 14-角色库/01_发型/刘海98种/02_五行十元重组/五行库/火/火_zn-x.canvas；14-角色库/刘海98种/02_五行十元重组/五行库/火/火_zn-x.canvas。
+- COUNTS: 22节点/2边；TYPES {group:2,text:20}。
+- NODE_IDS: `group-阴`、`group-阳`、`item-65`、`item-70`、`item-89`、`item-91`、`item-20`、`item-30`、`title`、`item-85`、`item-54`、`item-60`、`item-71`、`item-72`、`item-73`、`item-42`、`item-53`、`item-74`、`item-75`、`item-93`、`item-51`、`item-12`。
+- EDGE_MAP: `edge-阳:title>group-阳`、`edge-阴:title>group-阴`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=2；ungrouped=2；crossCenterEdges=[；multiOwner=[；cardOverlaps=1（item-65~item-20）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: item-65→../../../批次10_法式与Birkin刘海.canvas／打开原研究Canvas；item-70→../../../批次10_法式与Birkin刘海.canvas／打开原研究Canvas；item-89→../../../批次13_卷曲与纹理刘海.canvas／打开原研究Canvas；item-91→../../../批次13_卷曲与纹理刘海.canvas／打开原研究Canvas；item-20→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-30→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-85→../../../批次13_卷曲与纹理刘海.canvas／打开原研究Canvas；item-54→../../../批次08_Baby与Micro刘海.canvas／打开原研究Canvas；item-60→../../../批次09_碎剪与羽化刘海.canvas／打开原研究Canvas；item-71→../../../批次11_宽版与几何切割刘海.canvas／打开原研究Canvas；item-72→../../../批次11_宽版与几何切割刘海.canvas／打开原研究Canvas；item-73→../../../批次11_宽版与几何切割刘海.canvas／打开原研究Canvas；item-42→../../../批次06_斜扫刘海_待合并.canvas／打开原研究Canvas；item-53→../../../批次08_Baby与Micro刘海.canvas／打开原研究Canvas；item-74→../../../批次11_宽版与几何切割刘海.canvas／打开原研究Canvas；item-75→../../../批次11_宽版与几何切割刘海.canvas／打开原研究Canvas；item-93→../../../批次14_复古与造型型刘海.canvas／打开原研究Canvas；item-51→../../../批次08_Baby与Micro刘海.canvas／打开原研究Canvas；item-12→../../../98种流行女性刘海.canvas／打开原研究Canvas。
+- MARKDOWN_REFS: item-65→https://therighthairstyles.com/types-of-bangs/；item-70→https://www.vogue.co.uk/gallery/french-bangs-inspiration；item-89→https://therighthairstyles.com/wavy-hair-with-bangs/；item-91→https://therighthairstyles.com/types-of-bangs/；item-20→https://therighthairstyles.com/curtain-bangs/；item-30→https://www.byrdie.com/bottleneck-bangs-8765309；item-85→https://therighthairstyles.com/wavy-hair-with-bangs/；item-54→https://www.byrdie.com/ways-to-try-baby-bangs-11813484；item-60→https://therighthairstyles.com/feathered-bangs/；item-71→https://www.allure.com/story/the-best-bangs-tips-ever；item-72→https://www.vogue.com/article/u-bangs-universally-flattering-fringe；item-73→https://therighthairstyles.com/types-of-bangs/；item-42→https://www.byrdie.com/side-swept-bangs-ideas-11903584；item-53→https://www.byrdie.com/ways-to-try-baby-bangs-11813484；item-74→https://www.allure.com/story/gabrielle-union-blunt-bangs-paris-fashion-week-2023；item-75→https://www.allure.com/story/the-best-bangs-tips-ever；item-93→https://www.vogue.com/article/micro-bangs-celebrities；item-93→https://www.harpersbazaar.com/beauty/hair/advice/g3770/iconic-bangs/；item-51→https://www.byrdie.com/ways-to-try-baby-bangs-11813484；item-12→https://www.byrdie.com/blunt-bang-styles-11811152。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `8f3b84e4fc6c4ff9c41ee01602df6b9d67dd02f7`
+- PATHS: 14-角色库/01_发型/刘海98种/02_五行十元重组/五行库/金/金_xn-z.canvas；14-角色库/刘海98种/02_五行十元重组/五行库/金/金_xn-z.canvas。
+- COUNTS: 21节点/2边；TYPES {group:2,text:19}。
+- NODE_IDS: `group-阳`、`group-阴`、`title`、`item-08`、`item-10`、`item-13`、`item-05`、`item-17`、`item-38`、`item-24`、`item-28`、`item-34`、`item-45`、`item-47`、`item-66`、`item-76`、`item-88`、`item-50`、`item-56`、`item-62`、`item-94`。
+- EDGE_MAP: `edge-阳:title>group-阳`、`edge-阴:title>group-阴`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=2；ungrouped=1；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: item-08→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-10→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-13→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-05→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-17→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-38→../../../批次06_斜扫刘海_待合并.canvas／打开原研究Canvas；item-24→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-28→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-34→../../../98种流行女性刘海.canvas／打开原研究Canvas；item-45→../../../批次07_中分与长刘海.canvas／打开原研究Canvas；item-47→../../../批次07_中分与长刘海.canvas／打开原研究Canvas；item-66→../../../批次10_法式与Birkin刘海.canvas／打开原研究Canvas；item-76→../../../批次11_宽版与几何切割刘海.canvas／打开原研究Canvas；item-88→../../../批次13_卷曲与纹理刘海.canvas／打开原研究Canvas；item-50→../../../批次08_Baby与Micro刘海.canvas／打开原研究Canvas；item-56→../../../批次08_Baby与Micro刘海.canvas／打开原研究Canvas；item-62→../../../批次09_碎剪与羽化刘海.canvas／打开原研究Canvas；item-94→../../../批次14_复古与造型型刘海.canvas／打开原研究Canvas。
+- MARKDOWN_REFS: item-08→https://www.byrdie.com/blunt-bang-styles-11811152；item-10→https://www.byrdie.com/blunt-bang-styles-11811152；item-13→https://www.byrdie.com/blunt-bang-styles-11811152；item-05→https://therighthairstyles.com/korean-bangs/；item-17→https://therighthairstyles.com/curtain-bangs/；item-38→https://www.byrdie.com/side-swept-bangs-ideas-11903584；item-24→https://www.biteki.com/396351/；item-28→https://voh.com.vn/dep/mai-bay-han-quoc-403232.html；item-34→https://www.byrdie.com/bottleneck-bangs-8765309；item-45→https://www.byrdie.com/celebrity-hairstyles-featuring-fringe-bangs-345692；item-47→https://www.byrdie.com/celebrity-hairstyles-featuring-fringe-bangs-345692；item-66→https://www.vogue.co.uk/gallery/french-bangs-inspiration；item-76→https://www.allure.com/story/the-best-bangs-tips-ever；item-88→https://therighthairstyles.com/wavy-hair-with-bangs/；item-50→https://www.byrdie.com/ways-to-try-baby-bangs-11813484；item-56→https://therighthairstyles.com/micro-bangs/；item-62→https://therighthairstyles.com/feathered-bangs/；item-94→https://www.vogue.com/article/micro-bangs-celebrities；item-94→https://www.harpersbazaar.com/beauty/hair/advice/g3770/iconic-bangs/。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `4ea1e4cd48d304908a59ebdf127be42142884be5`
+- PATHS: 14-角色库/01_发型/刘海98种/98种流行女性刘海.canvas；14-角色库/刘海98种/98种流行女性刘海.canvas。
+- COUNTS: 42节点/35边；TYPES {text:37,group:5}。
+- NODE_IDS: `title00000000001`、`group00000000000001`、`group00000000000002`、`group00000000000003`、`group00000000000004`、`group00000000000005`、`card00000000000001`、`card00000000000002`、`card00000000000003`、`card00000000000004`、`card00000000000005`、`card00000000000006`、`card00000000000007`、`card00000000000008`、`card00000000000009`、`card00000000000010`、`card00000000000011`、`card00000000000012`、`card00000000000013`、`card00000000000014`、`card00000000000015`、`card00000000000016`、`card00000000000017`、`card00000000000018`、`card00000000000019`、`card00000000000020`、`card00000000000021`、`card00000000000022`、`card00000000000023`、`card00000000000024`、`card00000000000025`、`card00000000000026`、`card00000000000027`、`card00000000000028`、`card00000000000029`、`card00000000000030`、`card00000000000031`、`card00000000000032`、`card00000000000033`、`card00000000000034`、`card00000000000035`、`source00000000005`。
+- EDGE_MAP: `edge00000000000001:title00000000001>card00000000000001`、`edge00000000000002:title00000000001>card00000000000002`、`edge00000000000003:title00000000001>card00000000000003`、`edge00000000000004:title00000000001>card00000000000004`、`edge00000000000005:title00000000001>card00000000000005`、`edge00000000000006:title00000000001>card00000000000006`、`edge00000000000007:title00000000001>card00000000000007`、`edge00000000000008:title00000000001>card00000000000008`、`edge00000000000009:title00000000001>card00000000000009`、`edge00000000000010:title00000000001>card00000000000010`、`edge00000000000011:title00000000001>card00000000000011`、`edge00000000000012:title00000000001>card00000000000012`、`edge00000000000013:title00000000001>card00000000000013`、`edge00000000000014:title00000000001>card00000000000014`、`edge00000000000015:title00000000001>card00000000000015`、`edge00000000000016:title00000000001>card00000000000016`、`edge00000000000017:title00000000001>card00000000000017`、`edge00000000000018:title00000000001>card00000000000018`、`edge00000000000019:title00000000001>card00000000000019`、`edge00000000000020:title00000000001>card00000000000020`、`edge00000000000021:title00000000001>card00000000000021`、`edge00000000000022:title00000000001>card00000000000022`、`edge00000000000023:title00000000001>card00000000000023`、`edge00000000000024:title00000000001>card00000000000024`、`edge00000000000025:title00000000001>card00000000000025`、`edge00000000000026:title00000000001>card00000000000026`、`edge00000000000027:title00000000001>card00000000000027`、`edge00000000000028:title00000000001>card00000000000028`、`edge00000000000029:title00000000001>card00000000000029`、`edge00000000000030:title00000000001>card00000000000030`、`edge00000000000031:title00000000001>card00000000000031`、`edge00000000000032:title00000000001>card00000000000032`、`edge00000000000033:title00000000001>card00000000000033`、`edge00000000000034:title00000000001>card00000000000034`、`edge00000000000035:title00000000001>card00000000000035`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=5；ungrouped=1；crossCenterEdges=[edge00000000000001,edge00000000000002,edge00000000000003,edge00000000000004,edge00000000000005,edge00000000000006,edge00000000000007,edge00000000000008,edge00000000000009,edge00000000000010,edge00000000000011,edge00000000000012,edge00000000000013,edge00000000000014,edge00000000000015,edge00000000000016,edge00000000000017,edge00000000000018,edge00000000000019,edge00000000000020,edge00000000000021,edge00000000000022,edge00000000000023,edge00000000000024,edge00000000000025,edge00000000000026,edge00000000000027,edge00000000000028,edge00000000000029,edge00000000000030,edge00000000000031,edge00000000000032,edge00000000000033,edge00000000000034,edge00000000000035；multiOwner=[；cardOverlaps=1（card00000000000032~source00000000005）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: card00000000000001→https://therighthairstyles.com/korean-bangs/；card00000000000002→https://therighthairstyles.com/korean-bangs/；card00000000000003→https://therighthairstyles.com/korean-bangs/；card00000000000004→https://therighthairstyles.com/korean-bangs/；card00000000000005→https://therighthairstyles.com/korean-bangs/；card00000000000006→https://therighthairstyles.com/korean-bangs/；card00000000000007→https://therighthairstyles.com/korean-bangs/；card00000000000008→https://www.byrdie.com/blunt-bangs；card00000000000009→https://www.byrdie.com/blunt-bangs；card00000000000010→https://www.byrdie.com/blunt-bangs；card00000000000011→https://www.byrdie.com/blunt-bangs；card00000000000012→https://www.byrdie.com/blunt-bangs；card00000000000013→https://www.byrdie.com/blunt-bangs；card00000000000014→https://www.byrdie.com/blunt-bangs；card00000000000015→https://www.hair.com/curtain-bangs.html；card00000000000016→https://www.hair.com/curtain-bangs.html；card00000000000017→https://www.hair.com/curtain-bangs.html；card00000000000018→https://www.hair.com/curtain-bangs.html；card00000000000019→https://www.hair.com/curtain-bangs.html；card00000000000020→https://www.hair.com/how-to-style-curly-bangs.html；card00000000000021→https://www.hair.com/curtain-bangs.html；card00000000000022→https://www.allthingshair.com/en-sg/hairstyles-haircuts/bangs-fringes/korean-bangs/；card00000000000023→https://www.allthingshair.com/en-sg/hairstyles-haircuts/bangs-fringes/korean-bangs/；card00000000000024→https://www.allthingshair.com/en-sg/hairstyles-haircuts/bangs-fringes/korean-bangs/；card00000000000025→https://www.allthingshair.com/en-sg/hairstyles-haircuts/bangs-fringes/korean-bangs/；card00000000000026→https://www.allthingshair.com/en-sg/hairstyles-haircuts/bangs-fringes/korean-bangs/；card00000000000027→https://www.allthingshair.com/en-sg/hairstyles-haircuts/bangs-fringes/korean-bangs/；card00000000000028→https://www.allthingshair.com/en-sg/hairstyles-haircuts/bangs-fringes/korean-bangs/；card00000000000029→https://www.byrdie.com/bottleneck-bangs-8765309；card00000000000030→https://www.byrdie.com/bottleneck-bangs-8765309；card00000000000031→https://www.byrdie.com/bottleneck-bangs-8765309；card00000000000032→https://www.byrdie.com/bottleneck-bangs-8765309；card00000000000033→https://www.byrdie.com/bottleneck-bangs-8765309；card00000000000034→https://www.byrdie.com/bottleneck-bangs-8765309；card00000000000035→https://www.byrdie.com/bottleneck-bangs-8765309。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `e405fff80fc734b253ce73d013b4e573c93748db`
+- PATHS: 14-角色库/01_发型/刘海98种/批次11_宽版与几何切割刘海.canvas；14-角色库/刘海98种/批次11_宽版与几何切割刘海.canvas。
+- COUNTS: 9节点/0边；TYPES {group:1,text:8}。
+- NODE_IDS: `g11`、`c71`、`c72`、`c73`、`c74`、`c75`、`c76`、`c77`、`s11`。
+- EDGE_MAP: `[]`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=1；ungrouped=0；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: c71→https://www.allure.com/story/the-best-bangs-tips-ever；c72→https://www.vogue.com/article/u-bangs-universally-flattering-fringe；c73→https://therighthairstyles.com/types-of-bangs/；c74→https://www.allure.com/story/gabrielle-union-blunt-bangs-paris-fashion-week-2023；c75→https://www.allure.com/story/the-best-bangs-tips-ever；c76→https://www.allure.com/story/the-best-bangs-tips-ever；c77→https://www.allure.com/story/the-best-bangs-tips-ever。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `a37f4e0f9433987c7b676b1c05fe855d61d1d4ff`
+- PATHS: 14-角色库/01_发型/刘海98种/批次14_复古与造型型刘海.canvas；14-角色库/刘海98种/批次14_复古与造型型刘海.canvas。
+- COUNTS: 9节点/7边；TYPES {group:1,text:8}。
+- NODE_IDS: `g14000000000001`、`c1400000000092`、`c1400000000093`、`c1400000000094`、`c1400000000095`、`c1400000000096`、`c1400000000097`、`c1400000000098`、`s14000000000001`。
+- EDGE_MAP: `e1400000000092:g14000000000001>c1400000000092`、`e1400000000093:g14000000000001>c1400000000093`、`e1400000000094:g14000000000001>c1400000000094`、`e1400000000095:g14000000000001>c1400000000095`、`e1400000000096:g14000000000001>c1400000000096`、`e1400000000097:g14000000000001>c1400000000097`、`e1400000000098:g14000000000001>c1400000000098`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=1；ungrouped=0；crossCenterEdges=[e1400000000092,e1400000000093,e1400000000094,e1400000000095,e1400000000096,e1400000000097,e1400000000098；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: c1400000000092→https://therighthairstyles.com/types-of-bangs/；c1400000000092→https://www.harpersbazaar.com/beauty/hair/advice/g3770/iconic-bangs/；c1400000000093→https://www.vogue.com/article/micro-bangs-celebrities；c1400000000093→https://www.harpersbazaar.com/beauty/hair/advice/g3770/iconic-bangs/；c1400000000094→https://www.vogue.com/article/micro-bangs-celebrities；c1400000000094→https://www.harpersbazaar.com/beauty/hair/advice/g3770/iconic-bangs/；c1400000000095→https://glamourdaze.com/2019/04/hair-bangs-vintage-1940s-hairstyle-tutorials.html；c1400000000095→https://www.lorealparisusa.com/beauty-magazine/hair-style/hairstyle-trends/1940s-hairstyles；c1400000000096→https://www.vogue.com/article/hailey-bieber-veronica-lake-hair；c1400000000096→https://www.southernliving.com/fashion-beauty/hairstyles/famous-hairstyles；c1400000000097→https://www.vogue.com/article/jean-shrimpton-bombshell-blowout-rollers-tips-how-to；c1400000000097→https://www.harpersbazaar.com/beauty/hair/advice/g3770/iconic-bangs/；c1400000000098→https://www.newbeauty.com/view/feathered-bangs；c1400000000098→https://www.byrdie.com/how-to-farrah-fawcett-hair-5180230。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `e7db8165bc37c3b0e92af4ad45d29d65bc981674`
+- PATHS: 14-角色库/01_发型/十元发型Canvas/00_五行十元发型特征总览.canvas。
+- COUNTS: 28节点/28边；TYPES {text:18,group:5,file:5}。
+- NODE_IDS: `title`、`method`、`wood-group`、`wood`、`fire-group`、`fire`、`earth-group`、`earth`、`metal-group`、`metal`、`water-group`、`water`、`zx`、`nx`、`zn`、`x`、`n`、`xbz`、`xn`、`z`、`xz`、`nz`、`wood-ref`、`fire-ref`、`earth-ref`、`metal-ref`、`water-ref`、`compare`。
+- EDGE_MAP: `e-method-wood:method>wood`、`e-method-fire:method>fire`、`e-method-earth:method>earth`、`e-method-metal:method>metal`、`e-method-water:method>water`、`e-wood-zx:wood>zx`、`e-wood-nx:wood>nx`、`e-fire-zn:fire>zn`、`e-fire-x:fire>x`、`e-earth-n:earth>n`、`e-earth-xbz:earth>xbz`、`e-metal-xn:metal>xn`、`e-metal-z:metal>z`、`e-water-xz:water>xz`、`e-water-nz:water>nz`、`e-zx-ref:zx>wood-ref`、`e-nx-ref:nx>wood-ref`、`e-zn-ref:zn>fire-ref`、`e-x-ref:x>fire-ref`、`e-n-ref:n>earth-ref`、`e-xbz-ref:xbz>earth-ref`、`e-xn-ref:xn>metal-ref`、`e-z-ref:z>metal-ref`、`e-xz-ref:xz>water-ref`、`e-nz-ref:nz>water-ref`、`e-title-method:title>method`、`e-earth-compare:earth-ref>compare`、`e-metal-compare:metal-ref>compare`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=5；ungrouped=3；crossCenterEdges=[e-method-wood,e-method-fire,e-method-earth,e-method-metal,e-method-water,e-earth-compare,e-metal-compare；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: wood-ref→14-角色库/01_发型/刘海98种/02_五行十元重组/五行库/木/木_zx-nx.canvas；fire-ref→14-角色库/01_发型/刘海98种/02_五行十元重组/五行库/火/火_zn-x.canvas；earth-ref→14-角色库/01_发型/刘海98种/02_五行十元重组/五行库/土/土_n-x并z.canvas；metal-ref→14-角色库/01_发型/刘海98种/02_五行十元重组/五行库/金/金_xn-z.canvas；water-ref→14-角色库/01_发型/刘海98种/02_五行十元重组/五行库/水/水_xz-nz.canvas。
+- URL_REFS: 。
+- WIKILINKS: title→01-十元系统/05-十元语义空间/狭义视觉库/00_十元形状感受与轴变换上游正本_v0.3.md／形状正本v0.3；title→14-角色库/01_发型/十元发型Canvas/01_十元形状与轴变换总览.canvas／十元形状Canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `8c6cb0186644c0dcef8e263fe35d1110618555e6`
+- PATHS: 14-角色库/01_发型/十元发型Canvas/01_十元形状与轴变换总览.canvas。
+- COUNTS: 24节点/15边；TYPES {text:14,group:10}。
+- NODE_IDS: `title`、`axis`、`g-x`、`x`、`g-zn`、`zn`、`g-n`、`n`、`g-nx`、`nx`、`g-nz`、`nz`、`g-z`、`z`、`g-zx`、`zx`、`g-xz`、`xz`、`g-xn`、`xn`、`g-xbz`、`xbz`、`danger`、`workflow`。
+- EDGE_MAP: `e-title-x:title>x`、`e-title-zn:title>zn`、`e-title-n:title>n`、`e-title-nx:title>nx`、`e-title-nz:title>nz`、`e-title-z:title>z`、`e-title-zx:title>zx`、`e-title-xz:title>xz`、`e-title-xn:title>xn`、`e-title-xbz:title>xbz`、`e-x-danger:x>danger`、`e-xz-danger:xz>danger`、`e-zx-danger:zx>danger`、`e-nx-workflow:nx>workflow`、`e-xz-workflow:xz>workflow`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=10；ungrouped=4；crossCenterEdges=[e-title-x,e-title-zn,e-title-n,e-title-nx,e-title-nz,e-title-z,e-title-zx,e-title-xz,e-title-xn,e-title-xbz,e-x-danger,e-xz-danger,e-zx-danger,e-nx-workflow,e-xz-workflow；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: title→01-十元系统/05-十元语义空间/狭义视觉库/00_十元形状感受与轴变换上游正本_v0.3.md／形状上游正本；title→01-十元系统/05-十元语义空间/狭义视觉库/README_狭义视觉库总索引_v0.1.md／狭义视觉库总索引；workflow→01-十元系统/05-十元语义空间/狭义视觉库/发型98种十元形状映射接口_v0.2.md／打开复审接口。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `e5ac145dfe6da88ee3217671b691552aa690aed8`
+- PATHS: 14-角色库/01_发型/十元发型Canvas/X/X_9种发型_图片定义.canvas。
+- COUNTS: 16节点/0边；TYPES {text:13,group:2,file:1}。
+- NODE_IDS: `title`、`group-main`、`definition`、`image-grid`、`core-proof`、`group-nine`、`item-01`、`item-02`、`item-03`、`item-04`、`item-05`、`item-06`、`item-07`、`item-08`、`item-09`、`audit`。
+- EDGE_MAP: `[]`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=2；ungrouped=2；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: image-grid→14-角色库/01_发型/X/assets/x_bangs_9_grid.png。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `f55118a6882163cd32273855b1c81f912ae4ff4b`
+- PATHS: 14-角色库/02_服装/现代服装/00_总索引.canvas；14-角色库/现代服装/00_总索引.canvas。
+- COUNTS: 2节点/0边；TYPES {text:2}。
+- NODE_IDS: `title`、`status`。
+- EDGE_MAP: `[]`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=2；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: title→SKILL.md／S级现代服装建库Skill；title→00_现代服装五行狭义映射.md／五行广义—现代服装狭义表；title→批次01_十元现代基础服装.md／批次01研究表；title→批次01_十元现代基础服装.canvas／批次01配图Canvas；title→01_十元本征映射准度排行榜.md／十元本征排行榜；title→CHANGELOG.md／变更记录。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `7dc575c4726de432bda1e4007ad7cb8a2d066ea3`
+- PATHS: 14-角色库/02_服装/现代服装/批次01_十元现代基础服装.canvas；14-角色库/现代服装/批次01_十元现代基础服装.canvas。
+- COUNTS: 16节点/0边；TYPES {text:11,group:5}。
+- NODE_IDS: `title`、`group-木`、`item-07`、`item-08`、`group-火`、`item-01`、`item-02`、`group-土`、`item-06`、`item-05`、`group-金`、`item-03`、`item-04`、`group-水`、`item-09`、`item-10`。
+- EDGE_MAP: `[]`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=5；ungrouped=1；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: title→SKILL.md／S级建库Skill；title→00_现代服装五行狭义映射.md／五行狭义表；title→01_十元本征映射准度排行榜.md／本征排行榜。
+- MARKDOWN_REFS: item-07→https://www.net-a-porter.com/en-kr/shop/product/nili-lotan/clothing/casual-jackets/edna-cropped-wool-gabardine-jacket/46376663163024594；item-08→https://www.net-a-porter.com/en-hk/shop/product/lauren-manoogian/clothing/cardigans/column-ribbed-stretch-pima-cotton-cardigan/1647597332865898；item-01→https://www.net-a-porter.com/en-us/shop/product/leset/clothing/t-shirts/margo-cotton-jersey-t-shirt/19971654707617826；item-02→https://www.net-a-porter.com/en-kr/shop/product/jil-sander/clothing/turtleneck/jersey-turtleneck-top/46376663162908438；item-06→https://www.net-a-porter.com/en-kr/shop/product/allude/clothing/cardigans/open-knit-wool-and-cashmere-blend-overshirt/46376663163038501；item-05→https://www.net-a-porter.com/en-kr/shop/product/burberry/clothing/trench-coats/kensington-long-organic-cotton-gabardine-trench-coat/1647597325109264；item-03→https://www.net-a-porter.com/en-kr/shop/product/saint-laurent/clothing/blazers/double-breasted-wool-blazer/46376663162855745；item-04→https://www.net-a-porter.com/en-kr/shop/product/emilia-wickstead/clothing/smart/lizette-cropped-wool-crepe-jacket/46376663162865512；item-09→https://www.net-a-porter.com/en-kr/shop/product/chloe/clothing/midi/asymmetric-draped-cotton-poplin-skirt/46376663163032188；item-10→https://www.net-a-porter.com/en-kr/shop/product/arma/clothing/casual-jackets/lucine-reversible-leather-and-shearling-jacket/46376663163046084。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `480892dc341ef49be073df0348599a5044f3a9db`
+- PATHS: 14-角色库/02_服装/现代服装库/00_现代服装库总索引.canvas；14-角色库/现代服装库/00_现代服装库总索引.canvas。
+- COUNTS: 37节点/35边；TYPES {group:3,text:23,file:11}。
+- NODE_IDS: `group-core`、`group-five`、`title`、`skill`、`plan`、`architecture`、`template`、`tenyuan`、`changelog`、`migration`、`process`、`progress`、`r1`、`r2`、`r3`、`r4`、`tops`、`bottoms`、`onepiece`、`outerwear`、`uniforms`、`functional`、`home`、`footwear`、`accessories`、`looks`、`categories`、`metrics`、`five`、`wood`、`fire`、`earth`、`metal`、`water`、`legacy-oc`、`legacy-map`、`legacy-note`。
+- EDGE_MAP: `e1:title>skill`、`e2:title>architecture`、`e3:title>template`、`e4:title>tenyuan`、`e5:title>migration`、`e6:title>process`、`e7:architecture>tops`、`e8:architecture>bottoms`、`e9:architecture>onepiece`、`e10:architecture>outerwear`、`e11:architecture>uniforms`、`e12:architecture>functional`、`e13:architecture>home`、`e14:architecture>footwear`、`e15:architecture>accessories`、`e16:architecture>looks`、`e17:tenyuan>wood`、`e18:tenyuan>fire`、`e19:tenyuan>earth`、`e20:tenyuan>metal`、`e21:tenyuan>water`、`e22:wood>metrics`、`e23:water>metrics`、`e24:migration>legacy-oc`、`e25:migration>legacy-map`、`e26:legacy-oc>legacy-note`、`e27:legacy-map>legacy-note`、`e1_t:title>plan`、`e2_t:title>r1`、`e3_t:title>r2`、`e4_t:plan>r3`、`e5_t:plan>r4`、`e6_t:architecture>categories`、`e7_t:tenyuan>metrics`、`e8_t:tenyuan>five`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=2；ungrouped=14；crossCenterEdges=[e7,e8,e9,e10,e11,e12,e13,e14,e15,e16,e17,e18,e19,e20,e21,e22,e23,e2_t,e3_t,e4_t,e5_t,e8_t；multiOwner=[；cardOverlaps=22（tenyuan~migration,changelog~migration,changelog~process,r1~tops,r1~bottoms,r1~functional,r1~home,r2~bottoms,r2~onepiece,r2~home,r2~footwear,r3~onepiece）；groupOverlaps=[。
+- FILE_REFS: skill→14-角色库/现代服装库/SKILL.md；plan→14-角色库/现代服装库/05_现代服装98项_4大轮执行计划.md；architecture→14-角色库/现代服装库/01_分类架构与命名规则.md；template→14-角色库/现代服装库/02_单条服装研究卡模板.md；tenyuan→14-角色库/现代服装库/03_五行十元与双指标规则.md；changelog→14-角色库/现代服装库/CHANGELOG.md；migration→14-角色库/现代服装库/04_旧资产迁移清单.md；r1→14-角色库/现代服装库/06_第一大轮_总索引.canvas；r2→14-角色库/现代服装库/07_第二大轮_总索引.canvas；legacy-oc→10-创作/OC服装参考/OC服装参考库_索引.md；legacy-map→09-给674（我）用的库/三元理论/服装词库_五大主题映射.md。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `2ef72fdcb90f1679a36559a11c1c187e1665ca81`
+- PATHS: 14-角色库/02_服装/现代服装库/06_现代名牌服装真实图片URL库.canvas；14-角色库/现代服装库/06_现代名牌服装真实图片URL库.canvas。
+- COUNTS: 5节点/6边；TYPES {text:2,file:3}。
+- NODE_IDS: `title`、`readme`、`json`、`generator`、`rule`。
+- EDGE_MAP: `e1:title>readme`、`e2:title>json`、`e3:title>generator`、`e4:readme>rule`、`e5:json>rule`、`e6:generator>rule`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=5；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: readme→14-角色库/现代服装库/06_现代名牌服装真实图片URL库/README.md；json→14-角色库/现代服装库/06_现代名牌服装真实图片URL库/collections.json；generator→14-角色库/现代服装库/06_现代名牌服装真实图片URL库/generate_1000_urls.py。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `36a0b7fb866fcc87b365ae15e97d7a1741780b4f`
+- PATHS: 14-角色库/02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/00_真实图片总索引.canvas；14-角色库/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/00_真实图片总索引.canvas。
+- COUNTS: 18节点/17边；TYPES {text:1,file:17}。
+- NODE_IDS: `title`、`file-1`、`file-2`、`file-3`、`file-4`、`file-5`、`file-6`、`file-7`、`file-8`、`file-9`、`file-10`、`file-11`、`file-12`、`file-13`、`file-14`、`file-15`、`file-16`、`file-17`。
+- EDGE_MAP: `edge-1:title>file-1`、`edge-2:title>file-2`、`edge-3:title>file-3`、`edge-4:title>file-4`、`edge-5:title>file-5`、`edge-6:title>file-6`、`edge-7:title>file-7`、`edge-8:title>file-8`、`edge-9:title>file-9`、`edge-10:title>file-10`、`edge-11:title>file-11`、`edge-12:title>file-12`、`edge-13:title>file-13`、`edge-14:title>file-14`、`edge-15:title>file-15`、`edge-16:title>file-16`、`edge-17:title>file-17`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=18；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: file-1→01_Chanel_Spring_2026_Ready-to-Wear.canvas；file-2→02_Prada_Spring_2026_Ready-to-Wear.canvas；file-3→03_Prada_Fall_2026_Ready-to-Wear.canvas；file-4→04_Miu_Miu_Spring_2026_Ready-to-Wear.canvas；file-5→05_Loewe_Spring_2026_Ready-to-Wear.canvas；file-6→06_Loewe_Fall_2026_Ready-to-Wear.canvas；file-7→07_Saint_Laurent_Spring_2026_Ready-to-Wear.canvas；file-8→08_Saint_Laurent_Fall_2026_Ready-to-Wear.canvas；file-9→09_Balenciaga_Spring_2026_Ready-to-Wear.canvas；file-10→10_Versace_Spring_2026_Ready-to-Wear.canvas；file-11→11_Gucci_Spring_2026_Ready-to-Wear.canvas；file-12→12_Victoria_Beckham_Spring_2026_Ready-to-Wear.canvas；file-13→13_Emilio_Pucci_Spring_2026_Ready-to-Wear.canvas；file-14→14_Giorgio_Armani_Spring_2026_Ready-to-Wear.canvas；file-15→15_Tom_Ford_Spring_2026_Ready-to-Wear.canvas；file-16→16_Bottega_Veneta_Fall_2026_Ready-to-Wear.canvas；file-17→17_Fendi_Spring_2026_Ready-to-Wear.canvas。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+<!-- CANVAS-V4-STRUCTURE-B02-END -->
