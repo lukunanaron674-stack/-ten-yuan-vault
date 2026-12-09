@@ -382,9 +382,9 @@ function classifyConversation(options) {
   };
   record.updatedAt = classifiedAt;
   const archivePath = path.join(archiveRoot, 'chat-' + conversationId + '.md');
-  atomicWrite(ledgerPath, JSON.stringify(record, null, 2) + '\\n');
+  atomicWrite(ledgerPath, JSON.stringify(record, null, 2) + '\n');
   atomicWrite(archivePath, renderConversationMarkdown(record));
-  updateIndex(ledgerRoot, record, path.relative(archiveRoot, archivePath).replace(/\\\\/g, '/'));
+  updateIndex(ledgerRoot, record, path.relative(archiveRoot, archivePath).replace(/\\/g, '/'));
   return {
     ok: true,
     conversationId,
