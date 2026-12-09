@@ -5420,3 +5420,229 @@ archive_source:
 - MARKDOWN_REFS: 。
 - ISSUE_TEXT_REFS（非归属裁决）: 。
 <!-- CANVAS-V4-STRUCTURE-B06-END -->
+
+## Canvas V4 完整原生结构索引｜B07（103–119/374）
+<!-- CANVAS-V4-STRUCTURE-B07-BEGIN -->
+按唯一blob读取，全部别名路径保留；原Canvas只读。结构审计按现有layout.py validate()/audit()规则做远端只读等价计算，不代表执行本机脚本或Windows视觉验收。group为几何容器，边为原始方向，不自动升级语义关系。批次成功 17/17；节点 401；边 386；结构PASS 17；几何布局可运行候选 0。
+
+### blob `1962625d9e7e6fb928ead8b472cef8fdcafd7611`
+- PATHS: 09-给674（我）用的库/概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/06_乌托邦仙境/乌托邦仙境_全链总图.canvas。
+- COUNTS: 23节点/22边；TYPES {text:23}。
+- NODE_IDS: `center`、`g0`、`g0c0`、`g0c1`、`g0c2`、`g0c3`、`g0c4`、`g1`、`g1c0`、`g1c1`、`g1c2`、`g1c3`、`g1c4`、`g2`、`g2c0`、`g2c1`、`g2c2`、`g2c3`、`g2c4`、`g3`、`g3c0`、`g3c1`、`g3c2`。
+- EDGE_MAP: `e_c_0:center>g0`、`e_0_0:g0>g0c0`、`e_0_1:g0>g0c1`、`e_0_2:g0>g0c2`、`e_0_3:g0>g0c3`、`e_0_4:g0>g0c4`、`e_c_1:center>g1`、`e_1_0:g1>g1c0`、`e_1_1:g1>g1c1`、`e_1_2:g1>g1c2`、`e_1_3:g1>g1c3`、`e_1_4:g1>g1c4`、`e_c_2:center>g2`、`e_2_0:g2>g2c0`、`e_2_1:g2>g2c1`、`e_2_2:g2>g2c2`、`e_2_3:g2>g2c3`、`e_2_4:g2>g2c4`、`e_c_3:center>g3`、`e_3_0:g3>g3c0`、`e_3_1:g3>g3c1`、`e_3_2:g3>g3c2`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=23；crossCenterEdges=[；multiOwner=[；cardOverlaps=6（g0c3~g1c0,g0c4~g1c1,g1c3~g2c0,g1c4~g2c1,g2c3~g3c0,g2c4~g3c1）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `920ffa265855a5458ab2ae670730894dbbe20957`
+- PATHS: 09-给674（我）用的库/概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/07_矮人地底/矮人地底_全链总图.canvas。
+- COUNTS: 23节点/22边；TYPES {text:23}。
+- NODE_IDS: `center`、`g0`、`g0c0`、`g0c1`、`g0c2`、`g0c3`、`g0c4`、`g1`、`g1c0`、`g1c1`、`g1c2`、`g1c3`、`g1c4`、`g2`、`g2c0`、`g2c1`、`g2c2`、`g2c3`、`g2c4`、`g3`、`g3c0`、`g3c1`、`g3c2`。
+- EDGE_MAP: `e_c_0:center>g0`、`e_0_0:g0>g0c0`、`e_0_1:g0>g0c1`、`e_0_2:g0>g0c2`、`e_0_3:g0>g0c3`、`e_0_4:g0>g0c4`、`e_c_1:center>g1`、`e_1_0:g1>g1c0`、`e_1_1:g1>g1c1`、`e_1_2:g1>g1c2`、`e_1_3:g1>g1c3`、`e_1_4:g1>g1c4`、`e_c_2:center>g2`、`e_2_0:g2>g2c0`、`e_2_1:g2>g2c1`、`e_2_2:g2>g2c2`、`e_2_3:g2>g2c3`、`e_2_4:g2>g2c4`、`e_c_3:center>g3`、`e_3_0:g3>g3c0`、`e_3_1:g3>g3c1`、`e_3_2:g3>g3c2`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=23；crossCenterEdges=[；multiOwner=[；cardOverlaps=6（g0c3~g1c0,g0c4~g1c1,g1c3~g2c0,g1c4~g2c1,g2c3~g3c0,g2c4~g3c1）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `817d68c587edd65631db8131a9714bd595968767`
+- PATHS: 09-给674（我）用的库/概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/08_秘术学院/秘术学院_全链总图.canvas。
+- COUNTS: 23节点/22边；TYPES {text:23}。
+- NODE_IDS: `center`、`g0`、`g0c0`、`g0c1`、`g0c2`、`g0c3`、`g0c4`、`g1`、`g1c0`、`g1c1`、`g1c2`、`g1c3`、`g1c4`、`g2`、`g2c0`、`g2c1`、`g2c2`、`g2c3`、`g2c4`、`g3`、`g3c0`、`g3c1`、`g3c2`。
+- EDGE_MAP: `e_c_0:center>g0`、`e_0_0:g0>g0c0`、`e_0_1:g0>g0c1`、`e_0_2:g0>g0c2`、`e_0_3:g0>g0c3`、`e_0_4:g0>g0c4`、`e_c_1:center>g1`、`e_1_0:g1>g1c0`、`e_1_1:g1>g1c1`、`e_1_2:g1>g1c2`、`e_1_3:g1>g1c3`、`e_1_4:g1>g1c4`、`e_c_2:center>g2`、`e_2_0:g2>g2c0`、`e_2_1:g2>g2c1`、`e_2_2:g2>g2c2`、`e_2_3:g2>g2c3`、`e_2_4:g2>g2c4`、`e_c_3:center>g3`、`e_3_0:g3>g3c0`、`e_3_1:g3>g3c1`、`e_3_2:g3>g3c2`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=23；crossCenterEdges=[；multiOwner=[；cardOverlaps=6（g0c3~g1c0,g0c4~g1c1,g1c3~g2c0,g1c4~g2c1,g2c3~g3c0,g2c4~g3c1）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `217dd0ace1642576f668fe50e4b64bcae1c3ade3`
+- PATHS: 09-给674（我）用的库/概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/09_海盗航海/海盗航海_全链总图.canvas。
+- COUNTS: 23节点/22边；TYPES {text:23}。
+- NODE_IDS: `center`、`g0`、`g0c0`、`g0c1`、`g0c2`、`g0c3`、`g0c4`、`g1`、`g1c0`、`g1c1`、`g1c2`、`g1c3`、`g1c4`、`g2`、`g2c0`、`g2c1`、`g2c2`、`g2c3`、`g2c4`、`g3`、`g3c0`、`g3c1`、`g3c2`。
+- EDGE_MAP: `e_c_0:center>g0`、`e_0_0:g0>g0c0`、`e_0_1:g0>g0c1`、`e_0_2:g0>g0c2`、`e_0_3:g0>g0c3`、`e_0_4:g0>g0c4`、`e_c_1:center>g1`、`e_1_0:g1>g1c0`、`e_1_1:g1>g1c1`、`e_1_2:g1>g1c2`、`e_1_3:g1>g1c3`、`e_1_4:g1>g1c4`、`e_c_2:center>g2`、`e_2_0:g2>g2c0`、`e_2_1:g2>g2c1`、`e_2_2:g2>g2c2`、`e_2_3:g2>g2c3`、`e_2_4:g2>g2c4`、`e_c_3:center>g3`、`e_3_0:g3>g3c0`、`e_3_1:g3>g3c1`、`e_3_2:g3>g3c2`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=23；crossCenterEdges=[；multiOwner=[；cardOverlaps=6（g0c3~g1c0,g0c4~g1c1,g1c3~g2c0,g1c4~g2c1,g2c3~g3c0,g2c4~g3c1）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `7d460830d03162ac6b9c1dbb6ec2993dab6c7e49`
+- PATHS: 09-给674（我）用的库/概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/10_时间遗迹/时间遗迹_全链总图.canvas。
+- COUNTS: 23节点/22边；TYPES {text:23}。
+- NODE_IDS: `center`、`g0`、`g0c0`、`g0c1`、`g0c2`、`g0c3`、`g0c4`、`g1`、`g1c0`、`g1c1`、`g1c2`、`g1c3`、`g1c4`、`g2`、`g2c0`、`g2c1`、`g2c2`、`g2c3`、`g2c4`、`g3`、`g3c0`、`g3c1`、`g3c2`。
+- EDGE_MAP: `e_c_0:center>g0`、`e_0_0:g0>g0c0`、`e_0_1:g0>g0c1`、`e_0_2:g0>g0c2`、`e_0_3:g0>g0c3`、`e_0_4:g0>g0c4`、`e_c_1:center>g1`、`e_1_0:g1>g1c0`、`e_1_1:g1>g1c1`、`e_1_2:g1>g1c2`、`e_1_3:g1>g1c3`、`e_1_4:g1>g1c4`、`e_c_2:center>g2`、`e_2_0:g2>g2c0`、`e_2_1:g2>g2c1`、`e_2_2:g2>g2c2`、`e_2_3:g2>g2c3`、`e_2_4:g2>g2c4`、`e_c_3:center>g3`、`e_3_0:g3>g3c0`、`e_3_1:g3>g3c1`、`e_3_2:g3>g3c2`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=23；crossCenterEdges=[；multiOwner=[；cardOverlaps=6（g0c3~g1c0,g0c4~g1c1,g1c3~g2c0,g1c4~g2c1,g2c3~g3c0,g2c4~g3c1）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `fcda111471a5ec4a6f15cab66bbeef44e7f89f18`
+- PATHS: 09-给674（我）用的库/概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/11_骑士王国/骑士王国_全链总图.canvas。
+- COUNTS: 23节点/22边；TYPES {text:23}。
+- NODE_IDS: `center`、`g0`、`g0c0`、`g0c1`、`g0c2`、`g0c3`、`g0c4`、`g1`、`g1c0`、`g1c1`、`g1c2`、`g1c3`、`g1c4`、`g2`、`g2c0`、`g2c1`、`g2c2`、`g2c3`、`g2c4`、`g3`、`g3c0`、`g3c1`、`g3c2`。
+- EDGE_MAP: `e_c_0:center>g0`、`e_0_0:g0>g0c0`、`e_0_1:g0>g0c1`、`e_0_2:g0>g0c2`、`e_0_3:g0>g0c3`、`e_0_4:g0>g0c4`、`e_c_1:center>g1`、`e_1_0:g1>g1c0`、`e_1_1:g1>g1c1`、`e_1_2:g1>g1c2`、`e_1_3:g1>g1c3`、`e_1_4:g1>g1c4`、`e_c_2:center>g2`、`e_2_0:g2>g2c0`、`e_2_1:g2>g2c1`、`e_2_2:g2>g2c2`、`e_2_3:g2>g2c3`、`e_2_4:g2>g2c4`、`e_c_3:center>g3`、`e_3_0:g3>g3c0`、`e_3_1:g3>g3c1`、`e_3_2:g3>g3c2`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=23；crossCenterEdges=[；multiOwner=[；cardOverlaps=6（g0c3~g1c0,g0c4~g1c1,g1c3~g2c0,g1c4~g2c1,g2c3~g3c0,g2c4~g3c1）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `1403896a7af28697f6f540cc290ac192133e7eff`
+- PATHS: 09-给674（我）用的库/概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/12_游牧流浪/游牧流浪_全链总图.canvas。
+- COUNTS: 23节点/22边；TYPES {text:23}。
+- NODE_IDS: `center`、`g0`、`g0c0`、`g0c1`、`g0c2`、`g0c3`、`g0c4`、`g1`、`g1c0`、`g1c1`、`g1c2`、`g1c3`、`g1c4`、`g2`、`g2c0`、`g2c1`、`g2c2`、`g2c3`、`g2c4`、`g3`、`g3c0`、`g3c1`、`g3c2`。
+- EDGE_MAP: `e_c_0:center>g0`、`e_0_0:g0>g0c0`、`e_0_1:g0>g0c1`、`e_0_2:g0>g0c2`、`e_0_3:g0>g0c3`、`e_0_4:g0>g0c4`、`e_c_1:center>g1`、`e_1_0:g1>g1c0`、`e_1_1:g1>g1c1`、`e_1_2:g1>g1c2`、`e_1_3:g1>g1c3`、`e_1_4:g1>g1c4`、`e_c_2:center>g2`、`e_2_0:g2>g2c0`、`e_2_1:g2>g2c1`、`e_2_2:g2>g2c2`、`e_2_3:g2>g2c3`、`e_2_4:g2>g2c4`、`e_c_3:center>g3`、`e_3_0:g3>g3c0`、`e_3_1:g3>g3c1`、`e_3_2:g3>g3c2`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=23；crossCenterEdges=[；multiOwner=[；cardOverlaps=6（g0c3~g1c0,g0c4~g1c1,g1c3~g2c0,g1c4~g2c1,g2c3~g3c0,g2c4~g3c1）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `87d3070210ec83ffd6d42a8d869aa3ea117a66fc`
+- PATHS: 09-给674（我）用的库/概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/13_巨人山脉/巨人山脉_全链总图.canvas。
+- COUNTS: 23节点/22边；TYPES {text:23}。
+- NODE_IDS: `center`、`g0`、`g0c0`、`g0c1`、`g0c2`、`g0c3`、`g0c4`、`g1`、`g1c0`、`g1c1`、`g1c2`、`g1c3`、`g1c4`、`g2`、`g2c0`、`g2c1`、`g2c2`、`g2c3`、`g2c4`、`g3`、`g3c0`、`g3c1`、`g3c2`。
+- EDGE_MAP: `e_c_0:center>g0`、`e_0_0:g0>g0c0`、`e_0_1:g0>g0c1`、`e_0_2:g0>g0c2`、`e_0_3:g0>g0c3`、`e_0_4:g0>g0c4`、`e_c_1:center>g1`、`e_1_0:g1>g1c0`、`e_1_1:g1>g1c1`、`e_1_2:g1>g1c2`、`e_1_3:g1>g1c3`、`e_1_4:g1>g1c4`、`e_c_2:center>g2`、`e_2_0:g2>g2c0`、`e_2_1:g2>g2c1`、`e_2_2:g2>g2c2`、`e_2_3:g2>g2c3`、`e_2_4:g2>g2c4`、`e_c_3:center>g3`、`e_3_0:g3>g3c0`、`e_3_1:g3>g3c1`、`e_3_2:g3>g3c2`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=23；crossCenterEdges=[；multiOwner=[；cardOverlaps=6（g0c3~g1c0,g0c4~g1c1,g1c3~g2c0,g1c4~g2c1,g2c3~g3c0,g2c4~g3c1）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `c0eeb615599ff355dd0ffe8144ac97cd4716abb1`
+- PATHS: 09-给674（我）用的库/概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/14_深渊混沌/深渊混沌_全链总图.canvas。
+- COUNTS: 23节点/22边；TYPES {text:23}。
+- NODE_IDS: `center`、`g0`、`g0c0`、`g0c1`、`g0c2`、`g0c3`、`g0c4`、`g1`、`g1c0`、`g1c1`、`g1c2`、`g1c3`、`g1c4`、`g2`、`g2c0`、`g2c1`、`g2c2`、`g2c3`、`g2c4`、`g3`、`g3c0`、`g3c1`、`g3c2`。
+- EDGE_MAP: `e_c_0:center>g0`、`e_0_0:g0>g0c0`、`e_0_1:g0>g0c1`、`e_0_2:g0>g0c2`、`e_0_3:g0>g0c3`、`e_0_4:g0>g0c4`、`e_c_1:center>g1`、`e_1_0:g1>g1c0`、`e_1_1:g1>g1c1`、`e_1_2:g1>g1c2`、`e_1_3:g1>g1c3`、`e_1_4:g1>g1c4`、`e_c_2:center>g2`、`e_2_0:g2>g2c0`、`e_2_1:g2>g2c1`、`e_2_2:g2>g2c2`、`e_2_3:g2>g2c3`、`e_2_4:g2>g2c4`、`e_c_3:center>g3`、`e_3_0:g3>g3c0`、`e_3_1:g3>g3c1`、`e_3_2:g3>g3c2`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=23；crossCenterEdges=[；multiOwner=[；cardOverlaps=6（g0c3~g1c0,g0c4~g1c1,g1c3~g2c0,g1c4~g2c1,g2c3~g3c0,g2c4~g3c1）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `600b13c7e04bc01b46b07c48dd121bc482eec154`
+- PATHS: 09-给674（我）用的库/概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/15_血源诅咒/血源诅咒_全链总图.canvas。
+- COUNTS: 23节点/22边；TYPES {text:23}。
+- NODE_IDS: `center`、`g0`、`g0c0`、`g0c1`、`g0c2`、`g0c3`、`g0c4`、`g1`、`g1c0`、`g1c1`、`g1c2`、`g1c3`、`g1c4`、`g2`、`g2c0`、`g2c1`、`g2c2`、`g2c3`、`g2c4`、`g3`、`g3c0`、`g3c1`、`g3c2`。
+- EDGE_MAP: `e_c_0:center>g0`、`e_0_0:g0>g0c0`、`e_0_1:g0>g0c1`、`e_0_2:g0>g0c2`、`e_0_3:g0>g0c3`、`e_0_4:g0>g0c4`、`e_c_1:center>g1`、`e_1_0:g1>g1c0`、`e_1_1:g1>g1c1`、`e_1_2:g1>g1c2`、`e_1_3:g1>g1c3`、`e_1_4:g1>g1c4`、`e_c_2:center>g2`、`e_2_0:g2>g2c0`、`e_2_1:g2>g2c1`、`e_2_2:g2>g2c2`、`e_2_3:g2>g2c3`、`e_2_4:g2>g2c4`、`e_c_3:center>g3`、`e_3_0:g3>g3c0`、`e_3_1:g3>g3c1`、`e_3_2:g3>g3c2`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=23；crossCenterEdges=[；multiOwner=[；cardOverlaps=6（g0c3~g1c0,g0c4~g1c1,g1c3~g2c0,g1c4~g2c1,g2c3~g3c0,g2c4~g3c1）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `0d7c3351676dde1b0e90c3b2811fbe6f889ed382`
+- PATHS: 09-给674（我）用的库/概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/16_魂系/魂系_全链总图.canvas。
+- COUNTS: 23节点/22边；TYPES {text:23}。
+- NODE_IDS: `center`、`g0`、`g0c0`、`g0c1`、`g0c2`、`g0c3`、`g0c4`、`g1`、`g1c0`、`g1c1`、`g1c2`、`g1c3`、`g1c4`、`g2`、`g2c0`、`g2c1`、`g2c2`、`g2c3`、`g2c4`、`g3`、`g3c0`、`g3c1`、`g3c2`。
+- EDGE_MAP: `e_c_0:center>g0`、`e_0_0:g0>g0c0`、`e_0_1:g0>g0c1`、`e_0_2:g0>g0c2`、`e_0_3:g0>g0c3`、`e_0_4:g0>g0c4`、`e_c_1:center>g1`、`e_1_0:g1>g1c0`、`e_1_1:g1>g1c1`、`e_1_2:g1>g1c2`、`e_1_3:g1>g1c3`、`e_1_4:g1>g1c4`、`e_c_2:center>g2`、`e_2_0:g2>g2c0`、`e_2_1:g2>g2c1`、`e_2_2:g2>g2c2`、`e_2_3:g2>g2c3`、`e_2_4:g2>g2c4`、`e_c_3:center>g3`、`e_3_0:g3>g3c0`、`e_3_1:g3>g3c1`、`e_3_2:g3>g3c2`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=23；crossCenterEdges=[；multiOwner=[；cardOverlaps=6（g0c3~g1c0,g0c4~g1c1,g1c3~g2c0,g1c4~g2c1,g2c3~g3c0,g2c4~g3c1）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `90800b068a11a1a21beae29f2bdfa9607101a0b8`
+- PATHS: 09-给674（我）用的库/概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/17_洛夫克拉夫特/洛夫克拉夫特_全链总图.canvas。
+- COUNTS: 23节点/22边；TYPES {text:23}。
+- NODE_IDS: `center`、`g0`、`g0c0`、`g0c1`、`g0c2`、`g0c3`、`g0c4`、`g1`、`g1c0`、`g1c1`、`g1c2`、`g1c3`、`g1c4`、`g2`、`g2c0`、`g2c1`、`g2c2`、`g2c3`、`g2c4`、`g3`、`g3c0`、`g3c1`、`g3c2`。
+- EDGE_MAP: `e_c_0:center>g0`、`e_0_0:g0>g0c0`、`e_0_1:g0>g0c1`、`e_0_2:g0>g0c2`、`e_0_3:g0>g0c3`、`e_0_4:g0>g0c4`、`e_c_1:center>g1`、`e_1_0:g1>g1c0`、`e_1_1:g1>g1c1`、`e_1_2:g1>g1c2`、`e_1_3:g1>g1c3`、`e_1_4:g1>g1c4`、`e_c_2:center>g2`、`e_2_0:g2>g2c0`、`e_2_1:g2>g2c1`、`e_2_2:g2>g2c2`、`e_2_3:g2>g2c3`、`e_2_4:g2>g2c4`、`e_c_3:center>g3`、`e_3_0:g3>g3c0`、`e_3_1:g3>g3c1`、`e_3_2:g3>g3c2`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=23；crossCenterEdges=[；multiOwner=[；cardOverlaps=6（g0c3~g1c0,g0c4~g1c1,g1c3~g2c0,g1c4~g2c1,g2c3~g3c0,g2c4~g3c1）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `df0146cf5ccb51fdeb5b5c08e1b0d3cc4a28b2ff`
+- PATHS: 09-给674（我）用的库/概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/18_末世废土/末世废土_全链总图.canvas。
+- COUNTS: 23节点/22边；TYPES {text:23}。
+- NODE_IDS: `center`、`g0`、`g0c0`、`g0c1`、`g0c2`、`g0c3`、`g0c4`、`g1`、`g1c0`、`g1c1`、`g1c2`、`g1c3`、`g1c4`、`g2`、`g2c0`、`g2c1`、`g2c2`、`g2c3`、`g2c4`、`g3`、`g3c0`、`g3c1`、`g3c2`。
+- EDGE_MAP: `e_c_0:center>g0`、`e_0_0:g0>g0c0`、`e_0_1:g0>g0c1`、`e_0_2:g0>g0c2`、`e_0_3:g0>g0c3`、`e_0_4:g0>g0c4`、`e_c_1:center>g1`、`e_1_0:g1>g1c0`、`e_1_1:g1>g1c1`、`e_1_2:g1>g1c2`、`e_1_3:g1>g1c3`、`e_1_4:g1>g1c4`、`e_c_2:center>g2`、`e_2_0:g2>g2c0`、`e_2_1:g2>g2c1`、`e_2_2:g2>g2c2`、`e_2_3:g2>g2c3`、`e_2_4:g2>g2c4`、`e_c_3:center>g3`、`e_3_0:g3>g3c0`、`e_3_1:g3>g3c1`、`e_3_2:g3>g3c2`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=23；crossCenterEdges=[；multiOwner=[；cardOverlaps=6（g0c3~g1c0,g0c4~g1c1,g1c3~g2c0,g1c4~g2c1,g2c3~g3c0,g2c4~g3c1）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `32fb1998765d380ffc3024bb193344e60edd682c`
+- PATHS: 09-给674（我）用的库/概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/19_亡灵诅咒/亡灵诅咒_全链总图.canvas。
+- COUNTS: 23节点/22边；TYPES {text:23}。
+- NODE_IDS: `center`、`g0`、`g0c0`、`g0c1`、`g0c2`、`g0c3`、`g0c4`、`g1`、`g1c0`、`g1c1`、`g1c2`、`g1c3`、`g1c4`、`g2`、`g2c0`、`g2c1`、`g2c2`、`g2c3`、`g2c4`、`g3`、`g3c0`、`g3c1`、`g3c2`。
+- EDGE_MAP: `e_c_0:center>g0`、`e_0_0:g0>g0c0`、`e_0_1:g0>g0c1`、`e_0_2:g0>g0c2`、`e_0_3:g0>g0c3`、`e_0_4:g0>g0c4`、`e_c_1:center>g1`、`e_1_0:g1>g1c0`、`e_1_1:g1>g1c1`、`e_1_2:g1>g1c2`、`e_1_3:g1>g1c3`、`e_1_4:g1>g1c4`、`e_c_2:center>g2`、`e_2_0:g2>g2c0`、`e_2_1:g2>g2c1`、`e_2_2:g2>g2c2`、`e_2_3:g2>g2c3`、`e_2_4:g2>g2c4`、`e_c_3:center>g3`、`e_3_0:g3>g3c0`、`e_3_1:g3>g3c1`、`e_3_2:g3>g3c2`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=23；crossCenterEdges=[；multiOwner=[；cardOverlaps=6（g0c3~g1c0,g0c4~g1c1,g1c3~g2c0,g1c4~g2c1,g2c3~g3c0,g2c4~g3c1）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `f6b6570968f93754ff72277d9a895b0f30e5865a`
+- PATHS: 09-给674（我）用的库/概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/20_哥特奇幻/哥特奇幻_全链总图.canvas。
+- COUNTS: 23节点/22边；TYPES {text:23}。
+- NODE_IDS: `center`、`g0`、`g0c0`、`g0c1`、`g0c2`、`g0c3`、`g0c4`、`g1`、`g1c0`、`g1c1`、`g1c2`、`g1c3`、`g1c4`、`g2`、`g2c0`、`g2c1`、`g2c2`、`g2c3`、`g2c4`、`g3`、`g3c0`、`g3c1`、`g3c2`。
+- EDGE_MAP: `e_c_0:center>g0`、`e_0_0:g0>g0c0`、`e_0_1:g0>g0c1`、`e_0_2:g0>g0c2`、`e_0_3:g0>g0c3`、`e_0_4:g0>g0c4`、`e_c_1:center>g1`、`e_1_0:g1>g1c0`、`e_1_1:g1>g1c1`、`e_1_2:g1>g1c2`、`e_1_3:g1>g1c3`、`e_1_4:g1>g1c4`、`e_c_2:center>g2`、`e_2_0:g2>g2c0`、`e_2_1:g2>g2c1`、`e_2_2:g2>g2c2`、`e_2_3:g2>g2c3`、`e_2_4:g2>g2c4`、`e_c_3:center>g3`、`e_3_0:g3>g3c0`、`e_3_1:g3>g3c1`、`e_3_2:g3>g3c2`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=23；crossCenterEdges=[；multiOwner=[；cardOverlaps=6（g0c3~g1c0,g0c4~g1c1,g1c3~g2c0,g1c4~g2c1,g2c3~g3c0,g2c4~g3c1）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `e4e5733973341c68649357232dae4208a913060c`
+- PATHS: 09-给674（我）用的库/概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/_奇幻20风格全链横向挖总图.canvas。
+- COUNTS: 24节点/23边；TYPES {text:24}。
+- NODE_IDS: `center`、`g0`、`g0c0`、`g0c1`、`g0c2`、`g0c3`、`g0c4`、`g0c5`、`g1`、`g1c0`、`g1c1`、`g1c2`、`g1c3`、`g1c4`、`g1c5`、`g1c6`、`g2`、`g2c0`、`g2c1`、`g2c2`、`g2c3`、`g2c4`、`g2c5`、`g2c6`。
+- EDGE_MAP: `e_c_0:center>g0`、`e_0_0:g0>g0c0`、`e_0_1:g0>g0c1`、`e_0_2:g0>g0c2`、`e_0_3:g0>g0c3`、`e_0_4:g0>g0c4`、`e_0_5:g0>g0c5`、`e_c_1:center>g1`、`e_1_0:g1>g1c0`、`e_1_1:g1>g1c1`、`e_1_2:g1>g1c2`、`e_1_3:g1>g1c3`、`e_1_4:g1>g1c4`、`e_1_5:g1>g1c5`、`e_1_6:g1>g1c6`、`e_c_2:center>g2`、`e_2_0:g2>g2c0`、`e_2_1:g2>g2c1`、`e_2_2:g2>g2c2`、`e_2_3:g2>g2c3`、`e_2_4:g2>g2c4`、`e_2_5:g2>g2c5`、`e_2_6:g2>g2c6`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=24；crossCenterEdges=[；multiOwner=[；cardOverlaps=3（g0c3~g1c0,g0c4~g1c1,g0c5~g1c2）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `70462521ce6e718d91a93b0cc523eb2134a5766a`
+- PATHS: 09-给674（我）用的库/概念库/奇幻环境分类树_十元映射.canvas。
+- COUNTS: 32节点/33边；TYPES {text:32}。
+- NODE_IDS: `top_艺术`、`top_视觉艺术`、`top_概念设计`、`concept_角色设计`、`concept_生物设计`、`fantasy_精灵/森林`、`concept_道具/武器`、`env_城市/聚落`、`fantasy_矮人/地底`、`fantasy_亡灵/诅咒`、`concept_UI/UX设计`、`env_main`、`concept_关键帧/海报`、`env_幻想/异界`、`env_秘境/圣所`、`fantasy_深渊/混沌`、`fantasy_秘术/学院`、`0e5eec00e5c437c5`、`deep_concept`、`deep_env`、`deep_fantasy`、`deep_dark`、`deep_art`、`dark_洛夫克拉夫特`、`dark_末世废土`、`dark_魂系`、`dark_哥特奇幻`、`dark_血源诅咒`、`dark_main`、`fantasy_main`、`env_自然环境`、`env_废墟/遗迹`。
+- EDGE_MAP: `e_top_艺术_top_视觉艺术:top_艺术>top_视觉艺术`、`e_top_视觉艺术_top_概念设计:top_视觉艺术>top_概念设计`、`e_concept_0:top_概念设计>concept_角色设计`、`e_concept_1:top_概念设计>concept_生物设计`、`e_concept_2:top_概念设计>concept_道具/武器`、`e_concept_3:top_概念设计>concept_UI/UX设计`、`e_concept_4:top_概念设计>concept_关键帧/海报`、`e_to_env:top_视觉艺术>env_main`、`e_to_fantasy:env_main>fantasy_main`、`e_fantasy_1:fantasy_main>fantasy_精灵/森林`、`e_fantasy_2:fantasy_main>fantasy_矮人/地底`、`e_fantasy_3:fantasy_main>fantasy_亡灵/诅咒`、`e_fantasy_4:fantasy_main>fantasy_深渊/混沌`、`e_fantasy_5:fantasy_main>fantasy_秘术/学院`、`e_to_dark:fantasy_main>dark_main`、`e_dark_0:dark_main>dark_哥特奇幻`、`e_dark_1:dark_main>dark_血源诅咒`、`e_dark_2:dark_main>dark_魂系`、`e_dark_3:dark_main>dark_洛夫克拉夫特`、`e_dark_4:dark_main>dark_末世废土`、`cd0ad1a7a69f18a1:fantasy_main>0e5eec00e5c437c5`、`7df6f1e7625eb91d:env_幻想/异界>fantasy_main`、`e_fix_env_env_城市/聚落:env_main>env_城市/聚落`、`e_fix_env_env_main:env_main>env_main`、`e_fix_env_env_幻想/异界:env_main>env_幻想/异界`、`e_fix_env_env_秘境/圣所:env_main>env_秘境/圣所`、`e_fix_env_env_自然环境:env_main>env_自然环境`、`e_fix_env_env_废墟/遗迹:env_main>env_废墟/遗迹`、`e_deep_deep_art:top_艺术>deep_art`、`e_deep_deep_concept:top_概念设计>deep_concept`、`e_deep_deep_env:env_main>deep_env`、`e_deep_deep_fantasy:fantasy_main>deep_fantasy`、`e_deep_deep_dark:dark_main>deep_dark`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=32；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: fantasy_精灵/森林→奇幻_精灵森林.canvas；env_main→环境概念设计_五维分类.canvas；0e5eec00e5c437c5→奇幻_龙与魔法.canvas；fantasy_main→🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+<!-- CANVAS-V4-STRUCTURE-B07-END -->
