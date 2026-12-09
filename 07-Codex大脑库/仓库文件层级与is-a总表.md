@@ -2592,3 +2592,61 @@ archive_source:
 
 本批7/7唯一blob、14路径、42节点/35边；重复ID 0；悬空边 0。
 <!-- CANVAS-V4-BATCH-06A-30-END -->
+
+
+## Canvas V4 节点定位增量｜2026-12-09 R06-A31
+<!-- CANVAS-V4-BATCH-06A-31 -->
+冻结 Canvas 源树 `4a5c18e3a561cf1fc9ec9c811875b733bae75db1`；本批读取7/7个唯一blob，展开10条路径；同blob缓存复用，逐路径登记身份。原始Canvas只读。
+
+### `14-角色库/02_服装/现代服装库/08_第四大轮_第3组_86-90.canvas`
+- blob `a106c89d1a237a0aedb0349c022cb8f2c60da4fb`；6节点/5边；类型 text:6；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`item-86`、`item-87`、`item-88`、`item-89`、`item-90`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/现代服装库/08_第四大轮_第3组_86-90.canvas`
+- blob `a106c89d1a237a0aedb0349c022cb8f2c60da4fb`；6节点/5边；类型 text:6；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`item-86`、`item-87`、`item-88`、`item-89`、`item-90`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/02_服装/现代服装库/08_第四大轮_第4组_91-95.canvas`
+- blob `4854ac614ecedb3818f8e47f8ded6b5de8d004fb`；6节点/5边；类型 text:6；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`item-91`、`item-92`、`item-93`、`item-94`、`item-95`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/现代服装库/08_第四大轮_第4组_91-95.canvas`
+- blob `4854ac614ecedb3818f8e47f8ded6b5de8d004fb`；6节点/5边；类型 text:6；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`item-91`、`item-92`、`item-93`、`item-94`、`item-95`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/02_服装/现代服装库/08_第四大轮_第5组_96-98.canvas`
+- blob `e068755ccee5f6d19a02ee41f77e955608a801fb`；4节点/3边；类型 text:4；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`item-96`、`item-97`、`item-98`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/现代服装库/08_第四大轮_第5组_96-98.canvas`
+- blob `e068755ccee5f6d19a02ee41f77e955608a801fb`；4节点/3边；类型 text:4；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`item-96`、`item-97`、`item-98`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/04_发散引擎/发散引擎/十元发散引擎.canvas`
+- blob `cbaae4f50fb1dc073991cc396b6c1967fd674510`；51节点/89边；类型 text:51；重复ID 0；悬空边 0。
+- V4 IDs：`core`、`rule`、`input`、`lock_problem`、`find_variable`、`single_deep`、`horizontal`、`combine`、`verify`、`outputs`、`zx`、`nx`、`zn`、`x`、`n`、`x_parallel_z`、`xn`、`z`、`xz`、`nz`、`automation_protocol`、`runlog`、`assets`、`x_scope_pending_20260905`、`run_20260905_1632_xscope`、`nz_conflict_repair_20260905`、`run_20260905_1832_nzrepair`、`generator_contract_20260905`、`run_20260905_1933_generator_contract`、`x_protected_range_topology_20260905`、`run_20260905_2034_xprotected`、`xz_nz_false_same_layer_guard_20260905`、`run_20260905_2232_water_guard`、`x_strict_precondition_guard_20260906`、`run_20260906_0033_xstrictguard`、`generator_resolved_request_stability_20260906`、`run_20260906_0130_generator_provenance`、`xz_nz_same_layer_false_convergence_20260906`、`run_20260906_0233_water_same_layer_guard`、`zn_x_strict_cross_mechanism_20260906`、`run_20260906_0432_znx_schindler`、`xz_return_path_decrement_guard_20260906`、`generator_subject_joiner_normalization_20260906`、`run_20260906_0932_backlog_mirror`、`xz_complete_path_audit_guard_20260906`、`x_path_set_exhaustion_positive_20260906`、`run_20260906_1034_pathset_exhaustion`、`generator_malformed_connector_guard_20260906`、`xz_xiapi_complete_path_positive_20260906`、`x_false_exhaustion_tmi_guard_20260906`、`run_20260906_1431_pathset_controls`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/04_发散引擎/发散引擎/十元发散操作表_发散树_放射.canvas`
+- blob `ec92606efd73417ae4562d7e2edc96491aab825c`；12节点/10边；类型 text:12；重复ID 0；悬空边 0。
+- V4 IDs：`no0`、`no1`、`no2`、`no3`、`no4`、`no5`、`no6`、`no7`、`no8`、`no9`、`no10`、`no11`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/04_发散引擎/发散引擎/角色设计_拆解发散引擎_放射版.canvas`
+- blob `2bed084de580fb15aa565a07c992fb7418246c5d`；38节点/34边；类型 text:38；重复ID 0；悬空边 0。
+- V4 IDs：`n0`、`n1`、`n4`、`n7`、`n9`、`n10`、`n15`、`n18`、`n26`、`n33`、`n2`、`n3`、`n5`、`n6`、`dc1b5e57e3e5e8a0`、`n11`、`n16`、`n12`、`n17`、`n20`、`n21`、`n32`、`n31`、`n30`、`n29`、`n34`、`4f573d9ab0b72845`、`n24`、`n25`、`n27`、`n28`、`n23`、`n22`、`n19`、`43dcbe222b663ed6`、`n8`、`n13`、`n14`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/05_体态库/体态库Canvas.canvas`
+- blob `fc47f245cb4ec7df157e22ce3a884360e4594110`；22节点/0边；类型 group:4,file:14,text:4；重复ID 0；悬空边 0。
+- V4 IDs：`2b18f4c097274d7f`、`958387bd639c4240`、`da510c5b082b4076`、`20bb5423f1fd4e0e`、`ddf70b7d916b4596`、`f9e8e6bcb1454554`、`7da404da2a0b4294`、`43c0d930c6ce479c`、`ee703ce07a204eda`、`1b609d134ba94d06`、`0a921c0408de4854`、`3fe6e2b3b51e4eb4`、`b54d25c7383b45b7`、`a1e52fcf55e84158`、`d1be1b6f747543a9`、`26001ac34a3c4e36`、`c65de98c6d4e4661`、`66f2ce7f6ba44b21`、`85e59b56cddd4918`、`beab148556114350`、`98f2689e29d24032`、`2201224bd1794b2f`。
+- 工单号候选：无（非归属裁决）。
+
+本批7/7唯一blob、10路径、139节点/146边；重复ID 0；悬空边 0。
+<!-- CANVAS-V4-BATCH-06A-31-END -->
