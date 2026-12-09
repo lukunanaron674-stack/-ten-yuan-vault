@@ -2,7 +2,22 @@
 // Run: node issue-vision.mjs <issue-id|WORKSPACE> [tree|active|up|down|peers|same-depth|validate] [levels]
 import fs from "node:fs";
 import { fileURLToPath } from "node:url";
-import { resolve } from "node:path";
+import { resolve, dirname } from "node:path";
+
+// Internal aliases are labels inside a canonical Linear issue, never Linear IDs.
+export function parseIssueReference(raw, registry) {
+ const token=String(raw??"").trim().toUpperCase();
+ const m=token.match(/^(?:(\\d+)-)?(\\d+)(?:-([A-Z]+))?$/);
+ if(!m) return {status:"INVALID_REFERENCE",input:raw};
+ const nativeNumber=m[2], suffix=m[3]??"";
+ const nativeIssue="674-"+nativeNumber;
+ if(!suffix) return {status:"NATIVE_ISSUE",input:raw,nativeIssue};
+ const alias=nativeNumber+"-"+suffix;
+ const entries=registry?.internal_alias_registry?.entries??[];
+ const found=entries.find(x=>x.alias===alias && x.native_issue===nativeIssue);
+ if(!found) return {status:"UNKNOWN_ALIAS",input:raw,alias,nativeIssue};
+ return {status:"ALIAS_RESOLVED",input:raw,alias,nativeIssue,title:found.title,parent_alias:found.parent_alias??null,source:found.source};
+}
 const ACTIVE = new Set(["In Progress","Todo","Backlog","Triage","Blocked"]);
 const isActive = x => !!x && !x.archived_at && ACTIVE.has(x.status);
 const zLabel = x => x?.scale ? `Z≈${x.scale.Z}${x.scale.confidence==="low"?"?":""}` : "Z=待标";
@@ -57,8 +72,14 @@ export function renderTree(index,origin="WORKSPACE",maxDepth=Infinity,activeOnly
 }
 if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url)){
  const index=JSON.parse(fs.readFileSync(new URL("./工单视野索引.json",import.meta.url),"utf8"));
+ const registryPath=resolve(dirname(fileURLToPath(import.meta.url)),"../../../00-中枢索引/LINEAR_ISSUE_REGISTRY.json");
+ const registry=JSON.parse(fs.readFileSync(registryPath,"utf8"));
  const [origin="WORKSPACE",mode="tree",amount="3"]=process.argv.slice(2);
- const id=/^\d+$/.test(origin)?"674-"+origin:origin,n=Number(amount);
+ const ref=parseIssueReference(origin,registry);
+ if(ref.status==="UNKNOWN_ALIAS") throw Error("UNKNOWN_ALIAS: "+ref.alias+" (mother issue "+ref.nativeIssue+" exists; internal alias is not registered)");
+ if(ref.status==="INVALID_REFERENCE") throw Error("INVALID_REFERENCE: "+origin);
+ const id=ref.status==="ALIAS_RESOLVED"?ref.nativeIssue:(/^\d+$/.test(origin)?"674-"+origin:origin),n=Number(amount);
+ if(ref.status==="ALIAS_RESOLVED") console.error(JSON.stringify({alias:ref.alias,title:ref.title,nativeIssue:ref.nativeIssue,parentAlias:ref.parent_alias,note:"Internal alias resolved to its canonical Linear mother issue; no child issue is fabricated."}));
  if(!Number.isInteger(n)||n<0)throw Error("INVALID_LEVELS");
  if(mode==="tree"||mode==="active")console.log(renderTree(index,id,n,mode==="active"));
  else if(mode==="validate")console.log(JSON.stringify(validateVolumeCoverage(index),null,2));
