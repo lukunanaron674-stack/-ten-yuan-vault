@@ -55,6 +55,14 @@ function send(res, code, data) {
   res.end(body);
 }
 
+function isAllowedConversationOrigin(req) {
+  const origin = String(req.headers.origin || '').trim();
+  if (!origin) return true; // Local CLI / Node worker requests.
+  if (origin.startsWith('chrome-extension://')) return true;
+  return origin === 'http://127.0.0.1:' + PORT ||
+    origin === 'http://localhost:' + PORT;
+}
+
 function readBody(req) {
   return new Promise((resolve, reject) => {
     let raw = '';
@@ -235,6 +243,9 @@ const server = http.createServer(async (req, res) => {
     if (req.method === 'OPTIONS') return send(res, 200, { ok: true });
 
     const url = new URL(req.url, `http://${HOST}:${PORT}`);
+    if (url.pathname.startsWith('/conversations/') && !isAllowedConversationOrigin(req)) {
+      return send(res, 403, { ok: false, error: 'Untrusted conversation ledger origin' });
+    }
 
     if (req.method === 'GET' && (url.pathname === '/' || url.pathname === '/health')) {
       return send(res, 200, { ok: true, bridge: 'ten-yuan-f12-local-bridge', port: PORT });
