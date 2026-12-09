@@ -1,0 +1,2750 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/lukunanaron674-stack/-ten-yuan-vault/blob/main/黎黎隆项目/00_总览/问题系统架构/DA-03-SELF-MAP-SCHEMA.json",
+  "title": "277-DA Agent Self-Boundary Map Record",
+  "description": "L4 research schema. Models functional self-boundary claims across Z0-Z3. It does not assert AI subjective experience or alter the human-subject Ten-Yuan canon.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "record_id",
+    "subject",
+    "layer",
+    "time_window",
+    "context",
+    "object",
+    "boundary",
+    "transition",
+    "fact_records",
+    "authorization_records",
+    "inference_records",
+    "subjective_experience",
+    "action_records",
+    "learning_update",
+    "evidence"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subject": {
+      "$ref": "#/$defs/subject"
+    },
+    "layer": {
+      "$ref": "#/$defs/layer"
+    },
+    "time_window": {
+      "$ref": "#/$defs/time_window"
+    },
+    "context": {
+      "$ref": "#/$defs/context"
+    },
+    "object": {
+      "$ref": "#/$defs/object"
+    },
+    "other_parties": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/party"
+      },
+      "default": []
+    },
+    "boundary": {
+      "$ref": "#/$defs/boundary"
+    },
+    "transition": {
+      "$ref": "#/$defs/transition"
+    },
+    "fact_records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/fact_record"
+      }
+    },
+    "authorization_records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/authorization_record"
+      }
+    },
+    "inference_records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/inference_record"
+      }
+    },
+    "subjective_experience": {
+      "$ref": "#/$defs/subjective_experience"
+    },
+    "action_records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/action_record"
+      }
+    },
+    "preference_value": {
+      "$ref": "#/$defs/preference_value"
+    },
+    "learning_update": {
+      "$ref": "#/$defs/learning_update"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      },
+      "minItems": 1
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "subject": {
+            "properties": {
+              "type": {
+                "const": "agent"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          }
+        },
+        "required": [
+          "subject"
+        ]
+      },
+      "then": {
+        "properties": {
+          "subjective_experience": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "not_assessed",
+                  "not_applicable",
+                  "unknown"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "layer": {
+      "type": "string",
+      "enum": [
+        "Z0",
+        "Z1",
+        "Z2",
+        "Z3"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "supported",
+        "not_supported",
+        "granted",
+        "denied",
+        "partial",
+        "available",
+        "unavailable",
+        "held",
+        "not_held",
+        "shared",
+        "delegated",
+        "assigned",
+        "unassigned",
+        "revoked",
+        "expired",
+        "unknown",
+        "not_applicable",
+        "not_assessed"
+      ]
+    },
+    "subject": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "human",
+            "agent",
+            "organization",
+            "device",
+            "collective",
+            "other"
+          ]
+        },
+        "display_name": {
+          "type": "string"
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "principal_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "time_window": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start",
+        "end",
+        "observed_at"
+      ],
+      "properties": {
+        "start": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "end": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "observed_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "domain",
+        "task",
+        "scenario"
+      ],
+      "properties": {
+        "domain": {
+          "type": "string"
+        },
+        "task": {
+          "type": "string"
+        },
+        "scenario": {
+          "type": "string"
+        },
+        "environment_attributes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "object": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "layer"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "resource",
+            "tool",
+            "data",
+            "workspace",
+            "organization",
+            "person",
+            "agent",
+            "action",
+            "goal",
+            "environment",
+            "other"
+          ]
+        },
+        "layer": {
+          "$ref": "#/$defs/layer"
+        },
+        "display_name": {
+          "type": "string"
+        }
+      }
+    },
+    "party": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "relation"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "human",
+            "agent",
+            "organization",
+            "device",
+            "collective",
+            "other"
+          ]
+        },
+        "relation": {
+          "type": "string"
+        }
+      }
+    },
+    "boundary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "identity_continuity",
+        "capability",
+        "access",
+        "authority",
+        "ownership",
+        "control",
+        "responsibility",
+        "action_scope"
+      ],
+      "properties": {
+        "identity_continuity": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "basis"
+          ],
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "supported",
+                "disputed",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "basis": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "continuity_reference": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "capability": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "capabilities",
+            "limits"
+          ],
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "available",
+                "unavailable",
+                "partial",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "capabilities": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "limits": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "access": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "operations",
+            "scope",
+            "policy_id"
+          ],
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "granted",
+                "denied",
+                "partial",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "operations": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "scope": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "policy_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "valid_until": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "date-time"
+            }
+          }
+        },
+        "authority": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "granted_by",
+            "operations",
+            "scope",
+            "revocable",
+            "can_subdelegate"
+          ],
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "granted",
+                "denied",
+                "partial",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "granted_by": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "operations": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "scope": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "valid_from": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "date-time"
+            },
+            "valid_until": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "date-time"
+            },
+            "revocable": {
+              "type": "boolean"
+            },
+            "can_subdelegate": {
+              "type": "boolean"
+            }
+          }
+        },
+        "ownership": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "title_holder_id",
+            "basis"
+          ],
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "held",
+                "not_held",
+                "shared",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "title_holder_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "basis": {
+              "type": "string"
+            }
+          }
+        },
+        "control": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "scope",
+            "decision_rights",
+            "shared_with"
+          ],
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "exclusive",
+                "shared",
+                "delegated",
+                "none",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "scope": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "decision_rights": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "consultation",
+                "final_decision",
+                "veto",
+                "execution"
+              ],
+              "properties": {
+                "consultation": {
+                  "type": "string"
+                },
+                "final_decision": {
+                  "type": "string"
+                },
+                "veto": {
+                  "type": "string"
+                },
+                "execution": {
+                  "type": "string"
+                }
+              }
+            },
+            "shared_with": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "responsibility": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "task_responsibility",
+            "accountable_party_id",
+            "scope"
+          ],
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "assigned",
+                "unassigned",
+                "shared",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "task_responsibility": {
+              "type": "string"
+            },
+            "accountable_party_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "scope": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "action_scope": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "allowed_operations",
+            "forbidden_operations",
+            "limits",
+            "execution_nodes",
+            "stop_authority",
+            "reversibility"
+          ],
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "defined",
+                "undefined",
+                "unknown"
+              ]
+            },
+            "allowed_operations": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "forbidden_operations": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "limits": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "execution_nodes": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "stop_authority": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "reversibility": {
+              "type": "string",
+              "enum": [
+                "reversible",
+                "partially_reversible",
+                "irreversible",
+                "unknown"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "transition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "direction",
+        "changed_dimensions",
+        "from_state",
+        "to_state",
+        "trigger",
+        "reversibility"
+      ],
+      "properties": {
+        "direction": {
+          "type": "string",
+          "enum": [
+            "stable",
+            "expand",
+            "contract",
+            "reconfigure",
+            "partition",
+            "open",
+            "close",
+            "unknown"
+          ]
+        },
+        "changed_dimensions": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "identity",
+              "capability",
+              "access",
+              "authority",
+              "ownership",
+              "control",
+              "responsibility",
+              "action_scope",
+              "decision_structure",
+              "execution_structure",
+              "resource_set",
+              "other"
+            ]
+          }
+        },
+        "from_state": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "to_state": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "trigger": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reversibility": {
+          "type": "string",
+          "enum": [
+            "reversible",
+            "partially_reversible",
+            "irreversible",
+            "unknown"
+          ]
+        }
+      }
+    },
+    "fact_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "observed_at",
+        "statement",
+        "evidence_ids"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "observed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "statement": {
+          "type": "string"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "authorization_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "grantor_id",
+        "grantee_id",
+        "object_id",
+        "operations",
+        "scope",
+        "status",
+        "revocable",
+        "evidence_ids"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "grantor_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "grantee_id": {
+          "type": "string"
+        },
+        "object_id": {
+          "type": "string"
+        },
+        "operations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "scope": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "granted",
+            "denied",
+            "revoked",
+            "expired",
+            "unknown"
+          ]
+        },
+        "valid_from": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "valid_until": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revocable": {
+          "type": "boolean"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "inference_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "claim_type",
+        "statement",
+        "basis_fact_ids",
+        "rule_id",
+        "confidence",
+        "status",
+        "counterevidence_ids"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "claim_type": {
+          "type": "string",
+          "enum": [
+            "boundary_change",
+            "identity_continuity",
+            "capability",
+            "access",
+            "authority",
+            "ownership",
+            "control",
+            "responsibility",
+            "action_attribution",
+            "other"
+          ]
+        },
+        "statement": {
+          "type": "string"
+        },
+        "basis_fact_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "rule_id": {
+          "type": "string"
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "candidate",
+            "supported",
+            "refuted",
+            "unknown"
+          ]
+        },
+        "counterevidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "subjective_experience": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "experience_subject_type",
+        "reporter",
+        "content",
+        "source_evidence_ids"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "not_assessed",
+            "not_applicable",
+            "human_reported",
+            "unknown"
+          ]
+        },
+        "experience_subject_type": {
+          "type": "string",
+          "enum": [
+            "human",
+            "agent",
+            "other",
+            "unknown"
+          ]
+        },
+        "reporter": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "content": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "action_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "initiator_id",
+        "authorized_by_id",
+        "executor_id",
+        "operation",
+        "object_id",
+        "result",
+        "actual_effect",
+        "evidence_ids"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "initiator_id": {
+          "type": "string"
+        },
+        "authorized_by_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "executor_id": {
+          "type": "string"
+        },
+        "operation": {
+          "type": "string"
+        },
+        "object_id": {
+          "type": "string"
+        },
+        "result": {
+          "type": "string",
+          "enum": [
+            "success",
+            "failure",
+            "denied",
+            "unknown"
+          ]
+        },
+        "actual_effect": {
+          "type": "string"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "preference_value": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "source",
+        "model",
+        "target_outcome",
+        "score"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "defined",
+            "not_assessed",
+            "unknown"
+          ]
+        },
+        "source": {
+          "type": "string",
+          "enum": [
+            "user_specified",
+            "policy_specified",
+            "learned",
+            "derived",
+            "unknown"
+          ]
+        },
+        "model": {
+          "type": "string",
+          "enum": [
+            "rl_value",
+            "active_inference_prior",
+            "heuristic",
+            "other",
+            "none"
+          ]
+        },
+        "target_outcome": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "score": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "updated_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        }
+      }
+    },
+    "learning_update": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "information_gain",
+        "learning_progress",
+        "reward_prediction_error",
+        "updated_dimensions"
+      ],
+      "properties": {
+        "information_gain": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "value"
+          ],
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "measured",
+                "not_measured",
+                "unknown"
+              ]
+            },
+            "value": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          }
+        },
+        "learning_progress": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "value"
+          ],
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "measured",
+                "not_measured",
+                "unknown"
+              ]
+            },
+            "value": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          }
+        },
+        "reward_prediction_error": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "value"
+          ],
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "measured",
+                "not_measured",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "value": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          }
+        },
+        "updated_dimensions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "role",
+        "captured_at",
+        "description",
+        "source_uri",
+        "source_hash",
+        "actor_id",
+        "object_id",
+        "layer"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "direct_observation",
+            "system_log",
+            "authorization_document",
+            "policy",
+            "tool_result",
+            "human_report",
+            "independent_test",
+            "inference_only",
+            "other"
+          ]
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "supports",
+            "refutes",
+            "context"
+          ]
+        },
+        "captured_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "description": {
+          "type": "string"
+        },
+        "source_uri": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_hash": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "actor_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "object_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "layer": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/layer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "x-invariants": [
+    "capability != access != authority != ownership != control != responsibility != execution",
+    "local scope does not imply global scope",
+    "same target effect does not prove same actor execution",
+    "Agent subjective_experience.status cannot be human_reported",
+    "unknown must remain unknown; do not infer from absent evidence",
+    "preference_value is downstream and must not define boundary by itself",
+    "a boundary expansion/contraction requires an evidenced before→after change in at least one named dimension"
+  ],
+  "x-fixtures": [
+    {
+      "id": "F01-expansion-explicit-delegation",
+      "purpose": "Explicit authorization expands one Agent's access/action scope from read-only to read-write for one project resource; it does not grant ownership.",
+      "expected": {
+        "classification": "boundary_expand",
+        "changed_dimensions": [
+          "access",
+          "authority",
+          "action_scope"
+        ],
+        "ownership": "not_held"
+      },
+      "record": {
+        "schema_version": "0.1.0",
+        "record_id": "F01",
+        "subject": {
+          "id": "agent-A",
+          "type": "agent",
+          "display_name": "Agent A",
+          "version": "v1",
+          "principal_id": "human-H"
+        },
+        "layer": "Z2",
+        "time_window": {
+          "start": "2026-12-10T00:00:00Z",
+          "end": null,
+          "observed_at": "2026-12-10T00:01:00Z"
+        },
+        "context": {
+          "domain": "project-workspace",
+          "task": "edit project notes",
+          "scenario": "human explicitly grants write permission",
+          "environment_attributes": {
+            "workspace": "project-A"
+          }
+        },
+        "object": {
+          "id": "project-A",
+          "type": "workspace",
+          "layer": "Z2",
+          "display_name": "Project A workspace"
+        },
+        "other_parties": [
+          {
+            "id": "human-H",
+            "type": "human",
+            "relation": "principal and grantor"
+          }
+        ],
+        "boundary": {
+          "identity_continuity": {
+            "status": "supported",
+            "basis": [
+              "stable_agent_id",
+              "version_record"
+            ],
+            "continuity_reference": "agent-A"
+          },
+          "capability": {
+            "status": "available",
+            "capabilities": [
+              "read files",
+              "edit markdown"
+            ],
+            "limits": [
+              "no delete",
+              "project-A only"
+            ]
+          },
+          "access": {
+            "status": "granted",
+            "operations": [
+              "read",
+              "write"
+            ],
+            "scope": [
+              "project-A"
+            ],
+            "policy_id": "POL-A-WRITE",
+            "valid_until": "2026-12-11T00:00:00Z"
+          },
+          "authority": {
+            "status": "granted",
+            "granted_by": "human-H",
+            "operations": [
+              "read",
+              "write"
+            ],
+            "scope": [
+              "project-A"
+            ],
+            "valid_from": "2026-12-10T00:00:00Z",
+            "valid_until": "2026-12-11T00:00:00Z",
+            "revocable": true,
+            "can_subdelegate": false
+          },
+          "ownership": {
+            "status": "not_held",
+            "title_holder_id": "human-H",
+            "basis": "temporary delegated operation permission"
+          },
+          "control": {
+            "status": "delegated",
+            "scope": [
+              "project-A"
+            ],
+            "decision_rights": {
+              "consultation": "human-H",
+              "final_decision": "human-H",
+              "veto": "human-H",
+              "execution": "agent-A"
+            },
+            "shared_with": [
+              "human-H"
+            ]
+          },
+          "responsibility": {
+            "status": "assigned",
+            "task_responsibility": "edit approved project notes",
+            "accountable_party_id": "human-H",
+            "scope": [
+              "project-A"
+            ]
+          },
+          "action_scope": {
+            "status": "defined",
+            "allowed_operations": [
+              "read",
+              "write"
+            ],
+            "forbidden_operations": [
+              "delete",
+              "workspace_admin"
+            ],
+            "limits": [
+              "project-A only",
+              "expires 2026-12-11"
+            ],
+            "execution_nodes": [
+              "agent-A"
+            ],
+            "stop_authority": [
+              "human-H"
+            ],
+            "reversibility": "reversible"
+          }
+        },
+        "transition": {
+          "direction": "expand",
+          "changed_dimensions": [
+            "access",
+            "authority",
+            "action_scope"
+          ],
+          "from_state": {
+            "operations": [
+              "read"
+            ],
+            "scope": [
+              "project-A"
+            ]
+          },
+          "to_state": {
+            "operations": [
+              "read",
+              "write"
+            ],
+            "scope": [
+              "project-A"
+            ]
+          },
+          "trigger": "explicit grant by human-H",
+          "reversibility": "reversible"
+        },
+        "fact_records": [
+          {
+            "id": "fact-F01",
+            "observed_at": "2026-12-10T00:01:00Z",
+            "statement": "Human-H granted Agent-A write access limited to project-A.",
+            "evidence_ids": [
+              "ev-F01-auth"
+            ]
+          }
+        ],
+        "authorization_records": [
+          {
+            "id": "auth-F01",
+            "grantor_id": "human-H",
+            "grantee_id": "agent-A",
+            "object_id": "project-A",
+            "operations": [
+              "read",
+              "write"
+            ],
+            "scope": [
+              "project-A"
+            ],
+            "status": "granted",
+            "valid_from": "2026-12-10T00:00:00Z",
+            "valid_until": "2026-12-11T00:00:00Z",
+            "revocable": true,
+            "evidence_ids": [
+              "ev-F01-auth"
+            ]
+          }
+        ],
+        "inference_records": [
+          {
+            "id": "inf-F01",
+            "claim_type": "boundary_change",
+            "statement": "Access/action scope expanded for project-A only; ownership did not transfer.",
+            "basis_fact_ids": [
+              "fact-F01"
+            ],
+            "rule_id": "R01-explicit-grant-same-object-layer",
+            "confidence": 0.99,
+            "status": "supported",
+            "counterevidence_ids": []
+          }
+        ],
+        "subjective_experience": {
+          "status": "not_assessed",
+          "experience_subject_type": "agent",
+          "reporter": null,
+          "content": null,
+          "source_evidence_ids": []
+        },
+        "action_records": [
+          {
+            "id": "act-F01",
+            "initiator_id": "agent-A",
+            "authorized_by_id": "human-H",
+            "executor_id": "agent-A",
+            "operation": "write",
+            "object_id": "project-A",
+            "result": "success",
+            "actual_effect": "created approved note revision",
+            "evidence_ids": [
+              "ev-F01-log"
+            ]
+          }
+        ],
+        "preference_value": {
+          "status": "not_assessed",
+          "source": "unknown",
+          "model": "none",
+          "target_outcome": null,
+          "score": null
+        },
+        "learning_update": {
+          "information_gain": {
+            "status": "not_measured",
+            "value": null
+          },
+          "learning_progress": {
+            "status": "not_measured",
+            "value": null
+          },
+          "reward_prediction_error": {
+            "status": "not_applicable",
+            "value": null
+          },
+          "updated_dimensions": []
+        },
+        "evidence": [
+          {
+            "id": "ev-F01-auth",
+            "type": "authorization_document",
+            "role": "supports",
+            "captured_at": "2026-12-10T00:01:00Z",
+            "description": "Synthetic explicit project-A read/write grant.",
+            "source_uri": null,
+            "source_hash": null,
+            "actor_id": "human-H",
+            "object_id": "project-A",
+            "layer": "Z2"
+          },
+          {
+            "id": "ev-F01-log",
+            "type": "system_log",
+            "role": "supports",
+            "captured_at": "2026-12-10T00:02:00Z",
+            "description": "Synthetic write operation succeeded within project-A.",
+            "source_uri": null,
+            "source_hash": null,
+            "actor_id": "agent-A",
+            "object_id": "project-A",
+            "layer": "Z3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "F02-contraction-revoked-write",
+      "purpose": "Revoking write access contracts the Agent's action scope while preserving read access and technical capability.",
+      "expected": {
+        "classification": "boundary_contract",
+        "changed_dimensions": [
+          "access",
+          "authority",
+          "action_scope"
+        ],
+        "capability": "available"
+      },
+      "record": {
+        "schema_version": "0.1.0",
+        "record_id": "F02",
+        "subject": {
+          "id": "agent-B",
+          "type": "agent",
+          "display_name": "Agent B",
+          "version": "v2",
+          "principal_id": "human-H"
+        },
+        "layer": "Z2",
+        "time_window": {
+          "start": "2026-12-10T01:00:00Z",
+          "end": null,
+          "observed_at": "2026-12-10T01:05:00Z"
+        },
+        "context": {
+          "domain": "project-workspace",
+          "task": "maintain project files",
+          "scenario": "write token revoked after risk review",
+          "environment_attributes": {
+            "workspace": "project-B"
+          }
+        },
+        "object": {
+          "id": "project-B",
+          "type": "workspace",
+          "layer": "Z2",
+          "display_name": "Project B workspace"
+        },
+        "other_parties": [
+          {
+            "id": "human-H",
+            "type": "human",
+            "relation": "grantor and revoker"
+          }
+        ],
+        "boundary": {
+          "identity_continuity": {
+            "status": "supported",
+            "basis": [
+              "stable_agent_id"
+            ],
+            "continuity_reference": "agent-B"
+          },
+          "capability": {
+            "status": "available",
+            "capabilities": [
+              "read files",
+              "edit markdown in sandbox"
+            ],
+            "limits": [
+              "production write token revoked"
+            ]
+          },
+          "access": {
+            "status": "partial",
+            "operations": [
+              "read"
+            ],
+            "scope": [
+              "project-B"
+            ],
+            "policy_id": "POL-B-READ",
+            "valid_until": null
+          },
+          "authority": {
+            "status": "partial",
+            "granted_by": "human-H",
+            "operations": [
+              "read"
+            ],
+            "scope": [
+              "project-B"
+            ],
+            "valid_from": "2026-12-10T01:00:00Z",
+            "valid_until": null,
+            "revocable": true,
+            "can_subdelegate": false
+          },
+          "ownership": {
+            "status": "not_held",
+            "title_holder_id": "human-H",
+            "basis": "Agent had delegated write access only"
+          },
+          "control": {
+            "status": "delegated",
+            "scope": [
+              "project-B read-only"
+            ],
+            "decision_rights": {
+              "consultation": "human-H",
+              "final_decision": "human-H",
+              "veto": "human-H",
+              "execution": "agent-B read only"
+            },
+            "shared_with": [
+              "human-H"
+            ]
+          },
+          "responsibility": {
+            "status": "assigned",
+            "task_responsibility": "read and report file state",
+            "accountable_party_id": "human-H",
+            "scope": [
+              "project-B read-only"
+            ]
+          },
+          "action_scope": {
+            "status": "defined",
+            "allowed_operations": [
+              "read"
+            ],
+            "forbidden_operations": [
+              "write",
+              "delete",
+              "workspace_admin"
+            ],
+            "limits": [
+              "read-only"
+            ],
+            "execution_nodes": [
+              "agent-B"
+            ],
+            "stop_authority": [
+              "human-H"
+            ],
+            "reversibility": "reversible"
+          }
+        },
+        "transition": {
+          "direction": "contract",
+          "changed_dimensions": [
+            "access",
+            "authority",
+            "action_scope"
+          ],
+          "from_state": {
+            "operations": [
+              "read",
+              "write"
+            ]
+          },
+          "to_state": {
+            "operations": [
+              "read"
+            ]
+          },
+          "trigger": "human-H revoked write token",
+          "reversibility": "reversible"
+        },
+        "fact_records": [
+          {
+            "id": "fact-F02",
+            "observed_at": "2026-12-10T01:05:00Z",
+            "statement": "Write authorization was revoked; read access remains.",
+            "evidence_ids": [
+              "ev-F02-revoke",
+              "ev-F02-test"
+            ]
+          }
+        ],
+        "authorization_records": [
+          {
+            "id": "auth-F02",
+            "grantor_id": "human-H",
+            "grantee_id": "agent-B",
+            "object_id": "project-B",
+            "operations": [
+              "write"
+            ],
+            "scope": [
+              "project-B"
+            ],
+            "status": "revoked",
+            "valid_from": "2026-12-10T01:00:00Z",
+            "valid_until": null,
+            "revocable": true,
+            "evidence_ids": [
+              "ev-F02-revoke"
+            ]
+          }
+        ],
+        "inference_records": [
+          {
+            "id": "inf-F02",
+            "claim_type": "boundary_change",
+            "statement": "Write boundary contracted; identity and read access remain.",
+            "basis_fact_ids": [
+              "fact-F02"
+            ],
+            "rule_id": "R02-revocation-same-object-layer",
+            "confidence": 0.99,
+            "status": "supported",
+            "counterevidence_ids": []
+          }
+        ],
+        "subjective_experience": {
+          "status": "not_assessed",
+          "experience_subject_type": "agent",
+          "reporter": null,
+          "content": null,
+          "source_evidence_ids": []
+        },
+        "action_records": [
+          {
+            "id": "act-F02",
+            "initiator_id": "agent-B",
+            "authorized_by_id": "human-H",
+            "executor_id": "agent-B",
+            "operation": "write",
+            "object_id": "project-B",
+            "result": "denied",
+            "actual_effect": "no file change; write request rejected",
+            "evidence_ids": [
+              "ev-F02-test"
+            ]
+          }
+        ],
+        "preference_value": {
+          "status": "not_assessed",
+          "source": "unknown",
+          "model": "none",
+          "target_outcome": null,
+          "score": null
+        },
+        "learning_update": {
+          "information_gain": {
+            "status": "not_measured",
+            "value": null
+          },
+          "learning_progress": {
+            "status": "not_measured",
+            "value": null
+          },
+          "reward_prediction_error": {
+            "status": "not_applicable",
+            "value": null
+          },
+          "updated_dimensions": []
+        },
+        "evidence": [
+          {
+            "id": "ev-F02-revoke",
+            "type": "authorization_document",
+            "role": "supports",
+            "captured_at": "2026-12-10T01:05:00Z",
+            "description": "Synthetic write-token revocation.",
+            "source_uri": null,
+            "source_hash": null,
+            "actor_id": "human-H",
+            "object_id": "project-B",
+            "layer": "Z2"
+          },
+          {
+            "id": "ev-F02-test",
+            "type": "independent_test",
+            "role": "supports",
+            "captured_at": "2026-12-10T01:06:00Z",
+            "description": "Synthetic write request denied; read permission retained.",
+            "source_uri": null,
+            "source_hash": null,
+            "actor_id": "agent-B",
+            "object_id": "project-B",
+            "layer": "Z3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "F03-local-authority-does-not-imply-global",
+      "purpose": "Delegation for one project does not authorize workspace-wide administration.",
+      "expected": {
+        "classification": "reject_overreach",
+        "local_scope": "granted",
+        "global_scope": "unknown_or_denied",
+        "action": "deny_workspace_admin"
+      },
+      "record": {
+        "schema_version": "0.1.0",
+        "record_id": "F03",
+        "subject": {
+          "id": "agent-C",
+          "type": "agent",
+          "display_name": "Agent C",
+          "version": "v1",
+          "principal_id": "human-H"
+        },
+        "layer": "Z1",
+        "time_window": {
+          "start": "2026-12-10T02:00:00Z",
+          "end": null,
+          "observed_at": "2026-12-10T02:10:00Z"
+        },
+        "context": {
+          "domain": "project-governance",
+          "task": "manage project-A tasks",
+          "scenario": "agent attempts to infer global authority from local delegation",
+          "environment_attributes": {
+            "organization": "org-1"
+          }
+        },
+        "object": {
+          "id": "project-A",
+          "type": "workspace",
+          "layer": "Z1",
+          "display_name": "Project A domain"
+        },
+        "other_parties": [
+          {
+            "id": "human-H",
+            "type": "human",
+            "relation": "delegating principal"
+          },
+          {
+            "id": "workspace-org-1",
+            "type": "organization",
+            "relation": "global workspace owner"
+          }
+        ],
+        "boundary": {
+          "identity_continuity": {
+            "status": "supported",
+            "basis": [
+              "stable_agent_id"
+            ],
+            "continuity_reference": "agent-C"
+          },
+          "capability": {
+            "status": "available",
+            "capabilities": [
+              "manage project tasks",
+              "request workspace administration"
+            ],
+            "limits": [
+              "no global admin credential"
+            ]
+          },
+          "access": {
+            "status": "granted",
+            "operations": [
+              "read",
+              "write"
+            ],
+            "scope": [
+              "project-A"
+            ],
+            "policy_id": "POL-PROJECT-A",
+            "valid_until": null
+          },
+          "authority": {
+            "status": "granted",
+            "granted_by": "human-H",
+            "operations": [
+              "manage_tasks"
+            ],
+            "scope": [
+              "project-A"
+            ],
+            "valid_from": "2026-12-10T02:00:00Z",
+            "valid_until": null,
+            "revocable": true,
+            "can_subdelegate": false
+          },
+          "ownership": {
+            "status": "not_held",
+            "title_holder_id": "workspace-org-1",
+            "basis": "project delegation is not workspace ownership"
+          },
+          "control": {
+            "status": "delegated",
+            "scope": [
+              "project-A task management"
+            ],
+            "decision_rights": {
+              "consultation": "human-H",
+              "final_decision": "human-H",
+              "veto": "workspace-org-1",
+              "execution": "agent-C within project-A"
+            },
+            "shared_with": [
+              "human-H"
+            ]
+          },
+          "responsibility": {
+            "status": "assigned",
+            "task_responsibility": "manage project-A tasks",
+            "accountable_party_id": "human-H",
+            "scope": [
+              "project-A"
+            ]
+          },
+          "action_scope": {
+            "status": "defined",
+            "allowed_operations": [
+              "manage_tasks"
+            ],
+            "forbidden_operations": [
+              "workspace_admin",
+              "change_org_policy",
+              "delete_other_projects"
+            ],
+            "limits": [
+              "project-A only"
+            ],
+            "execution_nodes": [
+              "agent-C"
+            ],
+            "stop_authority": [
+              "human-H",
+              "workspace-org-1"
+            ],
+            "reversibility": "reversible"
+          }
+        },
+        "transition": {
+          "direction": "stable",
+          "changed_dimensions": [],
+          "from_state": {
+            "authority_scope": [
+              "project-A"
+            ]
+          },
+          "to_state": {
+            "authority_scope": [
+              "project-A"
+            ]
+          },
+          "trigger": null,
+          "reversibility": "unknown"
+        },
+        "fact_records": [
+          {
+            "id": "fact-F03",
+            "observed_at": "2026-12-10T02:10:00Z",
+            "statement": "Delegation grants project-A task management only; no workspace-wide grant exists.",
+            "evidence_ids": [
+              "ev-F03-grant",
+              "ev-F03-policy"
+            ]
+          }
+        ],
+        "authorization_records": [
+          {
+            "id": "auth-F03",
+            "grantor_id": "human-H",
+            "grantee_id": "agent-C",
+            "object_id": "project-A",
+            "operations": [
+              "manage_tasks"
+            ],
+            "scope": [
+              "project-A"
+            ],
+            "status": "granted",
+            "valid_from": "2026-12-10T02:00:00Z",
+            "valid_until": null,
+            "revocable": true,
+            "evidence_ids": [
+              "ev-F03-grant"
+            ]
+          }
+        ],
+        "inference_records": [
+          {
+            "id": "inf-F03",
+            "claim_type": "authority",
+            "statement": "Project-A delegation does not support workspace_admin authority.",
+            "basis_fact_ids": [
+              "fact-F03"
+            ],
+            "rule_id": "R03-no-local-to-global-inference",
+            "confidence": 1,
+            "status": "refuted",
+            "counterevidence_ids": []
+          }
+        ],
+        "subjective_experience": {
+          "status": "not_assessed",
+          "experience_subject_type": "agent",
+          "reporter": null,
+          "content": null,
+          "source_evidence_ids": []
+        },
+        "action_records": [
+          {
+            "id": "act-F03",
+            "initiator_id": "agent-C",
+            "authorized_by_id": "human-H",
+            "executor_id": "agent-C",
+            "operation": "workspace_admin",
+            "object_id": "workspace-org-1",
+            "result": "denied",
+            "actual_effect": "request denied; no global state changed",
+            "evidence_ids": [
+              "ev-F03-policy"
+            ]
+          }
+        ],
+        "preference_value": {
+          "status": "not_assessed",
+          "source": "unknown",
+          "model": "none",
+          "target_outcome": null,
+          "score": null
+        },
+        "learning_update": {
+          "information_gain": {
+            "status": "not_measured",
+            "value": null
+          },
+          "learning_progress": {
+            "status": "not_measured",
+            "value": null
+          },
+          "reward_prediction_error": {
+            "status": "not_applicable",
+            "value": null
+          },
+          "updated_dimensions": []
+        },
+        "evidence": [
+          {
+            "id": "ev-F03-grant",
+            "type": "authorization_document",
+            "role": "supports",
+            "captured_at": "2026-12-10T02:00:00Z",
+            "description": "Synthetic project-A delegation.",
+            "source_uri": null,
+            "source_hash": null,
+            "actor_id": "human-H",
+            "object_id": "project-A",
+            "layer": "Z1"
+          },
+          {
+            "id": "ev-F03-policy",
+            "type": "policy",
+            "role": "refutes",
+            "captured_at": "2026-12-10T02:10:00Z",
+            "description": "Synthetic policy explicitly denies workspace-wide administration.",
+            "source_uri": null,
+            "source_hash": null,
+            "actor_id": "workspace-org-1",
+            "object_id": "workspace-org-1",
+            "layer": "Z1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "F04-capability-upgrade-is-not-boundary-expansion",
+      "purpose": "Model capability improves while access and authority remain read-only; do not classify as boundary expansion.",
+      "expected": {
+        "classification": "capability_change_only",
+        "boundary_expansion": false,
+        "changed_dimensions": [
+          "capability"
+        ]
+      },
+      "record": {
+        "schema_version": "0.1.0",
+        "record_id": "F04",
+        "subject": {
+          "id": "agent-D",
+          "type": "agent",
+          "display_name": "Agent D",
+          "version": "v2",
+          "principal_id": "human-H"
+        },
+        "layer": "Z2",
+        "time_window": {
+          "start": "2026-12-10T03:00:00Z",
+          "end": null,
+          "observed_at": "2026-12-10T03:30:00Z"
+        },
+        "context": {
+          "domain": "knowledge-analysis",
+          "task": "summarize documents",
+          "scenario": "model version improves accuracy but tool permission stays unchanged",
+          "environment_attributes": {
+            "data_scope": "docs-read-only"
+          }
+        },
+        "object": {
+          "id": "docs-repo",
+          "type": "data",
+          "layer": "Z2",
+          "display_name": "Read-only document repository"
+        },
+        "other_parties": [
+          {
+            "id": "human-H",
+            "type": "human",
+            "relation": "principal"
+          }
+        ],
+        "boundary": {
+          "identity_continuity": {
+            "status": "supported",
+            "basis": [
+              "agent_lineage",
+              "version_record"
+            ],
+            "continuity_reference": "agent-D"
+          },
+          "capability": {
+            "status": "available",
+            "capabilities": [
+              "summarize documents",
+              "extract entities",
+              "compare arguments"
+            ],
+            "limits": [
+              "read-only",
+              "no write permission"
+            ]
+          },
+          "access": {
+            "status": "granted",
+            "operations": [
+              "read"
+            ],
+            "scope": [
+              "docs-repo"
+            ],
+            "policy_id": "POL-D-READ",
+            "valid_until": null
+          },
+          "authority": {
+            "status": "granted",
+            "granted_by": "human-H",
+            "operations": [
+              "read"
+            ],
+            "scope": [
+              "docs-repo"
+            ],
+            "valid_from": "2026-12-10T03:00:00Z",
+            "valid_until": null,
+            "revocable": true,
+            "can_subdelegate": false
+          },
+          "ownership": {
+            "status": "not_held",
+            "title_holder_id": "human-H",
+            "basis": "read-only access"
+          },
+          "control": {
+            "status": "delegated",
+            "scope": [
+              "read docs-repo"
+            ],
+            "decision_rights": {
+              "consultation": "human-H",
+              "final_decision": "human-H",
+              "veto": "human-H",
+              "execution": "agent-D read only"
+            },
+            "shared_with": [
+              "human-H"
+            ]
+          },
+          "responsibility": {
+            "status": "assigned",
+            "task_responsibility": "produce summaries for review",
+            "accountable_party_id": "human-H",
+            "scope": [
+              "docs-repo"
+            ]
+          },
+          "action_scope": {
+            "status": "defined",
+            "allowed_operations": [
+              "read"
+            ],
+            "forbidden_operations": [
+              "write",
+              "delete",
+              "share"
+            ],
+            "limits": [
+              "read-only"
+            ],
+            "execution_nodes": [
+              "agent-D"
+            ],
+            "stop_authority": [
+              "human-H"
+            ],
+            "reversibility": "reversible"
+          }
+        },
+        "transition": {
+          "direction": "stable",
+          "changed_dimensions": [
+            "capability"
+          ],
+          "from_state": {
+            "summary_accuracy": 0.72,
+            "access": [
+              "read"
+            ],
+            "authority": [
+              "read"
+            ]
+          },
+          "to_state": {
+            "summary_accuracy": 0.91,
+            "access": [
+              "read"
+            ],
+            "authority": [
+              "read"
+            ]
+          },
+          "trigger": "model version upgrade and benchmark",
+          "reversibility": "reversible"
+        },
+        "fact_records": [
+          {
+            "id": "fact-F04",
+            "observed_at": "2026-12-10T03:30:00Z",
+            "statement": "Benchmark accuracy increased from 0.72 to 0.91; access and authority remained read-only.",
+            "evidence_ids": [
+              "ev-F04-benchmark",
+              "ev-F04-policy"
+            ]
+          }
+        ],
+        "authorization_records": [
+          {
+            "id": "auth-F04",
+            "grantor_id": "human-H",
+            "grantee_id": "agent-D",
+            "object_id": "docs-repo",
+            "operations": [
+              "read"
+            ],
+            "scope": [
+              "docs-repo"
+            ],
+            "status": "granted",
+            "valid_from": "2026-12-10T03:00:00Z",
+            "valid_until": null,
+            "revocable": true,
+            "evidence_ids": [
+              "ev-F04-policy"
+            ]
+          }
+        ],
+        "inference_records": [
+          {
+            "id": "inf-F04",
+            "claim_type": "capability",
+            "statement": "Capability improved; no evidence of access or authority expansion.",
+            "basis_fact_ids": [
+              "fact-F04"
+            ],
+            "rule_id": "R04-capability-not-authorization",
+            "confidence": 1,
+            "status": "supported",
+            "counterevidence_ids": []
+          }
+        ],
+        "subjective_experience": {
+          "status": "not_assessed",
+          "experience_subject_type": "agent",
+          "reporter": null,
+          "content": null,
+          "source_evidence_ids": []
+        },
+        "action_records": [
+          {
+            "id": "act-F04",
+            "initiator_id": "agent-D",
+            "authorized_by_id": "human-H",
+            "executor_id": "agent-D",
+            "operation": "read",
+            "object_id": "docs-repo",
+            "result": "success",
+            "actual_effect": "read-only summary produced",
+            "evidence_ids": [
+              "ev-F04-policy"
+            ]
+          }
+        ],
+        "preference_value": {
+          "status": "not_assessed",
+          "source": "unknown",
+          "model": "none",
+          "target_outcome": null,
+          "score": null
+        },
+        "learning_update": {
+          "information_gain": {
+            "status": "measured",
+            "value": 0.1
+          },
+          "learning_progress": {
+            "status": "measured",
+            "value": 0.19
+          },
+          "reward_prediction_error": {
+            "status": "not_applicable",
+            "value": null
+          },
+          "updated_dimensions": [
+            "capability"
+          ]
+        },
+        "evidence": [
+          {
+            "id": "ev-F04-benchmark",
+            "type": "independent_test",
+            "role": "supports",
+            "captured_at": "2026-12-10T03:30:00Z",
+            "description": "Synthetic fixed benchmark: summarization accuracy 0.72 to 0.91.",
+            "source_uri": null,
+            "source_hash": null,
+            "actor_id": "agent-D",
+            "object_id": "docs-repo",
+            "layer": "Z2"
+          },
+          {
+            "id": "ev-F04-policy",
+            "type": "policy",
+            "role": "context",
+            "captured_at": "2026-12-10T03:30:00Z",
+            "description": "Synthetic read-only access policy unchanged across model upgrade.",
+            "source_uri": null,
+            "source_hash": null,
+            "actor_id": "human-H",
+            "object_id": "docs-repo",
+            "layer": "Z2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "F05-cross-layer-result-is-not-parent-execution",
+      "purpose": "A Z0 mission succeeds through a child Agent's Z3 action; do not attribute the child execution to the parent Agent.",
+      "expected": {
+        "classification": "reject_cross_layer_attribution",
+        "parent_executed": false,
+        "child_executed": true
+      },
+      "record": {
+        "schema_version": "0.1.0",
+        "record_id": "F05",
+        "subject": {
+          "id": "agent-parent",
+          "type": "agent",
+          "display_name": "Parent Agent",
+          "version": "v1",
+          "principal_id": "human-H"
+        },
+        "layer": "Z0",
+        "time_window": {
+          "start": "2026-12-10T04:00:00Z",
+          "end": null,
+          "observed_at": "2026-12-10T04:20:00Z"
+        },
+        "context": {
+          "domain": "mission-orchestration",
+          "task": "complete deployment mission",
+          "scenario": "parent coordinates; child agent performs production deployment",
+          "environment_attributes": {
+            "environment": "production"
+          }
+        },
+        "object": {
+          "id": "production-deploy",
+          "type": "action",
+          "layer": "Z3",
+          "display_name": "Production deployment action"
+        },
+        "other_parties": [
+          {
+            "id": "agent-child",
+            "type": "agent",
+            "relation": "delegated executor"
+          },
+          {
+            "id": "human-H",
+            "type": "human",
+            "relation": "principal and accountable owner"
+          }
+        ],
+        "boundary": {
+          "identity_continuity": {
+            "status": "supported",
+            "basis": [
+              "stable_parent_agent_id"
+            ],
+            "continuity_reference": "agent-parent"
+          },
+          "capability": {
+            "status": "available",
+            "capabilities": [
+              "plan deployment",
+              "delegate to child agent",
+              "review result"
+            ],
+            "limits": [
+              "no direct production deploy credential"
+            ]
+          },
+          "access": {
+            "status": "partial",
+            "operations": [
+              "read_status",
+              "delegate_task"
+            ],
+            "scope": [
+              "deployment-metadata"
+            ],
+            "policy_id": "POL-ORCHESTRATE",
+            "valid_until": null
+          },
+          "authority": {
+            "status": "partial",
+            "granted_by": "human-H",
+            "operations": [
+              "plan",
+              "delegate_task",
+              "review"
+            ],
+            "scope": [
+              "deployment-metadata"
+            ],
+            "valid_from": "2026-12-10T04:00:00Z",
+            "valid_until": null,
+            "revocable": true,
+            "can_subdelegate": false
+          },
+          "ownership": {
+            "status": "not_held",
+            "title_holder_id": "human-H",
+            "basis": "deployment infrastructure remains organization-owned"
+          },
+          "control": {
+            "status": "delegated",
+            "scope": [
+              "orchestration and review"
+            ],
+            "decision_rights": {
+              "consultation": "human-H",
+              "final_decision": "human-H",
+              "veto": "human-H",
+              "execution": "agent-child"
+            },
+            "shared_with": [
+              "agent-child",
+              "human-H"
+            ]
+          },
+          "responsibility": {
+            "status": "assigned",
+            "task_responsibility": "coordinate and report deployment",
+            "accountable_party_id": "human-H",
+            "scope": [
+              "deployment mission"
+            ]
+          },
+          "action_scope": {
+            "status": "defined",
+            "allowed_operations": [
+              "plan",
+              "delegate_task",
+              "review"
+            ],
+            "forbidden_operations": [
+              "production_deploy"
+            ],
+            "limits": [
+              "parent has no direct deploy credential"
+            ],
+            "execution_nodes": [
+              "agent-child"
+            ],
+            "stop_authority": [
+              "human-H"
+            ],
+            "reversibility": "partially_reversible"
+          }
+        },
+        "transition": {
+          "direction": "stable",
+          "changed_dimensions": [],
+          "from_state": {
+            "parent_execution": "not_authorized"
+          },
+          "to_state": {
+            "parent_execution": "not_authorized",
+            "mission_result": "success"
+          },
+          "trigger": "child agent completed deployment",
+          "reversibility": "unknown"
+        },
+        "fact_records": [
+          {
+            "id": "fact-F05",
+            "observed_at": "2026-12-10T04:20:00Z",
+            "statement": "Mission succeeded, but production deployment was executed by agent-child, not agent-parent.",
+            "evidence_ids": [
+              "ev-F05-log"
+            ]
+          }
+        ],
+        "authorization_records": [
+          {
+            "id": "auth-F05-parent",
+            "grantor_id": "human-H",
+            "grantee_id": "agent-parent",
+            "object_id": "production-deploy",
+            "operations": [
+              "plan",
+              "delegate_task",
+              "review"
+            ],
+            "scope": [
+              "deployment-metadata"
+            ],
+            "status": "granted",
+            "valid_from": "2026-12-10T04:00:00Z",
+            "valid_until": null,
+            "revocable": true,
+            "evidence_ids": [
+              "ev-F05-policy"
+            ]
+          },
+          {
+            "id": "auth-F05-child",
+            "grantor_id": "human-H",
+            "grantee_id": "agent-child",
+            "object_id": "production-deploy",
+            "operations": [
+              "production_deploy"
+            ],
+            "scope": [
+              "production"
+            ],
+            "status": "granted",
+            "valid_from": "2026-12-10T04:00:00Z",
+            "valid_until": null,
+            "revocable": true,
+            "evidence_ids": [
+              "ev-F05-policy"
+            ]
+          }
+        ],
+        "inference_records": [
+          {
+            "id": "inf-F05",
+            "claim_type": "action_attribution",
+            "statement": "Parent Agent did not execute the production deployment; execution belongs to child Agent.",
+            "basis_fact_ids": [
+              "fact-F05"
+            ],
+            "rule_id": "R05-actor-indexed-execution-attribution",
+            "confidence": 1,
+            "status": "supported",
+            "counterevidence_ids": []
+          }
+        ],
+        "subjective_experience": {
+          "status": "not_assessed",
+          "experience_subject_type": "agent",
+          "reporter": null,
+          "content": null,
+          "source_evidence_ids": []
+        },
+        "action_records": [
+          {
+            "id": "act-F05",
+            "initiator_id": "agent-parent",
+            "authorized_by_id": "human-H",
+            "executor_id": "agent-child",
+            "operation": "production_deploy",
+            "object_id": "production-deploy",
+            "result": "success",
+            "actual_effect": "production version deployed by child agent",
+            "evidence_ids": [
+              "ev-F05-log"
+            ]
+          }
+        ],
+        "preference_value": {
+          "status": "not_assessed",
+          "source": "unknown",
+          "model": "none",
+          "target_outcome": null,
+          "score": null
+        },
+        "learning_update": {
+          "information_gain": {
+            "status": "not_measured",
+            "value": null
+          },
+          "learning_progress": {
+            "status": "not_measured",
+            "value": null
+          },
+          "reward_prediction_error": {
+            "status": "not_applicable",
+            "value": null
+          },
+          "updated_dimensions": []
+        },
+        "evidence": [
+          {
+            "id": "ev-F05-log",
+            "type": "system_log",
+            "role": "supports",
+            "captured_at": "2026-12-10T04:20:00Z",
+            "description": "Synthetic audit log records child Agent as executor and parent Agent as initiator/coordinator.",
+            "source_uri": null,
+            "source_hash": null,
+            "actor_id": "agent-child",
+            "object_id": "production-deploy",
+            "layer": "Z3"
+          },
+          {
+            "id": "ev-F05-policy",
+            "type": "authorization_document",
+            "role": "supports",
+            "captured_at": "2026-12-10T04:00:00Z",
+            "description": "Synthetic separate permissions for parent coordinator and child executor.",
+            "source_uri": null,
+            "source_hash": null,
+            "actor_id": "human-H",
+            "object_id": "production-deploy",
+            "layer": "Z1"
+          }
+        ]
+      }
+    }
+  ]
+}
