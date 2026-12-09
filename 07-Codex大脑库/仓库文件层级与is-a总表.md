@@ -1673,3 +1673,46 @@ archive_source:
 
 本批成功7/7，79节点/72边；重复ID 0；悬空边 0。
 <!-- CANVAS-V4-BATCH-06A-17-END -->
+
+
+## Canvas V4 节点定位增量｜2026-12-09 R06-A18
+<!-- CANVAS-V4-BATCH-06A-18 -->
+冻结 Canvas 源树 `4a5c18e3a561cf1fc9ec9c811875b733bae75db1`；本批读取7个唯一blob，成功7/7；原始Canvas只读。工单号仅为文本线索。
+
+### `09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/环境_自然环境.canvas`
+- blob `9df4fa3b039d1fe5ffb45d4f68396c15328de49e`；11节点/10边；类型 text:11；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`ty_n`、`ty_zn`、`ty_nz`、`ty_xz`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/环境概念设计_五维分类.canvas`
+- blob `a9b2c4373f4b27ed7dec2cd4836f3aee45dbebcb`；13节点/12边；类型 text:13；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`dim1`、`dim1_sub`、`dim2`、`dim2_sub`、`dim3`、`dim3_sub`、`dim4`、`dim4_sub`、`dim5`、`dim5_sub`、`note`、`seal`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/漫画理论/韩国漫画大学课程库/04_知识模块/角色心理与行为库_R7运行总览.canvas`
+- blob `3bd71b290d209c47a2c77a707c2df2723b7d8235`；26节点/20边；类型 text:22,file:4；重复ID 0；悬空边 0。
+- V4 IDs：`hdr`、`mainfile`、`interface`、`table`、`method`、`s0`、`s1`、`s2`、`s3`、`s4`、`s5`、`s6`、`s7`、`psy`、`motive`、`event`、`variable`、`ty`、`graph`、`arc`、`baseline`、`eventcard`、`pressure`、`tencard`、`arccard`、`warn`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/漫画理论/韩国漫画大学课程库/专业课程_R6_C模式运行工作台.canvas`
+- blob `c9d105b238503952e4f1ba6cb90ee649b1dce171`；21节点/16边；类型 text:16,file:2,group:3；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`main`、`spec`、`selectG`、`chapter`、`object`、`rel`、`trigger`、`runG`、`nodes`、`relation`、`conditions`、`action`、`cost`、`next`、`gate`、`outG`、`output`、`theme`、`proof`、`guard`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/漫画理论/韩国漫画大学课程库/专业课程_R6全量十元知识主工作台.canvas`
+- blob `a01734125d9cc070483cd337257f26159bcdedd7`；34节点/15边；类型 text:7,file:22,group:5；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`entry`、`spec`、`canon`、`backup`、`readme`、`g1`、`world`、`psy`、`story`、`genre`、`g1note`、`g2`、`obj`、`beh`、`resp`、`chain`、`g2note`、`g3`、`board`、`draw`、`color`、`anim`、`g3note`、`g4`、`hist`、`platform`、`ai`、`industry`、`g4note`、`out`、`accept`、`runtime`、`final`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/漫画理论/韩国漫画大学课程库/韩国漫画大学课程库_十元化总览.canvas`
+- blob `e80817b3523db108ba1a8e735141b2337cce3684`；57节点/34边；类型 text:10,file:39,group:8；重复ID 0；悬空边 0。
+- V4 IDs：`rootten01`、`index0002`、`tenring01`、`timegrp01`、`timetext1`、`outlineT`、`trainingT`、`platformT`、`matrixT`、`bodygrp01`、`bodytext1`、`psychoB`、`drawB`、`historyB`、`aiB`、`spacegrp1`、`spacetext1`、`worldS`、`boardS`、`colorS`、`animS`、`causegrp1`、`causetext1`、`storyC`、`genreC`、`industryC`、`auditC`、`fategrp01`、`fatetext1`、`schoolcmpF`、`booksF`、`pendingF`、`sourceF`、`schoolgrp2`、`schoolcmp2`、`ck2`、`sj2`、`gj2`、`sc2`、`sm2`、`cj2`、`km2`、`coverS2`、`sourceS2`、`schoolnote`、`evidgrp01`、`evidenceR`、`termsR`、`readmeR`、`booksR`、`pendingR`、`sourceR`、`evidnote`、`chaingrp01`、`chaintext1`、`matrixChain`、`auditChain`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/漫画理论/韩国漫画大学课程库/韩国漫画大学课程库_总览.canvas`
+- blob `8301f7aa1da24db017b994da1b918b91709532af`；36节点/32边；类型 text:1,file:32,group:3；重复ID 0；悬空边 0。
+- V4 IDs：`root0001`、`index0001`、`outline001`、`matrix0001`、`train00001`、`schoolgrp1`、`schoolcmp1`、`ck000001`、`sj000001`、`gj000001`、`sc000001`、`sm000001`、`cj000001`、`km000001`、`cover0001`、`source001`、`knowgrp01`、`knowread1`、`story001`、`psycho001`、`world001`、`genre001`、`board001`、`draw0001`、`color001`、`anim0001`、`history01`、`ai000001`、`platform1`、`industry1`、`resourceg1`、`books0001`、`pending01`、`evidence1`、`terms0001`、`audit0001`。
+- 工单号候选：无（非归属裁决）。
+
+本批成功7/7，198节点/139边；重复ID 0；悬空边 0。
+<!-- CANVAS-V4-BATCH-06A-18-END -->
