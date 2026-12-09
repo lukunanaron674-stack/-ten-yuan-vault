@@ -3049,3 +3049,138 @@ archive_source:
 - URLs: 。
 - 原文工单引用（非归属裁决）: ；group IDs: 。
 <!-- CANVAS-V4-BATCH-A34-END -->
+
+## Canvas V4 节点定位增量｜2026-12-09 R06-A35
+<!-- CANVAS-V4-BATCH-A35-BEGIN -->
+本批唯一未登记blob 13；当前尚缺 92；覆盖路径 13；失败 0。原Canvas只读；group不升格语义父子，边不升格理论关系，674仅原文引用。
+
+### `AI问题解决Canvas/五行十元研究/R5_五行与中国传统理论网络.canvas`
+- blob `b3e6086466130835d65b328012f0df126bc774ce`; 13节点/15边；types{text:13}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`qi`、`yy`、`wuxing`、`yijing`、`ganying`、`taiji`、`conf`、`dao`、`tcm`、`rule1`、`rule2`、`summary`.
+- V4 edges: `e_qi_yy:qi>yy`、`e_yy_wx:yy>wuxing`、`e_qi_wx:qi>wuxing`、`e_yi_wx:yijing>wuxing`、`e_wx_ganying:wuxing>ganying`、`e_taiji_yy:taiji>yy`、`e_taiji_wx:taiji>wuxing`、`e_wx_conf:wuxing>conf`、`e_wx_dao:wuxing>dao`、`e_wx_tcm:wuxing>tcm`、`e_qi_tcm:qi>tcm`、`e_yy_tcm:yy>tcm`、`e_rules_root:rule1>root`、`e_rule2_root:rule2>root`、`e_summary_wx:summary>wuxing`.
+- File refs: 。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: ；group IDs: 。
+
+### `AI问题解决Canvas/五行十元研究/R6_五行与现代关系系统网络理论.canvas`
+- blob `cd194988026444769ddf209b8607dce7ce2644e2`; 15节点/14边；types{text:14,file:1}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`process`、`relations`、`graph`、`network`、`systems`、`feedback`、`sd`、`dyn`、`ontology`、`kr`、`ladder`、`boundary`、`next`、`r61`.
+- V4 edges: `e1:root>process`、`e2:root>relations`、`e3:relations>graph`、`e4:graph>network`、`e5:root>systems`、`e6:systems>feedback`、`e7:feedback>sd`、`e8:sd>dyn`、`e9:root>ontology`、`e10:relations>kr`、`e11:graph>ladder`、`e12:dyn>boundary`、`e13:boundary>next`、`e_r61:next>r61`.
+- File refs: r61→AI问题解决Canvas/五行十元研究/R6.1_现代概念是什么与十元位置.canvas。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: ；group IDs: 。
+
+### `AI问题解决Canvas/五行十元研究/R6.1_现代概念是什么与十元位置.canvas`
+- blob `1079585913707dd9510d8d7767cb62675e483e18`; 18节点/15边；types{text:17,file:1}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`philosophy`、`process`、`ontology`、`representation`、`relation`、`kr`、`system`、`systems`、`feedback`、`formal`、`sd`、`dyn`、`ladder`、`identity`、`next`、`answer`、`r62`.
+- V4 edges: `e1:root>philosophy`、`e2:root>representation`、`e3:root>system`、`e4:root>formal`、`e5:process>relation`、`e6:relation>kr`、`e7:relation>systems`、`e8:systems>feedback`、`e9:feedback>sd`、`e10:sd>dyn`、`e11:kr>identity`、`e12:dyn>ladder`、`e13:ladder>next`、`e14:answer>next`、`e_r62:root>r62`.
+- File refs: r62→AI问题解决Canvas/五行十元研究/R6.2_十元映射理论核心纠偏.canvas。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: ；group IDs: 。
+
+### `AI问题解决Canvas/五行十元研究/R6.2_十元映射理论核心纠偏.canvas`
+- blob `1849b2c10905cce45a39387edcce0db55c094f2b`; 12节点/10边；types{text:11,file:1}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`all`、`combo`、`wuxing`、`deep`、`domain`、`claim`、`wrong`、`modern`、`rounds`、`next`、`modern_r1`.
+- V4 edges: `e1:all>combo`、`e2:combo>wuxing`、`e3:wuxing>deep`、`e4:deep>domain`、`e5:domain>claim`、`e6:root>wrong`、`e7:claim>modern`、`e8:modern>rounds`、`e9:rounds>next`、`e_modern_r1:next>modern_r1`.
+- File refs: modern_r1→AI问题解决Canvas/五行十元研究/现代理论与十元/R1_十元映射链的现代身份.canvas。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: ；group IDs: 。
+
+### `AI问题解决Canvas/五行十元研究/R7_五行到十元来源审计.canvas`
+- blob `da19cb21933fdecc46ad480808cfab1436db3289`; 10节点/9边；types{text:10}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`trad`、`trans`、`new`、`themes`、`relation`、`chain`、`blood`、`claim`、`test`.
+- V4 edges: `e1:trad>trans`、`e2:trans>new`、`e3:new>themes`、`e4:trad>relation`、`e5:relation>chain`、`e6:root>blood`、`e7:blood>claim`、`e8:claim>test`、`e9:themes>test`.
+- File refs: 。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: ；group IDs: 。
+
+### `AI问题解决Canvas/五行十元研究/R8_最终理论定位与验证边界.canvas`
+- blob `156f0401aa08d9edac170bf4515c52299acfcbef`; 10节点/10边；types{text:10}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`source`、`model`、`evidence`、`no`、`yes`、`experiment`、`outcome`、`culture`、`final`.
+- V4 edges: `e1:source>model`、`e2:model>evidence`、`e3:root>source`、`e4:root>model`、`e5:root>evidence`、`e6:no>final`、`e7:yes>final`、`e8:experiment>outcome`、`e9:outcome>final`、`e10:culture>final`.
+- File refs: 。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: 674-284；group IDs: 。
+
+### `AI问题解决Canvas/五行十元研究/五行十元研究总图_L1.canvas`
+- blob `a5f2b24a885b5346bac570a11507b623c8414745`; 28节点/27边；types{text:15,file:13}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`A`、`R1`、`R2`、`R3`、`R4`、`B`、`R5`、`R6`、`C`、`R7`、`R8`、`sources`、`rules`、`sot`、`R1_file`、`R2_file`、`R3_file`、`R4_file`、`R5_file`、`R5_network`、`R5_canvas`、`R6_file`、`R6_canvas`、`R7_file`、`R7_canvas`、`R8_file`、`R8_canvas`.
+- V4 edges: `e_root_A:root>A`、`e_A_R1:A>R1`、`e_R1_R2:R1>R2`、`e_A_R3:A>R3`、`e_R3_R4:R3>R4`、`e_A_B:A>B`、`e_B_R5:B>R5`、`e_R5_R6:R5>R6`、`e_B_C:B>C`、`e_C_R7:C>R7`、`e_R7_R8:R7>R8`、`e_sources_root:sources>root`、`e_rules_root:rules>root`、`e_R8_sot:R8>sot`、`e_R1_file:R1>R1_file`、`e_R2_file:R2>R2_file`、`e_R3_file:R3>R3_file`、`e_R4_file:R4>R4_file`、`e_R5_file:R5>R5_file`、`e_R5_network:R5>R5_network`、`e_R5_canvas:R5>R5_canvas`、`e_R6_file:R6>R6_file`、`e_R6_canvas:R6>R6_canvas`、`e_R7_file:R7>R7_file`、`e_R7_canvas:R7>R7_canvas`、`e_R8_file:R8>R8_file`、`e_R8_canvas:R8>R8_canvas`.
+- File refs: sot→AI问题解决Canvas/五行十元研究/00_五行十元研究总纲.md；R1_file→AI问题解决Canvas/五行十元研究/R1_五行是什么_概念词义与早期材料.md；R2_file→AI问题解决Canvas/五行十元研究/R2_五行怎样运作_生克循环方向与条件.md；R3_file→AI问题解决Canvas/五行十元研究/R3_五行怎样发展_从分类到相关宇宙论.md；R4_file→AI问题解决Canvas/五行十元研究/R4_五行批判_任意配属不可证伪与认识论边界.md；R5_file→AI问题解决Canvas/五行十元研究/R5_五行与中国传统理论网络.md；R5_canvas→AI问题解决Canvas/五行十元研究/R5_五行与中国传统理论网络.canvas；R6_file→AI问题解决Canvas/五行十元研究/R6_五行与现代关系系统网络理论.md；R6_canvas→AI问题解决Canvas/五行十元研究/R6_五行与现代关系系统网络理论.canvas；R7_file→AI问题解决Canvas/五行十元研究/R7_五行到十元来源审计.md；R7_canvas→AI问题解决Canvas/五行十元研究/R7_五行到十元来源审计.canvas；R8_file→AI问题解决Canvas/五行十元研究/R8_最终理论定位与验证边界.md；R8_canvas→AI问题解决Canvas/五行十元研究/R8_最终理论定位与验证边界.canvas。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: 674-284；group IDs: 。
+
+### `AI问题解决Canvas/五行十元研究/十元审美构成研究/R1_审美变量与实验语法冻结.canvas`
+- blob `fadb41c8c043a9eed715a67aa9ddca2d5a3f0443`; 12节点/13边；types{text:12}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`core`、`modules`、`conditions`、`phases`、`blind`、`controls`、`stimulus`、`schema`、`prediction`、`bend`、`next`.
+- V4 edges: `e1:root>core`、`e2:core>modules`、`e3:root>conditions`、`e4:conditions>phases`、`e5:root>blind`、`e6:blind>controls`、`e7:conditions>stimulus`、`e8:stimulus>schema`、`e9:conditions>prediction`、`e10:blind>bend`、`e11:phases>next`、`e12:controls>next`、`e13:bend>next`.
+- File refs: 。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: ；group IDs: 。
+
+### `AI问题解决Canvas/五行十元研究/十元审美构成研究/R2_同型统一与关系对折最小实验.canvas`
+- blob `e9b809a6a330af1335d0dc877936a6b7dc950a5c`; 12节点/11边；types{text:12}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`why`、`matrix`、`stage0`、`random`、`stimuli`、`measure`、`viewer`、`hypotheses`、`results`、`status`、`next`.
+- V4 edges: `e1:root>why`、`e2:why>matrix`、`e3:matrix>stage0`、`e4:stage0>random`、`e5:random>stimuli`、`e6:stimuli>measure`、`e7:measure>viewer`、`e8:viewer>hypotheses`、`e9:hypotheses>results`、`e10:results>status`、`e11:status>next`.
+- File refs: 。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: ；group IDs: 。
+
+### `AI问题解决Canvas/五行十元研究/十元审美构成研究/R3_动态链魅力实验协议.canvas`
+- blob `6a694819be95b7fbe2de5e4d48ca39bcb2794af0`; 13节点/12边；types{text:13}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`target`、`das`、`patterns`、`abl`、`phasea`、`phaseb`、`gate`、`hyp`、`pred`、`matrix`、`split`、`next`.
+- V4 edges: `e1:root>target`、`e2:target>das`、`e3:root>patterns`、`e4:patterns>abl`、`e5:patterns>phasea`、`e6:phasea>phaseb`、`e7:patterns>gate`、`e8:gate>hyp`、`e9:hyp>pred`、`e10:pred>matrix`、`e11:matrix>split`、`e12:split>next`.
+- File refs: 。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: ；group IDs: 。
+
+### `AI问题解决Canvas/五行十元研究/十元审美构成研究/十元审美构成研究_L1.canvas`
+- blob `dd5453ffe984ea846f5d49ec686dc5874abfbd86`; 18节点/19边；types{text:15,file:3}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`a1`、`a2`、`a3`、`a4`、`metrics`、`existing`、`warning`、`r1`、`r2`、`r3`、`r4`、`r5`、`logic`、`next`、`r1_file`、`r2_file`、`r3_file`.
+- V4 edges: `e1:root>a1`、`e2:root>a2`、`e3:root>a3`、`e4:root>a4`、`e5:a1>metrics`、`e6:a2>metrics`、`e7:a3>existing`、`e8:a4>warning`、`e9:metrics>r1`、`e10:r1>r2`、`e11:r2>r3`、`e12:r3>r4`、`e13:r4>r5`、`e14:warning>logic`、`e15:r5>logic`、`e16:logic>next`、`e_r1_file:r1>r1_file`、`e_r2_file:r2>r2_file`、`e_r3_file:r3>r3_file`.
+- File refs: r1_file→AI问题解决Canvas/五行十元研究/十元审美构成研究/R1_审美变量与实验语法冻结.canvas；r2_file→AI问题解决Canvas/五行十元研究/十元审美构成研究/R2_同型统一与关系对折最小实验.canvas；r3_file→AI问题解决Canvas/五行十元研究/十元审美构成研究/R3_动态链魅力实验协议.canvas。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: ；group IDs: 。
+
+### `AI问题解决Canvas/五行十元研究/现代理论与十元/R1_十元映射链的现代身份.canvas`
+- blob `b741a2e33e3387c559d2e7904bd00d4039b4f2f1`; 13节点/11边；types{text:12,file:1}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`color`、`abstract`、`composition`、`wuxing`、`relations`、`smt`、`notanalogy`、`math`、`stack`、`conflict`、`next`、`r2_file`.
+- V4 edges: `e1:color>abstract`、`e2:abstract>composition`、`e3:composition>wuxing`、`e4:wuxing>relations`、`e5:relations>smt`、`e6:smt>notanalogy`、`e7:relations>math`、`e8:root>stack`、`e9:conflict>stack`、`e10:stack>next`、`e_r2_file:next>r2_file`.
+- File refs: r2_file→AI问题解决Canvas/五行十元研究/现代理论与十元/R2_结构保持判据.canvas。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: ；group IDs: 。
+
+### `AI问题解决Canvas/五行十元研究/现代理论与十元/R2_结构保持判据.canvas`
+- blob `827bcdfa0d5f66114ec68e51e364af9854ad5fc9`; 15节点/13边；types{text:14,file:1}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`episode`、`allow`、`hard1`、`hard2`、`gentner`、`levels`、`false`、`math`、`tsig`、`soft`、`test`、`next`、`five_axis_branch`、`axis_priority_note`.
+- V4 edges: `e1:root>episode`、`e2:episode>hard1`、`e3:hard1>hard2`、`e4:hard2>gentner`、`e5:gentner>levels`、`e6:levels>false`、`e7:hard2>math`、`e8:levels>tsig`、`e9:tsig>test`、`e10:soft>tsig`、`e11:test>next`、`e_five_axis_branch:next>five_axis_branch`、`e_axis_priority_note:five_axis_branch>axis_priority_note`.
+- File refs: five_axis_branch→AI问题解决Canvas/五行十元研究/现代理论与十元/R2.1_五轴跨领域结构保持.canvas。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: ；group IDs: 。
+<!-- CANVAS-V4-BATCH-A35-END -->
