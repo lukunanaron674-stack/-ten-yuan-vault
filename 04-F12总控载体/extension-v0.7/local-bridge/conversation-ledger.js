@@ -92,7 +92,7 @@ function normalizeConversationSnapshot(input) {
     conversationId,
     canonicalUrl,
     title,
-    messages: messages.map(message => [message.id, message.contentHash, message.domIndex])
+    messages: messages.map(message => [message.id, message.contentHash, message.domIndex, message.attachments])
   }));
 
   return {
