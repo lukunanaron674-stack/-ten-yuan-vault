@@ -134,6 +134,45 @@
           }
         }
       }
+    },
+    {
+      "if": {
+        "properties": {
+          "transition": {
+            "properties": {
+              "direction": {
+                "enum": [
+                  "expand",
+                  "contract"
+                ]
+              }
+            },
+            "required": [
+              "direction"
+            ]
+          }
+        },
+        "required": [
+          "transition"
+        ]
+      },
+      "then": {
+        "properties": {
+          "transition": {
+            "properties": {
+              "changed_dimensions": {
+                "minItems": 1
+              },
+              "from_state": {
+                "type": "object"
+              },
+              "to_state": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
     }
   ],
   "$defs": {
