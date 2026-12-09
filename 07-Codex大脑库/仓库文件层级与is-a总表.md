@@ -5872,3 +5872,229 @@ archive_source:
 - MARKDOWN_REFS: 。
 - ISSUE_TEXT_REFS（非归属裁决）: 。
 <!-- CANVAS-V4-STRUCTURE-B08-END -->
+
+## Canvas V4 完整原生结构索引｜B09（137–153/374）
+<!-- CANVAS-V4-STRUCTURE-B09-BEGIN -->
+按唯一blob读取，全部别名路径保留；原Canvas只读。结构审计按现有layout.py validate()/audit()规则做远端只读等价计算，不代表执行本机脚本或Windows视觉验收。group为几何容器，边为原始方向，不自动升级语义关系。批次成功 17/17；节点 600；边 578；结构PASS 17；几何布局可运行候选 0。
+
+### blob `6c73d8fd600fadef873c95ae84e9e7f4eabfa0e0`
+- PATHS: 09-给674（我）用的库/概念库/自然之灵_is-a名词素材库.canvas。
+- COUNTS: 95节点/93边；TYPES {text:95}。
+- NODE_IDS: `n1`、`n2`、`n3`、`n4`、`n5`、`n6`、`n7`、`n8`、`n9`、`n10`、`n11`、`n12`、`n13`、`n14`、`n15`、`n16`、`n17`、`n18`、`n19`、`n20`、`n21`、`n22`、`n23`、`n24`、`n25`、`n26`、`n27`、`n28`、`n29`、`n30`、`n31`、`n32`、`n33`、`n34`、`n35`、`n36`、`n37`、`n38`、`n39`、`n40`、`n41`、`n43`、`n44`、`n45`、`n46`、`n47`、`n48`、`n49`、`n50`、`n51`、`n52`、`n53`、`n54`、`n55`、`n56`、`n57`、`n58`、`n59`、`n60`、`n61`、`n62`、`n63`、`n64`、`n65`、`n66`、`n67`、`n68`、`n69`、`n70`、`n71`、`n72`、`n73`、`n74`、`n75`、`n76`、`n77`、`n78`、`n79`、`n80`、`n81`、`n82`、`n83`、`n84`、`n85`、`n86`、`n87`、`n88`、`n89`、`n90`、`n91`、`n92`、`n93`、`n94`、`n95`、`n42`。
+- EDGE_MAP: `e_root_def:n1>n2`、`em_clothing:n2>n3`、`e_cl_0_h:n3>n4`、`e_cl_0_0:n4>n5`、`e_cl_0_1:n5>n6`、`e_cl_0_2:n6>n7`、`e_cl_0_3:n7>n8`、`e_cl_0_4:n8>n9`、`e_cl_0_5:n9>n10`、`e_cl_0_m:n10>n11`、`e_cl_1_h:n3>n12`、`e_cl_1_0:n12>n13`、`e_cl_1_1:n13>n14`、`e_cl_1_2:n14>n15`、`e_cl_1_3:n15>n16`、`e_cl_1_4:n16>n17`、`e_cl_1_m:n17>n18`、`e_cl_2_h:n3>n19`、`e_cl_2_0:n19>n20`、`e_cl_2_1:n20>n21`、`e_cl_2_2:n21>n22`、`e_cl_2_3:n22>n23`、`e_cl_2_m:n23>n24`、`em_arch:n3>n25`、`e_ar_0_h:n25>n26`、`e_ar_0_0:n26>n27`、`e_ar_0_1:n27>n28`、`e_ar_0_2:n28>n29`、`e_ar_0_3:n29>n30`、`e_ar_0_4:n30>n31`、`e_ar_0_5:n31>n32`、`e_ar_1_h:n25>n33`、`e_ar_1_0:n33>n34`、`e_ar_1_1:n34>n35`、`e_ar_1_2:n35>n36`、`e_ar_1_3:n36>n37`、`em_scene:n25>n38`、`e_sc_0_h:n38>n39`、`e_sc_0_0:n39>n40`、`e_sc_0_1:n40>n41`、`e_sc_0_2:n41>n42`、`e_sc_0_3:n42>n43`、`e_sc_0_4:n43>n44`、`e_sc_1_h:n38>n45`、`e_sc_1_0:n45>n46`、`e_sc_1_1:n46>n47`、`e_sc_1_2:n47>n48`、`e_sc_1_3:n48>n49`、`e_sc_1_4:n49>n50`、`e_sc_2_h:n38>n51`、`e_sc_2_0:n51>n52`、`e_sc_2_1:n52>n53`、`e_sc_2_2:n53>n54`、`e_sc_2_3:n54>n55`、`e_sc_2_4:n55>n56`、`em_comp:n38>n57`、`e_cp_0_h:n57>n58`、`e_cp_0_0:n58>n59`、`e_cp_0_1:n59>n60`、`e_cp_0_2:n60>n61`、`e_cp_0_3:n61>n62`、`e_cp_0_4:n62>n63`、`e_cp_0_m:n63>n64`、`e_cp_1_h:n57>n65`、`e_cp_1_0:n65>n66`、`e_cp_1_1:n66>n67`、`e_cp_1_2:n67>n68`、`e_cp_1_3:n68>n69`、`e_cp_1_m:n69>n70`、`em_elem:n57>n71`、`e_el_0_h:n71>n72`、`e_el_0_0:n72>n73`、`e_el_0_1:n73>n74`、`e_el_0_2:n74>n75`、`e_el_0_3:n75>n76`、`e_el_0_4:n76>n77`、`e_el_0_m:n77>n78`、`e_el_1_h:n71>n79`、`e_el_1_0:n79>n80`、`e_el_1_1:n80>n81`、`e_el_1_2:n81>n82`、`e_el_1_3:n82>n83`、`e_el_1_4:n83>n84`、`e_el_1_m:n84>n85`、`e_el_2_h:n71>n86`、`e_el_2_0:n86>n87`、`e_el_2_1:n87>n88`、`e_el_2_2:n88>n89`、`e_el_2_3:n89>n90`、`e_el_2_m:n90>n91`、`e_p_en_cn:n92>n93`、`e_p_en_ty:n92>n94`、`e_note:n94>n95`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=95；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `c701b0ecc281ffbb8c1863737a72660aebf0f498`
+- PATHS: 09-给674（我）用的库/概念库/血源诅咒_is-a名词素材库.canvas。
+- COUNTS: 93节点/91边；TYPES {text:93}。
+- NODE_IDS: `n1`、`n2`、`n3`、`n4`、`n5`、`n6`、`n7`、`n8`、`n9`、`n10`、`n11`、`n12`、`n13`、`n14`、`n15`、`n16`、`n17`、`n18`、`n19`、`n20`、`n21`、`n22`、`n23`、`n24`、`n25`、`n26`、`n27`、`n28`、`n29`、`n30`、`n31`、`n32`、`n33`、`n34`、`n35`、`n36`、`n37`、`n38`、`n39`、`n40`、`n41`、`n42`、`n43`、`n44`、`n45`、`n46`、`n47`、`n48`、`n49`、`n50`、`n51`、`n52`、`n53`、`n54`、`n55`、`n56`、`n57`、`n58`、`n59`、`n60`、`n61`、`n62`、`n63`、`n64`、`n65`、`n66`、`n67`、`n68`、`n69`、`n70`、`n71`、`n72`、`n73`、`n74`、`n75`、`n76`、`n77`、`n78`、`n79`、`n80`、`n81`、`n82`、`n83`、`n84`、`n85`、`n86`、`n87`、`n88`、`n89`、`n90`、`n91`、`n92`、`n93`。
+- EDGE_MAP: `e_root_def:n1>n2`、`em_clothing:n2>n3`、`e_cl_0_h:n3>n4`、`e_cl_0_0:n4>n5`、`e_cl_0_1:n5>n6`、`e_cl_0_2:n6>n7`、`e_cl_0_3:n7>n8`、`e_cl_0_4:n8>n9`、`e_cl_0_m:n9>n10`、`e_cl_1_h:n3>n11`、`e_cl_1_0:n11>n12`、`e_cl_1_1:n12>n13`、`e_cl_1_2:n13>n14`、`e_cl_1_3:n14>n15`、`e_cl_1_m:n15>n16`、`e_cl_2_h:n3>n17`、`e_cl_2_0:n17>n18`、`e_cl_2_1:n18>n19`、`e_cl_2_2:n19>n20`、`e_cl_2_3:n20>n21`、`e_cl_2_m:n21>n22`、`em_arch:n3>n23`、`e_ar_0_h:n23>n24`、`e_ar_0_0:n24>n25`、`e_ar_0_1:n25>n26`、`e_ar_0_2:n26>n27`、`e_ar_0_3:n27>n28`、`e_ar_0_4:n28>n29`、`e_ar_0_5:n29>n30`、`e_ar_1_h:n23>n31`、`e_ar_1_0:n31>n32`、`e_ar_1_1:n32>n33`、`e_ar_1_2:n33>n34`、`e_ar_1_3:n34>n35`、`em_scene:n23>n36`、`e_sc_0_h:n36>n37`、`e_sc_0_0:n37>n38`、`e_sc_0_1:n38>n39`、`e_sc_0_2:n39>n40`、`e_sc_0_3:n40>n41`、`e_sc_0_4:n41>n42`、`e_sc_1_h:n36>n43`、`e_sc_1_0:n43>n44`、`e_sc_1_1:n44>n45`、`e_sc_1_2:n45>n46`、`e_sc_1_3:n46>n47`、`e_sc_1_4:n47>n48`、`e_sc_2_h:n36>n49`、`e_sc_2_0:n49>n50`、`e_sc_2_1:n50>n51`、`e_sc_2_2:n51>n52`、`e_sc_2_3:n52>n53`、`e_sc_2_4:n53>n54`、`em_comp:n36>n55`、`e_cp_0_h:n55>n56`、`e_cp_0_0:n56>n57`、`e_cp_0_1:n57>n58`、`e_cp_0_2:n58>n59`、`e_cp_0_3:n59>n60`、`e_cp_0_4:n60>n61`、`e_cp_0_m:n61>n62`、`e_cp_1_h:n55>n63`、`e_cp_1_0:n63>n64`、`e_cp_1_1:n64>n65`、`e_cp_1_2:n65>n66`、`e_cp_1_3:n66>n67`、`e_cp_1_4:n67>n68`、`e_cp_1_m:n68>n69`、`em_elem:n55>n70`、`e_el_0_h:n70>n71`、`e_el_0_0:n71>n72`、`e_el_0_1:n72>n73`、`e_el_0_2:n73>n74`、`e_el_0_3:n74>n75`、`e_el_0_4:n75>n76`、`e_el_0_m:n76>n77`、`e_el_1_h:n70>n78`、`e_el_1_0:n78>n79`、`e_el_1_1:n79>n80`、`e_el_1_2:n80>n81`、`e_el_1_3:n81>n82`、`e_el_1_m:n82>n83`、`e_el_2_h:n70>n84`、`e_el_2_0:n84>n85`、`e_el_2_1:n85>n86`、`e_el_2_2:n86>n87`、`e_el_2_3:n87>n88`、`e_el_2_m:n88>n89`、`e_p_en_cn:n90>n91`、`e_p_en_ty:n90>n92`、`e_note:n92>n93`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=93；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `337bcc88163eeba4a33ce71c812060e16f39f2c7`
+- PATHS: 09-给674（我）用的库/概念库/远古创世_is-a名词素材库.canvas。
+- COUNTS: 93节点/91边；TYPES {text:93}。
+- NODE_IDS: `n1`、`n2`、`n3`、`n4`、`n5`、`n6`、`n7`、`n8`、`n9`、`n10`、`n11`、`n12`、`n13`、`n14`、`n15`、`n16`、`n17`、`n18`、`n19`、`n20`、`n21`、`n22`、`n23`、`n24`、`n25`、`n26`、`n27`、`n28`、`n29`、`n30`、`n31`、`n32`、`n33`、`n34`、`n35`、`n36`、`n37`、`n38`、`n39`、`n40`、`n41`、`n42`、`n43`、`n44`、`n45`、`n46`、`n47`、`n48`、`n49`、`n50`、`n51`、`n52`、`n53`、`n54`、`n56`、`n57`、`n58`、`n59`、`n60`、`n61`、`n62`、`n64`、`n65`、`n66`、`n67`、`n68`、`n69`、`n70`、`n71`、`n72`、`n73`、`n74`、`n75`、`n76`、`n77`、`n78`、`n79`、`n80`、`n81`、`n82`、`n83`、`n84`、`n85`、`n86`、`n87`、`n88`、`n89`、`n90`、`n91`、`n92`、`n93`、`n94`、`n55`。
+- EDGE_MAP: `e_root_def:n1>n2`、`em_clothing:n2>n3`、`e_cl_0_h:n3>n4`、`e_cl_0_0:n4>n5`、`e_cl_0_1:n5>n6`、`e_cl_0_2:n6>n7`、`e_cl_0_3:n7>n8`、`e_cl_0_4:n8>n9`、`e_cl_0_m:n9>n10`、`e_cl_1_h:n3>n11`、`e_cl_1_0:n11>n12`、`e_cl_1_1:n12>n13`、`e_cl_1_2:n13>n14`、`e_cl_1_3:n14>n15`、`e_cl_1_4:n15>n16`、`e_cl_1_m:n16>n17`、`e_cl_2_h:n3>n18`、`e_cl_2_0:n18>n19`、`e_cl_2_1:n19>n20`、`e_cl_2_2:n20>n21`、`e_cl_2_3:n21>n22`、`e_cl_2_m:n22>n23`、`em_arch:n3>n24`、`e_ar_0_h:n24>n25`、`e_ar_0_0:n25>n26`、`e_ar_0_1:n26>n27`、`e_ar_0_2:n27>n28`、`e_ar_0_3:n28>n29`、`e_ar_0_4:n29>n30`、`e_ar_0_5:n30>n31`、`e_ar_1_h:n24>n32`、`e_ar_1_0:n32>n33`、`e_ar_1_1:n33>n34`、`e_ar_1_2:n34>n35`、`e_ar_1_3:n35>n36`、`em_scene:n24>n37`、`e_sc_0_h:n37>n38`、`e_sc_0_0:n38>n39`、`e_sc_0_1:n39>n40`、`e_sc_0_2:n40>n41`、`e_sc_0_3:n41>n42`、`e_sc_0_4:n42>n43`、`e_sc_1_h:n37>n44`、`e_sc_1_0:n44>n45`、`e_sc_1_1:n45>n46`、`e_sc_1_2:n46>n47`、`e_sc_1_3:n47>n48`、`e_sc_1_4:n48>n49`、`e_sc_2_h:n37>n50`、`e_sc_2_0:n50>n51`、`e_sc_2_1:n51>n52`、`e_sc_2_2:n52>n53`、`e_sc_2_3:n53>n54`、`e_sc_2_4:n54>n55`、`em_comp:n37>n56`、`e_cp_0_h:n56>n57`、`e_cp_0_0:n57>n58`、`e_cp_0_1:n58>n59`、`e_cp_0_2:n59>n60`、`e_cp_0_3:n60>n61`、`e_cp_0_4:n61>n62`、`e_cp_1_h:n56>n64`、`e_cp_1_0:n64>n65`、`e_cp_1_1:n65>n66`、`e_cp_1_2:n66>n67`、`e_cp_1_3:n67>n68`、`e_cp_1_m:n68>n69`、`em_elem:n56>n70`、`e_el_0_h:n70>n71`、`e_el_0_0:n71>n72`、`e_el_0_1:n72>n73`、`e_el_0_2:n73>n74`、`e_el_0_3:n74>n75`、`e_el_0_4:n75>n76`、`e_el_0_m:n76>n77`、`e_el_1_h:n70>n78`、`e_el_1_0:n78>n79`、`e_el_1_1:n79>n80`、`e_el_1_2:n80>n81`、`e_el_1_3:n81>n82`、`e_el_1_4:n82>n83`、`e_el_1_m:n83>n84`、`e_el_2_h:n70>n85`、`e_el_2_0:n85>n86`、`e_el_2_1:n86>n87`、`e_el_2_2:n87>n88`、`e_el_2_3:n88>n89`、`e_el_2_m:n89>n90`、`e_p_en_cn:n91>n92`、`e_p_en_ty:n91>n93`、`e_note:n93>n94`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=93；crossCenterEdges=[；multiOwner=[；cardOverlaps=2（n51~n52,n53~n54）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `ccb0e54ddd46ec6f8e691292ccc37742866a244e`
+- PATHS: 09-给674（我）用的库/概念库/骑士王国_is-a名词素材库.canvas。
+- COUNTS: 93节点/91边；TYPES {text:93}。
+- NODE_IDS: `n1`、`n2`、`n3`、`n4`、`n5`、`n6`、`n7`、`n8`、`n9`、`n10`、`n11`、`n12`、`n13`、`n14`、`n15`、`n16`、`n17`、`n18`、`n19`、`n20`、`n21`、`n22`、`n23`、`n24`、`n25`、`n26`、`n27`、`n28`、`n29`、`n30`、`n31`、`n32`、`n33`、`n34`、`n35`、`n36`、`n37`、`n38`、`n39`、`n40`、`n41`、`n42`、`n43`、`n44`、`n45`、`n46`、`n47`、`n48`、`n49`、`n50`、`n51`、`n52`、`n53`、`n54`、`n55`、`n56`、`n57`、`n58`、`n59`、`n60`、`n61`、`n62`、`n63`、`n64`、`n65`、`n66`、`n67`、`n68`、`n69`、`n70`、`n71`、`n72`、`n73`、`n74`、`n75`、`n76`、`n77`、`n78`、`n79`、`n80`、`n81`、`n82`、`n83`、`n84`、`n85`、`n86`、`n87`、`n88`、`n89`、`n90`、`n91`、`n92`、`n93`。
+- EDGE_MAP: `e_root_def:n1>n2`、`em_clothing:n2>n3`、`e_cl_0_h:n3>n4`、`e_cl_0_0:n4>n5`、`e_cl_0_1:n5>n6`、`e_cl_0_2:n6>n7`、`e_cl_0_3:n7>n8`、`e_cl_0_4:n8>n9`、`e_cl_0_m:n9>n10`、`e_cl_1_h:n3>n11`、`e_cl_1_0:n11>n12`、`e_cl_1_1:n12>n13`、`e_cl_1_2:n13>n14`、`e_cl_1_3:n14>n15`、`e_cl_1_4:n15>n16`、`e_cl_1_m:n16>n17`、`e_cl_2_h:n3>n18`、`e_cl_2_0:n18>n19`、`e_cl_2_1:n19>n20`、`e_cl_2_2:n20>n21`、`e_cl_2_3:n21>n22`、`e_cl_2_m:n22>n23`、`em_arch:n3>n24`、`e_ar_0_h:n24>n25`、`e_ar_0_0:n25>n26`、`e_ar_0_1:n26>n27`、`e_ar_0_2:n27>n28`、`e_ar_0_3:n28>n29`、`e_ar_0_4:n29>n30`、`e_ar_0_5:n30>n31`、`e_ar_1_h:n24>n32`、`e_ar_1_0:n32>n33`、`e_ar_1_1:n33>n34`、`e_ar_1_2:n34>n35`、`e_ar_1_3:n35>n36`、`em_scene:n24>n37`、`e_sc_0_h:n37>n38`、`e_sc_0_0:n38>n39`、`e_sc_0_1:n39>n40`、`e_sc_0_2:n40>n41`、`e_sc_0_3:n41>n42`、`e_sc_0_4:n42>n43`、`e_sc_1_h:n37>n44`、`e_sc_1_0:n44>n45`、`e_sc_1_1:n45>n46`、`e_sc_1_2:n46>n47`、`e_sc_1_3:n47>n48`、`e_sc_1_4:n48>n49`、`e_sc_2_h:n37>n50`、`e_sc_2_0:n50>n51`、`e_sc_2_1:n51>n52`、`e_sc_2_2:n52>n53`、`e_sc_2_3:n53>n54`、`e_sc_2_4:n54>n55`、`em_comp:n37>n56`、`e_cp_0_h:n56>n57`、`e_cp_0_0:n57>n58`、`e_cp_0_1:n58>n59`、`e_cp_0_2:n59>n60`、`e_cp_0_3:n60>n61`、`e_cp_0_4:n61>n62`、`e_cp_0_m:n62>n63`、`e_cp_1_h:n56>n64`、`e_cp_1_0:n64>n65`、`e_cp_1_1:n65>n66`、`e_cp_1_2:n66>n67`、`e_cp_1_3:n67>n68`、`e_cp_1_m:n68>n69`、`em_elem:n56>n70`、`e_el_0_h:n70>n71`、`e_el_0_0:n71>n72`、`e_el_0_1:n72>n73`、`e_el_0_2:n73>n74`、`e_el_0_3:n74>n75`、`e_el_0_4:n75>n76`、`e_el_0_m:n76>n77`、`e_el_1_h:n70>n78`、`e_el_1_0:n78>n79`、`e_el_1_1:n79>n80`、`e_el_1_2:n80>n81`、`e_el_1_3:n81>n82`、`e_el_1_m:n82>n83`、`e_el_2_h:n70>n84`、`e_el_2_0:n84>n85`、`e_el_2_1:n85>n86`、`e_el_2_2:n86>n87`、`e_el_2_3:n87>n88`、`e_el_2_m:n88>n89`、`e_p_en_cn:n90>n91`、`e_p_en_ty:n90>n92`、`e_note:n92>n93`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=93；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `42243352357f033cfd3f04030e618b409c7f636e`
+- PATHS: 09-给674（我）用的库/概念库/魂系_is-a名词素材库.canvas。
+- COUNTS: 94节点/92边；TYPES {text:94}。
+- NODE_IDS: `n1`、`n2`、`n3`、`n4`、`n5`、`n6`、`n7`、`n8`、`n9`、`n10`、`n11`、`n12`、`n13`、`n14`、`n15`、`n16`、`n17`、`n18`、`n19`、`n20`、`n21`、`n22`、`n23`、`n24`、`n25`、`n26`、`n27`、`n28`、`n29`、`n30`、`n31`、`n32`、`n33`、`n34`、`n35`、`n36`、`n37`、`n38`、`n39`、`n40`、`n41`、`n42`、`n43`、`n44`、`n45`、`n46`、`n47`、`n48`、`n49`、`n50`、`n51`、`n52`、`n53`、`n54`、`n55`、`n56`、`n57`、`n58`、`n59`、`n60`、`n61`、`n62`、`n63`、`n64`、`n65`、`n66`、`n67`、`n68`、`n69`、`n70`、`n71`、`n72`、`n73`、`n74`、`n75`、`n76`、`n77`、`n78`、`n79`、`n80`、`n81`、`n82`、`n83`、`n84`、`n85`、`n86`、`n87`、`n88`、`n89`、`n90`、`n91`、`n92`、`n93`、`n94`。
+- EDGE_MAP: `e_root_def:n1>n2`、`em_clothing:n2>n3`、`e_cl_0_h:n3>n4`、`e_cl_0_0:n4>n5`、`e_cl_0_1:n5>n6`、`e_cl_0_2:n6>n7`、`e_cl_0_3:n7>n8`、`e_cl_0_4:n8>n9`、`e_cl_0_m:n9>n10`、`e_cl_1_h:n3>n11`、`e_cl_1_0:n11>n12`、`e_cl_1_1:n12>n13`、`e_cl_1_2:n13>n14`、`e_cl_1_3:n14>n15`、`e_cl_1_4:n15>n16`、`e_cl_1_m:n16>n17`、`e_cl_2_h:n3>n18`、`e_cl_2_0:n18>n19`、`e_cl_2_1:n19>n20`、`e_cl_2_2:n20>n21`、`e_cl_2_3:n21>n22`、`e_cl_2_m:n22>n23`、`em_arch:n3>n24`、`e_ar_0_h:n24>n25`、`e_ar_0_0:n25>n26`、`e_ar_0_1:n26>n27`、`e_ar_0_2:n27>n28`、`e_ar_0_3:n28>n29`、`e_ar_0_4:n29>n30`、`e_ar_0_5:n30>n31`、`e_ar_1_h:n24>n32`、`e_ar_1_0:n32>n33`、`e_ar_1_1:n33>n34`、`e_ar_1_2:n34>n35`、`e_ar_1_3:n35>n36`、`em_scene:n24>n37`、`e_sc_0_h:n37>n38`、`e_sc_0_0:n38>n39`、`e_sc_0_1:n39>n40`、`e_sc_0_2:n40>n41`、`e_sc_0_3:n41>n42`、`e_sc_0_4:n42>n43`、`e_sc_1_h:n37>n44`、`e_sc_1_0:n44>n45`、`e_sc_1_1:n45>n46`、`e_sc_1_2:n46>n47`、`e_sc_1_3:n47>n48`、`e_sc_1_4:n48>n49`、`e_sc_2_h:n37>n50`、`e_sc_2_0:n50>n51`、`e_sc_2_1:n51>n52`、`e_sc_2_2:n52>n53`、`e_sc_2_3:n53>n54`、`e_sc_2_4:n54>n55`、`em_comp:n37>n56`、`e_cp_0_h:n56>n57`、`e_cp_0_0:n57>n58`、`e_cp_0_1:n58>n59`、`e_cp_0_2:n59>n60`、`e_cp_0_3:n60>n61`、`e_cp_0_4:n61>n62`、`e_cp_0_m:n62>n63`、`e_cp_1_h:n56>n64`、`e_cp_1_0:n64>n65`、`e_cp_1_1:n65>n66`、`e_cp_1_2:n66>n67`、`e_cp_1_3:n67>n68`、`e_cp_1_4:n68>n69`、`e_cp_1_m:n69>n70`、`em_elem:n56>n71`、`e_el_0_h:n71>n72`、`e_el_0_0:n72>n73`、`e_el_0_1:n73>n74`、`e_el_0_2:n74>n75`、`e_el_0_3:n75>n76`、`e_el_0_4:n76>n77`、`e_el_0_m:n77>n78`、`e_el_1_h:n71>n79`、`e_el_1_0:n79>n80`、`e_el_1_1:n80>n81`、`e_el_1_2:n81>n82`、`e_el_1_3:n82>n83`、`e_el_1_m:n83>n84`、`e_el_2_h:n71>n85`、`e_el_2_0:n85>n86`、`e_el_2_1:n86>n87`、`e_el_2_2:n87>n88`、`e_el_2_3:n88>n89`、`e_el_2_m:n89>n90`、`e_p_en_cn:n91>n92`、`e_p_en_ty:n91>n93`、`e_note:n93>n94`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=94；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `11516f225ad598c3952b61f13b865f62088c5767`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_乌托邦仙境.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_zn`、`ty_xbz`、`ty_xn`、`ty_nx`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_zn`、`e2:root>ty_xbz`、`e3:root>ty_xn`、`e4:root>ty_nx`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `f179615157e3497ab65a02395bb4837f86d29ad1`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_亡灵诅咒.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_nx`、`ty_x`、`ty_nz`、`ty_zn`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_nx`、`e2:root>ty_x`、`e3:root>ty_nz`、`e4:root>ty_zn`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `9a4a63c176168f303f4e02df1951c51f7ecab9d5`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_哥特奇幻.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_zn`、`ty_xz`、`ty_n`、`ty_x`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_zn`、`e2:root>ty_xz`、`e3:root>ty_n`、`e4:root>ty_x`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `dee4bac882b46350d468b982cb27ca68fc614250`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_天使神域.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_zn`、`ty_zx`、`ty_xn`、`ty_xzn`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_zn`、`e2:root>ty_zx`、`e3:root>ty_xn`、`e4:root>ty_xzn`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `b06b5ce534eadbc3d9b1d877043f3e814b77832e`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_巨人山脉.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_n`、`ty_xz`、`ty_nz`、`ty_zn`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_n`、`e2:root>ty_xz`、`e3:root>ty_nz`、`e4:root>ty_zn`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `89038c0fe0a0c9b544cf35b2fc1811f295cfc80a`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_时间遗迹.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_xz`、`ty_nz`、`ty_n`、`ty_zn`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_xz`、`e2:root>ty_nz`、`e3:root>ty_n`、`e4:root>ty_zn`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `a7512550724fa5cc4683f162dddc45f750775d75`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_末世废土.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_xn`、`ty_x`、`ty_zx`、`ty_xz`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_xn`、`e2:root>ty_x`、`e3:root>ty_zx`、`e4:root>ty_xz`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `e4b311fddb94c23e67dd1b5e4c8f7ff3eba51f44`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_洛夫克拉夫特.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_xz`、`ty_x`、`ty_zn`、`ty_nx`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_xz`、`e2:root>ty_x`、`e3:root>ty_zn`、`e4:root>ty_nx`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `7b1ea8b1535eeb64478acbec877b0c4ee60b160b`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_海盗航海.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_xz`、`ty_zx`、`ty_n`、`ty_x`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_xz`、`e2:root>ty_zx`、`e3:root>ty_n`、`e4:root>ty_x`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `18426a085ab7249f9d6f1a44f9e577d671956620`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_深渊混沌.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_xz`、`ty_x`、`ty_n`、`ty_xbz`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_xz`、`e2:root>ty_x`、`e3:root>ty_n`、`e4:root>ty_xbz`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `471380791c42727eec515c3093177ebac9159925`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_游牧流浪.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_xz`、`ty_n`、`ty_zn`、`ty_x`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_xz`、`e2:root>ty_n`、`e3:root>ty_zn`、`e4:root>ty_x`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `a81adc42bf76e8e6e36fa17da204dd34e4b47baa`
+- PATHS: 09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_矮人地底.canvas。
+- COUNTS: 11节点/10边；TYPES {text:11}。
+- NODE_IDS: `root`、`ty_xn`、`ty_zx`、`ty_n`、`ty_xz`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- EDGE_MAP: `e1:root>ty_xn`、`e2:root>ty_zx`、`e3:root>ty_n`、`e4:root>ty_xz`、`e5:root>work_0`、`e6:root>work_1`、`e7:root>work_2`、`e8:root>principle`、`e9:principle>trap`、`e10:trap>seal`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=11；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: seal→奇幻子类型谱系.canvas。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+<!-- CANVAS-V4-STRUCTURE-B09-END -->
