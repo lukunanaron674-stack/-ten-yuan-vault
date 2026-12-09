@@ -1028,3 +1028,46 @@ archive_source:
 
 本批新增7个唯一blob，621节点/427边；重复ID 0；悬空边 0。
 <!-- CANVAS-V4-BATCH-06A-02-END -->
+
+
+## Canvas V4 节点定位增量｜2026-12-09 R06-A03
+<!-- CANVAS-V4-BATCH-06A-03 -->
+冻结 Canvas 源树 `4a5c18e3a561cf1fc9ec9c811875b733bae75db1`；本批读取7个唯一blob，成功7/7；原始Canvas只读。工单号仅为文本线索。
+
+### `05-银矿库/五大主题仓库/03-因果 zx+nx/因果主题电影可视化.canvas`
+- blob `0c7b935e73f3f5b813f2b0b696ea41c84b0f96bd`；12节点/10边；类型 group:1,text:8,file:3；重复ID 0；悬空边 0。
+- V4 IDs：`CAUSE_GROUP`、`CAUSE_HUB`、`CAUSE_REL_HEAD`、`CAUSE_FILM_HEAD`、`CAUSE_RESEARCH`、`CAUSE_INDEX`、`CAUSE_FOOT`、`CAUSE_REL_0`、`CAUSE_REL_1`、`CAUSE_REL_2`、`CAUSE_REL_3`、`CAUSE_FILM_C23`。
+- 工单号候选：无（非归属裁决）。
+
+### `05-银矿库/五大主题仓库/04-本体 zn+x/本体主题电影可视化.canvas`
+- blob `e8fe8d8babc4a7ad8aa2be9057af8e70f8fa169b`；17节点/15边；类型 group:1,text:9,file:7；重复ID 0；悬空边 0。
+- V4 IDs：`ONTOLOGY_GROUP`、`ONTOLOGY_HUB`、`ONTOLOGY_REL_HEAD`、`ONTOLOGY_FILM_HEAD`、`ONTOLOGY_RESEARCH`、`ONTOLOGY_INDEX`、`ONTOLOGY_FOOT`、`ONTOLOGY_REL_0`、`ONTOLOGY_REL_1`、`ONTOLOGY_REL_2`、`ONTOLOGY_REL_3`、`ONTOLOGY_REL_4`、`ONTOLOGY_FILM_C13`、`ONTOLOGY_FILM_C15`、`ONTOLOGY_FILM_C18`、`ONTOLOGY_FILM_C20`、`ONTOLOGY_FILM_C22`。
+- 工单号候选：无（非归属裁决）。
+
+### `05-银矿库/五大主题仓库/05-空间 x并z+n/空间主题电影可视化.canvas`
+- blob `c1362025e1f48424876fa53f27049ed8d7deab99`；16节点/14边；类型 group:1,text:9,file:6；重复ID 0；悬空边 0。
+- V4 IDs：`SPACE_GROUP`、`SPACE_HUB`、`SPACE_REL_HEAD`、`SPACE_FILM_HEAD`、`SPACE_RESEARCH`、`SPACE_INDEX`、`SPACE_FOOT`、`SPACE_REL_0`、`SPACE_REL_1`、`SPACE_REL_2`、`SPACE_REL_3`、`SPACE_REL_4`、`SPACE_FILM_C7`、`SPACE_FILM_C11`、`SPACE_FILM_C12`、`SPACE_FILM_C16`。
+- 工单号候选：无（非归属裁决）。
+
+### `05-银矿库/角色库/发型库总表/女性发型库_总索引.canvas`
+- blob `95b21b9eeb90ec85443d96f5e071ea6251aa566e`；25节点/23边；类型 text:11,file:14；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`master`、`master-card`、`bangs`、`bangs-card`、`batch01`、`batch01-card`、`batch02`、`batch02-card`、`batch03`、`batch03-card`、`batch04`、`batch04-manifest`、`batch04-card`、`batch06`、`batch06-manifest`、`batch06-card`、`batch07`、`batch07-manifest`、`batch07-card`、`status`、`r1-source-pool`、`r1-source-manifest`、`r1-source-card`、`r2-manifest`。
+- 工单号候选：无（非归属裁决）。
+
+### `05-银矿库/角色库/发型库总表/女性发型库总表.canvas`
+- blob `997c71db1521206af3050a7f325be6b0b1e56018`；25节点/15边；类型 group:8,text:16,file:1；重复ID 0；悬空边 0。
+- V4 IDs：`group_bangs`、`group_ponytail`、`group_short`、`group_curl`、`group_hime`、`group_twintail`、`group_wolf`、`group_audit`、`title_female_hair_master`、`file_bangs98`、`card_bangs_master`、`img_ponytail`、`card_ponytail`、`8bea4fd636078e4e`、`img_short`、`card_short`、`img_hime`、`card_hime`、`img_twintail`、`card_twintail`、`img_wolf`、`card_wolf`、`img_curl`、`card_curl`、`card_audit`。
+- 工单号候选：无（非归属裁决）。
+
+### `05-银矿库/角色库/发型库总表/女性发型库总表_主要类型真实参考批次02.canvas`
+- blob `ac43845b62e4a9ab9ccd14a01bba3955e459a927`；42节点/9边；类型 group:8,text:34；重复ID 0；悬空边 0。
+- V4 IDs：`group_bun_batch02`、`group_braid_batch02`、`group_halfup_batch02`、`group_updo_batch02`、`group_long_batch02`、`group_specialcut_batch02`、`group_undercut_batch02`、`group_natural_batch02`、`title_batch02`、`img_bun_1_batch02`、`img_bun_2_batch02`、`img_bun_3_batch02`、`summary_bun_batch02`、`img_halfup_1_batch02`、`img_halfup_2_batch02`、`summary_halfup_batch02`、`img_braid_1_batch02`、`img_braid_2_batch02`、`img_braid_3_batch02`、`summary_braid_batch02`、`img_halfup_3_batch02`、`img_updo_1_batch02`、`img_updo_2_batch02`、`img_updo_3_batch02`、`summary_updo_batch02`、`img_long_1_batch02`、`img_long_2_batch02`、`img_long_3_batch02`、`summary_long_batch02`、`img_specialcut_1_batch02`、`img_specialcut_2_batch02`、`img_specialcut_3_batch02`、`summary_specialcut_batch02`、`img_undercut_1_batch02`、`img_undercut_2_batch02`、`img_undercut_3_batch02`、`summary_undercut_batch02`、`img_natural_1_batch02`、`coverage_batch02`、`img_natural_2_batch02`、`summary_natural_batch02`、`img_natural_3_batch02`。
+- 工单号候选：无（非归属裁决）。
+
+### `05-银矿库/角色库/发型库总表/女性发型库总表_偏好方向批次07_长款Hush轻狼尾.canvas`
+- blob `8ab7d95f67a3d41c4d6434fc2e8db5f57898f62b`；10节点/4边；类型 text:6,file:4；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`definition`、`ref-01`、`card-01`、`ref-02`、`card-02`、`ref-03`、`card-03`、`ref-04`、`card-04`。
+- 工单号候选：无（非归属裁决）。
+
+本批新增7个唯一blob，147节点/90边；重复ID 0；悬空边 0。
+<!-- CANVAS-V4-BATCH-06A-03-END -->
