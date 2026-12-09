@@ -1303,6 +1303,36 @@ async function handleMsg(msg, sender) {
       return { ok: true, tab };
     }
 
+    case 'CONVERSATION_SNAPSHOT': {
+      s = await loadState();
+      const tabId = sender.tab ? sender.tab.id : s.activeTabId;
+      try {
+        const snapshotResult = await bridgeFetch('/conversations/snapshot', {
+          method: 'POST',
+          body: JSON.stringify(msg.snapshot || {})
+        });
+        upsertMultiTab(s, tabId, {
+          url: msg.snapshot?.url || '',
+          title: msg.snapshot?.title || '',
+          lastConversationId: snapshotResult.conversationId || '',
+          lastConversationArchivePath: snapshotResult.archivePath || '',
+          lastConversationMessageCount: snapshotResult.messageCount || 0,
+          lastConversationSyncedAt: Date.now(),
+          lastHeartbeat: Date.now()
+        });
+        if (snapshotResult.changed) {
+          addLog(s, 'SYNC', 'Conversation ledger ' + snapshotResult.conversationId,
+            snapshotResult.archivePath + ' / ' + snapshotResult.messageCount + ' messages');
+        }
+        await saveState(s);
+        return { ok: true, ...snapshotResult };
+      } catch (error) {
+        addError(s, 'Conversation ledger sync failed #' + tabId, error.message);
+        await saveState(s);
+        return { ok: false, error: error.message };
+      }
+    }
+
     case 'AGENT_RESULT': {
       s = await loadState();
       const tabId = sender.tab ? sender.tab.id : s.activeTabId;
