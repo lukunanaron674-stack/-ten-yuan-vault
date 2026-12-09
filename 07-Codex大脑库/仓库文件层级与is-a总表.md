@@ -613,3 +613,42 @@ archive_source:
 |---|---|---|
 | `问题状态总树.canvas` | `081dcc16f1a0de92da99c265191cf9591a851813` | — |
 <!-- CANVAS-LOCATOR-END -->
+
+
+## Canvas V4 节点定位增量｜2026-12-09 R01
+<!-- CANVAS-V4-BATCH-01 -->
+
+来源 main `34a54e5651bb4b6ef19102d62b57adf21381dead`；物理快照456张。精确路径、返回URL、blob及JSON一致才登记。工单编号仅为节点原文引用，非正式归属；未见明确父关系保持 UNKNOWN_PARENT。原图、理论、颜色、目录均不修改；本地UI未验。
+
+### `01-十元系统/00_问题系统/十元问题系统.canvas`
+- blob `56d55383c0923d54addde9fdfcb64ad68fd6e12f`；24节点/25边；重复ID 0；悬空边 0。
+- V4 IDs：`G0`、`LANE-A`、`G1`、`Q-FEEL-001`、`G2`、`Q-AXIS-002`、`G6`、`Q-MEDIA-001`、`G5`、`Q-DSL-002`、`G7`、`Q-GEN-002`、`LANE-B`、`G3`、`Q-REL-002`、`G4`、`Q-DYN-002`、`LANE-C`、`G8`、`Q-SYS-002`、`EVIDENCE`、`ORDER`、`LEGACY`、`APP_FILM_GOAL_Z_ROUTE`。
+- 原文工单引用：无（UNKNOWN_OWNER）。
+
+### `01-十元系统/00_问题系统/历史冻结/十元问题系统_v1.0_感受迁移前_20261007.canvas`
+- blob `11943397d5557a2c029c3f1b00cf19982d823474`；37节点/41边；重复ID 0；悬空边 0。
+- V4 IDs：`G0`、`G1`、`G2`、`G3`、`G4`、`G5`、`G6`、`G7`、`G8`、`Q-TEN-001`、`Q-AXIS-001`、`Q-REL-001`、`Q-DYN-001`、`Q-DSL-001`、`Q-VIS-001`、`Q-GEN-001`、`Q-SYS-001`、`Q-TEN-001.1`、`Q-TEN-001.2`、`Q-AXIS-001.1`、`Q-REL-001.1`、`Q-REL-001.2`、`Q-REL-001.3`、`Q-DYN-001.1`、`Q-DYN-001.2`、`Q-DSL-001.1`、`Q-DSL-001.2`、`Q-VIS-001.1`、`Q-VIS-001.2`、`Q-VIS-001.3`、`Q-VIS-001.4`、`Q-GEN-001.1`、`Q-GEN-001.2`、`Q-GEN-001.3`、`Q-SYS-001.1`、`Q-SYS-001.2`、`LEGEND`。
+- 原文工单引用：无（UNKNOWN_OWNER）。
+
+### `01-十元系统/03-十元准度卡/03-74思考准度卡.canvas`
+- blob `3de83ff85e7ac12f8ab5ba009490613693a88326`；4节点/1边；重复ID 0；悬空边 0。
+- V4 IDs：`e427beddf67d6fea`、`3c5c3841e9b3ef91`、`7a99091540f0d6ec`、`b2245f9d174b366d`。
+- 原文工单引用：无（UNKNOWN_OWNER）。
+
+### `00-中枢索引/AI文件权力与任务总览.canvas`
+- blob `ab533014db99c996808255bea95f94451c6aa724`；44节点/26边；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`l0-label`、`agents`、`l1-label`、`theory-hub`、`theory-gate`、`chain-hub`、`chain-gate`、`l2-label`、`info-index`、`accuracy-index`、`relation-card-index`、`relation-table`、`canon-index`、`l3-label`、`authority-map`、`main-index`、`brain-index`、`governance-table`、`audit-index`、`l4-label`、`theory-ledger`、`chain-ledger`、`chain-index`、`evidence-note`、`archive-note`、`task-title`、`task-chain`、`task-audit`、`task-ontology`、`task-validate`、`task-compile`、`write-chain`、`write-audit`、`write-ontology`、`write-validate`、`write-compile`、`risk-path`、`risk-old-map`、`paused-canvas`、`final-rule`、`theory-directory-index`、`theory-directory-status`、`supplement-digest`。
+- 原文工单引用：无（UNKNOWN_OWNER）。
+
+### `00-中枢索引/Vault可视化总览.canvas`
+- blob `eb6a677c33b880adb8f50605f0381d43c0aa5077`；11节点/6边；重复ID 0；悬空边 0。
+- V4 IDs：`visual`、`center`、`theme`、`theory`、`archive`、`rule`、`f12`、`mine`、`ai-brief`、`brain`、`anime`。
+- 原文工单引用：无（UNKNOWN_OWNER）。
+
+### `青山库_十元版/问题状态总树.canvas`
+- blob `081dcc16f1a0de92da99c265191cf9591a851813`；25节点/28边；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`p`、`s`、`l`、`r`、`match`、`evt`、`history`、`chain`、`local`、`qsautohub20261128`、`qsautocore20261128`、`qsautostatus20261128`、`qsauto_a01`、`qsauto_a02`、`qsauto_a03`、`qsauto_a04`、`qsauto_a05`、`qsauto_a06`、`qsauto_a07`、`qsauto_a08`、`qsauto_a09`、`qsauto_a10`、`qs_scale_tree_20261130`、`qsrole152screen20261201`。
+- 原文工单引用：p→674-354；local→674-342。
+
+本批 6/6；全库尚未登记V4 450 张。失败：无。
+<!-- CANVAS-V4-BATCH-01-END -->
