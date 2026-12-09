@@ -3184,3 +3184,138 @@ archive_source:
 - URLs: 。
 - 原文工单引用（非归属裁决）: ；group IDs: 。
 <!-- CANVAS-V4-BATCH-A35-END -->
+
+## Canvas V4 节点定位增量｜2026-12-09 R06-A36
+<!-- CANVAS-V4-BATCH-A36-BEGIN -->
+本批唯一未登记blob 13；当前尚缺 79；覆盖路径 13；失败 0。原Canvas只读；group不升格语义父子，边不升格理论关系，674仅原文引用。
+
+### `AI问题解决Canvas/五行十元研究/现代理论与十元/R2.1_五轴跨领域结构保持.canvas`
+- blob `4aa8b2a5dfe1fbdc7bd885e1b16380b1295aeb84`; 14节点/18边；types{text:13,file:1}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`wood`、`fire`、`earth`、`metal`、`water`、`axisrule`、`generation`、`overcome`、`crossdomain`、`qaxis`、`correction`、`next`、`aesthetic_branch`.
+- V4 edges: `e1:root>wood`、`e2:root>fire`、`e3:root>earth`、`e4:root>metal`、`e5:root>water`、`e6:wood>axisrule`、`e7:fire>axisrule`、`e8:earth>axisrule`、`e9:metal>axisrule`、`e10:water>axisrule`、`e11:axisrule>generation`、`e12:axisrule>overcome`、`e13:generation>crossdomain`、`e14:overcome>crossdomain`、`e15:crossdomain>qaxis`、`e16:qaxis>correction`、`e17:correction>next`、`e_aesthetic_branch:next>aesthetic_branch`.
+- File refs: aesthetic_branch→AI问题解决Canvas/五行十元研究/十元审美构成研究/十元审美构成研究_L1.canvas。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: ；group IDs: 。
+
+### `AI问题解决Canvas/创作意图结构化研究_L1.canvas`
+- blob `c939f1d7f054352b95fc78e04602dd2277047f31`; 46节点/45边；types{text:37,file:9}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`routeA`、`routeB`、`routeC`、`routeD`、`routeE`、`layers`、`tenyuan`、`notnode`、`baseline`、`r1`、`r2`、`r3`、`r4`、`r5`、`routefile`、`three_dirs_context`、`dir1_context`、`dir2_context`、`dir3_context`、`r1_result_file`、`r1_taxonomy`、`r1_tenyuan_gate`、`r2_result_file`、`r2_schema`、`r2_ten_scope`、`r3_result_file`、`r3_corrections`、`r3_layer`、`r3_outscope`、`r3_candidate`、`r4_result_file`、`r4_kill`、`r4_keep`、`r4_bridge`、`r4_tenrole`、`r5_result_file`、`r5_design`、`r5_data`、`r5_stop`、`r5_end`、`teaching_entry`、`teaching_note`、`relation_dependency_correction`、`relation_dependency_rule`、`mapping_first_v2`.
+- V4 edges: `a0:routeA>layers`、`a1:routeB>layers`、`a2:routeC>layers`、`a3:routeD>layers`、`a4:routeE>layers`、`a5:layers>root`、`a6:root>tenyuan`、`a7:tenyuan>notnode`、`a8:notnode>baseline`、`r01:root>r1`、`r12:r1>r2`、`r23:r2>r3`、`r34:r3>r4`、`r45:r4>r5`、`ctx0:three_dirs_context>dir1_context`、`ctx1:dir1_context>dir2_context`、`ctx2:dir2_context>dir3_context`、`ctx3:dir3_context>root`、`r1res:r1>r1_result_file`、`r1tax:r1_result_file>r1_taxonomy`、`r1gate:r1_taxonomy>r1_tenyuan_gate`、`r2file:r2>r2_result_file`、`r2schema:r2_result_file>r2_schema`、`r2scope:r2_schema>r2_ten_scope`、`r3file:r3>r3_result_file`、`r3corr:r3_result_file>r3_corrections`、`r3layer:r3_corrections>r3_layer`、`r3out:r3_layer>r3_outscope`、`r3cand:r3_layer>r3_candidate`、`r4file:r4>r4_result_file`、`r4kill:r4_result_file>r4_kill`、`r4keep:r4_kill>r4_keep`、`r4bridge:r4_keep>r4_bridge`、`r4tenrole:r4_keep>r4_tenrole`、`r5file:r5>r5_result_file`、`r5design:r5_result_file>r5_design`、`r5data:r5_design>r5_data`、`r5stop:r5_design>r5_stop`、`r5end:r5_data>r5_end`、`r5end2:r5_stop>r5_end`、`teach_entry_edge:dir3_context>teaching_entry`、`teach_note_edge:teaching_entry>teaching_note`、`corr_from_r3:r3>relation_dependency_correction`、`corr_rule:relation_dependency_correction>relation_dependency_rule`、`mapping_first_edge:root>mapping_first_v2`.
+- File refs: routefile→AI问题解决Canvas/创作意图结构化研究_L1_研究路线.md；r1_result_file→AI问题解决Canvas/创作意图结构化研究_R1_现有方法谱系.md；r2_result_file→AI问题解决Canvas/创作意图结构化研究_R2_Schema字段矩阵.md；r3_result_file→AI问题解决Canvas/创作意图结构化研究_R3_十元逐项映射.md；r4_result_file→AI问题解决Canvas/创作意图结构化研究_R4_GAP新增性审计.md；r5_result_file→AI问题解决Canvas/创作意图结构化研究_R5_B0-B4对照验证设计.md；teaching_entry→AI问题解决Canvas/创作意图论文_大白话教学总图_L1.canvas；relation_dependency_correction→AI问题解决Canvas/创作意图结构化研究_关键纠错_生克补依赖十元端点.md；mapping_first_v2→AI问题解决Canvas/创作意图结构化研究_关键纠错_v2_十元先映射后关系.md。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: ；group IDs: 。
+
+### `AI问题解决Canvas/创作意图论文_大白话教学总图_L1.canvas`
+- blob `4d30669bcb8dfa9f1367c9eb3eef9f56d843ae18`; 19节点/18边；types{text:17,file:2}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`d1`、`d2`、`d3`、`social`、`ten`、`verify`、`teachroot`、`s1`、`s2`、`s3`、`s4`、`s5`、`s6`、`course`、`terms`、`file`、`lesson1`、`mapping_model_note`.
+- V4 edges: `e1:d1>d2`、`e2:d2>d3`、`e3:d3>root`、`e4:social>ten`、`e5:ten>verify`、`e6:root>social`、`e7:root>teachroot`、`e8:teachroot>s1`、`e9:s1>s2`、`e10:s2>s3`、`e11:s3>s4`、`e12:s4>s5`、`e13:s5>s6`、`e14:s6>course`、`e15:course>terms`、`e16:terms>file`、`lesson1edge:course>lesson1`、`mapping_model_edge:ten>mapping_model_note`.
+- File refs: file→AI问题解决Canvas/创作意图论文_社会名词大白话教学路线.md；lesson1→AI问题解决Canvas/275_我要学习的知识/论文方向3专项/01_Node_Edge_RelationType.md。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: ；group IDs: 。
+
+### `AI问题解决Canvas/十元现代理论定位研究_L1.canvas`
+- blob `814b903691fe8756d3db29f7a85ba3dc3acfb379`; 16节点/15边；types{text:11,file:5}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`genealogy`、`runtime`、`modern`、`name`、`q1`、`q2`、`profile`、`candidates`、`gates`、`paper`、`researchfile`、`genealogy_file`、`r1`、`r2`、`r3`.
+- V4 edges: `e1:genealogy>root`、`e2:runtime>root`、`e3:modern>root`、`e4:root>name`、`e5:root>q1`、`e6:q1>q2`、`e7:q2>profile`、`e8:q2>candidates`、`e9:candidates>gates`、`e10:gates>paper`、`e11:paper>researchfile`、`e12:genealogy_file>genealogy`、`e13:r1>runtime`、`e14:r2>modern`、`e15:r3>candidates`.
+- File refs: researchfile→01-十元系统/十元现代理论定位研究_总纲_v1.0.md；genealogy_file→01-十元系统/00_十元理论来源链_用户口述冻结_20261007.md；r1→AI问题解决Canvas/论文方向3_v2_十元映射模型_R1_本体重建.md；r2→AI问题解决Canvas/论文方向3_v2_十元映射模型_R2_社会comparison_family.md；r3→AI问题解决Canvas/论文方向3_v2_十元映射模型_R3_真实差异审计.md。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: ；group IDs: 。
+
+### `AI问题解决Canvas/四主问题与社会映射/SOCIAL_TO_US_社会到我们_学习与吸收.canvas`
+- blob `d207446ee34ad0a7189ba8a06d1319abe8472d4f`; 42节点/49边；types{text:42}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`center2`、`r1`、`r2`、`r3`、`c`、`d`、`e`、`f`、`later`、`absorbed`、`stop`、`gate`、`center3`、`c3_r1`、`c3_r2`、`ai_learn`、`user_learn`、`human_ai_validate`、`machine_verify`、`human_gt`、`c3_gate`、`v2_center`、`v2_absorbed`、`v2_p0`、`v2_g01`、`v2_g09`、`v2_g05`、`v2_p1`、`v2_g02`、`v2_g03`、`v2_g06`、`v2_g08`、`v2_g11`、`v2_p2`、`v2_g07`、`v2_g04`、`v2_g10`、`v2_g12`、`v2_verify7`、`v2_gate`、`v2_done`.
+- V4 edges: `root_c2:root>center2`、`root_c3:root>center3`、`c2_r1:center2>r1`、`c2_r2:center2>r2`、`c2_r3:center2>r3`、`c2_c:center2>c`、`c2_d:center2>d`、`c2_e:center2>e`、`c2_f:center2>f`、`c2_later:c>later`、`c2_abs:e>absorbed`、`c2_stop:f>stop`、`c2_gate:absorbed>gate`、`c3_r1e:center3>c3_r1`、`c3_r2e:center3>c3_r2`、`c3_ai:center3>ai_learn`、`c3_user:center3>user_learn`、`c3_val:center3>human_ai_validate`、`val_machine:human_ai_validate>machine_verify`、`val_human:human_ai_validate>human_gt`、`gate3a:machine_verify>c3_gate`、`gate3b:human_gt>c3_gate`、`v2_e01:v2_center>v2_absorbed`、`v2_e02:v2_center>v2_p0`、`v2_e03:v2_center>v2_p1`、`v2_e04:v2_center>v2_p2`、`v2_e05:v2_center>v2_verify7`、`v2_e06:v2_center>v2_done`、`v2_e07:v2_center>v2_gate`、`v2_e08:v2_p0>v2_g01`、`v2_e09:v2_p0>v2_g09`、`v2_e10:v2_p0>v2_g05`、`v2_e11:v2_p1>v2_g02`、`v2_e12:v2_p1>v2_g03`、`v2_e13:v2_p1>v2_g06`、`v2_e14:v2_p1>v2_g08`、`v2_e15:v2_p1>v2_g11`、`v2_e16:v2_p2>v2_g07`、`v2_e17:v2_p2>v2_g04`、`v2_e18:v2_p2>v2_g10`、`v2_e19:v2_p2>v2_g12`、`v2_e20:v2_g01>v2_g02`、`v2_e21:v2_g01>v2_g03`、`v2_e22:v2_g05>v2_g06`、`v2_e23:v2_g09>v2_g08`、`v2_e24:v2_g08>v2_g07`、`v2_e25:v2_g02>v2_g04`、`v2_e26:v2_g03>v2_g04`、`v2_e27:v2_g09>v2_g10`.
+- File refs: 。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: ；group IDs: 。
+
+### `AI问题解决Canvas/四主问题与社会映射/US_TO_SOCIAL_我们到社会_贡献与验证.canvas`
+- blob `0ad571548515b86daa196846a79cda8039ab4462`; 6节点/5边；types{text:6}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`c`、`d`、`e`、`f`、`chain`.
+- V4 edges: `e1:root>c`、`e2:root>d`、`e3:root>e`、`e4:root>f`、`e5:root>chain`.
+- File refs: 。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: ；group IDs: 。
+
+### `AI问题解决Canvas/我的方向地图_L1.canvas`
+- blob `665ac233dca2eb53fa0a0330b8ef93ce4ed504a4`; 11节点/13边；types{text:9,file:2}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`c_intent`、`c_constraint`、`d_agency`、`e_eval`、`f_prod`、`h_author`、`practice`、`paper`、`thesis_cut`、`source`.
+- V4 edges: `e_src_root:source>root`、`e_root_intent:root>c_intent`、`e_root_constraint:root>c_constraint`、`e_root_agency:root>d_agency`、`e_root_eval:root>e_eval`、`e_root_prod:root>f_prod`、`e_root_h:root>h_author`、`e_root_practice:root>practice`、`e_root_paper:root>paper`、`e_intent_cut:c_intent>thesis_cut`、`e_constraint_cut:c_constraint>thesis_cut`、`e_eval_cut:e_eval>thesis_cut`、`e_prod_cut:f_prod>thesis_cut`.
+- File refs: paper→AI问题解决Canvas/论文问题系统_L1.canvas；source→AI问题解决Canvas/AI问题解决总图_L1.canvas。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: ；group IDs: 。
+
+### `AI问题解决Canvas/论文候选方向_L1.canvas`
+- blob `50f97517ab169787187423b5ebb98b4717c40cd7`; 26节点/26边；types{text:21,file:5}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`history`、`history_summary`、`c11`、`meaning`、`fang`、`exp`、`register`、`c12`、`c12_value`、`c12_scope`、`core_dims`、`interfaces`、`external_creator`、`method112`、`social_value`、`claim`、`wuxing_lit`、`three_dir_r1`、`dir1_sovereignty`、`dir2_aesthetic`、`dir3_intent`、`dir_f_bg`、`three_dir_r2`、`r2_three_formats`、`r2_major_find`.
+- V4 edges: `e0:history>root`、`e1:root>c11`、`e2:c11>meaning`、`e3:c11>fang`、`e4:external_creator>exp`、`e5:meaning>interfaces`、`e6:interfaces>external_creator`、`e7:c11>register`、`e12:root>c12`、`e12v:c12>c12_value`、`e12s:c12_value>c12_scope`、`e_dims:c11>core_dims`、`e_interfaces:core_dims>interfaces`、`e_external:fang>external_creator`、`e112:exp>method112`、`e_social:method112>social_value`、`e_claim:social_value>claim`、`e_wuxing_lit:c11>wuxing_lit`、`e_three_r1:root>three_dir_r1`、`e_d1:three_dir_r1>dir1_sovereignty`、`e_d2:dir1_sovereignty>dir2_aesthetic`、`e_d3:dir2_aesthetic>dir3_intent`、`e_df:dir3_intent>dir_f_bg`、`e_three_r2:three_dir_r1>three_dir_r2`、`e_r2_formats:three_dir_r2>r2_three_formats`、`e_r2_find:r2_three_formats>r2_major_find`.
+- File refs: history→AI问题解决Canvas/论文同辈研究地图_R8_10个候选方向_不冻结.md；register→AI问题解决Canvas/论文候选方向_登记.md；wuxing_lit→AI问题解决Canvas/论文候选11_五行文献研究路线.md；three_dir_r1→AI问题解决Canvas/论文三方向_R1_边界收束.md；three_dir_r2→AI问题解决Canvas/论文三方向_R2_别人怎么写_15篇拆解.md。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: 674-278、674-123；group IDs: 。
+
+### `AI问题解决Canvas/论文同辈研究地图_L1.canvas`
+- blob `0444e5937e54d62113a8c28d59ab99ac8f205aeb`; 27节点/35边；types{text:18,file:9}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`papers`、`clusters`、`methods`、`trend`、`crowded`、`candidate`、`rounds`、`rules`、`r1_done`、`r1_trend`、`r1_file`、`r2_done`、`r2_file`、`r3_done`、`r3_file`、`r4_done`、`r4_file`、`start_here_plain`、`r5_done`、`r5_file`、`r6_done`、`r6_file`、`r7_done`、`r7_file`、`r8_done`、`r8_file`.
+- V4 edges: `e1:root>papers`、`e2:papers>clusters`、`e3:clusters>methods`、`e4:clusters>trend`、`e5:trend>crowded`、`e6:methods>crowded`、`e7:crowded>candidate`、`e8:rounds>root`、`e9:rules>root`、`e10:rounds>r1_done`、`e11:r1_done>r1_file`、`e12:r1_done>r1_trend`、`e13:r1_trend>trend`、`e14:rounds>r2_done`、`e15:r2_done>r2_file`、`e16:r2_done>clusters`、`e17:rounds>r3_done`、`e18:r3_done>r3_file`、`e19:r3_done>methods`、`e20:rounds>r4_done`、`e21:r4_done>r4_file`、`e22:r4_done>trend`、`e_plain_start:start_here_plain>root`、`e_r5a:r4_done>r5_done`、`e_r5b:r5_done>r5_file`、`e_r5c:r5_done>crowded`、`e_r6a:r5_done>r6_done`、`e_r6b:r6_done>r6_file`、`e_r6c:r6_done>candidate`、`e_r7a:r6_done>r7_done`、`e_r7b:r7_done>r7_file`、`e_r7c:r7_done>candidate`、`e_r8a:r7_done>r8_done`、`e_r8b:r8_done>r8_file`、`e_r8c:r8_done>candidate`.
+- File refs: r1_file→AI问题解决Canvas/论文同辈研究地图_R1_大白话版.md；r2_file→AI问题解决Canvas/论文同辈研究地图_R2_大白话版.md；r3_file→AI问题解决Canvas/论文同辈研究地图_R3_大白话版.md；r4_file→AI问题解决Canvas/论文同辈研究地图_R4_大白话版.md；start_here_plain→AI问题解决Canvas/论文同辈研究地图_00_从这里找灵感.md；r5_file→AI问题解决Canvas/论文同辈研究地图_R5_哪些方向已经很挤.md；r6_file→AI问题解决Canvas/论文同辈研究地图_R6_没那么挤但资料够.md；r7_file→AI问题解决Canvas/论文同辈研究地图_R7_和现有项目材料对接.md；r8_file→AI问题解决Canvas/论文同辈研究地图_R8_10个候选方向_不冻结.md。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: ；group IDs: 。
+
+### `AI问题解决Canvas/论文外部灵感_Camera中控台.canvas`
+- blob `ec2376bf7520cb2e6ef463c4a4c68dc01b846814`; 121节点/120边；types{text:119,file:2}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`r1`、`r1_c1`、`r1_c2`、`r1_c3`、`r1_c4`、`r2`、`r2_c1`、`r2_c2`、`r2_c3`、`r2_c4`、`r3`、`r3_c1`、`r3_c2`、`r3_c3`、`r3_c4`、`r4`、`r4_c1`、`r4_c2`、`r4_c3`、`r4_c4`、`r5`、`r5_c1`、`r5_c2`、`r5_c3`、`r5_c4`、`r6`、`r6_c1`、`r6_c2`、`r6_c3`、`r6_c4`、`r7`、`r7_c1`、`r7_c2`、`r7_c3`、`r7_c4`、`r8`、`r8_c1`、`r8_c2`、`r8_c3`、`r8_c4`、`r9`、`r9_c1`、`r9_c2`、`r9_c3`、`r9_c4`、`r10`、`r10_c1`、`r10_c2`、`r10_c3`、`r10_c4`、`write_1`、`write_2`、`write_3`、`write_4`、`write_5`、`write_6`、`write_rule`、`p_round_hub`、`p1_entry`、`p1_method`、`p2_entry`、`p2_method`、`p3_entry`、`p3_russell`、`p3_schloss`、`p3_silvia`、`p3_scherer`、`p3_gew`、`p3_template`、`p3_apply`、`p4_entry`、`p4_layers`、`p4_three`、`p4_ten`、`p4_wheel`、`p4_five`、`p4_double`、`p4_boundary`、`p5_entry`、`p5_branches`、`p1_verified_1`、`p1_verified_2`、`p1_verified_3`、`p1_verified_4`、`p1_verified_5`、`p2_verified_1`、`p2_verified_2`、`p2_verified_3`、`p2_verified_4`、`p2_verified_5`、`p2_verified_6`、`p2_verified_7`、`p2_verified_8`、`p2_verified_9`、`p2_verified_10`、`p2_verified_11`、`p2_verified_12`、`p5_verified_1`、`p5_verified_2`、`p5_verified_3`、`p5_verified_4`、`p5_verified_5`、`p5_verified_6`、`p5_verified_7`、`p5_verified_8`、`p5_verified_9`、`p5_verified_10`、`subjective_route3_root`、`subjective_route3_firstperson`、`subjective_route3_composition`、`subjective_route3_literature`、`subjective_route3_details`、`issue300_center`、`issue300_route`、`issue300_wood`、`issue300_fire`、`issue300_earth`、`issue300_metal`、`issue300_water`、`issue300_md`.
+- V4 edges: `e_root_r1:root>r1`、`e_r1_1:r1>r1_c1`、`e_r1_2:r1>r1_c2`、`e_r1_3:r1>r1_c3`、`e_r1_4:r1>r1_c4`、`e_root_r2:root>r2`、`e_r2_1:r2>r2_c1`、`e_r2_2:r2>r2_c2`、`e_r2_3:r2>r2_c3`、`e_r2_4:r2>r2_c4`、`e_root_r3:root>r3`、`e_r3_1:r3>r3_c1`、`e_r3_2:r3>r3_c2`、`e_r3_3:r3>r3_c3`、`e_r3_4:r3>r3_c4`、`e_root_r4:root>r4`、`e_r4_1:r4>r4_c1`、`e_r4_2:r4>r4_c2`、`e_r4_3:r4>r4_c3`、`e_r4_4:r4>r4_c4`、`e_root_r5:root>r5`、`e_r5_1:r5>r5_c1`、`e_r5_2:r5>r5_c2`、`e_r5_3:r5>r5_c3`、`e_r5_4:r5>r5_c4`、`e_root_r6:root>r6`、`e_r6_1:r6>r6_c1`、`e_r6_2:r6>r6_c2`、`e_r6_3:r6>r6_c3`、`e_r6_4:r6>r6_c4`、`e_root_r7:root>r7`、`e_r7_1:r7>r7_c1`、`e_r7_2:r7>r7_c2`、`e_r7_3:r7>r7_c3`、`e_r7_4:r7>r7_c4`、`e_root_r8:root>r8`、`e_r8_1:r8>r8_c1`、`e_r8_2:r8>r8_c2`、`e_r8_3:r8>r8_c3`、`e_r8_4:r8>r8_c4`、`e_root_r9:root>r9`、`e_r9_1:r9>r9_c1`、`e_r9_2:r9>r9_c2`、`e_r9_3:r9>r9_c3`、`e_r9_4:r9>r9_c4`、`e_root_r10:root>r10`、`e_r10_1:r10>r10_c1`、`e_r10_2:r10>r10_c2`、`e_r10_3:r10>r10_c3`、`e_r10_4:r10>r10_c4`、`write_root:root>write_1`、`write_1_to_2:write_1>write_2`、`write_2_to_3:write_2>write_3`、`write_3_to_4:write_3>write_4`、`write_4_to_5:write_4>write_5`、`write_5_to_6:write_5>write_6`、`write_rule_edge:write_1>write_rule`、`p_edge_root_p_round_hub:root>p_round_hub`、`p_edge_p_round_hub_p1_entry:p_round_hub>p1_entry`、`p_edge_p1_entry_p1_method:p1_entry>p1_method`、`p_edge_p_round_hub_p2_entry:p_round_hub>p2_entry`、`p_edge_p2_entry_p2_method:p2_entry>p2_method`、`p_edge_p_round_hub_p3_entry:p_round_hub>p3_entry`、`p_edge_p3_entry_p3_russell:p3_entry>p3_russell`、`p_edge_p3_entry_p3_schloss:p3_entry>p3_schloss`、`p_edge_p3_entry_p3_silvia:p3_entry>p3_silvia`、`p_edge_p3_entry_p3_scherer:p3_entry>p3_scherer`、`p_edge_p3_entry_p3_gew:p3_entry>p3_gew`、`p_edge_p3_entry_p3_template:p3_entry>p3_template`、`p_edge_p3_entry_p3_apply:p3_entry>p3_apply`、`p_edge_p_round_hub_p4_entry:p_round_hub>p4_entry`、`p_edge_p4_entry_p4_layers:p4_entry>p4_layers`、`p_edge_p4_entry_p4_three:p4_entry>p4_three`、`p_edge_p4_entry_p4_ten:p4_entry>p4_ten`、`p_edge_p4_entry_p4_wheel:p4_entry>p4_wheel`、`p_edge_p4_entry_p4_five:p4_entry>p4_five`、`p_edge_p4_entry_p4_double:p4_entry>p4_double`、`p_edge_p4_entry_p4_boundary:p4_entry>p4_boundary`、`p_edge_p_round_hub_p5_entry:p_round_hub>p5_entry`、`p_edge_p5_entry_p5_branches:p5_entry>p5_branches`、`p5e_p1_entry_p1_verified_1:p1_entry>p1_verified_1`、`p5e_p1_entry_p1_verified_2:p1_entry>p1_verified_2`、`p5e_p1_entry_p1_verified_3:p1_entry>p1_verified_3`、`p5e_p1_entry_p1_verified_4:p1_entry>p1_verified_4`、`p5e_p1_entry_p1_verified_5:p1_entry>p1_verified_5`、`p5e_p2_entry_p2_verified_1:p2_entry>p2_verified_1`、`p5e_p2_entry_p2_verified_2:p2_entry>p2_verified_2`、`p5e_p2_entry_p2_verified_3:p2_entry>p2_verified_3`、`p5e_p2_entry_p2_verified_4:p2_entry>p2_verified_4`、`p5e_p2_entry_p2_verified_5:p2_entry>p2_verified_5`、`p5e_p2_entry_p2_verified_6:p2_entry>p2_verified_6`、`p5e_p2_entry_p2_verified_7:p2_entry>p2_verified_7`、`p5e_p2_entry_p2_verified_8:p2_entry>p2_verified_8`、`p5e_p2_entry_p2_verified_9:p2_entry>p2_verified_9`、`p5e_p2_entry_p2_verified_10:p2_entry>p2_verified_10`、`p5e_p2_entry_p2_verified_11:p2_entry>p2_verified_11`、`p5e_p2_entry_p2_verified_12:p2_entry>p2_verified_12`、`p5e_p5_entry_p5_verified_1:p5_entry>p5_verified_1`、`p5e_p5_entry_p5_verified_2:p5_entry>p5_verified_2`、`p5e_p5_entry_p5_verified_3:p5_entry>p5_verified_3`、`p5e_p5_entry_p5_verified_4:p5_entry>p5_verified_4`、`p5e_p5_entry_p5_verified_5:p5_entry>p5_verified_5`、`p5e_p5_entry_p5_verified_6:p5_entry>p5_verified_6`、`p5e_p5_entry_p5_verified_7:p5_entry>p5_verified_7`、`p5e_p5_entry_p5_verified_8:p5_entry>p5_verified_8`、`p5e_p5_entry_p5_verified_9:p5_entry>p5_verified_9`、`p5e_p5_entry_p5_verified_10:p5_entry>p5_verified_10`、`subjective_route3_e1:root>subjective_route3_root`、`subjective_route3_e2:subjective_route3_root>subjective_route3_firstperson`、`subjective_route3_e3:subjective_route3_root>subjective_route3_composition`、`subjective_route3_e4:subjective_route3_root>subjective_route3_literature`、`subjective_route3_e5:subjective_route3_root>subjective_route3_details`、`subjective_route3_e6:r6>subjective_route3_root`、`issue300_e1:issue300_center>issue300_route`、`issue300_e2:issue300_route>issue300_wood`、`issue300_e3:issue300_route>issue300_fire`、`issue300_e4:issue300_route>issue300_earth`、`issue300_e5:issue300_route>issue300_metal`、`issue300_e6:issue300_route>issue300_water`、`issue300_e7:issue300_route>issue300_md`.
+- File refs: subjective_route3_details→AI问题解决Canvas/感受三元论文_L1_MD库/11_第三解释路线_主观感受构成_R0_大白话.md；issue300_md→AI问题解决Canvas/感受三元论文_L1_MD库/22_674-300_导师五对十元讲解_R1-R10_文字发散_v0.1.md。
+- Wikilinks: root→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010／📚 16个来源逐篇详解总目录；root→感受三元论文_L1_论文大白话MD/第二路线_实践引导型艺术研究_论文写法六轮大白话_20261010／📖 六轮大白话研究与论文写法；write_1→感受三元论文_L1_论文大白话MD/第二路线_实践引导型艺术研究_论文写法六轮大白话_20261010／📖 六轮大白话方法与论文写作示范；write_2→感受三元论文_L1_论文大白话MD/第二路线_实践引导型艺术研究_论文写法六轮大白话_20261010／📖 六轮大白话方法与论文写作示范；write_3→感受三元论文_L1_论文大白话MD/第二路线_实践引导型艺术研究_论文写法六轮大白话_20261010／📖 六轮大白话方法与论文写作示范；write_4→感受三元论文_L1_论文大白话MD/第二路线_实践引导型艺术研究_论文写法六轮大白话_20261010／📖 六轮大白话方法与论文写作示范；write_5→感受三元论文_L1_论文大白话MD/第二路线_实践引导型艺术研究_论文写法六轮大白话_20261010／📖 六轮大白话方法与论文写作示范；write_6→感受三元论文_L1_论文大白话MD/第二路线_实践引导型艺术研究_论文写法六轮大白话_20261010／📖 六轮大白话方法与论文写作示范；write_rule→感受三元论文_L1_论文大白话MD/第二路线_实践引导型艺术研究_论文写法六轮大白话_20261010／📖 第二路线六轮研究方法、8个来源与5000字写作示范；p_round_hub→感受三元论文_L1_论文大白话MD/P1-P5_论文研究总索引_灵感发散／五批总索引；p1_entry→感受三元论文_L1_论文大白话MD/P1_外部研究问题和检索入口_重新补查／📖 P1大白话MD；p2_entry→感受三元论文_L1_论文大白话MD/P2_同辈论文候选池_重新补查／📖 P2大白话MD；p3_entry→感受三元论文_L1_论文大白话MD/P3_别人怎样把想法写成论文_大白话；p4_entry→感受三元论文_L1_论文大白话MD/P4_三元和外部论文逐项对位_大白话；p5_entry→感受三元论文_L1_论文大白话MD/P5_第二波灵感发散_新检索成果／📖 P5大白话MD；p1_verified_1→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R01_知觉分组／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p1_verified_2→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R02_色彩组合／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p1_verified_3→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R03_审美情绪量表／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p1_verified_4→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R04_情绪轮工具／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p1_verified_5→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R05_音乐色彩／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p2_verified_1→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R06_情感环状模型／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p2_verified_2→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R07_核心情感／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p2_verified_3→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R02_色彩组合／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p2_verified_4→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R08_兴趣形成／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p2_verified_5→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R09_情绪动态／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p2_verified_6→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R10_关系意义／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p2_verified_7→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R04_情绪轮工具／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p2_verified_8→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R11_审美处理／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p2_verified_9→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R12_情绪建构／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p2_verified_10→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R13_关系主题测验／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p2_verified_11→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R05_音乐色彩／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p2_verified_12→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R03_审美情绪量表／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p5_verified_1→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R01_知觉分组／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p5_verified_2→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R12_情绪建构／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p5_verified_3→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R03_审美情绪量表／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p5_verified_4→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R14_敬畏神圣／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p5_verified_5→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R05_音乐色彩／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p5_verified_6→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R11_审美处理／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p5_verified_7→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R13_关系主题测验／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p5_verified_8→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R15_增量效度／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）；p5_verified_9→感受三元论文_L1_论文大白话MD/论文链接逐篇大白话解读_16个来源_20261010#R16_正负混合／📖 详细大白话解读（原文问题/方法/结论/动画例子/边界）。
+- Markdown refs: 。
+- URLs: p1_verified_1→https://doi.org/10.3758/BF03200760；p1_verified_2→https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488/；p1_verified_3→https://doi.org/10.1371/journal.pone.0178899；p1_verified_4→https://www.unige.ch/cisa/gew；p1_verified_5→https://doi.org/10.1073/pnas.1212562110；p2_verified_1→https://doi.org/10.1037/h0077714；p2_verified_2→https://pubmed.ncbi.nlm.nih.gov/12529060/；p2_verified_3→https://pmc.ncbi.nlm.nih.gov/articles/PMC3037488/；p2_verified_4→https://pubmed.ncbi.nlm.nih.gov/15755222/；p2_verified_5→https://doi.org/10.1080/02699930902928969；p2_verified_6→https://doi.org/10.1080/02699939308409189；p2_verified_7→https://www.unige.ch/cisa/gew；p2_verified_8→https://doi.org/10.1348/0007126042369811；p2_verified_9→https://doi.org/10.1093/scan/nsw154；p2_verified_10→https://pmc.ncbi.nlm.nih.gov/articles/PMC10607998/；p2_verified_11→https://doi.org/10.1073/pnas.1212562110；p2_verified_12→https://doi.org/10.1371/journal.pone.0178899；p5_verified_1→https://doi.org/10.3758/BF03200760；p5_verified_2→https://doi.org/10.1093/scan/nsw154；p5_verified_3→https://doi.org/10.1371/journal.pone.0178899；p5_verified_4→https://doi.org/10.1080/02699930302297；p5_verified_5→https://doi.org/10.1073/pnas.1212562110；p5_verified_6→https://doi.org/10.1348/0007126042369811；p5_verified_7→https://pmc.ncbi.nlm.nih.gov/articles/PMC10607998/；p5_verified_8→https://doi.org/10.1037/1040-3590.15.4.456；p5_verified_9→https://doi.org/10.1037/0033-2909.115.3.401。
+- 原文工单引用（非归属裁决）: 674-300；group IDs: 。
+
+### `AI问题解决Canvas/论文方向3_v2_十元映射模型_L1.canvas`
+- blob `635d2609bdf29e2b38cedc3d9d6a5da4efa284e4`; 17节点/16边；types{text:12,file:5}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `root`、`map`、`tri`、`relation`、`social`、`r3`、`r4`、`file`、`r2_file`、`r2_gates`、`r2_position`、`r3_file`、`r3_keep`、`r3_kill`、`genealogy`、`genealogy_chain`、`redirect_tenyuan_modern`.
+- V4 edges: `e1:root>map`、`e2:map>tri`、`e3:tri>relation`、`e4:map>social`、`e5:social>r3`、`e6:r3>r4`、`e7:r4>file`、`r2fileedge:social>r2_file`、`r2gateedge:r2_file>r2_gates`、`r2positionedge:r2_gates>r2_position`、`r3fileedge:r3>r3_file`、`r3keepedge:r3_file>r3_keep`、`r3killedge:r3_keep>r3_kill`、`genealogy_root:genealogy>root`、`genealogy_chain_edge:genealogy>genealogy_chain`、`redirect_tenyuan_modern_edge:root>redirect_tenyuan_modern`.
+- File refs: file→AI问题解决Canvas/论文方向3_v2_十元映射模型_R1_本体重建.md；r2_file→AI问题解决Canvas/论文方向3_v2_十元映射模型_R2_社会comparison_family.md；r3_file→AI问题解决Canvas/论文方向3_v2_十元映射模型_R3_真实差异审计.md；genealogy→01-十元系统/00_十元理论来源链_用户口述冻结_20261007.md；redirect_tenyuan_modern→AI问题解决Canvas/十元现代理论定位研究_L1.canvas。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: ；group IDs: 。
+
+### `AI问题解决Canvas/论文知识主图_L1.canvas`
+- blob `58ff4fa9e0bc456543f1ce62c7b21debfd97bfb5`; 10节点/9边；types{text:7,file:3}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `n_start`、`n_core`、`n_material`、`n_d1`、`n_d2`、`n_d3`、`f_read`、`f_list`、`n_next`、`f_00`.
+- V4 edges: `e1:n_start>n_core`、`e2:n_material>n_core`、`e3:n_core>n_d1`、`e4:n_core>n_d2`、`e5:n_core>n_d3`、`e6:n_d1>f_read`、`e7:f_read>f_list`、`e8:n_d1>n_next`、`e9:n_next>f_00`.
+- File refs: f_read→AI问题解决Canvas/文献阅读版导读_20条_STAGING.md；f_list→AI问题解决Canvas/引用清单_20条_勾选版_STAGING.md；f_00→AI问题解决Canvas/00_从这里开始看.md。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: ；group IDs: 。
+
+### `AI问题解决Canvas/论文问题系统_L1.canvas`
+- blob `3fd0dc61172ff7fc7e363ecc6829628b770c2eec`; 14节点/17边；types{text:13,file:1}; integrity{dupNode=[],dupEdge=[],dangling=[]}.
+- V4 IDs: `paper_root`、`rq1`、`rq2`、`rq3`、`p1_4`、`p5_8`、`p9_13`、`p14_17`、`p18_20`、`hourly`、`causal_chain`、`exp_video`、`method_compare`、`paper_index`.
+- V4 edges: `pr_rq1:paper_root>rq1`、`pr_rq2:paper_root>rq2`、`pr_rq3:paper_root>rq3`、`pr_hourly:paper_root>hourly`、`hourly_idx:hourly>paper_index`、`rq1_p1:rq1>p1_4`、`rq1_p2:rq1>p5_8`、`rq2_p2:rq2>p5_8`、`rq2_p3:rq2>p9_13`、`rq3_p3:rq3>p9_13`、`rq3_p4:rq3>p14_17`、`rq3_p5:rq3>p18_20`、`pr_causal:paper_root>causal_chain`、`causal_exp:causal_chain>exp_video`、`rq3_exp:rq3>exp_video`、`exp_p9:exp_video>p9_13`、`exp_method:exp_video>method_compare`.
+- File refs: paper_index→AI问题解决Canvas/论文问题系统索引.md。
+- Wikilinks: 。
+- Markdown refs: 。
+- URLs: 。
+- 原文工单引用（非归属裁决）: 674-118、674-119、674-120、674-121、674-122、674-123；group IDs: 。
+<!-- CANVAS-V4-BATCH-A36-END -->
