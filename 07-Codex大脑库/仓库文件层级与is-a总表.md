@@ -2436,3 +2436,81 @@ archive_source:
 
 本批7/7唯一blob、14路径、444节点/7边；重复ID 0；悬空边 0。
 <!-- CANVAS-V4-BATCH-06A-28-END -->
+
+
+## Canvas V4 节点定位增量｜2026-12-09 R06-A29
+<!-- CANVAS-V4-BATCH-06A-29 -->
+冻结 Canvas 源树 `4a5c18e3a561cf1fc9ec9c811875b733bae75db1`；本批读取7/7个唯一blob，展开14条路径；同blob缓存复用，逐路径登记身份。原始Canvas只读。
+
+### `14-角色库/02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/17_Fendi_Spring_2026_Ready-to-Wear.canvas`
+- blob `17740e7a65563e8af3e70fb10fdd728435b90548`；40节点/1边；类型 text:39,group:1；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group`、`card-0963`、`card-0964`、`card-0965`、`card-0966`、`card-0967`、`card-0968`、`card-0969`、`card-0970`、`card-0971`、`card-0972`、`card-0973`、`card-0974`、`card-0975`、`card-0976`、`card-0977`、`card-0978`、`card-0979`、`card-0980`、`card-0981`、`card-0982`、`card-0983`、`card-0984`、`card-0985`、`card-0986`、`card-0987`、`card-0988`、`card-0989`、`card-0990`、`card-0991`、`card-0992`、`card-0993`、`card-0994`、`card-0995`、`card-0996`、`card-0997`、`card-0998`、`card-0999`、`card-1000`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/17_Fendi_Spring_2026_Ready-to-Wear.canvas`
+- blob `17740e7a65563e8af3e70fb10fdd728435b90548`；40节点/1边；类型 text:39,group:1；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group`、`card-0963`、`card-0964`、`card-0965`、`card-0966`、`card-0967`、`card-0968`、`card-0969`、`card-0970`、`card-0971`、`card-0972`、`card-0973`、`card-0974`、`card-0975`、`card-0976`、`card-0977`、`card-0978`、`card-0979`、`card-0980`、`card-0981`、`card-0982`、`card-0983`、`card-0984`、`card-0985`、`card-0986`、`card-0987`、`card-0988`、`card-0989`、`card-0990`、`card-0991`、`card-0992`、`card-0993`、`card-0994`、`card-0995`、`card-0996`、`card-0997`、`card-0998`、`card-0999`、`card-1000`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/02_服装/现代服装库/06_第一大轮_总索引.canvas`
+- blob `2bc1e40e4fe2d0231fbbf628e8dbd4e75b9c088d`；6节点/5边；类型 text:1,file:5；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group-1`、`group-2`、`group-3`、`group-4`、`group-5`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/现代服装库/06_第一大轮_总索引.canvas`
+- blob `2bc1e40e4fe2d0231fbbf628e8dbd4e75b9c088d`；6节点/5边；类型 text:1,file:5；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group-1`、`group-2`、`group-3`、`group-4`、`group-5`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/02_服装/现代服装库/06_第一大轮_第1组_01-05.canvas`
+- blob `1420d2075587f2853583fbf57b551c81f2782742`；6节点/5边；类型 text:6；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`item-01`、`item-02`、`item-03`、`item-04`、`item-05`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/现代服装库/06_第一大轮_第1组_01-05.canvas`
+- blob `1420d2075587f2853583fbf57b551c81f2782742`；6节点/5边；类型 text:6；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`item-01`、`item-02`、`item-03`、`item-04`、`item-05`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/02_服装/现代服装库/06_第一大轮_第2组_06-10.canvas`
+- blob `bd7f42ffbd30f4254f4bf72a63be0958ca275ba4`；6节点/5边；类型 text:6；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`item-06`、`item-07`、`item-08`、`item-09`、`item-10`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/现代服装库/06_第一大轮_第2组_06-10.canvas`
+- blob `bd7f42ffbd30f4254f4bf72a63be0958ca275ba4`；6节点/5边；类型 text:6；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`item-06`、`item-07`、`item-08`、`item-09`、`item-10`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/02_服装/现代服装库/06_第一大轮_第3组_11-15.canvas`
+- blob `07cc5cb9dd413792ada8cc21baa6900024bb39b3`；6节点/5边；类型 text:6；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`item-11`、`item-12`、`item-13`、`item-14`、`item-15`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/现代服装库/06_第一大轮_第3组_11-15.canvas`
+- blob `07cc5cb9dd413792ada8cc21baa6900024bb39b3`；6节点/5边；类型 text:6；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`item-11`、`item-12`、`item-13`、`item-14`、`item-15`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/02_服装/现代服装库/06_第一大轮_第4组_16-20.canvas`
+- blob `23165e2a3a554201d7acb616890dae3e685706e7`；6节点/5边；类型 text:6；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`item-16`、`item-17`、`item-18`、`item-19`、`item-20`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/现代服装库/06_第一大轮_第4组_16-20.canvas`
+- blob `23165e2a3a554201d7acb616890dae3e685706e7`；6节点/5边；类型 text:6；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`item-16`、`item-17`、`item-18`、`item-19`、`item-20`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/02_服装/现代服装库/06_第一大轮_第5组_21-25.canvas`
+- blob `23a5aa0f8d494a77958d18e53baec516adf009d8`；6节点/5边；类型 text:6；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`item-21`、`item-22`、`item-23`、`item-24`、`item-25`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/现代服装库/06_第一大轮_第5组_21-25.canvas`
+- blob `23a5aa0f8d494a77958d18e53baec516adf009d8`；6节点/5边；类型 text:6；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`item-21`、`item-22`、`item-23`、`item-24`、`item-25`。
+- 工单号候选：无（非归属裁决）。
+
+本批7/7唯一blob、14路径、76节点/31边；重复ID 0；悬空边 0。
+<!-- CANVAS-V4-BATCH-06A-29-END -->
