@@ -4742,3 +4742,229 @@ archive_source:
 - MARKDOWN_REFS: card-0963→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#1；card-0964→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#2；card-0965→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#3；card-0966→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#4；card-0967→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#5；card-0968→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#6；card-0969→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#7；card-0970→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#8；card-0971→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#9；card-0972→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#10；card-0973→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#11；card-0974→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#12；card-0975→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#13；card-0976→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#14；card-0977→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#15；card-0978→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#16；card-0979→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#17；card-0980→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#18；card-0981→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#19；card-0982→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#20；card-0983→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#21；card-0984→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#22；card-0985→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#23；card-0986→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#24；card-0987→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#25；card-0988→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#26；card-0989→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#27；card-0990→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#28；card-0991→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#29；card-0992→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#30；card-0993→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#31；card-0994→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#32；card-0995→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#33；card-0996→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#34；card-0997→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#35；card-0998→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#36；card-0999→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#37；card-1000→https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/fendi/slideshow/collection#38。
 - ISSUE_TEXT_REFS（非归属裁决）: 。
 <!-- CANVAS-V4-STRUCTURE-B03-END -->
+
+## Canvas V4 完整原生结构索引｜B04（052–068/374）
+<!-- CANVAS-V4-STRUCTURE-B04-BEGIN -->
+按唯一blob读取，全部别名路径保留；原Canvas只读。结构审计按现有layout.py validate()/audit()规则做远端只读等价计算，不代表执行本机脚本或Windows视觉验收。group为几何容器，边为原始方向，不自动升级语义关系。批次成功 17/17；节点 145；边 167；结构PASS 17；几何布局可运行候选 0。
+
+### blob `2bc1e40e4fe2d0231fbbf628e8dbd4e75b9c088d`
+- PATHS: 14-角色库/02_服装/现代服装库/06_第一大轮_总索引.canvas；14-角色库/现代服装库/06_第一大轮_总索引.canvas。
+- COUNTS: 6节点/5边；TYPES {text:1,file:5}。
+- NODE_IDS: `title`、`group-1`、`group-2`、`group-3`、`group-4`、`group-5`。
+- EDGE_MAP: `e-1:title>group-1`、`e-2:title>group-2`、`e-3:title>group-3`、`e-4:title>group-4`、`e-5:title>group-5`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=6；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: group-1→14-角色库/现代服装库/06_第一大轮_第1组_01-05.canvas；group-2→14-角色库/现代服装库/06_第一大轮_第2组_06-10.canvas；group-3→14-角色库/现代服装库/06_第一大轮_第3组_11-15.canvas；group-4→14-角色库/现代服装库/06_第一大轮_第4组_16-20.canvas；group-5→14-角色库/现代服装库/06_第一大轮_第5组_21-25.canvas。
+- URL_REFS: 。
+- WIKILINKS: title→14-角色库/现代服装库/05_现代服装98项_4大轮执行计划.md／4大轮计划；title→14-角色库/现代服装库/06_第一大轮_来源与评分清单.md／来源与评分。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `1420d2075587f2853583fbf57b551c81f2782742`
+- PATHS: 14-角色库/02_服装/现代服装库/06_第一大轮_第1组_01-05.canvas；14-角色库/现代服装库/06_第一大轮_第1组_01-05.canvas。
+- COUNTS: 6节点/5边；TYPES {text:6}。
+- NODE_IDS: `title`、`item-01`、`item-02`、`item-03`、`item-04`、`item-05`。
+- EDGE_MAP: `e-01:title>item-01`、`e-02:title>item-02`、`e-03:title>item-03`、`e-04:title>item-04`、`e-05:title>item-05`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=6；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: title→14-角色库/现代服装库/06_第一大轮_总索引.canvas／返回第一大轮总索引。
+- MARKDOWN_REFS: item-01→https://www.sohu.com/a/732129509_121654926；item-01→https://p3.itc.cn/images01/20231029/e71dfe7ad6294ba7ad3cbddf27fd7be2.jpeg；item-02→https://www.sohu.com/a/732129509_121654926；item-02→https://p6.itc.cn/images01/20231029/7258ac00991a49f38ad402c3befdcf28.jpeg；item-03→https://www.sohu.com/a/732129509_121654926；item-03→https://p8.itc.cn/images01/20231029/73850fff872c476a9589d2038e5c2e0d.jpeg；item-04→https://www.sohu.com/a/732129509_121654926；item-04→https://p7.itc.cn/images01/20231029/ab6c0891823c4c888c01b2fbf9f8d61e.jpeg；item-05→https://www.sohu.com/a/732129509_121654926；item-05→https://p9.itc.cn/images01/20231029/cedf14cf88724ec6883c6594c6618c33.jpeg。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `bd7f42ffbd30f4254f4bf72a63be0958ca275ba4`
+- PATHS: 14-角色库/02_服装/现代服装库/06_第一大轮_第2组_06-10.canvas；14-角色库/现代服装库/06_第一大轮_第2组_06-10.canvas。
+- COUNTS: 6节点/5边；TYPES {text:6}。
+- NODE_IDS: `title`、`item-06`、`item-07`、`item-08`、`item-09`、`item-10`。
+- EDGE_MAP: `e-06:title>item-06`、`e-07:title>item-07`、`e-08:title>item-08`、`e-09:title>item-09`、`e-10:title>item-10`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=6；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: title→14-角色库/现代服装库/06_第一大轮_总索引.canvas／返回第一大轮总索引。
+- MARKDOWN_REFS: item-06→https://www.sohu.com/a/732129509_121654926；item-06→https://p3.itc.cn/images01/20231029/24a3d22db91f4565a3ed660d1199e1a9.jpeg；item-07→https://www.sohu.com/a/732129509_121654926；item-07→https://p3.itc.cn/images01/20231029/20385e1013ba45ceb3c4586571b3a70f.jpeg；item-08→https://www.sohu.com/a/532222404_100221748；item-08→https://p7.itc.cn/images01/20220324/8ced6a9caa704dc6987695e701a429be.jpeg；item-09→https://www.sohu.com/a/532222404_100221748；item-09→https://p4.itc.cn/images01/20220324/71f2c096c76a4364af4aef9363106fcb.jpeg；item-10→https://www.sohu.com/a/532222404_100221748；item-10→https://p3.itc.cn/images01/20220324/2140efcafb8d4951815a855c7813e6cf.jpeg。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `07cc5cb9dd413792ada8cc21baa6900024bb39b3`
+- PATHS: 14-角色库/02_服装/现代服装库/06_第一大轮_第3组_11-15.canvas；14-角色库/现代服装库/06_第一大轮_第3组_11-15.canvas。
+- COUNTS: 6节点/5边；TYPES {text:6}。
+- NODE_IDS: `title`、`item-11`、`item-12`、`item-13`、`item-14`、`item-15`。
+- EDGE_MAP: `e-11:title>item-11`、`e-12:title>item-12`、`e-13:title>item-13`、`e-14:title>item-14`、`e-15:title>item-15`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=6；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: title→14-角色库/现代服装库/06_第一大轮_总索引.canvas／返回第一大轮总索引。
+- MARKDOWN_REFS: item-11→https://www.sohu.com/a/532222404_100221748；item-11→https://p0.itc.cn/images01/20220324/dd03678234f549a68d72bb2b0c33b934.jpeg；item-12→https://www.sohu.com/a/532222404_100221748；item-12→https://p2.itc.cn/images01/20220324/2e73951f028c46bcbfae506bca3427bc.jpeg；item-13→https://www.sohu.com/a/532222404_100221748；item-13→https://p0.itc.cn/images01/20220324/c712553d9f5149269c92ba00de951310.jpeg；item-14→https://www.sohu.com/a/532222404_100221748；item-14→https://p2.itc.cn/images01/20220324/8ae66eba75384ef78b4a774e90b58021.jpeg；item-15→https://www.sohu.com/a/532222404_100221748；item-15→https://p1.itc.cn/images01/20220324/fc3e2e9a20734ed087a92081b47d8d6d.jpeg。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `23165e2a3a554201d7acb616890dae3e685706e7`
+- PATHS: 14-角色库/02_服装/现代服装库/06_第一大轮_第4组_16-20.canvas；14-角色库/现代服装库/06_第一大轮_第4组_16-20.canvas。
+- COUNTS: 6节点/5边；TYPES {text:6}。
+- NODE_IDS: `title`、`item-16`、`item-17`、`item-18`、`item-19`、`item-20`。
+- EDGE_MAP: `e-16:title>item-16`、`e-17:title>item-17`、`e-18:title>item-18`、`e-19:title>item-19`、`e-20:title>item-20`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=6；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: title→14-角色库/现代服装库/06_第一大轮_总索引.canvas／返回第一大轮总索引。
+- MARKDOWN_REFS: item-16→https://www.sohu.com/a/532222404_100221748；item-16→https://p5.itc.cn/images01/20220324/9f334fb98424494d8f524661f8a11bdc.jpeg；item-17→https://www.sohu.com/a/535935386_100221748；item-17→https://p1.itc.cn/images01/20220407/d84aadd13137475284e3310d19b19968.jpeg；item-18→https://www.sohu.com/a/535935386_100221748；item-18→https://p9.itc.cn/images01/20220407/6b3e3f05e24d4fbcb074a85f911b6e7f.jpeg；item-19→https://www.sohu.com/a/535935386_100221748；item-19→https://p4.itc.cn/images01/20220407/9cfd144104cc464f963d727b75f7f333.jpeg；item-20→https://www.sohu.com/a/535935386_100221748；item-20→https://p8.itc.cn/images01/20220407/d05cbd42e5ec45b89e21a755ecb98a04.jpeg。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `23a5aa0f8d494a77958d18e53baec516adf009d8`
+- PATHS: 14-角色库/02_服装/现代服装库/06_第一大轮_第5组_21-25.canvas；14-角色库/现代服装库/06_第一大轮_第5组_21-25.canvas。
+- COUNTS: 6节点/5边；TYPES {text:6}。
+- NODE_IDS: `title`、`item-21`、`item-22`、`item-23`、`item-24`、`item-25`。
+- EDGE_MAP: `e-21:title>item-21`、`e-22:title>item-22`、`e-23:title>item-23`、`e-24:title>item-24`、`e-25:title>item-25`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=6；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: title→14-角色库/现代服装库/06_第一大轮_总索引.canvas／返回第一大轮总索引。
+- MARKDOWN_REFS: item-21→https://www.sohu.com/a/535935386_100221748；item-21→https://p5.itc.cn/images01/20220407/d9e715eba6c64a3dbaad5b9dbc3694e7.jpeg；item-22→https://www.sohu.com/a/535935386_100221748；item-22→https://p4.itc.cn/images01/20220407/01f32e6fbdbb4b94b8bce8bbdd1dd517.jpeg；item-23→https://www.sohu.com/a/535935386_100221748；item-23→https://p5.itc.cn/images01/20220407/5c4640ede238418c857190d65abbeb45.jpeg；item-24→https://www.sohu.com/a/535935386_100221748；item-24→https://p1.itc.cn/images01/20220407/6a959833185f41cdb9ee08ecb82694a2.jpeg；item-25→https://www.sohu.com/a/535935386_100221748；item-25→https://p5.itc.cn/images01/20220407/119e8c1102d2413e965211a7796590c3.jpeg。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `aac8bb0a3a3710d3a08149f3755d1321ea3eabec`
+- PATHS: 14-角色库/02_服装/现代服装库/07_第二大轮_总索引.canvas；14-角色库/现代服装库/07_第二大轮_总索引.canvas。
+- COUNTS: 6节点/5边；TYPES {text:1,file:5}。
+- NODE_IDS: `title`、`group-1`、`group-2`、`group-3`、`group-4`、`group-5`。
+- EDGE_MAP: `e1:title>group-1`、`e2:title>group-2`、`e3:title>group-3`、`e4:title>group-4`、`e5:title>group-5`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=6；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: group-1→14-角色库/现代服装库/07_第二大轮_第1组_26-30.canvas；group-2→14-角色库/现代服装库/07_第二大轮_第2组_31-35.canvas；group-3→14-角色库/现代服装库/07_第二大轮_第3组_36-40.canvas；group-4→14-角色库/现代服装库/07_第二大轮_第4组_41-45.canvas；group-5→14-角色库/现代服装库/07_第二大轮_第5组_46-50.canvas。
+- URL_REFS: 。
+- WIKILINKS: title→14-角色库/现代服装库/05_现代服装98项_4大轮执行计划.md／4大轮计划；title→14-角色库/现代服装库/07_第二大轮_来源与评分清单.md／来源与评分。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `7deec4109a7ea9ac7f0e2efaba342f4d8d9b289d`
+- PATHS: 14-角色库/02_服装/现代服装库/07_第二大轮_第1组_26-30.canvas；14-角色库/现代服装库/07_第二大轮_第1组_26-30.canvas。
+- COUNTS: 6节点/5边；TYPES {text:6}。
+- NODE_IDS: `title`、`item-26`、`item-27`、`item-28`、`item-29`、`item-30`。
+- EDGE_MAP: `e-26:title>item-26`、`e-27:title>item-27`、`e-28:title>item-28`、`e-29:title>item-29`、`e-30:title>item-30`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=6；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: title→14-角色库/现代服装库/07_第二大轮_总索引.canvas／返回第二大轮总索引。
+- MARKDOWN_REFS: item-26→https://www.sohu.com/a/710198726_559321；item-26→https://p8.itc.cn/q_70/images03/20230809/718a8230c3904f8887460389c5a22cab.jpeg；item-27→https://www.sohu.com/a/710198726_559321；item-27→https://p3.itc.cn/q_70/images03/20230809/69d14f800a0048948a14ed8e05a68d28.jpeg；item-28→https://www.sohu.com/a/710198726_559321；item-28→https://p6.itc.cn/q_70/images03/20230809/d52017e198a942cbb08b3594bb6e5dfb.jpeg；item-29→https://www.sohu.com/a/710198726_559321；item-29→https://p2.itc.cn/q_70/images03/20230809/860ce20012c447f29a0987776a6047b1.jpeg；item-30→https://www.sohu.com/a/710198726_559321；item-30→https://p8.itc.cn/q_70/images03/20230809/164d3d3fd27e42479f6be65d2a0c7d13.jpeg。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `b0637209603212861eb7592c62cfbb42d723e964`
+- PATHS: 14-角色库/02_服装/现代服装库/07_第二大轮_第2组_31-35.canvas；14-角色库/现代服装库/07_第二大轮_第2组_31-35.canvas。
+- COUNTS: 6节点/5边；TYPES {text:6}。
+- NODE_IDS: `title`、`item-31`、`item-32`、`item-33`、`item-34`、`item-35`。
+- EDGE_MAP: `e-31:title>item-31`、`e-32:title>item-32`、`e-33:title>item-33`、`e-34:title>item-34`、`e-35:title>item-35`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=6；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: title→14-角色库/现代服装库/07_第二大轮_总索引.canvas／返回第二大轮总索引。
+- MARKDOWN_REFS: item-31→https://www.sohu.com/a/710198726_559321；item-31→https://p6.itc.cn/q_70/images03/20230809/8caaadafd7404fea859346804f1d19a7.jpeg；item-32→https://www.sohu.com/a/710198726_559321；item-32→https://p1.itc.cn/q_70/images03/20230809/24abb9ffc0a44a19a3b60e2c61534826.jpeg；item-33→https://www.sohu.com/a/710198726_559321；item-33→https://p1.itc.cn/q_70/images03/20230809/76a9038580634ec29596b297cc25ca5c.jpeg；item-34→https://www.sohu.com/a/722082863_100221748；item-34→https://p1.itc.cn/images01/20230920/970392f27a5b4d73bf430f240f386028.jpeg；item-35→https://www.sohu.com/a/352016403_120308931；item-35→https://5b0988e595225.cdn.sohucs.com/images/20191106/4c90549b0f474d2a9ec3b7d4a0b594c3.jpeg。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `5b5be248152e6d280d103cf969529f9b9f001af4`
+- PATHS: 14-角色库/02_服装/现代服装库/07_第二大轮_第3组_36-40.canvas；14-角色库/现代服装库/07_第二大轮_第3组_36-40.canvas。
+- COUNTS: 6节点/5边；TYPES {text:6}。
+- NODE_IDS: `title`、`item-36`、`item-37`、`item-38`、`item-39`、`item-40`。
+- EDGE_MAP: `e-36:title>item-36`、`e-37:title>item-37`、`e-38:title>item-38`、`e-39:title>item-39`、`e-40:title>item-40`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=6；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: title→14-角色库/现代服装库/07_第二大轮_总索引.canvas／返回第二大轮总索引。
+- MARKDOWN_REFS: item-36→https://www.sohu.com/a/643702939_100221748；item-36→https://p0.itc.cn/images01/20230220/788b54113fec4eddb3f8ba04b07bd73d.jpeg；item-37→https://www.sohu.com/a/617011830_100221748；item-37→https://p5.itc.cn/q_70/images03/20221214/e0de4890bbfa42eda42637110bfee42a.jpeg；item-38→https://www.sohu.com/a/610243454_100221748；item-38→https://p6.itc.cn/q_70/images03/20221126/2326e85a856d4241a22da4941c62ffe7.jpeg；item-39→https://www.sohu.com/a/816067163_121119270；item-39→https://q2.itc.cn/q_70/images03/20241013/ef4f059b5b2645c68eaee552967dcf38.png；item-40→https://www.sohu.com/a/451381306_100221748；item-40→https://p5.itc.cn/images01/20210219/f3641271c8944c55862ce2a8056ce6e2.jpeg。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `d3fba1d6bc5ac90fff4ffccd052b9192a809e5c6`
+- PATHS: 14-角色库/02_服装/现代服装库/07_第二大轮_第4组_41-45.canvas；14-角色库/现代服装库/07_第二大轮_第4组_41-45.canvas。
+- COUNTS: 6节点/5边；TYPES {text:6}。
+- NODE_IDS: `title`、`item-41`、`item-42`、`item-43`、`item-44`、`item-45`。
+- EDGE_MAP: `e-41:title>item-41`、`e-42:title>item-42`、`e-43:title>item-43`、`e-44:title>item-44`、`e-45:title>item-45`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=6；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: title→14-角色库/现代服装库/07_第二大轮_总索引.canvas／返回第二大轮总索引。
+- MARKDOWN_REFS: item-41→https://www.sohu.com/a/713770267_100221748；item-41→https://p1.itc.cn/images01/20230822/ddbb0a0c35e349458480d8e67e349d8e.jpeg；item-42→https://www.sohu.com/a/352016403_120308931；item-42→https://5b0988e595225.cdn.sohucs.com/images/20191106/14f33ba3c1984617bc652fe99ab41891.jpeg；item-43→https://www.sohu.com/a/651224086_102080；item-43→https://p6.itc.cn/images01/20230308/f70f51892dd148aaa5b29fa8e9e107d3.jpeg；item-44→https://www.sohu.com/a/651224086_102080；item-44→https://p4.itc.cn/images01/20230308/50f2f36515e642d99ef8aa27791ebc7c.jpeg；item-45→https://www.sohu.com/a/651224086_102080；item-45→https://p2.itc.cn/images01/20230308/b5e51974257e4af595cd5ebf0531f031.jpeg。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `10a7b932520bdd256ce10ee7855ef7ecdf85c918`
+- PATHS: 14-角色库/02_服装/现代服装库/07_第二大轮_第5组_46-50.canvas；14-角色库/现代服装库/07_第二大轮_第5组_46-50.canvas。
+- COUNTS: 6节点/5边；TYPES {text:6}。
+- NODE_IDS: `title`、`item-46`、`item-47`、`item-48`、`item-49`、`item-50`。
+- EDGE_MAP: `e-46:title>item-46`、`e-47:title>item-47`、`e-48:title>item-48`、`e-49:title>item-49`、`e-50:title>item-50`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=6；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: title→14-角色库/现代服装库/07_第二大轮_总索引.canvas／返回第二大轮总索引。
+- MARKDOWN_REFS: item-46→https://www.sohu.com/a/651224086_102080；item-46→https://p9.itc.cn/images01/20230308/38c7041ea136424ebb641b4ac49f325a.jpeg；item-47→https://www.sohu.com/a/651224086_102080；item-47→https://p6.itc.cn/images01/20230308/73098d049794404cb608a10df32724fe.jpeg；item-48→https://www.sohu.com/a/651224086_102080；item-48→https://p2.itc.cn/images01/20230308/58aa9d26660e4a97ab8322a84bceb444.jpeg；item-49→https://www.sohu.com/a/651224086_102080；item-49→https://p7.itc.cn/images01/20230308/6a1186d021fc43ed8ae51fc4bc668ed4.jpeg；item-50→https://www.sohu.com/a/651224086_102080；item-50→https://p1.itc.cn/images01/20230308/eaf83ddc8ecb43468bd5a7bccd2acf0d.jpeg。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `b1315a263c44c5f81daf76b8af7c4b3ddad91f03`
+- PATHS: 14-角色库/02_服装/现代服装库/08_第四大轮_第2组_81-85.canvas；14-角色库/现代服装库/08_第四大轮_第2组_81-85.canvas。
+- COUNTS: 6节点/5边；TYPES {text:6}。
+- NODE_IDS: `title`、`item-81`、`item-82`、`item-83`、`item-84`、`item-85`。
+- EDGE_MAP: `e-81:title>item-81`、`e-82:title>item-82`、`e-83:title>item-83`、`e-84:title>item-84`、`e-85:title>item-85`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=6；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: title→14-角色库/现代服装库/08_第四大轮_总索引.canvas／返回第四大轮总索引。
+- MARKDOWN_REFS: item-81→https://neiwai.life/products/essential-low-waist-brief；item-81→https://neiwai.life/cdn/shop/products/N212WU2102_3.jpg?v=1672350093&width=1946；item-82→https://www.sohu.com/a/858521564_119420；item-82→https://q9.itc.cn/q_70/images03/20250213/6d9bb6184a6c4b08b58e45b1ab6b93ad.jpeg；item-83→https://www.sohu.com/a/858521564_119420；item-83→https://q2.itc.cn/q_70/images03/20250213/b3d0a27bbae141c98b354dd3d02943b2.jpeg；item-84→https://www.sohu.com/a/858521564_119420；item-84→https://q6.itc.cn/q_70/images03/20250213/d0bdbc0593b14a14bff7d8e6d0a059d8.jpeg；item-85→https://www.sohu.com/a/858521564_119420；item-85→https://q0.itc.cn/q_70/images03/20250213/49a4dae61f234ca0b04fa15e8c9a09eb.jpeg。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `a106c89d1a237a0aedb0349c022cb8f2c60da4fb`
+- PATHS: 14-角色库/02_服装/现代服装库/08_第四大轮_第3组_86-90.canvas；14-角色库/现代服装库/08_第四大轮_第3组_86-90.canvas。
+- COUNTS: 6节点/5边；TYPES {text:6}。
+- NODE_IDS: `title`、`item-86`、`item-87`、`item-88`、`item-89`、`item-90`。
+- EDGE_MAP: `e-86:title>item-86`、`e-87:title>item-87`、`e-88:title>item-88`、`e-89:title>item-89`、`e-90:title>item-90`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=6；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: title→14-角色库/现代服装库/08_第四大轮_总索引.canvas／返回第四大轮总索引。
+- MARKDOWN_REFS: item-86→https://www.sohu.com/a/858521564_119420；item-86→https://q4.itc.cn/q_70/images03/20250213/c51d920eeae640c7ba441e44c279cc99.jpeg；item-87→https://www.sohu.com/a/858521564_119420；item-87→https://q7.itc.cn/q_70/images03/20250213/90e269fd7f754ff6a946eac02d202be1.jpeg；item-88→https://www.sohu.com/a/716840866_121124643；item-88→https://p6.itc.cn/q_70/images03/20230901/a4e8d1d8738e4f0fb90d7c4ade3d7cb3.png；item-89→https://www.sohu.com/a/716840866_121124643；item-89→https://p0.itc.cn/q_70/images03/20230901/84d8a11e77854eeab5ef36da811d6129.png；item-90→https://www.sohu.com/a/716840866_121124643；item-90→https://p0.itc.cn/q_70/images03/20230901/a31622fd26a04f9b803567cf58860e63.png。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `4854ac614ecedb3818f8e47f8ded6b5de8d004fb`
+- PATHS: 14-角色库/02_服装/现代服装库/08_第四大轮_第4组_91-95.canvas；14-角色库/现代服装库/08_第四大轮_第4组_91-95.canvas。
+- COUNTS: 6节点/5边；TYPES {text:6}。
+- NODE_IDS: `title`、`item-91`、`item-92`、`item-93`、`item-94`、`item-95`。
+- EDGE_MAP: `e-91:title>item-91`、`e-92:title>item-92`、`e-93:title>item-93`、`e-94:title>item-94`、`e-95:title>item-95`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=6；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: title→14-角色库/现代服装库/08_第四大轮_总索引.canvas／返回第四大轮总索引。
+- MARKDOWN_REFS: item-91→https://www.sohu.com/a/716840866_121124643；item-91→https://p2.itc.cn/q_70/images03/20230901/b36d874bff0b40c9981f5c1b70c93bd6.jpeg；item-92→https://www.sohu.com/a/716840866_121124643；item-92→https://p1.itc.cn/q_70/images03/20230901/ba5c05c05bf4493ba2013e94771fd511.jpeg；item-93→https://www.sohu.com/a/716840866_121124643；item-93→https://p2.itc.cn/q_70/images03/20230901/0570b333934949b88c2affffc6740971.jpeg；item-94→https://www.sohu.com/a/716840866_121124643；item-94→https://p7.itc.cn/q_70/images03/20230901/f3932741b83541b3a0968e0a9c14e6d3.jpeg；item-95→https://www.sohu.com/a/716840866_121124643；item-95→https://p5.itc.cn/q_70/images03/20230901/0c0f515924c44a4b9ab4ed32b46139a1.png。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `e068755ccee5f6d19a02ee41f77e955608a801fb`
+- PATHS: 14-角色库/02_服装/现代服装库/08_第四大轮_第5组_96-98.canvas；14-角色库/现代服装库/08_第四大轮_第5组_96-98.canvas。
+- COUNTS: 4节点/3边；TYPES {text:4}。
+- NODE_IDS: `title`、`item-96`、`item-97`、`item-98`。
+- EDGE_MAP: `e-96:title>item-96`、`e-97:title>item-97`、`e-98:title>item-98`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=4；crossCenterEdges=[；multiOwner=[；cardOverlaps=0（）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: title→14-角色库/现代服装库/08_第四大轮_总索引.canvas／返回第四大轮总索引。
+- MARKDOWN_REFS: item-96→https://www.sohu.com/a/716840866_121124643；item-96→https://p6.itc.cn/q_70/images03/20230901/2b0b9383df7441369fa0e6fb6682060f.jpeg；item-97→https://www.sohu.com/a/716840866_121124643；item-97→https://p9.itc.cn/q_70/images03/20230901/720b515c5fdd42b79231f99470fd8e9d.jpeg；item-98→https://www.sohu.com/a/716840866_121124643；item-98→https://p9.itc.cn/q_70/images03/20230901/3ef14e32528b43738e0ba40e1d4e8117.jpeg。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+
+### blob `cbaae4f50fb1dc073991cc396b6c1967fd674510`
+- PATHS: 14-角色库/04_发散引擎/发散引擎/十元发散引擎.canvas。
+- COUNTS: 51节点/89边；TYPES {text:51}。
+- NODE_IDS: `core`、`rule`、`input`、`lock_problem`、`find_variable`、`single_deep`、`horizontal`、`combine`、`verify`、`outputs`、`zx`、`nx`、`zn`、`x`、`n`、`x_parallel_z`、`xn`、`z`、`xz`、`nz`、`automation_protocol`、`runlog`、`assets`、`x_scope_pending_20260905`、`run_20260905_1632_xscope`、`nz_conflict_repair_20260905`、`run_20260905_1832_nzrepair`、`generator_contract_20260905`、`run_20260905_1933_generator_contract`、`x_protected_range_topology_20260905`、`run_20260905_2034_xprotected`、`xz_nz_false_same_layer_guard_20260905`、`run_20260905_2232_water_guard`、`x_strict_precondition_guard_20260906`、`run_20260906_0033_xstrictguard`、`generator_resolved_request_stability_20260906`、`run_20260906_0130_generator_provenance`、`xz_nz_same_layer_false_convergence_20260906`、`run_20260906_0233_water_same_layer_guard`、`zn_x_strict_cross_mechanism_20260906`、`run_20260906_0432_znx_schindler`、`xz_return_path_decrement_guard_20260906`、`generator_subject_joiner_normalization_20260906`、`run_20260906_0932_backlog_mirror`、`xz_complete_path_audit_guard_20260906`、`x_path_set_exhaustion_positive_20260906`、`run_20260906_1034_pathset_exhaustion`、`generator_malformed_connector_guard_20260906`、`xz_xiapi_complete_path_positive_20260906`、`x_false_exhaustion_tmi_guard_20260906`、`run_20260906_1431_pathset_controls`。
+- EDGE_MAP: `e_input_lock:input>lock_problem`、`e_lock_var:lock_problem>find_variable`、`e_var_core:find_variable>core`、`e_core_single:core>single_deep`、`e_core_horizontal:core>horizontal`、`e_single_combine:single_deep>combine`、`e_horizontal_combine:horizontal>combine`、`e_combine_verify:combine>verify`、`e_verify_output:verify>outputs`、`e_rule_core:rule>core`、`e_core_zx:core>zx`、`e_core_nx:core>nx`、`e_core_zn:core>zn`、`e_core_z:core>z`、`e_core_n:core>n`、`e_core_xpz:core>x_parallel_z`、`e_core_xn:core>xn`、`e_core_x:core>x`、`e_core_xz:core>xz`、`e_core_nz:core>nz`、`e_protocol_runlog:automation_protocol>runlog`、`e_runlog_core:runlog>core`、`e_output_assets:outputs>assets`、`e_x_pending:x>x_scope_pending_20260905`、`e_x_pending_verify:x_scope_pending_20260905>verify`、`e_runlog_20260905:runlog>run_20260905_1632_xscope`、`e_run_xscope:run_20260905_1632_xscope>x_scope_pending_20260905`、`e_nz_conflict_repair:nz>nz_conflict_repair_20260905`、`e_nz_conflict_verify:nz_conflict_repair_20260905>verify`、`e_runlog_nzrepair:runlog>run_20260905_1832_nzrepair`、`e_run_nzrepair:run_20260905_1832_nzrepair>nz_conflict_repair_20260905`、`e_assets_generator_contract:assets>generator_contract_20260905`、`e_generator_contract_verify:generator_contract_20260905>verify`、`e_runlog_generator_contract:runlog>run_20260905_1933_generator_contract`、`e_run_generator_contract:run_20260905_1933_generator_contract>generator_contract_20260905`、`e_x_protected_topology:x>x_protected_range_topology_20260905`、`e_x_protected_verify:x_protected_range_topology_20260905>verify`、`e_runlog_xprotected:runlog>run_20260905_2034_xprotected`、`e_run_xprotected:run_20260905_2034_xprotected>x_protected_range_topology_20260905`、`e_xz_false_same_layer:xz>xz_nz_false_same_layer_guard_20260905`、`e_nz_false_same_layer:nz>xz_nz_false_same_layer_guard_20260905`、`e_false_same_layer_combine:xz_nz_false_same_layer_guard_20260905>combine`、`e_false_same_layer_verify:xz_nz_false_same_layer_guard_20260905>verify`、`e_runlog_water_guard:runlog>run_20260905_2232_water_guard`、`e_run_water_guard:run_20260905_2232_water_guard>xz_nz_false_same_layer_guard_20260905`、`e_x_strict_guard:x>x_strict_precondition_guard_20260906`、`e_x_strict_guard_verify:x_strict_precondition_guard_20260906>verify`、`e_runlog_xstrictguard:runlog>run_20260906_0033_xstrictguard`、`e_run_xstrictguard:run_20260906_0033_xstrictguard>x_strict_precondition_guard_20260906`、`e_assets_resolved_stability:assets>generator_resolved_request_stability_20260906`、`e_resolved_stability_verify:generator_resolved_request_stability_20260906>verify`、`e_runlog_generator_provenance:runlog>run_20260906_0130_generator_provenance`、`e_run_generator_provenance:run_20260906_0130_generator_provenance>generator_resolved_request_stability_20260906`、`e_xz_same_layer_false_convergence:xz>xz_nz_same_layer_false_convergence_20260906`、`e_nz_same_layer_false_convergence:nz>xz_nz_same_layer_false_convergence_20260906`、`e_same_layer_false_convergence_combine:xz_nz_same_layer_false_convergence_20260906>combine`、`e_same_layer_false_convergence_verify:xz_nz_same_layer_false_convergence_20260906>verify`、`e_runlog_same_layer_false_convergence:runlog>run_20260906_0233_water_same_layer_guard`、`e_run_same_layer_false_convergence:run_20260906_0233_water_same_layer_guard>xz_nz_same_layer_false_convergence_20260906`、`e_zn_schindler:zn>zn_x_strict_cross_mechanism_20260906`、`e_x_schindler:x>zn_x_strict_cross_mechanism_20260906`、`e_schindler_combine:zn_x_strict_cross_mechanism_20260906>combine`、`e_schindler_verify:zn_x_strict_cross_mechanism_20260906>verify`、`e_runlog_schindler:runlog>run_20260906_0432_znx_schindler`、`e_run_schindler:run_20260906_0432_znx_schindler>zn_x_strict_cross_mechanism_20260906`、`e_xz_path_decrement_guard:xz>xz_return_path_decrement_guard_20260906`、`e_xz_path_decrement_verify:xz_return_path_decrement_guard_20260906>verify`、`e_assets_subject_joiner:assets>generator_subject_joiner_normalization_20260906`、`e_subject_joiner_verify:generator_subject_joiner_normalization_20260906>verify`、`e_runlog_0932_backlog:runlog>run_20260906_0932_backlog_mirror`、`e_run_0932_xz_guard:run_20260906_0932_backlog_mirror>xz_return_path_decrement_guard_20260906`、`e_run_0932_subject_joiner:run_20260906_0932_backlog_mirror>generator_subject_joiner_normalization_20260906`、`e_xz_complete_path_audit:xz>xz_complete_path_audit_guard_20260906`、`e_complete_path_audit_verify:xz_complete_path_audit_guard_20260906>verify`、`e_x_path_exhaustion_positive:x>x_path_set_exhaustion_positive_20260906`、`e_path_exhaustion_positive_verify:x_path_set_exhaustion_positive_20260906>verify`、`e_runlog_1034_pathset:runlog>run_20260906_1034_pathset_exhaustion`、`e_run_1034_xz_audit:run_20260906_1034_pathset_exhaustion>xz_complete_path_audit_guard_20260906`、`e_run_1034_x_positive:run_20260906_1034_pathset_exhaustion>x_path_set_exhaustion_positive_20260906`、`e_assets_connector_guard:assets>generator_malformed_connector_guard_20260906`、`e_connector_guard_verify:generator_malformed_connector_guard_20260906>verify`、`e_xz_xiapi_positive:xz>xz_xiapi_complete_path_positive_20260906`、`e_xiapi_positive_verify:xz_xiapi_complete_path_positive_20260906>verify`、`e_x_tmi_guard:x>x_false_exhaustion_tmi_guard_20260906`、`e_tmi_guard_verify:x_false_exhaustion_tmi_guard_20260906>verify`、`e_runlog_1431_pathset_controls:runlog>run_20260906_1431_pathset_controls`、`e_run_1431_generator:run_20260906_1431_pathset_controls>generator_malformed_connector_guard_20260906`、`e_run_1431_xiapi:run_20260906_1431_pathset_controls>xz_xiapi_complete_path_positive_20260906`、`e_run_1431_tmi:run_20260906_1431_pathset_controls>x_false_exhaustion_tmi_guard_20260906`。
+- STRUCTURE: PASS；missingNodeID=0；duplicateNodeID=[；missingEdgeID=0；duplicateEdgeID=[；dangling=[；badType=[；badGeometry=[。
+- LAYOUT_AUDIT（layout.py audit()规则的只读等价计算，非本机脚本执行）: GEOMETRY_REVIEW；topGroups=0；ungrouped=51；crossCenterEdges=[；multiOwner=[；cardOverlaps=24（verify~xz,verify~nz,xz~x_scope_pending_20260905,nz~x_scope_pending_20260905,nz~nz_conflict_repair_20260905,assets~generator_contract_20260905,nz_conflict_repair_20260905~generator_contract_20260905,nz_conflict_repair_20260905~generator_resolved_request_stability_20260906,run_20260905_1832_nzrepair~generator_resolved_request_stability_20260906,generator_contract_20260905~generator_resolved_request_stability_20260906,run_20260905_1933_generator_contract~generator_resolved_request_stability_20260906,run_20260905_2232_water_guard~xz_nz_same_layer_false_convergence_20260906）；groupOverlaps=[。
+- FILE_REFS: 。
+- URL_REFS: 。
+- WIKILINKS: 。
+- MARKDOWN_REFS: 。
+- ISSUE_TEXT_REFS（非归属裁决）: 。
+<!-- CANVAS-V4-STRUCTURE-B04-END -->
