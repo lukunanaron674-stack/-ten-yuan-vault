@@ -83,6 +83,7 @@ Commands:
 ```bash
 npm run test:conversation-ledger
 npm run f12 -- conversation-pending 100
+npm run f12 -- conversation-archive-only <conversationId> <reason>
 npm run f12 -- conversation-link <conversationId> <674-issueId> <issueUrl>
 ```
 
