@@ -985,3 +985,46 @@ archive_source:
 
 本批新增7个唯一blob，585节点/386边；重复ID 0；悬空边 0。
 <!-- CANVAS-V4-BATCH-06A-01-END -->
+
+
+## Canvas V4 节点定位增量｜2026-12-09 R06-A02
+<!-- CANVAS-V4-BATCH-06A-02 -->
+冻结 Canvas 源树 `4a5c18e3a561cf1fc9ec9c811875b733bae75db1`；本批读取7个唯一blob，成功7/7；原始Canvas只读。工单号仅为文本线索。
+
+### `013_AI用素材库/06B_韩漫题材对象行为库_十元分析版/28_64题材完全节点化重构/R4_F_家庭日常与疗愈.canvas`
+- blob `321cdc66df5b38b46d9008f2cd0079e99c14a8e9`；106节点/89边；类型 text:97,file:1,group:8；重复ID 0；悬空边 0。
+- V4 IDs：`Fr`、`Fm`、`F0g`、`F00`、`F01`、`F02`、`F03`、`F04`、`F05`、`F06`、`F07`、`F08`、`F09`、`F0a`、`F0b`、`F1g`、`F10`、`F11`、`F12`、`F13`、`F14`、`F15`、`F16`、`F17`、`F18`、`F19`、`F1a`、`F1b`、`F2g`、`F20`、`F21`、`F22`、`F23`、`F24`、`F25`、`F26`、`F27`、`F28`、`F29`、`F2a`、`F2b`、`F3g`、`F30`、`F31`、`F32`、`F33`、`F34`、`F35`、`F36`、`F37`、`F38`、`F39`、`F3a`、`F3b`、`F4g`、`F40`、`F41`、`F42`、`F43`、`F44`、`F45`、`F46`、`F47`、`F48`、`F49`、`F4a`、`F4b`、`F5g`、`F50`、`F51`、`F52`、`F53`、`F54`、`F55`、`F56`、`F57`、`F58`、`F59`、`F5a`、`F5b`、`F6g`、`F60`、`F61`、`F62`、`F63`、`F64`、`F65`、`F66`、`F67`、`F68`、`F69`、`F6a`、`F6b`、`F7g`、`F70`、`F71`、`F72`、`F73`、`F74`、`F75`、`F76`、`F77`、`F78`、`F79`、`F7a`、`F7b`。
+- 工单号候选：无（非归属裁决）。
+
+### `013_AI用素材库/06B_韩漫题材对象行为库_十元分析版/28_64题材完全节点化重构/R4_G_执念控制与危险关系.canvas`
+- blob `e12eb5182e6d25ba5f44571da8ea9a2c8c3ead4f`；106节点/89边；类型 text:97,file:1,group:8；重复ID 0；悬空边 0。
+- V4 IDs：`Gr`、`Gm`、`G0g`、`G00`、`G01`、`G02`、`G03`、`G04`、`G05`、`G06`、`G07`、`G08`、`G09`、`G0a`、`G0b`、`G1g`、`G10`、`G11`、`G12`、`G13`、`G14`、`G15`、`G16`、`G17`、`G18`、`G19`、`G1a`、`G1b`、`G2g`、`G20`、`G21`、`G22`、`G23`、`G24`、`G25`、`G26`、`G27`、`G28`、`G29`、`G2a`、`G2b`、`G3g`、`G30`、`G31`、`G32`、`G33`、`G34`、`G35`、`G36`、`G37`、`G38`、`G39`、`G3a`、`G3b`、`G4g`、`G40`、`G41`、`G42`、`G43`、`G44`、`G45`、`G46`、`G47`、`G48`、`G49`、`G4a`、`G4b`、`G5g`、`G50`、`G51`、`G52`、`G53`、`G54`、`G55`、`G56`、`G57`、`G58`、`G59`、`G5a`、`G5b`、`G6g`、`G60`、`G61`、`G62`、`G63`、`G64`、`G65`、`G66`、`G67`、`G68`、`G69`、`G6a`、`G6b`、`G7g`、`G70`、`G71`、`G72`、`G73`、`G74`、`G75`、`G76`、`G77`、`G78`、`G79`、`G7a`、`G7b`。
+- 工单号候选：无（非归属裁决）。
+
+### `013_AI用素材库/06B_韩漫题材对象行为库_十元分析版/28_64题材完全节点化重构/R4_H_职业现实与行业.canvas`
+- blob `a969273adfb2c632c5b4fe3e36cc6a0f382fe8c3`；106节点/89边；类型 text:97,file:1,group:8；重复ID 0；悬空边 0。
+- V4 IDs：`Hr`、`Hm`、`H0g`、`H00`、`H01`、`H02`、`H03`、`H04`、`H05`、`H06`、`H07`、`H08`、`H09`、`H0a`、`H0b`、`H1g`、`H10`、`H11`、`H12`、`H13`、`H14`、`H15`、`H16`、`H17`、`H18`、`H19`、`H1a`、`H1b`、`H2g`、`H20`、`H21`、`H22`、`H23`、`H24`、`H25`、`H26`、`H27`、`H28`、`H29`、`H2a`、`H2b`、`H3g`、`H30`、`H31`、`H32`、`H33`、`H34`、`H35`、`H36`、`H37`、`H38`、`H39`、`H3a`、`H3b`、`H4g`、`H40`、`H41`、`H42`、`H43`、`H44`、`H45`、`H46`、`H47`、`H48`、`H49`、`H4a`、`H4b`、`H5g`、`H50`、`H51`、`H52`、`H53`、`H54`、`H55`、`H56`、`H57`、`H58`、`H59`、`H5a`、`H5b`、`H6g`、`H60`、`H61`、`H62`、`H63`、`H64`、`H65`、`H66`、`H67`、`H68`、`H69`、`H6a`、`H6b`、`H7g`、`H70`、`H71`、`H72`、`H73`、`H74`、`H75`、`H76`、`H77`、`H78`、`H79`、`H7a`、`H7b`。
+- 工单号候选：无（非归属裁决）。
+
+### `013_AI用素材库/06B_韩漫题材对象行为库_十元分析版/韩漫题材对象行为库_十元分析总览.canvas`
+- blob `727ce599107c46aed8c69f223692a707bc728be3`；61节点/60边；类型 group:4,text:30,file:27；重复ID 0；悬空边 0。
+- V4 IDs：`g1`、`g2`、`g3`、`g4`、`root`、`index`、`index_a`、`genre`、`genre_a`、`subject`、`subject_a`、`relation`、`relation_a`、`objects`、`objects_a`、`actions`、`actions_a`、`chains`、`chains_a`、`rewards`、`rewards_a`、`generator`、`generator_a`、`platform`、`platform_a`、`speech`、`speech_a`、`state`、`state_a`、`rules`、`rules_a`、`table`、`table_a`、`subrel`、`subrel_a`、`actdyn`、`actdyn_a`、`interface`、`interface_a`、`deep`、`deep_a`、`fusion`、`fusion_a`、`themes`、`themes_a`、`relations`、`relations_a`、`length`、`length_a`、`ethics`、`ethics_a`、`audit_old`、`audit_old_a`、`audit_new`、`audit_new_a`、`template`、`template_a`、`templateA`、`templateA_a`、`gate`、`maint`。
+- 工单号候选：无（非归属裁决）。
+
+### `02-五大主题/电影主题研究/五维主题感受词库_V1.canvas`
+- blob `49de72c0ed6d9cb4659b1d2390de83943f1a3624`；9节点/8边；类型 text:8,file:1；重复ID 0；悬空边 0。
+- V4 IDs：`intro`、`dimension0`、`dimension1`、`dimension2`、`dimension3`、`dimension4`、`topology`、`method`、`file`。
+- 工单号候选：无（非归属裁决）。
+
+### `05-银矿库/五大主题仓库/01-命运 xz+nz/命运主题电影可视化.canvas`
+- blob `66d0db31a845110d4e55ef76bcaf3e4f13edf0d7`；17节点/15边；类型 group:1,text:9,file:7；重复ID 0；悬空边 0。
+- V4 IDs：`FATE_GROUP`、`FATE_HUB`、`FATE_REL_HEAD`、`FATE_FILM_HEAD`、`FATE_RESEARCH`、`FATE_INDEX`、`FATE_FOOT`、`FATE_REL_0`、`FATE_REL_1`、`FATE_REL_2`、`FATE_REL_3`、`FATE_REL_4`、`FATE_FILM_C3`、`FATE_FILM_C6`、`FATE_FILM_C8`、`FATE_FILM_C19`、`FATE_FILM_C21`。
+- 工单号候选：无（非归属裁决）。
+
+### `05-银矿库/五大主题仓库/02-时间 xn+z/时间主题电影分析.canvas`
+- blob `23a7412bebb352ff275160fdbaa4b662c9fe8d58`；216节点/77边；类型 group:12,text:196,file:8；重复ID 0；悬空边 0。
+- V4 IDs：`G_rule`、`rule_h`、`rule_c`、`rule_m`、`rule_d`、`rule_l`、`G_films`、`films_h`、`hubA`、`f5`、`f7`、`f9`、`f19`、`hubB`、`f6`、`f10`、`f16`、`f18`、`hubC`、`f11`、`f12`、`f13`、`f14`、`hubD`、`f2`、`f3`、`f4`、`f15`、`hubE`、`f1`、`f8`、`f17`、`f20`、`G_audit`、`audit_h`、`audit_2`、`audit_3`、`audit_4`、`audit_5`、`G_R2`、`r2_title`、`r2_deep_0`、`r2_deep_1`、`r2_deep_2`、`r2_deep_3`、`r2_deep_4`、`r2_deep_5`、`G_R2_FILMS`、`r2_explain`、`r2_film_0`、`r2_film_1`、`r2_film_2`、`r2_film_3`、`r2_film_4`、`r2_film_5`、`r2_film_6`、`r2_film_7`、`r2_film_8`、`r2_film_9`、`r2_film_10`、`r2_film_11`、`r2_film_12`、`r2_film_13`、`r2_film_14`、`r2_film_15`、`r2_film_16`、`r2_film_17`、`r2_film_18`、`r2_film_19`、`r2_film_20`、`r2_film_21`、`r2_film_22`、`r2_film_23`、`r2_film_24`、`G_R2_VER`、`r2_gate_a`、`r2_gate_b`、`Pianist_R1_group`、`Pianist_R1_head`、`Pianist_R1_P-01`、`Pianist_R1_P-02`、`Pianist_R1_P-03`、`Pianist_R1_P-04`、`Pianist_R1_P-05`、`Pianist_R1_P-06`、`Pianist_R1_P-07`、`Pianist_R1_P-08`、`Pianist_R3_title`、`Pianist_R3_A`、`Pianist_R3_B`、`Pianist_R3_C`、`Pianist_R3_Roles`、`Pianist_R3_Variables`、`Pianist_R3_Craft`、`Pianist_R3_Counter`、`Pianist_R3_Theme`、`Pianist_R3_Evidence`、`Pianist_R3_Fang_Object`、`Pianist_R3_Fang_Themes`、`Pianist_R3_Fang_Relations`、`Pianist_R4_title`、`Pianist_R4_symbols`、`Pianist_R4_themes`、`Pianist_R4_chain`、`Pianist_R4_R01`、`Pianist_R4_R02`、`Pianist_R4_R03`、`Pianist_R4_R04`、`Pianist_R4_R05`、`Pianist_R4_R06`、`Pianist_R4_R07`、`Pianist_R4_R08`、`Pianist_R4_R09`、`Pianist_R4_R10`、`Pianist_R4_R11`、`Pianist_R4_R12`、`Pianist_R4_transfer`、`Pianist_R4_test`、`Pianist_R4_gate`、`G_time_graph_45_20261102`、`topology_time_title_20261102`、`time_graph_f01_20261102`、`time_graph_f02_20261102`、`time_graph_f03_20261102`、`time_graph_f04_20261102`、`time_graph_f05_20261102`、`time_graph_f06_20261102`、`time_graph_f07_20261102`、`time_graph_f08_20261102`、`time_graph_f09_20261102`、`time_graph_f10_20261102`、`time_graph_f11_20261102`、`time_graph_f12_20261102`、`time_graph_f13_20261102`、`time_graph_f14_20261102`、`time_graph_f15_20261102`、`time_graph_f16_20261102`、`time_graph_f17_20261102`、`time_graph_f18_20261102`、`time_graph_f19_20261102`、`time_graph_f20_20261102`、`time_graph_f21_20261102`、`time_graph_f22_20261102`、`time_graph_f23_20261102`、`time_graph_f24_20261102`、`time_graph_f25_20261102`、`time_graph_f26_20261102`、`time_graph_f27_20261102`、`time_graph_f28_20261102`、`time_graph_f29_20261102`、`time_graph_f30_20261102`、`time_graph_f31_20261102`、`time_graph_f32_20261102`、`time_graph_f33_20261102`、`time_graph_f34_20261102`、`time_graph_f35_20261102`、`time_graph_f36_20261102`、`time_graph_f37_20261102`、`time_graph_f38_20261102`、`time_graph_f39_20261102`、`time_graph_f40_20261102`、`time_graph_f41_20261102`、`time_graph_f42_20261102`、`time_graph_f43_20261102`、`time_graph_f44_20261102`、`time_graph_f45_20261102`、`time_graph_summary_20261102`、`TIME_MAIN_MD_FAN_GROUP_20261105`、`TIME_MAIN_MD_FAN_HUB_20261105`、`TIME_MAIN_FILE_C05_20261105`、`TIME_MAIN_FILE_C09_20261105`、`TIME_MAIN_FILE_C10_20261105`、`TIME_MAIN_FILE_C14_20261105`、`TIME_MAIN_FILE_C17_20261105`、`TIME_MAIN_FILE_C02_20261105`、`TIME_MAIN_FILE_C01_20261105`、`TIME_CAUSE_100_GROUP`、`TIME_CAUSE_100_HUB`、`TIME_CAUSE_100_LEFT`、`TIME_CAUSE_100_RIGHT`、`TIME_CAUSE_100_DATA`、`TIME_CAUSE_100_MECHANISM`、`TIME_CAUSE_100_EVIDENCE`、`TIME_CAUSE_100_BACK`、`TIME_CAUSE_FIVE_CLASS_20261105_HUB`、`TIME_CAUSE_FIVE_CLASS_20261105_TYPE_A`、`TIME_CAUSE_FIVE_CLASS_20261105_TYPE_B`、`TIME_CAUSE_FIVE_CLASS_20261105_TYPE_C`、`TIME_CAUSE_FIVE_CLASS_20261105_PENALTY`、`TIME_CAUSE_FIVE_CLASS_20261105_RIVER`、`TIME_CAUSE_FIVE_CLASS_20261105_LOVE`、`TIME_CAUSE_FIVE_CLASS_20261105_GATE`、`TIME_CAUSE_FIVE_CLASS_20261105_SOURCE`、`TIME_CAUSE_FIVE_CLASS_20261105_BEFORE`、`TIME_CAUSE_FIVE_CLASS_20261105_ROLES`、`TIME_CAUSE_FIVE_CLASS_20261105_ORIGINAL`、`TIME_CAUSE_FIVE_CLASS_20261105_VERDICT`、`TIME_CAUSE_FIVE_CLASS_20261105_REFS`、`TIME_CAUSE_FIVE_CLASS_20261105_TEST`、`TIME_CAUSE_FIVE_CLASS_20261105_STOP`、`DUAL_SELF_RESTRAINT_PRIORITY_20261105_GROUP`、`DUAL_SELF_RESTRAINT_PRIORITY_20261105_HEADER`、`DUAL_SELF_RESTRAINT_PRIORITY_20261105_MAP`、`DUAL_SELF_RESTRAINT_PRIORITY_20261105_PALM`、`DUAL_SELF_RESTRAINT_PRIORITY_20261105_CHECK`、`PRIORITY_DUALLOOP_20261105_TOP`、`PRIORITY_DUALLOOP_20261105_PALM`、`PRIORITY_DUALLOOP_20261105_MAP`、`PRIORITY_DUALLOOP_20261105_CHECK`、`ROLE_FIRST_TENYUAN_20261105_G`、`ROLE_FIRST_TENYUAN_20261105_H`、`ROLE_FIRST_TENYUAN_20261105_F`、`ROLE_FIRST_TENYUAN_20261105_M`、`ROLE_FIRST_TENYUAN_20261105_L`、`ROLE_FIRST_TENYUAN_20261105_R`、`ROLE_FIRST_TENYUAN_20261105_C`。
+- 工单号候选：无（非归属裁决）。
+
+本批新增7个唯一blob，621节点/427边；重复ID 0；悬空边 0。
+<!-- CANVAS-V4-BATCH-06A-02-END -->
