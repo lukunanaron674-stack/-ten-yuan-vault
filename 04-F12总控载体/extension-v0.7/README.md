@@ -76,7 +76,7 @@ F12 now has an incremental ChatGPT conversation capture path:
 - The background service worker sends snapshots to the existing localhost bridge at 127.0.0.1:17312.
 - The bridge upserts one Markdown archive per conversation under 03-对话归档 and a JSON ledger under 03-对话归档/_ledger.
 - Previously captured messages are merged, and edited message text is retained as a revision.
-- New conversations enter PENDING_TRIAGE until a Linear-connected worker verifies the correct issue and calls the local conversation-link command.
+- New conversations enter PENDING_TRIAGE until a Linear-connected worker verifies the correct issue and calls the local conversation-link command. A later message after LINKED reopens NEEDS_SYNC for the same primary issue; low-value chats can be marked LOW_VALUE_ARCHIVE_ONLY while keeping the local archive.
 
 Commands:
 
