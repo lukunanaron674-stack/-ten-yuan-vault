@@ -7,6 +7,7 @@ const crypto = require('node:crypto');
 const CHATGPT_HOSTS = new Set(['chatgpt.com', 'chat.openai.com']);
 const MAX_MESSAGES = 5000;
 const MAX_MESSAGE_CHARS = 500000;
+const MAX_TOTAL_CHARS = 20 * 1024 * 1024;
 const MAX_SNAPSHOTS = 200;
 
 function sha256(value) {
@@ -47,6 +48,7 @@ function normalizeConversationSnapshot(input) {
 
   const seen = new Set();
   const messages = [];
+  let totalChars = 0;
   for (let index = 0; index < input.messages.length; index += 1) {
     const raw = input.messages[index];
     if (!raw || typeof raw !== 'object' || Array.isArray(raw)) continue;
@@ -54,6 +56,8 @@ function normalizeConversationSnapshot(input) {
     if (role !== 'user' && role !== 'assistant') continue;
     const text = safeText(raw.text, MAX_MESSAGE_CHARS).trim();
     if (!text) continue;
+    totalChars += text.length;
+    if (totalChars > MAX_TOTAL_CHARS) throw new Error('CONVERSATION_SNAPSHOT_TOO_LARGE');
 
     const rawId = safeText(raw.id, 240).trim();
     const id = role + ':' + (rawId || ('fallback-' + index + '-' + sha256(text).slice(0, 16)));
@@ -141,6 +145,7 @@ function mergeConversation(previous, snapshot) {
       continue;
     }
 
+    const previousSeenAt = existing.lastSeenAt;
     existing.lastSeenAt = snapshot.capturedAt;
     existing.lastSeenIndex = message.domIndex;
     existing.attachments = message.attachments;
@@ -149,7 +154,7 @@ function mergeConversation(previous, snapshot) {
       existing.revisions.push({
         text: existing.text,
         contentHash: existing.contentHash,
-        capturedAt: existing.lastSeenAt
+        capturedAt: previousSeenAt || snapshot.capturedAt
       });
       existing.text = message.text;
       existing.contentHash = message.contentHash;
