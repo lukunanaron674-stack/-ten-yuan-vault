@@ -77,6 +77,8 @@ function normalizeConversationSnapshot(input) {
     });
   }
 
+  if (!messages.length) throw new Error('EMPTY_CONVERSATION_SNAPSHOT');
+
   const capturedAtRaw = safeText(input.capturedAt, 80);
   const capturedAt = Number.isFinite(Date.parse(capturedAtRaw))
     ? new Date(capturedAtRaw).toISOString()
