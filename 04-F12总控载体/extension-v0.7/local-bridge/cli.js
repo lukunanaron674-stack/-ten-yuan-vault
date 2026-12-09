@@ -45,6 +45,8 @@ Usage:
   npm run f12 -- multi-dump <tabId>
   npm run f12 -- multi-image <tabId> <output.png>
   npm run f12 -- multi-script <tabId> <script.js>
+  npm run f12 -- conversation-pending [limit]
+  npm run f12 -- conversation-link <conversationId> <674-issueId> <issueUrl>
   npm run f12 -- clear
 `);
 }
@@ -325,6 +327,31 @@ async function main() {
 
   if (cmd === 'help' || cmd === '-h' || cmd === '--help') {
     usage();
+    return;
+  }
+
+  if (cmd === 'conversation-pending') {
+    const limit = Math.max(1, Math.min(500, Number(args[1] || 100)));
+    const result = await request('GET', '/conversations/pending-linear?limit=' + limit);
+    console.log(JSON.stringify(result, null, 2));
+    return;
+  }
+
+  if (cmd === 'conversation-link') {
+    const conversationId = args[1];
+    const issueId = args[2];
+    const issueUrl = args[3];
+    if (!conversationId || !issueId || !issueUrl) {
+      throw new Error('Usage: conversation-link <conversationId> <674-issueId> <issueUrl>');
+    }
+    const result = await request('POST', '/conversations/link-linear', {
+      conversationId,
+      issueId,
+      issueUrl,
+      method: 'reviewed',
+      verifiedBy: 'authorized-linear-worker'
+    });
+    console.log(JSON.stringify(result, null, 2));
     return;
   }
 
