@@ -7,7 +7,7 @@ import { resolve, dirname } from "node:path";
 // Internal aliases are labels inside a canonical Linear issue, never Linear IDs.
 export function registerInternalAlias(registry, entry) {
  const alias=String(entry?.alias??"").trim().toUpperCase();
- const m=alias.match(/^(\\d+)-([A-Z]+)$/);
+ const m=alias.match(/^(\d+)-([A-Z]+)$/);
  if(!m) throw Error("INVALID_ALIAS");
  const nativeIssue="674-"+m[1];
  if(entry.native_issue!==nativeIssue) throw Error("NATIVE_ISSUE_MISMATCH");
