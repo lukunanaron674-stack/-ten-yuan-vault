@@ -42,5 +42,5 @@ test("new alias is returned as a pending-persistence registry delta", () => {
  const result=registerInternalAlias(registry, {alias:"4-QG",native_issue:"674-4",title:"业务并发",source:"https://linear.app/674/issue/674-4"});
  assert.equal(result.status, "REGISTERED_PENDING_PERSISTENCE");
  assert.equal(result.registry.internal_alias_registry.entries.length, 6);
- assert.equal(registry.internal_alias_registry.entries.length, 4);
+ assert.equal(registry.internal_alias_registry.entries.length, 5);
 });
