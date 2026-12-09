@@ -57,3 +57,559 @@ archive_source:
 8. `00-中枢索引/` 已按 3 个现行中枢、4 个兼容路由、1 个 L5 材料、16 个 L6 历史材料收口；目录位置不再自动赋权。
 9. 97 份理论运行补记已消化为 1 份 L6 摘要并从活动目录删除；现行账本继续保持唯一。
 10. `xn克zn` 孤立旧审计已降为 L6；核心表未登记该边，不能由旧补记反向恢复。
+
+
+<!-- CANVAS-LOCATOR-BEGIN -->
+## Canvas 全库四层定位｜2026-12-09 物理登记快照
+
+状态：L3 治理索引；物理位置已枚举，语义层级与现行身份待逐张核验。只增加索引，不修改理论、原 Canvas、节点、边、颜色、文件名或目录。
+
+- V1：Vault 仓库 → V2：真实目录/已证系统 → V3：精确 Canvas 路径 → V4：Canvas 内原生 node.id。V 与文件权力 L0–L6、问题级别 L1–L4、体量尺标分开；V2 目录仅为物理分组，不是知识 is-a。
+- 稳定定位合同：repo + exact_path + node_id（文件级可为空）+ source_commit + blob_sha；跨路径迁移需显式迁移证据，不凭同名、同 blob 或 group 坐标合并。未读节点使用 UNKNOWN_NODE，未证父关系使用 UNKNOWN_PARENT；工单 ID、生命周期、体量、颜色和语义父子仅从现行来源读取，未知不补。
+- 同 blob 仅代表同字节；同名仅提示路径消歧；历史路径标记只是候选，均不是删除、降权或合并授权。正本以既有登记、父子以 canonical 明示字段为准。
+- 现行治理入口仍是 `00-中枢索引/总入口.md` 与 `00-中枢索引/AI文件权力与任务总览.md/.canvas`；旧 Vault 可视化总览不得自动恢复为正本；现有画布与排版 Skill 原路径复用。
+- 维护合同：后续以最新 main 的 Git tree 全量枚举并按路径/blob 差量更新本区块；不创建平行 Canvas；新增、删除、移动分别记差量，未核验节点不可宣称已定位。UI 接入须另验实际定位、上下钻、返回父级、同名消歧及重开读回。
+
+快照 main: `eb20b0b0b46c8c86490238cfc297ed5692bc7e35`；Git tree 条目 8888；Canvas 456；物理目录 17；同名组 65；同 blob 组 64，涉及 146 文件。以下是完整物理登记；每行的 V3 完整路径为本节目录 + / + 相对路径。V4 未全量读取。
+
+### V2 物理目录：14-角色库（156）
+
+| V3 精确相对路径（相对于本节目录） | Git blob SHA | 仅机械风险标记 |
+|---|---|---|
+| `01_发型/X/X_9种发型.canvas` | `478b0f0d440f35a6de0333bb178d05f83c97f018` | 同名×2 |
+| `01_发型/ZX/ZX_9种发型.canvas` | `5f55e1b43cdb6ea585e3705ad350647020e138cf` | 同名×2 |
+| `01_发型/刘海98种/00_总索引.canvas` | `548fe07cdf3051a6eb3d97fd324feb898b7677a9` | 同blob×2；同名×6 |
+| `01_发型/刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/00_总索引.canvas` | `a4b232d6e51867de0469bc54db9618091ca32d16` | 同blob×2；同名×6；历史路径候选 |
+| `01_发型/刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/01_十元分布统计与映射纠偏.canvas` | `c99bc55be736cfd8a569c2c1713b1bdacb674365` | 同blob×2；同名×4；历史路径候选 |
+| `01_发型/刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/98种流行女性刘海.canvas` | `55e345a19b04c064535e33603d115fb45dbcb6f8` | 同blob×2；同名×4；历史路径候选 |
+| `01_发型/刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/批次06_斜扫刘海_待合并.canvas` | `b5374ece2ab01f7d7bc7650fd750dc13a8952fd1` | 同blob×4；同名×4；历史路径候选 |
+| `01_发型/刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/批次07_中分与长刘海.canvas` | `5049ae50c0752f08c6eb0fccf78a8b5a3e36092f` | 同blob×4；同名×4；历史路径候选 |
+| `01_发型/刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/批次08_Baby与Micro刘海.canvas` | `44de5a60baf9dc5d2c027d8ab34f43d9a6502f8f` | 同blob×4；同名×4；历史路径候选 |
+| `01_发型/刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/批次09_碎剪与羽化刘海.canvas` | `37067c8110dff53e1ee33e90cf843a7b59de988a` | 同blob×4；同名×4；历史路径候选 |
+| `01_发型/刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/批次10_法式与Birkin刘海.canvas` | `6e2f33ec3d0cb8159ad5ae62113c1b8974a0f83f` | 同blob×4；同名×4；历史路径候选 |
+| `01_发型/刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/批次11_宽版与几何切割刘海.canvas` | `561c99ef3214405af9cd74eae20352eaf1e06f28` | 同blob×2；同名×4；历史路径候选 |
+| `01_发型/刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/批次12_框脸与长侧束刘海.canvas` | `515bba80a6d42a69b36c7c901bf77b3f0095e1ea` | 同blob×4；同名×4；历史路径候选 |
+| `01_发型/刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/批次13_卷曲与纹理刘海.canvas` | `39185002316e9d8741ce09696f94096acfcc66a6` | 同blob×4；同名×4；历史路径候选 |
+| `01_发型/刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/批次14_复古与造型型刘海.canvas` | `0deac217351fcc9c9ce4abfb58d320d7170eb132` | 同blob×2；同名×4；历史路径候选 |
+| `01_发型/刘海98种/01_十元分布统计与映射纠偏.canvas` | `6cdfb2bd498c3ab3e7a299b75a9d91cec19ddbff` | 同名×4 |
+| `01_发型/刘海98种/02_五行十元重组/00_五行总索引.canvas` | `da721a5c0d7aadf8ce0f5da5e46e36d3063020e3` | 同blob×2；同名×2 |
+| `01_发型/刘海98种/02_五行十元重组/01_十元相近相远总图.canvas` | `c300fb734e055e9ae1c0902bc859ecd6b1df8246` | 同blob×2；同名×2 |
+| `01_发型/刘海98种/02_五行十元重组/五行库/土/土_n-x并z.canvas` | `812a539940d3f3f3ed592a39308c4363172a0fc7` | 同blob×2；同名×2 |
+| `01_发型/刘海98种/02_五行十元重组/五行库/木/木_zx-nx.canvas` | `89b945c4835484c773ddc20f058050f09e4b0b5a` | 同blob×2；同名×2 |
+| `01_发型/刘海98种/02_五行十元重组/五行库/水/水_xz-nz.canvas` | `ce622b2398bcc7a5e25919328f276c797bf33109` | 同blob×2；同名×2 |
+| `01_发型/刘海98种/02_五行十元重组/五行库/火/火_zn-x.canvas` | `16e51f59b0da684b131ce26cda9fdc36c0ee1278` | 同blob×2；同名×2 |
+| `01_发型/刘海98种/02_五行十元重组/五行库/金/金_xn-z.canvas` | `8f3b84e4fc6c4ff9c41ee01602df6b9d67dd02f7` | 同blob×2；同名×2 |
+| `01_发型/刘海98种/98种流行女性刘海.canvas` | `4ea1e4cd48d304908a59ebdf127be42142884be5` | 同blob×2；同名×4 |
+| `01_发型/刘海98种/批次06_斜扫刘海_待合并.canvas` | `b5374ece2ab01f7d7bc7650fd750dc13a8952fd1` | 同blob×4；同名×4 |
+| `01_发型/刘海98种/批次07_中分与长刘海.canvas` | `5049ae50c0752f08c6eb0fccf78a8b5a3e36092f` | 同blob×4；同名×4 |
+| `01_发型/刘海98种/批次08_Baby与Micro刘海.canvas` | `44de5a60baf9dc5d2c027d8ab34f43d9a6502f8f` | 同blob×4；同名×4 |
+| `01_发型/刘海98种/批次09_碎剪与羽化刘海.canvas` | `37067c8110dff53e1ee33e90cf843a7b59de988a` | 同blob×4；同名×4 |
+| `01_发型/刘海98种/批次10_法式与Birkin刘海.canvas` | `6e2f33ec3d0cb8159ad5ae62113c1b8974a0f83f` | 同blob×4；同名×4 |
+| `01_发型/刘海98种/批次11_宽版与几何切割刘海.canvas` | `e405fff80fc734b253ce73d013b4e573c93748db` | 同blob×2；同名×4 |
+| `01_发型/刘海98种/批次12_框脸与长侧束刘海.canvas` | `515bba80a6d42a69b36c7c901bf77b3f0095e1ea` | 同blob×4；同名×4 |
+| `01_发型/刘海98种/批次13_卷曲与纹理刘海.canvas` | `39185002316e9d8741ce09696f94096acfcc66a6` | 同blob×4；同名×4 |
+| `01_发型/刘海98种/批次14_复古与造型型刘海.canvas` | `a37f4e0f9433987c7b676b1c05fe855d61d1d4ff` | 同blob×2；同名×4 |
+| `01_发型/十元发型Canvas/00_五行十元发型特征总览.canvas` | `e7db8165bc37c3b0e92af4ad45d29d65bc981674` | 同名×2 |
+| `01_发型/十元发型Canvas/01_十元形状与轴变换总览.canvas` | `8c6cb0186644c0dcef8e263fe35d1110618555e6` | 同名×2 |
+| `01_发型/十元发型Canvas/X/X_9种发型_图片定义.canvas` | `e5ac145dfe6da88ee3217671b691552aa690aed8` | 同名×2 |
+| `02_服装/现代服装/00_总索引.canvas` | `f55118a6882163cd32273855b1c81f912ae4ff4b` | 同blob×2；同名×6 |
+| `02_服装/现代服装/批次01_十元现代基础服装.canvas` | `7dc575c4726de432bda1e4007ad7cb8a2d066ea3` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/00_现代服装库总索引.canvas` | `480892dc341ef49be073df0348599a5044f3a9db` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_现代名牌服装真实图片URL库.canvas` | `2ef72fdcb90f1679a36559a11c1c187e1665ca81` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/00_真实图片总索引.canvas` | `36a0b7fb866fcc87b365ae15e97d7a1741780b4f` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/01_Chanel_Spring_2026_Ready-to-Wear.canvas` | `dfc7339b2bb39cc2a18d11009545019d0070c1be` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/02_Prada_Spring_2026_Ready-to-Wear.canvas` | `59a5cd3e5b968ea57b8ecce6c7764e331a0ddf5b` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/03_Prada_Fall_2026_Ready-to-Wear.canvas` | `1678bb1cc085987bc13d47ced0b4b3500f7be663` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/04_Miu_Miu_Spring_2026_Ready-to-Wear.canvas` | `d249baf0221d69037e4f47fe341eb14dc98b6290` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/05_Loewe_Spring_2026_Ready-to-Wear.canvas` | `3120355ed88b31f806375c6895ac9e9adc2e2c26` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/06_Loewe_Fall_2026_Ready-to-Wear.canvas` | `ba418108ba61a26dae8fc02f7e3393dbb592011c` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/07_Saint_Laurent_Spring_2026_Ready-to-Wear.canvas` | `929a9217248dbc1314a10039c6e80f323214c1aa` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/08_Saint_Laurent_Fall_2026_Ready-to-Wear.canvas` | `8edb455869064d376cf78fb9f365962d2fef8782` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/09_Balenciaga_Spring_2026_Ready-to-Wear.canvas` | `c9638e09a63c179790e88b47645f0b2b9955a138` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/10_Versace_Spring_2026_Ready-to-Wear.canvas` | `eb628cad33f46e41a5e88a08edf7bad2da990ee4` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/11_Gucci_Spring_2026_Ready-to-Wear.canvas` | `ed1635f0b5a84dc053c26e254510fbd6e6cc932d` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/12_Victoria_Beckham_Spring_2026_Ready-to-Wear.canvas` | `0b41ebe9c5850f5c77a43b870e027d32a826e0d2` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/13_Emilio_Pucci_Spring_2026_Ready-to-Wear.canvas` | `2fa0f802ef448bb360878ccb6567f6914599c16e` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/14_Giorgio_Armani_Spring_2026_Ready-to-Wear.canvas` | `0fb0366ec2a9cc0b3d8a9730a0c32a2ec7a37e61` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/15_Tom_Ford_Spring_2026_Ready-to-Wear.canvas` | `45d5e209ce77dfd5acac1cd4a03e264aea7276e2` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/16_Bottega_Veneta_Fall_2026_Ready-to-Wear.canvas` | `3e0b1fae5968dc0d29cf509d02e88087a1c9c34b` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/17_Fendi_Spring_2026_Ready-to-Wear.canvas` | `17740e7a65563e8af3e70fb10fdd728435b90548` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_第一大轮_总索引.canvas` | `2bc1e40e4fe2d0231fbbf628e8dbd4e75b9c088d` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_第一大轮_第1组_01-05.canvas` | `1420d2075587f2853583fbf57b551c81f2782742` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_第一大轮_第2组_06-10.canvas` | `bd7f42ffbd30f4254f4bf72a63be0958ca275ba4` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_第一大轮_第3组_11-15.canvas` | `07cc5cb9dd413792ada8cc21baa6900024bb39b3` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_第一大轮_第4组_16-20.canvas` | `23165e2a3a554201d7acb616890dae3e685706e7` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/06_第一大轮_第5组_21-25.canvas` | `23a5aa0f8d494a77958d18e53baec516adf009d8` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/07_第二大轮_总索引.canvas` | `aac8bb0a3a3710d3a08149f3755d1321ea3eabec` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/07_第二大轮_第1组_26-30.canvas` | `7deec4109a7ea9ac7f0e2efaba342f4d8d9b289d` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/07_第二大轮_第2组_31-35.canvas` | `b0637209603212861eb7592c62cfbb42d723e964` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/07_第二大轮_第3组_36-40.canvas` | `5b5be248152e6d280d103cf969529f9b9f001af4` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/07_第二大轮_第4组_41-45.canvas` | `d3fba1d6bc5ac90fff4ffccd052b9192a809e5c6` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/07_第二大轮_第5组_46-50.canvas` | `10a7b932520bdd256ce10ee7855ef7ecdf85c918` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/08_第四大轮_第2组_81-85.canvas` | `b1315a263c44c5f81daf76b8af7c4b3ddad91f03` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/08_第四大轮_第3组_86-90.canvas` | `a106c89d1a237a0aedb0349c022cb8f2c60da4fb` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/08_第四大轮_第4组_91-95.canvas` | `4854ac614ecedb3818f8e47f8ded6b5de8d004fb` | 同blob×2；同名×2 |
+| `02_服装/现代服装库/08_第四大轮_第5组_96-98.canvas` | `e068755ccee5f6d19a02ee41f77e955608a801fb` | 同blob×2；同名×2 |
+| `04_发散引擎/发散引擎/十元发散引擎.canvas` | `cbaae4f50fb1dc073991cc396b6c1967fd674510` | 同名×2 |
+| `04_发散引擎/发散引擎/十元发散操作表_发散树_放射.canvas` | `ec92606efd73417ae4562d7e2edc96491aab825c` | — |
+| `04_发散引擎/发散引擎/角色设计_拆解发散引擎_放射版.canvas` | `2bed084de580fb15aa565a07c992fb7418246c5d` | — |
+| `05_体态库/体态库Canvas.canvas` | `fc47f245cb4ec7df157e22ce3a884360e4594110` | — |
+| `X/X_9种发型.canvas` | `d58930b437d01805de9483ab6d9147e7884f7bca` | 同名×2 |
+| `X/未命名 1.canvas` | `24142678bed7fc2cd3aba1cfd09b42b0fb315c02` | — |
+| `ZX/ZX_9种发型.canvas` | `1199ff427355a2f959933c45cdbc50df9e9c15fa` | 同名×2 |
+| `_待归档/十元发散引擎_发散树_放射 1.canvas` | `97c7bf29e827863b61c14380525518c106dad169` | 历史路径候选 |
+| `_待归档/未命名 1_来自X.canvas` | `36c29ae055b872424844b03ea3c626fe8658ddf7` | 历史路径候选 |
+| `刘海98种/00_总索引.canvas` | `548fe07cdf3051a6eb3d97fd324feb898b7677a9` | 同blob×2；同名×6 |
+| `刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/00_总索引.canvas` | `a4b232d6e51867de0469bc54db9618091ca32d16` | 同blob×2；同名×6；历史路径候选 |
+| `刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/01_十元分布统计与映射纠偏.canvas` | `c99bc55be736cfd8a569c2c1713b1bdacb674365` | 同blob×2；同名×4；历史路径候选 |
+| `刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/98种流行女性刘海.canvas` | `55e345a19b04c064535e33603d115fb45dbcb6f8` | 同blob×2；同名×4；历史路径候选 |
+| `刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/批次06_斜扫刘海_待合并.canvas` | `b5374ece2ab01f7d7bc7650fd750dc13a8952fd1` | 同blob×4；同名×4；历史路径候选 |
+| `刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/批次07_中分与长刘海.canvas` | `5049ae50c0752f08c6eb0fccf78a8b5a3e36092f` | 同blob×4；同名×4；历史路径候选 |
+| `刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/批次08_Baby与Micro刘海.canvas` | `44de5a60baf9dc5d2c027d8ab34f43d9a6502f8f` | 同blob×4；同名×4；历史路径候选 |
+| `刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/批次09_碎剪与羽化刘海.canvas` | `37067c8110dff53e1ee33e90cf843a7b59de988a` | 同blob×4；同名×4；历史路径候选 |
+| `刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/批次10_法式与Birkin刘海.canvas` | `6e2f33ec3d0cb8159ad5ae62113c1b8974a0f83f` | 同blob×4；同名×4；历史路径候选 |
+| `刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/批次11_宽版与几何切割刘海.canvas` | `561c99ef3214405af9cd74eae20352eaf1e06f28` | 同blob×2；同名×4；历史路径候选 |
+| `刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/批次12_框脸与长侧束刘海.canvas` | `515bba80a6d42a69b36c7c901bf77b3f0095e1ea` | 同blob×4；同名×4；历史路径候选 |
+| `刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/批次13_卷曲与纹理刘海.canvas` | `39185002316e9d8741ce09696f94096acfcc66a6` | 同blob×4；同名×4；历史路径候选 |
+| `刘海98种/00_研究建库冻结备份_2026-08-03/文件副本/批次14_复古与造型型刘海.canvas` | `0deac217351fcc9c9ce4abfb58d320d7170eb132` | 同blob×2；同名×4；历史路径候选 |
+| `刘海98种/01_十元分布统计与映射纠偏.canvas` | `a854e92ce8a4276fbd180f61564593cb28638fe2` | 同名×4 |
+| `刘海98种/02_五行十元重组/00_五行总索引.canvas` | `da721a5c0d7aadf8ce0f5da5e46e36d3063020e3` | 同blob×2；同名×2 |
+| `刘海98种/02_五行十元重组/01_十元相近相远总图.canvas` | `c300fb734e055e9ae1c0902bc859ecd6b1df8246` | 同blob×2；同名×2 |
+| `刘海98种/02_五行十元重组/五行库/土/土_n-x并z.canvas` | `812a539940d3f3f3ed592a39308c4363172a0fc7` | 同blob×2；同名×2 |
+| `刘海98种/02_五行十元重组/五行库/木/木_zx-nx.canvas` | `89b945c4835484c773ddc20f058050f09e4b0b5a` | 同blob×2；同名×2 |
+| `刘海98种/02_五行十元重组/五行库/水/水_xz-nz.canvas` | `ce622b2398bcc7a5e25919328f276c797bf33109` | 同blob×2；同名×2 |
+| `刘海98种/02_五行十元重组/五行库/火/火_zn-x.canvas` | `16e51f59b0da684b131ce26cda9fdc36c0ee1278` | 同blob×2；同名×2 |
+| `刘海98种/02_五行十元重组/五行库/金/金_xn-z.canvas` | `8f3b84e4fc6c4ff9c41ee01602df6b9d67dd02f7` | 同blob×2；同名×2 |
+| `刘海98种/98种流行女性刘海.canvas` | `4ea1e4cd48d304908a59ebdf127be42142884be5` | 同blob×2；同名×4 |
+| `刘海98种/批次06_斜扫刘海_待合并.canvas` | `b5374ece2ab01f7d7bc7650fd750dc13a8952fd1` | 同blob×4；同名×4 |
+| `刘海98种/批次07_中分与长刘海.canvas` | `5049ae50c0752f08c6eb0fccf78a8b5a3e36092f` | 同blob×4；同名×4 |
+| `刘海98种/批次08_Baby与Micro刘海.canvas` | `44de5a60baf9dc5d2c027d8ab34f43d9a6502f8f` | 同blob×4；同名×4 |
+| `刘海98种/批次09_碎剪与羽化刘海.canvas` | `37067c8110dff53e1ee33e90cf843a7b59de988a` | 同blob×4；同名×4 |
+| `刘海98种/批次10_法式与Birkin刘海.canvas` | `6e2f33ec3d0cb8159ad5ae62113c1b8974a0f83f` | 同blob×4；同名×4 |
+| `刘海98种/批次11_宽版与几何切割刘海.canvas` | `e405fff80fc734b253ce73d013b4e573c93748db` | 同blob×2；同名×4 |
+| `刘海98种/批次12_框脸与长侧束刘海.canvas` | `515bba80a6d42a69b36c7c901bf77b3f0095e1ea` | 同blob×4；同名×4 |
+| `刘海98种/批次13_卷曲与纹理刘海.canvas` | `39185002316e9d8741ce09696f94096acfcc66a6` | 同blob×4；同名×4 |
+| `刘海98种/批次14_复古与造型型刘海.canvas` | `a37f4e0f9433987c7b676b1c05fe855d61d1d4ff` | 同blob×2；同名×4 |
+| `十元发型Canvas/00_五行十元发型特征总览.canvas` | `4ff99d478ed03114215f8436cea35c05e0a19d79` | 同名×2 |
+| `十元发型Canvas/01_十元形状与轴变换总览.canvas` | `f4d7e18fcdf93519e0ecdb3c3b506e0c08ee057e` | 同名×2 |
+| `十元发型Canvas/X/X_9种发型_图片定义.canvas` | `5e89e3a23934d6ebe9aa64313bc3a1b29637901a` | 同名×2 |
+| `发散引擎/十元发散引擎.canvas` | `8f6d6440cbbd8d49b4bac293b0118deea698494e` | 同名×2 |
+| `现代服装/00_总索引.canvas` | `f55118a6882163cd32273855b1c81f912ae4ff4b` | 同blob×2；同名×6 |
+| `现代服装/批次01_十元现代基础服装.canvas` | `7dc575c4726de432bda1e4007ad7cb8a2d066ea3` | 同blob×2；同名×2 |
+| `现代服装库/00_现代服装库总索引.canvas` | `480892dc341ef49be073df0348599a5044f3a9db` | 同blob×2；同名×2 |
+| `现代服装库/06_现代名牌服装真实图片URL库.canvas` | `2ef72fdcb90f1679a36559a11c1c187e1665ca81` | 同blob×2；同名×2 |
+| `现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/00_真实图片总索引.canvas` | `36a0b7fb866fcc87b365ae15e97d7a1741780b4f` | 同blob×2；同名×2 |
+| `现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/01_Chanel_Spring_2026_Ready-to-Wear.canvas` | `dfc7339b2bb39cc2a18d11009545019d0070c1be` | 同blob×2；同名×2 |
+| `现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/02_Prada_Spring_2026_Ready-to-Wear.canvas` | `59a5cd3e5b968ea57b8ecce6c7764e331a0ddf5b` | 同blob×2；同名×2 |
+| `现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/03_Prada_Fall_2026_Ready-to-Wear.canvas` | `1678bb1cc085987bc13d47ced0b4b3500f7be663` | 同blob×2；同名×2 |
+| `现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/04_Miu_Miu_Spring_2026_Ready-to-Wear.canvas` | `d249baf0221d69037e4f47fe341eb14dc98b6290` | 同blob×2；同名×2 |
+| `现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/05_Loewe_Spring_2026_Ready-to-Wear.canvas` | `3120355ed88b31f806375c6895ac9e9adc2e2c26` | 同blob×2；同名×2 |
+| `现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/06_Loewe_Fall_2026_Ready-to-Wear.canvas` | `ba418108ba61a26dae8fc02f7e3393dbb592011c` | 同blob×2；同名×2 |
+| `现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/07_Saint_Laurent_Spring_2026_Ready-to-Wear.canvas` | `929a9217248dbc1314a10039c6e80f323214c1aa` | 同blob×2；同名×2 |
+| `现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/08_Saint_Laurent_Fall_2026_Ready-to-Wear.canvas` | `8edb455869064d376cf78fb9f365962d2fef8782` | 同blob×2；同名×2 |
+| `现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/09_Balenciaga_Spring_2026_Ready-to-Wear.canvas` | `c9638e09a63c179790e88b47645f0b2b9955a138` | 同blob×2；同名×2 |
+| `现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/10_Versace_Spring_2026_Ready-to-Wear.canvas` | `eb628cad33f46e41a5e88a08edf7bad2da990ee4` | 同blob×2；同名×2 |
+| `现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/11_Gucci_Spring_2026_Ready-to-Wear.canvas` | `ed1635f0b5a84dc053c26e254510fbd6e6cc932d` | 同blob×2；同名×2 |
+| `现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/12_Victoria_Beckham_Spring_2026_Ready-to-Wear.canvas` | `0b41ebe9c5850f5c77a43b870e027d32a826e0d2` | 同blob×2；同名×2 |
+| `现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/13_Emilio_Pucci_Spring_2026_Ready-to-Wear.canvas` | `2fa0f802ef448bb360878ccb6567f6914599c16e` | 同blob×2；同名×2 |
+| `现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/14_Giorgio_Armani_Spring_2026_Ready-to-Wear.canvas` | `0fb0366ec2a9cc0b3d8a9730a0c32a2ec7a37e61` | 同blob×2；同名×2 |
+| `现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/15_Tom_Ford_Spring_2026_Ready-to-Wear.canvas` | `45d5e209ce77dfd5acac1cd4a03e264aea7276e2` | 同blob×2；同名×2 |
+| `现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/16_Bottega_Veneta_Fall_2026_Ready-to-Wear.canvas` | `3e0b1fae5968dc0d29cf509d02e88087a1c9c34b` | 同blob×2；同名×2 |
+| `现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/17_Fendi_Spring_2026_Ready-to-Wear.canvas` | `17740e7a65563e8af3e70fb10fdd728435b90548` | 同blob×2；同名×2 |
+| `现代服装库/06_第一大轮_总索引.canvas` | `2bc1e40e4fe2d0231fbbf628e8dbd4e75b9c088d` | 同blob×2；同名×2 |
+| `现代服装库/06_第一大轮_第1组_01-05.canvas` | `1420d2075587f2853583fbf57b551c81f2782742` | 同blob×2；同名×2 |
+| `现代服装库/06_第一大轮_第2组_06-10.canvas` | `bd7f42ffbd30f4254f4bf72a63be0958ca275ba4` | 同blob×2；同名×2 |
+| `现代服装库/06_第一大轮_第3组_11-15.canvas` | `07cc5cb9dd413792ada8cc21baa6900024bb39b3` | 同blob×2；同名×2 |
+| `现代服装库/06_第一大轮_第4组_16-20.canvas` | `23165e2a3a554201d7acb616890dae3e685706e7` | 同blob×2；同名×2 |
+| `现代服装库/06_第一大轮_第5组_21-25.canvas` | `23a5aa0f8d494a77958d18e53baec516adf009d8` | 同blob×2；同名×2 |
+| `现代服装库/07_第二大轮_总索引.canvas` | `aac8bb0a3a3710d3a08149f3755d1321ea3eabec` | 同blob×2；同名×2 |
+| `现代服装库/07_第二大轮_第1组_26-30.canvas` | `7deec4109a7ea9ac7f0e2efaba342f4d8d9b289d` | 同blob×2；同名×2 |
+| `现代服装库/07_第二大轮_第2组_31-35.canvas` | `b0637209603212861eb7592c62cfbb42d723e964` | 同blob×2；同名×2 |
+| `现代服装库/07_第二大轮_第3组_36-40.canvas` | `5b5be248152e6d280d103cf969529f9b9f001af4` | 同blob×2；同名×2 |
+| `现代服装库/07_第二大轮_第4组_41-45.canvas` | `d3fba1d6bc5ac90fff4ffccd052b9192a809e5c6` | 同blob×2；同名×2 |
+| `现代服装库/07_第二大轮_第5组_46-50.canvas` | `10a7b932520bdd256ce10ee7855ef7ecdf85c918` | 同blob×2；同名×2 |
+| `现代服装库/08_第四大轮_第2组_81-85.canvas` | `b1315a263c44c5f81daf76b8af7c4b3ddad91f03` | 同blob×2；同名×2 |
+| `现代服装库/08_第四大轮_第3组_86-90.canvas` | `a106c89d1a237a0aedb0349c022cb8f2c60da4fb` | 同blob×2；同名×2 |
+| `现代服装库/08_第四大轮_第4组_91-95.canvas` | `4854ac614ecedb3818f8e47f8ded6b5de8d004fb` | 同blob×2；同名×2 |
+| `现代服装库/08_第四大轮_第5组_96-98.canvas` | `e068755ccee5f6d19a02ee41f77e955608a801fb` | 同blob×2；同名×2 |
+
+### V2 物理目录：09-给674（我）用的库（105）
+
+| V3 精确相对路径（相对于本节目录） | Git blob SHA | 仅机械风险标记 |
+|---|---|---|
+| `09-方法论与工作流/AI合作.canvas` | `de74db48c0857b4e5a477d090097b09bde272886` | — |
+| `09-方法论与工作流/学Codex发散树.canvas` | `343bd54a25de113d9f9413c52cea75578fd78347` | — |
+| `09-方法论与工作流/学Codex发散树_03_子代理.canvas` | `62eba512a65729d422f1310679d1f97fcbce3d42` | — |
+| `assets/未命名/未命名 1/AI_Almost_Anything_Knowledge_Map.canvas` | `d7522836e3d69780b33c896b697abbaeac31f835` | — |
+| `assets/未命名/未命名/赛博朋克美学.canvas` | `54ef70edc67697edaa6d075058f4f0b6bdd72793` | — |
+| `npr.canvas` | `84c2526ba7c1ee016f854121e0e77d99174c61e3` | — |
+| `三元理论/五行十元/三元.canvas` | `9da0e4938ebcf97aab7eaebf8b9c4bd7f9a9a981` | — |
+| `三库试验/三库试验总览.canvas` | `e662671bbf1c5762be192cd51576d42330a63fda` | — |
+| `旅游攻略/北滘半日游_文艺与小店.canvas` | `8ef1ed4284dd3740a91b98931e8a5750ca82f992` | — |
+| `旅游攻略/北滘半日游人格讨论/北滘半日游_双人格十轮讨论.canvas` | `844265e588e205ef8f5addc0b3b83ffae050bb46` | — |
+| `概念库/乌托邦仙境_is-a名词素材库.canvas` | `65a556ae922419f04235b0bee307bef00d88d886` | — |
+| `概念库/亡灵诅咒_is-a名词素材库.canvas` | `b5554ab1add082f099121649e45a8fbc990074b5` | — |
+| `概念库/哥特奇幻_is-a名词素材库 1.canvas` | `1061a9cf21f7920d2a3712429f4257ca2165b83b` | — |
+| `概念库/哥特奇幻_is-a名词素材库.canvas` | `1d4714f0cb6580f466a8449e7b6a4b3f5c9e1533` | — |
+| `概念库/天使神域_is-a名词素材库.canvas` | `93a590a2460ac60e1f4d41255cfcfedc0e89402c` | — |
+| `概念库/奇幻子类型谱系.canvas` | `92f2b00e14bc5a988e0bbe83752e9cacf7a89afa` | — |
+| `概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/01_龙与魔法/龙与魔法_全链总图.canvas` | `4b2ed1914c0c89dc181179d59f27ce836b0690d1` | — |
+| `概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/02_精灵森林/精灵森林_全链总图.canvas` | `3a9b1a4f17dcd7c0fd588425af447d9c241b3c26` | — |
+| `概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/03_自然之灵/自然之灵_全链总图.canvas` | `db82f8786db5fa4169761f838e98c659f95f55b2` | — |
+| `概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/04_天使神域/天使神域_全链总图.canvas` | `b370d3da8169357db1aa00016a68e9731977e843` | — |
+| `概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/05_远古创世/远古创世_全链总图.canvas` | `ec92ea7d2322b8930ae5622b416445517adc43f3` | — |
+| `概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/06_乌托邦仙境/乌托邦仙境_全链总图.canvas` | `1962625d9e7e6fb928ead8b472cef8fdcafd7611` | — |
+| `概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/07_矮人地底/矮人地底_全链总图.canvas` | `920ffa265855a5458ab2ae670730894dbbe20957` | — |
+| `概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/08_秘术学院/秘术学院_全链总图.canvas` | `817d68c587edd65631db8131a9714bd595968767` | — |
+| `概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/09_海盗航海/海盗航海_全链总图.canvas` | `217dd0ace1642576f668fe50e4b64bcae1c3ade3` | — |
+| `概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/10_时间遗迹/时间遗迹_全链总图.canvas` | `7d460830d03162ac6b9c1dbb6ec2993dab6c7e49` | — |
+| `概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/11_骑士王国/骑士王国_全链总图.canvas` | `fcda111471a5ec4a6f15cab66bbeef44e7f89f18` | — |
+| `概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/12_游牧流浪/游牧流浪_全链总图.canvas` | `1403896a7af28697f6f540cc290ac192133e7eff` | — |
+| `概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/13_巨人山脉/巨人山脉_全链总图.canvas` | `87d3070210ec83ffd6d42a8d869aa3ea117a66fc` | — |
+| `概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/14_深渊混沌/深渊混沌_全链总图.canvas` | `c0eeb615599ff355dd0ffe8144ac97cd4716abb1` | — |
+| `概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/15_血源诅咒/血源诅咒_全链总图.canvas` | `600b13c7e04bc01b46b07c48dd121bc482eec154` | — |
+| `概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/16_魂系/魂系_全链总图.canvas` | `0d7c3351676dde1b0e90c3b2811fbe6f889ed382` | — |
+| `概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/17_洛夫克拉夫特/洛夫克拉夫特_全链总图.canvas` | `90800b068a11a1a21beae29f2bdfa9607101a0b8` | — |
+| `概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/18_末世废土/末世废土_全链总图.canvas` | `df0146cf5ccb51fdeb5b5c08e1b0d3cc4a28b2ff` | — |
+| `概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/19_亡灵诅咒/亡灵诅咒_全链总图.canvas` | `32fb1998765d380ffc3024bb193344e60edd682c` | — |
+| `概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/20_哥特奇幻/哥特奇幻_全链总图.canvas` | `f6b6570968f93754ff72277d9a895b0f30e5865a` | — |
+| `概念库/奇幻环境/20个奇幻子类型全链横向挖_v2/_奇幻20风格全链横向挖总图.canvas` | `e4e5733973341c68649357232dae4208a913060c` | — |
+| `概念库/奇幻环境分类树_十元映射.canvas` | `70462521ce6e718d91a93b0cc523eb2134a5766a` | — |
+| `概念库/巨人山脉_is-a名词素材库.canvas` | `e17334459068520996072e049e970b01cd318e8b` | — |
+| `概念库/时间遗迹_is-a名词素材库.canvas` | `f1c637338d0e725c05d371631baec6cf76adeb7c` | — |
+| `概念库/末世废土_is-a名词素材库.canvas` | `6c45331dcf8588ac373654f79f739d91736bae55` | — |
+| `概念库/民国_is-a名词素材库.canvas` | `df320aa77930a2eb301a22fbebc376bfa75e5f2e` | — |
+| `概念库/洛夫克拉夫特_is-a名词素材库.canvas` | `673bcb954e4820991246ec3027a3252d3b4481c7` | — |
+| `概念库/海盗航海_is-a名词素材库.canvas` | `fae12e270caaaae7730d90808993ff34b4daf847` | — |
+| `概念库/深渊混沌_is-a名词素材库.canvas` | `888dfb49bfc584d80be7af2659a2e5d6c4381e57` | — |
+| `概念库/游牧流浪_is-a名词素材库.canvas` | `dfd5b883ec4dd15014b7b2a8847645b769e5c476` | — |
+| `概念库/环境概念设计总库/06_社会结构/QS_334_R01-R21_全组织去重材料总览_20261115.canvas` | `a11bebe05624f8ac4294bac721e61421fc5ec84a` | — |
+| `概念库/环境概念设计总库/06_社会结构/QS_334_R22_组织包含与关系审核图_20261115.canvas` | `47eeade10f51eac463c1dc1f1448a085f68921d7` | — |
+| `概念库/环境概念设计总库/06_社会结构/QS_334_R23_世界影响体量W分层总图_20261115.canvas` | `e13bfb4511a9d41a0b6abbe12d895d8269c5748b` | — |
+| `概念库/环境概念设计总库/06_社会结构/QS_334_R24_全组织世界社会体量总树_20261115.canvas` | `9abc177bd442f38c3842a789e3d05b9d5464f182` | — |
+| `概念库/环境概念设计总库/06_社会结构/QS_社会组织与W标记_阶段Canvas_20261114.canvas` | `7c394aa21be21b99a8ce4bdca7e245adab2dbf58` | — |
+| `概念库/环境概念设计总库/总索引.canvas` | `e1ecd50ef75026b029134f88d3492e0e288b1ff8` | — |
+| `概念库/矮人地底_is-a名词素材库.canvas` | `615340032316f2cb97ead3689c430909faa5bbcd` | — |
+| `概念库/秘术学院_is-a名词素材库.canvas` | `eccd201be9f549c55e45a60dd65771ae56944885` | — |
+| `概念库/精灵森林_is-a名词素材库.canvas` | `47662f5d9c6c97eab0625cd32a2520364ea7d76f` | — |
+| `概念库/自然之灵_is-a名词素材库.canvas` | `6c73d8fd600fadef873c95ae84e9e7f4eabfa0e0` | — |
+| `概念库/血源诅咒_is-a名词素材库.canvas` | `c701b0ecc281ffbb8c1863737a72660aebf0f498` | — |
+| `概念库/远古创世_is-a名词素材库.canvas` | `337bcc88163eeba4a33ce71c812060e16f39f2c7` | — |
+| `概念库/骑士王国_is-a名词素材库.canvas` | `ccb0e54ddd46ec6f8e691292ccc37742866a244e` | — |
+| `概念库/魂系_is-a名词素材库.canvas` | `42243352357f033cfd3f04030e618b409c7f636e` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_乌托邦仙境.canvas` | `11516f225ad598c3952b61f13b865f62088c5767` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_亡灵诅咒.canvas` | `f179615157e3497ab65a02395bb4837f86d29ad1` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_哥特奇幻.canvas` | `9a4a63c176168f303f4e02df1951c51f7ecab9d5` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_天使神域.canvas` | `dee4bac882b46350d468b982cb27ca68fc614250` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_巨人山脉.canvas` | `b06b5ce534eadbc3d9b1d877043f3e814b77832e` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_时间遗迹.canvas` | `89038c0fe0a0c9b544cf35b2fc1811f295cfc80a` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_末世废土.canvas` | `a7512550724fa5cc4683f162dddc45f750775d75` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_洛夫克拉夫特.canvas` | `e4b311fddb94c23e67dd1b5e4c8f7ff3eba51f44` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_海盗航海.canvas` | `7b1ea8b1535eeb64478acbec877b0c4ee60b160b` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_深渊混沌.canvas` | `18426a085ab7249f9d6f1a44f9e577d671956620` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_游牧流浪.canvas` | `471380791c42727eec515c3093177ebac9159925` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_矮人地底.canvas` | `a81adc42bf76e8e6e36fa17da204dd34e4b47baa` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_秘术学院.canvas` | `7c882d3db2aeb16bb122175e3f23907aa43a9bdc` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_精灵森林.canvas` | `b48dbafd54d3d1fb2f1d1ba6894c1d997c8841fc` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_自然之灵.canvas` | `12c5a2d46c0e49b2b80f7a3d2db1bdc6a6a4e2bb` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_血源诅咒.canvas` | `3fcd4cb36d5beba3845a7b0d7a7d0e97b802aa46` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_远古创世.canvas` | `9b90b62a754376d5b5b57dfee3618420d22a7930` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_骑士王国.canvas` | `d33153525f3008b13ba3aba7105d51fb7a888735` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_魂系.canvas` | `401012e3a6a6ee080af527515b0bd255d2ad9391` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_龙与魔法.canvas` | `15a3d737ff1a962f1a108c385676f2b32b5b174a` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/环境_城市聚落.canvas` | `86891c5cc57b8576894dce1ae3fe866633676574` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/环境_幻想异界.canvas` | `5006011cbc49e4df4e17bc5657b1cfd695582d35` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/环境_废墟遗迹.canvas` | `5b825f6ced5506a5e700946c1ad8065a661abbce` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/环境_秘境圣所.canvas` | `3303e3c9e02f0418bfd094e97e8039b70209dc69` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/环境_自然环境.canvas` | `9df4fa3b039d1fe5ffb45d4f68396c15328de49e` | — |
+| `概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/环境概念设计_五维分类.canvas` | `a9b2c4373f4b27ed7dec2cd4836f3aee45dbebcb` | — |
+| `漫画理论/韩国漫画大学课程库/04_知识模块/角色心理与行为库_R7运行总览.canvas` | `3bd71b290d209c47a2c77a707c2df2723b7d8235` | — |
+| `漫画理论/韩国漫画大学课程库/专业课程_R6_C模式运行工作台.canvas` | `c9d105b238503952e4f1ba6cb90ee649b1dce171` | — |
+| `漫画理论/韩国漫画大学课程库/专业课程_R6全量十元知识主工作台.canvas` | `a01734125d9cc070483cd337257f26159bcdedd7` | — |
+| `漫画理论/韩国漫画大学课程库/韩国漫画大学课程库_十元化总览.canvas` | `e80817b3523db108ba1a8e735141b2337cce3684` | — |
+| `漫画理论/韩国漫画大学课程库/韩国漫画大学课程库_总览.canvas` | `8301f7aa1da24db017b994da1b918b91709532af` | — |
+| `画画理论/个人绘画发展诊断_线稿收束30天计划.canvas` | `fd59cc480beddb10d28e2deee97b87c33f4e9cb0` | — |
+| `画画理论/分镜知识_五行十元分析.canvas` | `b88e69456337c15e8f90260d96dc875205640d2e` | — |
+| `画画理论/帧数节奏_十元克制映射.canvas` | `830f160c110b61a2e0cc2c46e42f6d78dc2dee3b` | — |
+| `画画理论/海报构成/海报构成的八项体系.canvas` | `c6977e5fe3265da760900c05f7b28571349050aa` | — |
+| `画画理论/版式/B_结构对齐_十元映射与参考图谱.canvas` | `ccc93deae320aa7d28034f6fa877be876b3783a2` | — |
+| `画画理论/版式/字体设计的十元总树.canvas` | `e33c3b7a9d1d6ec61357f4d7d90148094fd441a1` | — |
+| `画画理论/版式/对齐的n+xn骨架系统.canvas` | `28811acd67a89172aeeefecd5eca4dae453dd491` | — |
+| `画画理论/版式/版式设计的十元大全景.canvas` | `f028cfc25fcb2f1c815e4ccb4054cdd2258adf62` | — |
+| `画画理论/版式/留白的n+nx呼吸系统.canvas` | `38887576d6fffdd7c68ba95b37731b9ce6def1ab` | — |
+| `画画理论/线稿/线稿收束_找老师与参考图谱.canvas` | `e650683f3fa6454401df7ed15b5016f0dd44b1dc` | — |
+| `画画理论/绘画基础误区与解决方案.canvas` | `7fca5a448a895853182abf0dd99192f578b72c01` | — |
+| `画画理论/镜头时间感.canvas` | `732b29d3cda9a8ceadebf20698a7fa3871495ed2` | — |
+| `竞技游戏运营与上分/LOL_高级运营与上分_研究总图.canvas` | `8c71bf5fb64fd50153570542cfd72b98f807ffd1` | — |
+| `黎黎隆_问题系统_Canvas_v1 1.canvas` | `d1d8b0316f13696e1d84ef7fa250cd4c334728f7` | — |
+
+### V2 物理目录：黎黎隆项目（84）
+
+| V3 精确相对路径（相对于本节目录） | Git blob SHA | 仅机械风险标记 |
+|---|---|---|
+| `00_世界观发散树.canvas` | `b11940d809fe76c3f9d90f0c403a8306a10f0d8d` | — |
+| `00_总览/674总览.canvas` | `27350ee9c142c76dc58e855dd21c31da2e496484` | — |
+| `00_总览/B端问题系统.canvas` | `0aa7e56e3445dca273ea8fd4dd94b13dfa6d75ff` | — |
+| `00_总览/H3_15秒多代理问题系统_R4-R6_20261010.canvas` | `753f8048d060f006fe561481432d07c1ea863d21` | — |
+| `00_总览/H3生态能力总树_20261202.canvas` | `bbdb0e4e3733cb50ca25c199d9a057405adbaaa0` | — |
+| `00_总览/H3视频生产系统发展路线_20261202.canvas` | `bb5fd4803cd5bd1d71ee9ab4e65659689f712e2c` | — |
+| `00_总览/H3视频生产问题.canvas` | `f5b62a5a21857985ec6b20ea6053d8e5355f4b20` | — |
+| `00_总览/角色代理.canvas` | `fdcffee14772c609bd7f00c56a718a74344ad279` | — |
+| `00_总览/黎黎隆_原始灵感板_v0.1.canvas` | `1936c35a9b7ffe8ae9962bbf7697bca1357ce94c` | — |
+| `00_总览/黎黎隆_项目总览与验收_R1_v1.0.canvas` | `b297bf838113766bf1d85768d132bf0d754c17d9` | — |
+| `00_总览/黎黎隆问题系统.canvas` | `4876297022086f9327b672c06eebd25c9426da6a` | — |
+| `01_世界观/03_NEW_CANDIDATES/头像色卡探索 与旧世界观融合/头像色卡探索 与旧世界观融合.before-fullbody-20260925.canvas` | `b0ed2b7d86df654ccdc31aab44d1a81e13f17989` | — |
+| `01_世界观/03_NEW_CANDIDATES/头像色卡探索 与旧世界观融合/头像色卡探索 与旧世界观融合.canvas` | `85884f83d90d5ba6af551b423c8d8e9edc3c669d` | — |
+| `01_世界观/03_NEW_CANDIDATES/头像角色小世界观_独立探索_2026-09-24/旧版头像角色小世界观_动态向量探索_H01-H30_历史.canvas` | `238da3c8bda1ce45c38c2957f0de374ce5f72ccf` | — |
+| `01_世界观/03_NEW_CANDIDATES/独立头像世界观探索_2026-10-01/三轮入选头像_独立世界发散.canvas` | `1f1a7f4d210d02de6be5953a5aa8f1a1a9736975` | — |
+| `01_世界观/03_NEW_CANDIDATES/黎黎隆地图探索_2026-09-25/黎黎隆地图探索.canvas` | `7c31ab04abf115e07183b459a52b260de9a48fdd` | — |
+| `01_世界观/黎黎隆_世界观事件库_R4_全量_v1.0.canvas` | `8a1bcc8b1db868af71cf90c375330180053a4b03` | — |
+| `01_世界观/黎黎隆_世界观事件库_R4_阅读版_v1.0.canvas` | `dc5a327f609f9ab4e3ebdfceb204602e30a83696` | — |
+| `01_世界观/黎黎隆_世界观发散树_R5_全量_v1.0.canvas` | `33a2fd7d30238d01ec6bc35c48ffb295a5df4d25` | — |
+| `01_世界观/黎黎隆_世界观发散树_R5_阅读版_v1.0.canvas` | `fdcb2bf09d684b87554e6f15cf8d7d35e6a19f9d` | — |
+| `01_世界观/黎黎隆_世界观总纲_v2.0.canvas` | `f072e15cf976384588d7ab04fa335fffa1f6565e` | — |
+| `01_灵感墙_R4_十元阅读版.canvas` | `168cd5c0a26cec2242ed7db13c9f0cc5753de103` | — |
+| `01_灵感墙_R5_方志敏规则发散树.canvas` | `f736bc89c3c8a7bfedd569874ca8126047cbe46b` | — |
+| `02_机制/黎黎隆_X并Z克NZ_参考墙_R1-R5_本地化_v4.0.canvas` | `13f3d153be6d6f57121b0a01380faea57c5c0364` | — |
+| `02_机制/黎黎隆_X并Z克NZ_机制发散_R1_v1.0.canvas` | `13374040a57e0f8b3229ab78efb92a9e40218884` | — |
+| `03_角色/角色库/00_角色总览.canvas` | `e3eb5c5747d53397df4c5752716a29816cfb005a` | — |
+| `03_角色/角色库/02_H3专用角色库/CH-003_逃票魔法学徒_H3.canvas` | `1836cb73f271e3e1aa2a93423971e746dd92ba91` | — |
+| `03_角色/角色库/02_H3专用角色库/CH-005_黎黎_H3.canvas` | `ae6f1b942f8a6644634761d24722b4d4b7ac107a` | — |
+| `03_角色/角色库/02_H3专用角色库/CH-013_冒险者_H3.canvas` | `661110554869877f19d48132e1fc517aa4723a2b` | — |
+| `03_角色/角色库/02_H3专用角色库/H3角色卡模板_角色魅力B端_9x16.canvas` | `c06f0183b87bf348a89d9fb26e0d5e4065b8a593` | — |
+| `03_角色/角色库/02_H3专用角色库/NPC-01_待命名披肩居民_H3.canvas` | `b8d306eb2f42f260a95b4b96470ad308f22eadc6` | — |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20260928_2305.canvas` | `f313b4740be3e5ca08b5f056fc7bf1c015a0eae0` | — |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20260928_2352.canvas` | `42afe03931b5cf11975016f1448976355ee076af` | — |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20260929_0008.canvas` | `f200cf5bbb222217fef99a13b775802fb1ec0ccf` | — |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20260929_0240.canvas` | `b328486b6f500e505fbb51e47ff83422ca477aa0` | — |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20260929_1935.canvas` | `e6760a138e74c0ce254f9610307e62daa21dcddc` | — |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20260929_2058.canvas` | `9ba9851128c3b15b8efed73cae35c418ec96de73` | — |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20260929_2305.canvas` | `5b125a0637f24da43ddc1ad34a189ba37bd49633` | 同blob×5 |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20260929_2325.canvas` | `5b125a0637f24da43ddc1ad34a189ba37bd49633` | 同blob×5 |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20260929_2332.canvas` | `5b125a0637f24da43ddc1ad34a189ba37bd49633` | 同blob×5 |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20260929_2340.canvas` | `5b125a0637f24da43ddc1ad34a189ba37bd49633` | 同blob×5 |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20260930_0455.canvas` | `6c257efabdd4c00bc52d9d7ad5c70934d6cac248` | — |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20260930_0512.canvas` | `3c4c3668e2686dd0fd8daa1834ec0971e4f63090` | — |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20260930_0605.canvas` | `7bd8df5d4e3144cd0177321071892c19a1cb39b4` | — |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20260930_0728.canvas` | `444ef97c15527eec733a298e3127089194eeb1c3` | — |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20260930_1406.canvas` | `0de57afdcf92ee40831b2566b7da989a0d415e11` | 同blob×3 |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20260930_1407.canvas` | `0de57afdcf92ee40831b2566b7da989a0d415e11` | 同blob×3 |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20260930_1408.canvas` | `31eb2ae8fead5d58eec0c37e974bce7e17142f19` | — |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20260930_2306.canvas` | `a3d2dbc37255d0cb8e94b055d69bfd3f6484e9db` | — |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20260930_2311.canvas` | `ba988036d860ff7e56cad40c8cd83ab2da6f32d2` | — |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20260930_2321.canvas` | `f7abd7bb7003423fabdd1c7e1c6bba48e7fe2a3d` | — |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20261001_0207.canvas` | `c0873168fb20b273a56eefe144d9928359366673` | — |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20261002_1715.canvas` | `f110420c8deb45be7dd590ac98d29d6206988395` | — |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_20261003_0403.canvas` | `d2d83ab7b53d84cc17e79e7ee692a4130dfe28dd` | — |
+| `03_角色/角色库/07_工具/角色总Canvas.backup_before_relayout.canvas` | `0de57afdcf92ee40831b2566b7da989a0d415e11` | 同blob×3 |
+| `03_角色/角色库/07_工具/黎黎隆_角色风格统一_持续发散.canvas` | `5b125a0637f24da43ddc1ad34a189ba37bd49633` | 同blob×5 |
+| `03_角色/角色库/角色总Canvas.canvas` | `79c9ba5ee49976336e0c55032bcbc0ba23cc739f` | — |
+| `03_角色/黎黎隆_角色限定色_v0.1.canvas` | `725be973d835fb8807a23166aaaa190f33c1b823` | — |
+| `03_角色/黎黎隆_角色风格_R1-R3_本地化_v1.0.canvas` | `5aecaf9ec6ec48b63f41cd0855a31f103c5f4ee9` | — |
+| `04_场景/01_五色视觉系统/补充实验/05_具象化映像/P00_颜色具象化映像_15张实验_v1.0.canvas` | `1a0370798ef33a18be9afbc5c19f7d5374e36ad5` | — |
+| `04_场景/03_白骨营地/黎黎隆_场景参考_I04_骨骼空港_image-well测试_v1.0.canvas` | `b1c33b9ec8910419b79268b670c71eaa55893003` | 同blob×2；同名×2 |
+| `04_场景/03_白骨营地/黎黎隆_场景风格视觉化_R1-R6_本地全量_v1.4_整理版.canvas` | `45e06cd80cbffb32e10cef7f68063028c469812e` | 同名×2 |
+| `04_场景/05_素材整理_候选/674-68_场景整理_候选.canvas` | `ec74cf4fd13c2af437a29d9b90b3b02df358a382` | — |
+| `04_场景/07_工具/场景总Canvas.backup_20260928_2338.canvas` | `2b4b4d11b55885fdd343b5440495e933125c3b08` | — |
+| `04_场景/场景总Canvas.canvas` | `39b924e794059a1713d783973c825198b659d65b` | — |
+| `04_场景/黎黎隆_五色视觉系统_总控_V1.0.canvas` | `7aa507c562ad0d4414386b7b47cd3a9bc73a8a2e` | 同名×2 |
+| `06_外发聊天系统/世界观发散Canvas_v0.1.canvas` | `206b01a0de528708e4bd701d1e4f6c787d4ffa0d` | — |
+| `06_外发聊天系统/场景发散Canvas_v0.1.canvas` | `7945037b2d6c225506fcc57eb76f9301e613765d` | — |
+| `06_外发聊天系统/角色发散Canvas_v0.1.canvas` | `c23bff1739166682b391414e57942c80ac78429a` | — |
+| `06_外发聊天系统/黎黎隆_发散Canvas_v0.1.canvas` | `a2f1afb13773ae8a850c8ad50a5d17ef503854d8` | — |
+| `07_持续发散/2026-10-03_粉色世界_小魔法师锚点_角色与生活景视探索/JOB-LLL-PINK-MAGECITY-001.canvas` | `41a51028c1c45e1eae4bc41bd932fb6e39d6ef3a` | — |
+| `99_归档/canvas旧版/场景总Canvas_v1.0.canvas` | `c6d1658ab0ddd5e825fc1bf1bd414090f6bc37c7` | 历史路径候选 |
+| `99_归档/canvas旧版/角色总Canvas_v1.0.canvas` | `25e61b08ed0b3191ec93a2ffe1b9d46708b2ed2b` | 历史路径候选 |
+| `99_归档/场景中间版本/_中间版本_v14-v16/黎黎隆_场景风格视觉化_R1-R6_本地全量_v1.4.canvas` | `8867d1ce8b2844281104b0984351c96f5fc9e2fb` | 历史路径候选 |
+| `99_归档/场景中间版本/_中间版本_v14-v16/黎黎隆_场景风格视觉化_R1-R6_本地全量_v1.5.canvas` | `5f48bf14a7b58a9a630bcd68faf3b87936677ecf` | 历史路径候选 |
+| `99_归档/场景中间版本/_中间版本_v14-v16/黎黎隆_场景风格视觉化_R1-R6_本地全量_v1.6.canvas` | `5324d3fee6defe8920f1656ac1c4bb523785ff9d` | 历史路径候选 |
+| `99_归档/场景垃圾桶_20260928/D03_I02旧枢纽冒险者工会_绘制准备.canvas` | `7573a3d7f5e47f2d140be84aefc6080927d84806` | 历史路径候选 |
+| `99_归档/场景垃圾桶_20260928/黎黎隆_五色视觉系统_总控_V1.0.canvas` | `e5587b9f2eadec4c5c011fbac0d20a893a6cee88` | 同名×2；历史路径候选 |
+| `99_归档/场景垃圾桶_20260928/黎黎隆_场景参考_I04_骨骼空港_image-well测试_v1.0.canvas` | `b1c33b9ec8910419b79268b670c71eaa55893003` | 同blob×2；同名×2；历史路径候选 |
+| `99_归档/场景垃圾桶_20260928/黎黎隆_场景风格视觉化_R1-R6_本地全量_v1.3.canvas` | `7cb731b562632bd18173fabdde6e8f40e20b33ce` | 历史路径候选 |
+| `99_归档/场景垃圾桶_20260928/黎黎隆_场景风格视觉化_R1-R6_本地全量_v1.4_整理版.canvas` | `123603b78b1e3b009d28578efa314ca9dc7e502e` | 同名×2；历史路径候选 |
+| `99_归档/场景垃圾桶_20260928/黎黎隆_场景风格视觉化_R1-R6_本地全量_v2.0.canvas` | `d5fae3ef1519c8baf04120820df3ca049e529fb0` | 历史路径候选 |
+| `场景视觉参考/image-well-test/I04_骨骼空港/I04_骨骼空港_imagewell_test.canvas` | `9c989af85c2403b73ad26dabe7b3c919c0c69613` | — |
+| `黎黎隆_角色总览_素材汇总_v0.1.canvas` | `d5a9112eb91bc5aa2e3c98381de382234df6c5fa` | — |
+
+### V2 物理目录：AI问题解决Canvas（40）
+
+| V3 精确相对路径（相对于本节目录） | Git blob SHA | 仅机械风险标记 |
+|---|---|---|
+| `121_Agency_Control.canvas` | `1a20a3a0a3652be1b46ebc58a8f2888d812e4275` | — |
+| `278_USER_TO_SOCIETY/278_USER_TO_SOCIETY_教学地图.canvas` | `6a0a6c5234c027c8491e8ba8b4d950889c8656f5` | — |
+| `278_USER_TO_SOCIETY/USER_TO_SOCIETY_最终总图.canvas` | `54aaed8e97260d63ee941f5df8d7937d267f64a8` | — |
+| `674-308_工地恋歌与赛博小说_R1-R4_联合Canvas.canvas` | `bba55aa246340582c07d1d67a94d73d1d212d4a6` | — |
+| `AI漫剧成熟工作流复现_学习总图_20261014.canvas` | `54700b7cbea4bb380aa8cc54ffe880eac2883630` | — |
+| `AI问题解决总图_L1.canvas` | `0073e98eea9bef75ff070f9227679ebb836eff06` | — |
+| `C_控制与对齐_L2.canvas` | `760fdf7a58fff556a1db07d6d18ed936c69984f0` | — |
+| `E_评价_122_REAL_EVAL.canvas` | `8a48463a4b9e6b26be20ac8eaa2749505de77a62` | — |
+| `F_工业与生产_L2.canvas` | `f4c11ccb634e1d75f03dc685b8199ea91af23644` | — |
+| `主观感受_第三解释路线_四轮中控台.canvas` | `57e0f2ed61f15cdcc68f72adfabf21f0026a93b2` | — |
+| `五行十元研究/R2_感受模型影响面盘点_20261007.canvas` | `db079af7d717b329c5e44b208242d314d61b0e9b` | — |
+| `五行十元研究/R5_五行与中国传统理论网络.canvas` | `b3e6086466130835d65b328012f0df126bc774ce` | — |
+| `五行十元研究/R6.1_现代概念是什么与十元位置.canvas` | `1079585913707dd9510d8d7767cb62675e483e18` | — |
+| `五行十元研究/R6.2_十元映射理论核心纠偏.canvas` | `1849b2c10905cce45a39387edcce0db55c094f2b` | — |
+| `五行十元研究/R6_五行与现代关系系统网络理论.canvas` | `cd194988026444769ddf209b8607dce7ce2644e2` | — |
+| `五行十元研究/R7_五行到十元来源审计.canvas` | `da19cb21933fdecc46ad480808cfab1436db3289` | — |
+| `五行十元研究/R8_最终理论定位与验证边界.canvas` | `156f0401aa08d9edac170bf4515c52299acfcbef` | — |
+| `五行十元研究/五行十元研究总图_L1.canvas` | `a5f2b24a885b5346bac570a11507b623c8414745` | — |
+| `五行十元研究/十元审美构成研究/R1_审美变量与实验语法冻结.canvas` | `fadb41c8c043a9eed715a67aa9ddca2d5a3f0443` | — |
+| `五行十元研究/十元审美构成研究/R2_同型统一与关系对折最小实验.canvas` | `e9b809a6a330af1335d0dc877936a6b7dc950a5c` | — |
+| `五行十元研究/十元审美构成研究/R3_动态链魅力实验协议.canvas` | `6a694819be95b7fbe2de5e4d48ca39bcb2794af0` | — |
+| `五行十元研究/十元审美构成研究/十元审美构成研究_L1.canvas` | `dd5453ffe984ea846f5d49ec686dc5874abfbd86` | — |
+| `五行十元研究/现代理论与十元/R1_十元映射链的现代身份.canvas` | `b741a2e33e3387c559d2e7904bd00d4039b4f2f1` | — |
+| `五行十元研究/现代理论与十元/R2.1_五轴跨领域结构保持.canvas` | `4aa8b2a5dfe1fbdc7bd885e1b16380b1295aeb84` | — |
+| `五行十元研究/现代理论与十元/R2_结构保持判据.canvas` | `827bcdfa0d5f66114ec68e51e364af9854ad5fc9` | — |
+| `创作意图结构化研究_L1.canvas` | `c939f1d7f054352b95fc78e04602dd2277047f31` | — |
+| `创作意图论文_大白话教学总图_L1.canvas` | `4d30669bcb8dfa9f1367c9eb3eef9f56d843ae18` | — |
+| `十元现代理论定位研究_L1.canvas` | `814b903691fe8756d3db29f7a85ba3dc3acfb379` | — |
+| `四主问题_CDEF/C_控制与对齐.canvas` | `99de8e788a21e9e4a96fe1a71a41dbed7240f48d` | — |
+| `四主问题_CDEF/D_121_Agency_Control.canvas` | `c2df27b3fd0224aa2563ef5a6a37c902c095540e` | — |
+| `四主问题_CDEF/E_122_REAL_EVAL.canvas` | `37b2239005c74fd9060e849955a5595e88ac285b` | — |
+| `四主问题与社会映射/SOCIAL_TO_US_社会到我们_学习与吸收.canvas` | `d207446ee34ad0a7189ba8a06d1319abe8472d4f` | — |
+| `四主问题与社会映射/US_TO_SOCIAL_我们到社会_贡献与验证.canvas` | `0ad571548515b86daa196846a79cda8039ab4462` | — |
+| `我的方向地图_L1.canvas` | `665ac233dca2eb53fa0a0330b8ef93ce4ed504a4` | — |
+| `论文候选方向_L1.canvas` | `50f97517ab169787187423b5ebb98b4717c40cd7` | — |
+| `论文同辈研究地图_L1.canvas` | `0444e5937e54d62113a8c28d59ab99ac8f205aeb` | — |
+| `论文外部灵感_Camera中控台.canvas` | `ec2376bf7520cb2e6ef463c4a4c68dc01b846814` | — |
+| `论文方向3_v2_十元映射模型_L1.canvas` | `635d2609bdf29e2b38cedc3d9d6a5da4efa284e4` | — |
+| `论文知识主图_L1.canvas` | `58ff4fa9e0bc456543f1ce62c7b21debfd97bfb5` | — |
+| `论文问题系统_L1.canvas` | `3fd0dc61172ff7fc7e363ecc6829628b770c2eec` | — |
+
+### V2 物理目录：05-银矿库（16）
+
+| V3 精确相对路径（相对于本节目录） | Git blob SHA | 仅机械风险标记 |
+|---|---|---|
+| `五大主题仓库/01-命运 xz+nz/命运主题电影可视化.canvas` | `66d0db31a845110d4e55ef76bcaf3e4f13edf0d7` | — |
+| `五大主题仓库/02-时间 xn+z/时间主题电影分析.canvas` | `23a7412bebb352ff275160fdbaa4b662c9fe8d58` | — |
+| `五大主题仓库/03-因果 zx+nx/因果主题电影可视化.canvas` | `0c7b935e73f3f5b813f2b0b696ea41c84b0f96bd` | — |
+| `五大主题仓库/04-本体 zn+x/本体主题电影可视化.canvas` | `e8fe8d8babc4a7ad8aa2be9057af8e70f8fa169b` | — |
+| `五大主题仓库/05-空间 x并z+n/空间主题电影可视化.canvas` | `c1362025e1f48424876fa53f27049ed8d7deab99` | — |
+| `角色库/发型库总表/女性发型库_总索引.canvas` | `95b21b9eeb90ec85443d96f5e071ea6251aa566e` | — |
+| `角色库/发型库总表/女性发型库总表.canvas` | `997c71db1521206af3050a7f325be6b0b1e56018` | — |
+| `角色库/发型库总表/女性发型库总表_主要类型真实参考批次02.canvas` | `ac43845b62e4a9ab9ccd14a01bba3955e459a927` | — |
+| `角色库/发型库总表/女性发型库总表_偏好方向批次07_长款Hush轻狼尾.canvas` | `8ab7d95f67a3d41c4d6434fc2e8db5f57898f62b` | — |
+| `角色库/发型库总表/女性发型库总表_定向配图批次06.canvas` | `97886f9a0833f18c9ea677b94fc7214ee99e92e0` | — |
+| `角色库/发型库总表/女性发型库总表_本地配图证据批次03.canvas` | `eaf440737374a111a99763a45e7e9c24e4959cd8` | — |
+| `角色库/发型库总表/女性发型库总表_本地配图证据批次04.canvas` | `2aae3242844d45c68302775b415a6f47a8b94aea` | — |
+| `角色库/发型库总表/女性发型库总表_真实网络参考子型批次01.canvas` | `8da6dc5c7b49e68c8e3587deb9b0cabcbb40617c` | — |
+| `角色库/发型库总表/高质量中国女性发型人像图源池.canvas` | `bb5d2e8b9fe1033c80aa64e89434f2b1768429cb` | — |
+| `角色库的/比例风格库/角色比例风格谱系.canvas` | `fc09bfad0d4926f52b20ed7101e03038888acffa` | — |
+| `设计语法库_书籍封面/书籍封面设计语法.canvas` | `98cc47d5d9a64be70216abd7ac4e0248dc6d92fa` | — |
+
+### V2 物理目录：15-总思路（15）
+
+| V3 精确相对路径（相对于本节目录） | Git blob SHA | 仅机械风险标记 |
+|---|---|---|
+| `72小时现金流救急_状态树_20261120.canvas` | `b58ed92f1eb337a2866ecf4a823a5a8527e0bb15` | — |
+| `BOSS求职.canvas` | `1b07b11a3221dabfb6713c974970bdfc5bb6cfde` | — |
+| `BOSS求职方向与岗位线索.canvas` | `7cd7d93550172ea45db9e65866681d4eea331a81` | — |
+| `世界观设计_社会组织与地点体量树_小说电影对比.canvas` | `3f980aa48e45feb4c21818c74e6b692eaa800f88` | — |
+| `就业.canvas` | `5d2b1c257f0433008aac72be3c2d430f150c4b40` | — |
+| `已看电影_GES世界体量与故事构成_15片研究.canvas` | `d680f358293a792b46881bef1a7c3c3d64ad2a7b` | — |
+| `总思路.canvas` | `43738a7a951cef80bac6c52baf337bd2ba97051e` | — |
+| `想睡觉_15点发散.canvas` | `edf15135cd0373ce0b3099d67265b1989e2ed30b` | — |
+| `未命名 1/中心发散_十元标注_灰紫青机械生命.canvas` | `61bb77771f2f102e2d47a5dea35764fcdbd0c0f4` | — |
+| `未命名 1/中心发散_十元标注_灰紫青机械生命_R1-R3参考图版.canvas` | `a543816818f515d56c5d66cc4ec7d1bc690354a4` | — |
+| `睡觉.canvas` | `f3e2055c624a2c2bc08be84c7a8d37e802862967` | — |
+| `视频生成管理_LibTV_ComfyUI_Spool_R2_总览_20261122.canvas` | `2bb19aa7a498d7efb597d855e28f480add87322d` | — |
+| `青山_R24_全组织世界体量树_思维导图.canvas` | `6246fc78651bb921c3e86061adc8cf1e424ec708` | — |
+| `青山_R25_人物组织关系_阶段思维导图.canvas` | `f58c9e6ece7495b92bd7782045914cac39369957` | — |
+| `青山_R26_人物组织关系_阶段总图.canvas` | `11f41bb310d7d2a5a4d1c6ece4af6f1e6167b10a` | — |
+
+### V2 物理目录：013_AI用素材库（11）
+
+| V3 精确相对路径（相对于本节目录） | Git blob SHA | 仅机械风险标记 |
+|---|---|---|
+| `06B_韩漫题材对象行为库_十元分析版/28_64题材完全节点化重构/R4_64题材完全节点化总览.canvas` | `f1298325f9c5ec8439dc94e8a48632b3d61f897a` | — |
+| `06B_韩漫题材对象行为库_十元分析版/28_64题材完全节点化重构/R4_A_恋爱与关系.canvas` | `5aa20d7aa9e4307332be4086caf4db859c4a00cf` | — |
+| `06B_韩漫题材对象行为库_十元分析版/28_64题材完全节点化重构/R4_B_身份阶级与社会位置.canvas` | `ebdfdd0c1b170d3a3fe75fd005a913a57c220fbf` | — |
+| `06B_韩漫题材对象行为库_十元分析版/28_64题材完全节点化重构/R4_B_身份阶级与社会位置_视觉总览.canvas` | `d10ff3f3e223a31089ced45c61cc75411c48fe70` | — |
+| `06B_韩漫题材对象行为库_十元分析版/28_64题材完全节点化重构/R4_C_命运改写与信息优势.canvas` | `3425dbebdda6c66898a1113054fc5007a1ea4108` | — |
+| `06B_韩漫题材对象行为库_十元分析版/28_64题材完全节点化重构/R4_D_能力成长战斗与竞争.canvas` | `372accb571d9bcecc48a9c81f1df39706fbe6c9d` | — |
+| `06B_韩漫题材对象行为库_十元分析版/28_64题材完全节点化重构/R4_E_悬疑犯罪与危险.canvas` | `69d32591ff80451ecff7867f021866343ac33e04` | — |
+| `06B_韩漫题材对象行为库_十元分析版/28_64题材完全节点化重构/R4_F_家庭日常与疗愈.canvas` | `321cdc66df5b38b46d9008f2cd0079e99c14a8e9` | — |
+| `06B_韩漫题材对象行为库_十元分析版/28_64题材完全节点化重构/R4_G_执念控制与危险关系.canvas` | `e12eb5182e6d25ba5f44571da8ea9a2c8c3ead4f` | — |
+| `06B_韩漫题材对象行为库_十元分析版/28_64题材完全节点化重构/R4_H_职业现实与行业.canvas` | `a969273adfb2c632c5b4fe3e36cc6a0f382fe8c3` | — |
+| `06B_韩漫题材对象行为库_十元分析版/韩漫题材对象行为库_十元分析总览.canvas` | `727ce599107c46aed8c69f223692a707bc728be3` | — |
+
+### V2 物理目录：07-Codex大脑库（8）
+
+| V3 精确相对路径（相对于本节目录） | Git blob SHA | 仅机械风险标记 |
+|---|---|---|
+| `Hirayasumi_is-a漫画名词素材库_试作.canvas` | `4c5a6855720ed3c28e89d9f564b5c6e868d36484` | — |
+| `_brain-map/sub-F12素材.canvas` | `c9a809bf55af70cda8ab369d5e5731ae756f96c0` | — |
+| `_brain-map/sub-五大主题.canvas` | `e317f4d9e60c92b19f10b825795c988fb396d208` | — |
+| `_brain-map/sub-十元语义.canvas` | `752b67cfb6bfb5b2425d54d910a120f03089590a` | — |
+| `_brain-map/sub-待删减.canvas` | `e6b38b42f54f67a72683b9f47db35c934db847d8` | — |
+| `_brain-map/sub-母型.canvas` | `a4e1a10c8c1b7e8908b8bf1bec9936ca0f8266f8` | — |
+| `_brain-map/ten-yuan-root.canvas` | `36f437c44966704600f16462e40fa8cfb71ebc20` | — |
+| `skills/vision-scale/通用视野系统.canvas` | `2c8c17564f4300c6d85be6439ca97ac05288cd9e` | — |
+
+### V2 物理目录：10-创作（6）
+
+| V3 精确相对路径（相对于本节目录） | Git blob SHA | 仅机械风险标记 |
+|---|---|---|
+| `00_AI漫剧_一级选题总Canvas.canvas` | `c7b43fc1ab2c879ff78bb429b4c9895ffef01dcb` | — |
+| `二手书店的时间信封/00_项目总览.canvas` | `092ec5415f63031194dec1111e7e31311cae53de` | — |
+| `二手书店的时间信封/信封发散树.canvas` | `e7770656b19893f26547d5df557f6ea8d99ee17c` | — |
+| `二手书店的时间信封/导出/TimeEnvelope_B_Music_Canvas.canvas` | `911c93c8fd00481d193825dbaf0a233dbbb5a39c` | — |
+| `二手书店的时间信封/当前工作区_首批/90_历史参考/人物十元主题发散树.canvas` | `a4bccecef877f714616df6c24ee932ed6c6dd42d` | — |
+| `创作模板库/本体类故事库/本体类发散树.canvas` | `0a4643c7e1e97ceeb51ee0e6b4467ae684d46db0` | — |
+
+### V2 物理目录：02_给我用的知识凝结库（4）
+
+| V3 精确相对路径（相对于本节目录） | Git blob SHA | 仅机械风险标记 |
+|---|---|---|
+| `01_动态链条/00_动态链条总控_零件关系与完成度.canvas` | `ff5607f97913badf8186b4df8ddbca0e0ef55ed8` | — |
+| `01_动态链条/00_十元链电影卡片.canvas` | `9af76a278f0f9da0478a28278d864b6dc3471fb6` | — |
+| `01_动态链条/01_十元故事三级构成_图形横纵分幕视听.canvas` | `4cb7478679653322482babe29fa15a38c9d80db7` | — |
+| `01_动态链条/02_主题与人物关系分析.canvas` | `919cbc4becf29ee91ae1ea685469e8a235bfcc58` | — |
+
+### V2 物理目录：01-十元系统（3）
+
+| V3 精确相对路径（相对于本节目录） | Git blob SHA | 仅机械风险标记 |
+|---|---|---|
+| `00_问题系统/十元问题系统.canvas` | `56d55383c0923d54addde9fdfcb64ad68fd6e12f` | — |
+| `00_问题系统/历史冻结/十元问题系统_v1.0_感受迁移前_20261007.canvas` | `11943397d5557a2c029c3f1b00cf19982d823474` | 历史路径候选 |
+| `03-十元准度卡/03-74思考准度卡.canvas` | `3de83ff85e7ac12f8ab5ba009490613693a88326` | — |
+
+### V2 物理目录：00-中枢索引（2）
+
+| V3 精确相对路径（相对于本节目录） | Git blob SHA | 仅机械风险标记 |
+|---|---|---|
+| `AI文件权力与任务总览.canvas` | `ab533014db99c996808255bea95f94451c6aa724` | — |
+| `Vault可视化总览.canvas` | `eb6a677c33b880adb8f50605f0381d43c0aa5077` | — |
+
+### V2 物理目录：_收件箱（2）
+
+| V3 精确相对路径（相对于本节目录） | Git blob SHA | 仅机械风险标记 |
+|---|---|---|
+| `1.canvas` | `7d937e641943e83da2f8b48ed3edf24599ae4c66` | — |
+| `个人状态.canvas` | `27da6620f042a4c18ccd000e2d2a7c3fb5ab5f38` | — |
+
+### V2 物理目录：02-五大主题（1）
+
+| V3 精确相对路径（相对于本节目录） | Git blob SHA | 仅机械风险标记 |
+|---|---|---|
+| `电影主题研究/五维主题感受词库_V1.canvas` | `49de72c0ed6d9cb4659b1d2390de83943f1a3624` | — |
+
+### V2 物理目录：16 素材（1）
+
+| V3 精确相对路径（相对于本节目录） | Git blob SHA | 仅机械风险标记 |
+|---|---|---|
+| `美少女身体穿搭分析.canvas` | `d4a896dbb5e74cc756ea19231a165079ad65d2ee` | — |
+
+### V2 物理目录：二手书店的时间信封（1）
+
+| V3 精确相对路径（相对于本节目录） | Git blob SHA | 仅机械风险标记 |
+|---|---|---|
+| `00_总览/时间信封.canvas` | `e964f7adfca7951dd7cea53e22d545670c5039f6` | — |
+
+### V2 物理目录：青山库_十元版（1）
+
+| V3 精确相对路径（相对于本节目录） | Git blob SHA | 仅机械风险标记 |
+|---|---|---|
+| `问题状态总树.canvas` | `081dcc16f1a0de92da99c265191cf9591a851813` | — |
+<!-- CANVAS-LOCATOR-END -->
