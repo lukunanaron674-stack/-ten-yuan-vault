@@ -18,7 +18,7 @@ export function registerInternalAlias(registry, entry) {
   if(existing.native_issue===nativeIssue&&existing.title===entry.title&&existing.source===entry.source) return {registry,created:false,status:"ALREADY_REGISTERED"};
   throw Error("ALIAS_CONFLICT");
  }
- const next=structuredClone(registry);
+ const next=JSON.parse(JSON.stringify(registry));
  next.internal_alias_registry??={version:1,authority:"674-294",scope:"Verified aliases only",unknown_policy:"UNKNOWN_ALIAS",entries:[]};
  next.internal_alias_registry.entries.push({alias,title:entry.title,native_issue:nativeIssue,parent_alias:entry.parent_alias??null,source:entry.source});
  return {registry:next,created:true,status:"REGISTERED_PENDING_PERSISTENCE"};
