@@ -696,3 +696,47 @@ archive_source:
 
 本批 7/7；累计登记 13/456，尚未登记V4 443 张。失败：无。
 <!-- CANVAS-V4-BATCH-02-END -->
+
+
+## Canvas V4 节点定位增量｜2026-12-09 R03
+<!-- CANVAS-V4-BATCH-03 -->
+
+来源 main `34a54e5651bb4b6ef19102d62b57adf21381dead`；继承 R01 校验与只读边界。工单原文引用不是归属裁决。
+
+### `黎黎隆项目/00_总览/B端问题系统.canvas`
+- blob `0aa7e56e3445dca273ea8fd4dd94b13dfa6d75ff`；10节点/5边；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`goal`、`subgoals`、`progress`、`nx`、`next`、`home`、`backend`、`rule`、`h3-15s-detail`。
+- 原文工单引用：nx→674-296；next→674-296。
+
+### `黎黎隆项目/00_总览/H3_15秒多代理问题系统_R4-R6_20261010.canvas`
+- blob `753f8048d060f006fe561481432d07c1ea863d21`；33节点/32边；重复ID 0；悬空边 0。
+- V4 IDs：`core`、`asset`、`asset_xn`、`asset_nx`、`asset_path`、`asset_ev`、`feeling`、`feeling_xn`、`feeling_nx`、`feeling_path`、`feeling_ev`、`story`、`story_xn`、`story_nx`、`story_path`、`story_ev`、`director`、`director_xn`、`director_nx`、`director_path`、`director_ev`、`runtime`、`runtime_xn`、`runtime_nx`、`runtime_path`、`runtime_ev`、`review`、`review_xn`、`review_nx`、`review_path`、`review_ev`、`blocker`、`method`。
+- 原文工单引用：asset_path→674-296/674-173；asset_ev→674-286；story_ev→674-286；review_path→674-173/674-289；review_ev→674-286。
+
+### `黎黎隆项目/00_总览/H3生态能力总树_20261202.canvas`
+- blob `bbdb0e4e3733cb50ca25c199d9a057405adbaaa0`；53节点/52边；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`b0`、`b0n0`、`b0n1`、`b0n2`、`b1`、`b1n0`、`b1n1`、`b1n2`、`b1n3`、`b2`、`b2n0`、`b2n1`、`b2n2`、`b2n3`、`b3`、`b3n0`、`b3n1`、`b3n2`、`b4`、`b4n0`、`b4n1`、`b4n2`、`b4n3`、`b5`、`b5n0`、`b5n1`、`b5n2`、`b6`、`b6n0`、`b6n1`、`b6n2`、`b7`、`b7n0`、`b7n1`、`b8`、`b8n0`、`b8n1`、`b8n2`、`b9`、`b9n0`、`b9n1`、`b9n2`、`b10`、`b10n0`、`b10n1`、`b10n2`、`b11`、`b11n0`、`b11n1`、`b11n2`、`b11n3`、`ebf0782cc8216800`。
+- 原文工单引用：root→674-341；ebf0782cc8216800→674-341。
+
+### `黎黎隆项目/00_总览/H3视频生产系统发展路线_20261202.canvas`
+- blob `bb5fd4803cd5bd1d71ee9ab4e65659689f712e2c`；9节点/12边；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`base`、`pi`、`editor`、`draft`、`later`、`merge`、`gate`、`done`。
+- 原文工单引用：root→674-341/674-357；later→674-357。
+
+### `黎黎隆项目/00_总览/H3视频生产问题.canvas`
+- blob `f5b62a5a21857985ec6b20ea6053d8e5355f4b20`；9节点/4边；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`goal`、`subgoals`、`progress`、`nx`、`next`、`home`、`backend`、`rule`。
+- 原文工单引用：无（UNKNOWN_OWNER）。
+
+### `黎黎隆项目/00_总览/黎黎隆_原始灵感板_v0.1.canvas`
+- blob `1936c35a9b7ffe8ae9962bbf7697bca1357ce94c`；103节点/3边；重复ID 0；悬空边 0。
+- V4 IDs：`efd8ace2b8a73c3a`、`3d6707e602e1bab2`、`8883e06c2f1d1515`、`b1754e0cc7587371`、`77b8d4bfe0295259`、`08550c689712a4a7`、`df65e97f960a9771`、`005ec7a064b5e69e`、`89ee5fb7127917b1`、`84197cefe4ce8da8`、`7fede0f37968e417`、`be169be4dbd0fc85`、`5eaa752d4e8d1dba`、`179440be306f871d`、`81bf2a81119ac38a`、`b78d37c18481741f`、`70d84e93f031f2ae`、`0794be50227a1312`、`fcbc68bdc72cfed9`、`3256d1d8d486f4c9`、`9600dcdd6a611cdb`、`478775922da9ae2b`、`7de1fe43c5a84f1d`、`b95d48c1bdb44554`、`cc4bffc068897b58`、`3ef4b4b3266ec68e`、`28f1a84e512453d3`、`30dfeda256c889d6`、`353aa8cc8c93ee7a`、`cb60cdf32794437d`、`6f348e28a56e4673`、`bee8f11fe88cfbb4`、`18fffeee2dd6b7ff`、`4b178c7d341d6029`、`6a05b7ba6f323b04`、`32fe06bc860ab5ad`、`963f167dbf99aaab`、`87b7c9c80c784ca8`、`319b24375258a051`、`af5212b1340f7937`、`6a8a81e39f4f9aaa`、`b27286203d34e2d5`、`49e120ea1f78843e`、`21ac566bdd84b0c6`、`eb95a9559b25abfb`、`c70093134e72b986`、`715ea4563ea13667`、`bec92821bb51db59`、`80d3194e98a85f9c`、`e26b4212bb7f8d0a`、`623a223f6428c50f`、`dbfd3f553f3d3ecf`、`9f0b4c055b2e9b77`、`94043977888172aa`、`13bb96e35eca9636`、`8b586d49f3782468`、`3bb48bad87db9f7a`、`aa18f4a3c2860516`、`d7c22201c58f7568`、`c266acc7d5b83131`、`1c43ad9fdfaa9cd3`、`901ce64fa2ee53e7`、`e00ea3b53f89c63a`、`d20b1dd5075f3974`、`3347ea2f63606939`、`973c9466e84af647`、`48ac4a88719929d8`、`b698764ca24da837`、`398149a64ab25a51`、`6dbbd2110e065341`、`fe0ab3dd89dbfcd8`、`417e2d27f24bbe3c`、`b2cb807b99a2fa19`、`edd296b3c29e000a`、`3ca8d12bbcfeb6d3`、`2c88455cb7c0440a`、`21590084d2d06424`、`afc137f7b4336e27`、`09caa65cb577efe8`、`c925347305aeec53`、`e600068015c0e7f8`、`820f98f6a11c311f`、`c24724ef82b4ae8f`、`1f3f60981823aa8e`、`342118c7bdd1c285`、`2f0ba6aa9d837953`、`5f38d111cfeaf6a5`、`5b261a36698b3699`、`ca7adb00f5845587`、`c87e11e6341f7fb5`、`adc1de91248392d0`、`78ec59b919d428ff`、`f1cf2822a7c8f1c3`、`dc8f11e59764cc58`、`c8f97427e119724a`、`b36c16057b97b3e5`、`c84659cbfda014b1`、`bd74fefde10645cb`、`353063d242596471`、`77454a583353a85f`、`8d35d22e50e04a41`、`a28119149641a70b`、`8a84ad7f99cd6d32`。
+- 原文工单引用：无（UNKNOWN_OWNER）。
+
+### `黎黎隆项目/00_总览/黎黎隆_项目总览与验收_R1_v1.0.canvas`
+- blob `b297bf838113766bf1d85768d132bf0d754c17d9`；47节点/15边；重复ID 0；悬空边 0。
+- V4 IDs：`a1b2c3d4e5f60005`、`a1b2c3d4e5f60006`、`a1b2c3d4e5f60007`、`a1b2c3d4e5f60004`、`a1b2c3d4e5f60003`、`a1b2c3d4e5f60002`、`a1b2c3d4e5f60001`、`a1b2c3d4e5f60502`、`a1b2c3d4e5f60503`、`a1b2c3d4e5f60504`、`a1b2c3d4e5f60101`、`b7c8d9e0f1a20314`、`a1b2c3d4e5f60102`、`a1b2c3d4e5f60501`、`a1b2c3d4e5f60506`、`a1b2c3d4e5f60507`、`a1b2c3d4e5f60505`、`a1b2c3d4e5f60302`、`a1b2c3d4e5f60305`、`a1b2c3d4e5f60301`、`a1b2c3d4e5f60701`、`a1b2c3d4e5f60601`、`a1b2c3d4e5f60103`、`a1b2c3d4e5f60104`、`a1b2c3d4e5f60105`、`a1b2c3d4e5f60704`、`d5c9af48be46105f`、`a1b2c3d4e5f60602`、`a1b2c3d4e5f60702`、`a1b2c3d4e5f60603`、`a1b2c3d4e5f60703`、`a1b2c3d4e5f60604`、`a1b2c3d4e5f60303`、`a1b2c3d4e5f60201`、`a1b2c3d4e5f60203`、`a1b2c3d4e5f60202`、`a1b2c3d4e5f60204`、`a1b2c3d4e5f60205`、`a1b2c3d4e5f60801`、`a1b2c3d4e5f60810`、`a1b2c3d4e5f60811`、`a1b2c3d4e5f60304`、`a1b2c3d4e5f60306`、`a1b2c3d4e5f60401`、`a1b2c3d4e5f60402`、`a1b2c3d4e5f60403`、`a1b2c3d4e5f60404`。
+- 原文工单引用：无（UNKNOWN_OWNER）。
+
+本批 7/7；累计登记 20/456，尚未登记V4 436 张。失败：无。
+<!-- CANVAS-V4-BATCH-03-END -->
