@@ -740,3 +740,47 @@ archive_source:
 
 本批 7/7；累计登记 20/456，尚未登记V4 436 张。失败：无。
 <!-- CANVAS-V4-BATCH-03-END -->
+
+
+## Canvas V4 节点定位增量｜2026-12-09 R04
+<!-- CANVAS-V4-BATCH-04 -->
+
+来源 main `34a54e5651bb4b6ef19102d62b57adf21381dead`；继承 R01 校验与只读边界。工单原文引用不是归属裁决。跨路径同主题画布保留独立身份，未证覆盖时不合并。
+
+### `AI问题解决Canvas/121_Agency_Control.canvas`
+- blob `1a20a3a0a3652be1b46ebc58a8f2888d812e4275`；15节点/15边；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`factors`、`gate`、`auto`、`review`、`stop`、`packet`、`integration`、`human`、`production`、`validation`、`social_d`、`social_d_absorb`、`social_d_adapt`、`social_d_research`。
+- 原文工单引用：root→674-121。
+
+### `AI问题解决Canvas/AI问题解决总图_L1.canvas`
+- blob `0073e98eea9bef75ff070f9227679ebb836eff06`；20节点/29边；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`A`、`B`、`C`、`D`、`E`、`F`、`G`、`H`、`I`、`J`、`PAPER`、`PAPER_STATUS`、`MY_DIRECTION`、`MY_SIX_ROOT`、`C_L2`、`F_L2`、`USER_TO_SOCIETY`、`USER_TO_SOCIETY_STATUS`、`USER_SOCIETY_ROOT`。
+- 原文工单引用：C→674-119/674-120；D→674-121；E→674-122；PAPER_STATUS→674-118/674-119/674-120/674-121/674-122/674-123；USER_TO_SOCIETY_STATUS→674-278；USER_SOCIETY_ROOT→674-278。
+
+### `AI问题解决Canvas/C_控制与对齐_L2.canvas`
+- blob `760fdf7a58fff556a1db07d6d18ed936c69984f0`；11节点/12边；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`intent`、`constraint`、`preserve`、`known`、`boundary`、`paper`、`social_c`、`social_c_absorb`、`social_c_adapt`、`social_c_research`。
+- 原文工单引用：intent→674-119；constraint→674-120。
+
+### `AI问题解决Canvas/E_评价_122_REAL_EVAL.canvas`
+- blob `8a48463a4b9e6b26be20ac8eaa2749505de77a62`；9节点/8边；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`l1`、`l2`、`l3`、`social_e`、`social_e_absorb`、`social_e_adapt`、`social_e_research`、`experiment`。
+- 原文工单引用：root→674-122。
+
+### `AI问题解决Canvas/四主问题_CDEF/C_控制与对齐.canvas`
+- blob `99de8e788a21e9e4a96fe1a71a41dbed7240f48d`；4节点/3边；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`our`、`social`、`gap`。
+- 原文工单引用：无（UNKNOWN_OWNER）。
+
+### `AI问题解决Canvas/四主问题_CDEF/D_121_Agency_Control.canvas`
+- blob `c2df27b3fd0224aa2563ef5a6a37c902c095540e`；4节点/3边；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`our`、`social`、`gap`。
+- 原文工单引用：无（UNKNOWN_OWNER）。
+
+### `AI问题解决Canvas/四主问题_CDEF/E_122_REAL_EVAL.canvas`
+- blob `37b2239005c74fd9060e849955a5595e88ac285b`；4节点/3边；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`our`、`social`、`gap`。
+- 原文工单引用：无（UNKNOWN_OWNER）。
+
+本批 7/7；累计登记 27/456，尚未登记V4 429 张。失败：无。
+<!-- CANVAS-V4-BATCH-04-END -->
