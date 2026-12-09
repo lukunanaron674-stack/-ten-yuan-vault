@@ -1200,3 +1200,46 @@ archive_source:
 
 本批成功7/7，79节点/47边；重复ID 0；悬空边 0。
 <!-- CANVAS-V4-BATCH-06A-06-END -->
+
+
+## Canvas V4 节点定位增量｜2026-12-09 R06-A07
+<!-- CANVAS-V4-BATCH-06A-07 -->
+冻结 Canvas 源树 `4a5c18e3a561cf1fc9ec9c811875b733bae75db1`；本批读取7个唯一blob，成功7/7；原始Canvas只读。工单号仅为文本线索。
+
+### `09-给674（我）用的库/三库试验/三库试验总览.canvas`
+- blob `e662671bbf1c5762be192cd51576d42330a63fda`；9节点/12边；类型 file:9；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`fantasy_recipe`、`fantasy_nouns`、`fantasy_draw`、`portal_recipe`、`portal_nouns`、`portal_draw`、`behavior`、`analysis`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/旅游攻略/北滘半日游_文艺与小店.canvas`
+- blob `8ef1ed4284dd3740a91b98931e8a5750ca82f992`；13节点/12边；类型 text:13；重复ID 0；悬空边 0。
+- V4 IDs：`center`、`route-a`、`hem`、`huideri`、`dessert-a`、`route-b`、`heyuan`、`dessert-b`、`optional`、`decision`、`transport`、`budget`、`links`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/旅游攻略/北滘半日游人格讨论/北滘半日游_双人格十轮讨论.canvas`
+- blob `844265e588e205ef8f5addc0b3b83ffae050bb46`；16节点/15边；类型 text:16；重复ID 0；悬空边 0。
+- V4 IDs：`center`、`a`、`b`、`r1`、`r2`、`r3`、`r4`、`r5`、`r6`、`r7`、`r8`、`r9`、`r10`、`final`、`rule`、`source`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/概念库/乌托邦仙境_is-a名词素材库.canvas`
+- blob `65a556ae922419f04235b0bee307bef00d88d886`；92节点/90边；类型 text:92；重复ID 0；悬空边 0。
+- V4 IDs：`n1`、`n2`、`n3`、`n4`、`n5`、`n6`、`n7`、`n8`、`n9`、`n10`、`n11`、`n12`、`n13`、`n14`、`n15`、`n16`、`n17`、`n18`、`n19`、`n20`、`n21`、`n22`、`n23`、`n24`、`n25`、`n26`、`n27`、`n28`、`n29`、`n30`、`n31`、`n32`、`n33`、`n34`、`n35`、`n36`、`n37`、`n38`、`n39`、`n40`、`n41`、`n42`、`n43`、`n44`、`n45`、`n46`、`n47`、`n48`、`n49`、`n50`、`n51`、`n52`、`n53`、`n54`、`n55`、`n56`、`n57`、`n58`、`n59`、`n60`、`n61`、`n62`、`n63`、`n64`、`n65`、`n66`、`n67`、`n68`、`n69`、`n70`、`n71`、`n72`、`n73`、`n74`、`n75`、`n76`、`n77`、`n78`、`n79`、`n80`、`n81`、`n82`、`n83`、`n84`、`n85`、`n86`、`n87`、`n88`、`n89`、`n90`、`n91`、`n92`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/概念库/亡灵诅咒_is-a名词素材库.canvas`
+- blob `b5554ab1add082f099121649e45a8fbc990074b5`；94节点/92边；类型 text:94；重复ID 0；悬空边 0。
+- V4 IDs：`n1`、`n2`、`n3`、`n4`、`n5`、`n6`、`n7`、`n8`、`n9`、`n10`、`n11`、`n12`、`n13`、`n14`、`n15`、`n16`、`n17`、`n18`、`n19`、`n20`、`n21`、`n22`、`n23`、`n24`、`n25`、`n26`、`n27`、`n28`、`n29`、`n30`、`n31`、`n32`、`n33`、`n34`、`n35`、`n36`、`n37`、`n38`、`n39`、`n40`、`n41`、`n42`、`n43`、`n44`、`n45`、`n46`、`n47`、`n48`、`n49`、`n50`、`n51`、`n52`、`n56`、`n57`、`n58`、`n59`、`n60`、`n61`、`n62`、`n63`、`n64`、`n65`、`n66`、`n67`、`n68`、`n69`、`n70`、`n71`、`n72`、`n73`、`n74`、`n75`、`n76`、`n77`、`n78`、`n79`、`n80`、`n81`、`n82`、`n83`、`n84`、`n85`、`n86`、`n87`、`n88`、`n89`、`n90`、`n91`、`n92`、`n93`、`n94`、`n55`、`n54`、`n53`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/概念库/哥特奇幻_is-a名词素材库 1.canvas`
+- blob `1061a9cf21f7920d2a3712429f4257ca2165b83b`；188节点/166边；类型 text:187,file:1；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`def`、`arch_c0_h`、`arch_c0_0`、`arch_c0_1`、`arch_c0_2`、`arch_c0_3`、`arch_c0_4`、`arch_c0_5`、`arch_c0_6`、`arch_c0_7`、`arch_c0_m`、`arch_c1_h`、`arch_c1_0`、`arch_c1_1`、`arch_c1_2`、`arch_c1_3`、`arch_c1_4`、`arch_c1_5`、`arch_c1_m`、`arch_c2_h`、`arch_c2_0`、`arch_c2_1`、`arch_c2_2`、`arch_c2_3`、`arch_c2_4`、`arch_c2_5`、`arch_c2_6`、`arch_c2_7`、`arch_c2_m`、`arch_c3_h`、`arch_c3_0`、`arch_c3_1`、`arch_c3_2`、`arch_c3_3`、`arch_c3_4`、`arch_c3_5`、`arch_c3_6`、`arch_c3_7`、`arch_c3_m`、`scene_c0_h`、`scene_c0_0`、`scene_c0_1`、`scene_c0_2`、`scene_c0_3`、`scene_c0_4`、`scene_c0_5`、`scene_c0_m`、`scene_c1_h`、`scene_c1_0`、`scene_c1_1`、`scene_c1_2`、`scene_c1_3`、`scene_c1_4`、`scene_c1_5`、`scene_c1_m`、`scene_c2_h`、`scene_c2_0`、`scene_c2_1`、`scene_c2_2`、`scene_c2_3`、`scene_c2_4`、`scene_c2_5`、`scene_c2_m`、`scene_c3_h`、`scene_c3_0`、`scene_c3_1`、`scene_c3_2`、`scene_c3_3`、`scene_c3_4`、`scene_c3_5`、`scene_c3_m`、`scene_c4_h`、`scene_c4_0`、`scene_c4_1`、`scene_c4_2`、`scene_c4_3`、`scene_c4_4`、`scene_c4_5`、`scene_c4_m`、`component_c0_h`、`component_c0_0`、`component_c0_1`、`component_c0_2`、`component_c0_3`、`component_c0_4`、`component_c0_5`、`component_c0_6`、`component_c0_7`、`component_c0_8`、`component_c0_9`、`component_c0_m`、`component_c1_h`、`component_c1_0`、`component_c1_1`、`component_c1_2`、`component_c1_3`、`component_c1_4`、`component_c1_5`、`component_c1_6`、`component_c1_7`、`component_c1_8`、`component_c1_9`、`component_c1_m`、`motifelem_c0_h`、`motifelem_c0_0`、`motifelem_c0_1`、`motifelem_c0_2`、`motifelem_c0_3`、`motifelem_c0_4`、`motifelem_c0_5`、`motifelem_c0_6`、`motifelem_c0_7`、`motifelem_c0_m`、`motifelem_c1_h`、`motifelem_c1_0`、`motifelem_c1_1`、`motifelem_c1_2`、`motifelem_c1_3`、`motifelem_c1_4`、`motifelem_c1_5`、`motifelem_c1_m`、`motifelem_c2_h`、`motifelem_c2_0`、`motifelem_c2_1`、`motifelem_c2_2`、`motifelem_c2_3`、`motifelem_c2_4`、`motifelem_c2_5`、`motifelem_c2_6`、`motifelem_c2_7`、`motifelem_c2_m`、`motifelem_c3_h`、`motifelem_c3_0`、`motifelem_c3_1`、`motifelem_c3_2`、`motifelem_c3_3`、`motifelem_c3_4`、`motifelem_c3_5`、`motifelem_c3_6`、`motifelem_c3_7`、`motifelem_c3_m`、`prompt_header`、`prompt_en`、`prompt_cn`、`tenyuan_header`、`tenyuan_table`、`note`、`clothing_c3_7`、`clothing_c3_8`、`clothing_c3_9`、`clothing_c3_m`、`clothing_c3_1`、`clothing_c3_2`、`clothing_c3_3`、`clothing_c3_4`、`clothing_c3_5`、`clothing_c3_6`、`clothing_c3_h`、`clothing_c3_0`、`clothing_c1_1`、`clothing_c1_2`、`clothing_c1_3`、`clothing_c1_4`、`clothing_c1_m`、`clothing_c2_1`、`clothing_c2_2`、`clothing_c2_3`、`clothing_c2_m`、`clothing_c0_5`、`clothing_c0_6`、`clothing_c0_7`、`clothing_c0_8`、`clothing_c0_9`、`clothing_c0_10`、`clothing_c0_11`、`clothing_c0_m`、`clothing_c0_1`、`clothing_c0_2`、`clothing_c0_3`、`clothing_c0_4`、`clothing_c0_0`、`clothing_c1_h`、`clothing_c1_0`、`clothing_c2_h`、`clothing_c2_0`、`clothing_c0_h`、`d1d28ee6e6c791ec`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/概念库/哥特奇幻_is-a名词素材库.canvas`
+- blob `1d4714f0cb6580f466a8449e7b6a4b3f5c9e1533`；194节点/176边；类型 text:192,file:2；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`def`、`clothing_c0_h`、`clothing_c0_0`、`clothing_c0_1`、`clothing_c0_2`、`clothing_c0_3`、`clothing_c0_4`、`clothing_c0_5`、`clothing_c0_6`、`clothing_c0_7`、`clothing_c0_8`、`clothing_c0_9`、`clothing_c0_10`、`clothing_c0_11`、`clothing_c0_m`、`clothing_c1_h`、`clothing_c1_0`、`clothing_c1_1`、`clothing_c1_2`、`clothing_c1_3`、`clothing_c1_4`、`clothing_c1_m`、`clothing_c2_h`、`clothing_c2_0`、`clothing_c2_1`、`clothing_c2_2`、`clothing_c2_3`、`clothing_c2_m`、`clothing_c3_h`、`clothing_c3_0`、`clothing_c3_1`、`clothing_c3_2`、`clothing_c3_3`、`clothing_c3_4`、`clothing_c3_5`、`clothing_c3_6`、`clothing_c3_7`、`clothing_c3_8`、`clothing_c3_9`、`clothing_c3_m`、`arch_c0_h`、`arch_c0_0`、`arch_c0_1`、`arch_c0_2`、`arch_c0_3`、`arch_c0_4`、`arch_c0_5`、`arch_c0_6`、`arch_c0_7`、`arch_c0_m`、`arch_c1_h`、`arch_c1_0`、`arch_c1_1`、`arch_c1_2`、`arch_c1_3`、`arch_c1_4`、`arch_c1_5`、`arch_c1_m`、`arch_c2_h`、`arch_c2_0`、`arch_c2_1`、`arch_c2_2`、`arch_c2_3`、`arch_c2_4`、`arch_c2_5`、`arch_c2_6`、`arch_c2_7`、`arch_c2_m`、`arch_c3_h`、`arch_c3_0`、`arch_c3_1`、`arch_c3_2`、`arch_c3_3`、`arch_c3_4`、`arch_c3_5`、`arch_c3_6`、`arch_c3_7`、`arch_c3_m`、`scene_c0_h`、`scene_c0_0`、`scene_c0_1`、`scene_c0_2`、`scene_c0_3`、`scene_c0_4`、`scene_c0_5`、`scene_c0_m`、`scene_c1_h`、`scene_c1_0`、`scene_c1_1`、`scene_c1_2`、`scene_c1_3`、`scene_c1_4`、`scene_c1_5`、`scene_c1_m`、`scene_c2_h`、`scene_c2_0`、`scene_c2_1`、`scene_c2_2`、`scene_c2_3`、`scene_c2_4`、`scene_c2_5`、`scene_c2_m`、`scene_c3_h`、`scene_c3_0`、`scene_c3_1`、`scene_c3_2`、`scene_c3_3`、`scene_c3_4`、`scene_c3_5`、`scene_c3_m`、`scene_c4_h`、`scene_c4_0`、`scene_c4_1`、`scene_c4_2`、`scene_c4_3`、`scene_c4_4`、`scene_c4_5`、`scene_c4_m`、`component_c0_h`、`component_c0_0`、`component_c0_1`、`component_c0_2`、`component_c0_3`、`component_c0_4`、`component_c0_5`、`component_c0_6`、`component_c0_7`、`component_c0_8`、`component_c0_9`、`component_c0_m`、`component_c1_h`、`component_c1_0`、`component_c1_1`、`component_c1_2`、`component_c1_3`、`component_c1_4`、`component_c1_5`、`component_c1_6`、`component_c1_7`、`component_c1_8`、`component_c1_9`、`component_c1_m`、`motifelem_c0_h`、`motifelem_c0_0`、`motifelem_c0_1`、`motifelem_c0_2`、`motifelem_c0_3`、`motifelem_c0_4`、`motifelem_c0_5`、`motifelem_c0_6`、`motifelem_c0_7`、`motifelem_c0_m`、`motifelem_c1_h`、`motifelem_c1_0`、`motifelem_c1_1`、`motifelem_c1_2`、`motifelem_c1_3`、`motifelem_c1_4`、`motifelem_c1_5`、`motifelem_c1_m`、`motifelem_c2_h`、`motifelem_c2_0`、`motifelem_c2_1`、`motifelem_c2_2`、`motifelem_c2_3`、`motifelem_c2_4`、`motifelem_c2_5`、`motifelem_c2_6`、`motifelem_c2_7`、`motifelem_c2_m`、`motifelem_c3_h`、`motifelem_c3_0`、`motifelem_c3_1`、`motifelem_c3_2`、`motifelem_c3_3`、`motifelem_c3_4`、`motifelem_c3_5`、`motifelem_c3_6`、`motifelem_c3_7`、`motifelem_c3_m`、`prompt_header`、`prompt_en`、`prompt_cn`、`tenyuan_header`、`tenyuan_table`、`note`、`clothing_master`、`arch_master`、`scene_master`、`component_master`、`motifelem_master`、`e1e3773622ca4b5d`、`img_clothing_c0_0`。
+- 工单号候选：无（非归属裁决）。
+
+本批成功7/7，606节点/563边；重复ID 0；悬空边 0。
+<!-- CANVAS-V4-BATCH-06A-07-END -->
