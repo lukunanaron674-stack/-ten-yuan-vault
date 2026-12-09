@@ -1587,3 +1587,46 @@ archive_source:
 
 本批成功7/7，77节点/70边；重复ID 0；悬空边 0。
 <!-- CANVAS-V4-BATCH-06A-15-END -->
+
+
+## Canvas V4 节点定位增量｜2026-12-09 R06-A16
+<!-- CANVAS-V4-BATCH-06A-16 -->
+冻结 Canvas 源树 `4a5c18e3a561cf1fc9ec9c811875b733bae75db1`；本批读取7个唯一blob，成功7/7；原始Canvas只读。工单号仅为文本线索。
+
+### `09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_游牧流浪.canvas`
+- blob `471380791c42727eec515c3093177ebac9159925`；11节点/10边；类型 text:11；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`ty_xz`、`ty_n`、`ty_zn`、`ty_x`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_矮人地底.canvas`
+- blob `a81adc42bf76e8e6e36fa17da204dd34e4b47baa`；11节点/10边；类型 text:11；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`ty_xn`、`ty_zx`、`ty_n`、`ty_xz`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_秘术学院.canvas`
+- blob `7c882d3db2aeb16bb122175e3f23907aa43a9bdc`；11节点/10边；类型 text:11；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`ty_xn`、`ty_zn`、`ty_nx`、`ty_xbz`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_精灵森林.canvas`
+- blob `b48dbafd54d3d1fb2f1d1ba6894c1d997c8841fc`；11节点/10边；类型 text:11；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`zn`、`n`、`nz`、`xz`、`lotr_elf`、`mononoke`、`darksouls_fair`、`principle`、`trap`、`seal`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_自然之灵.canvas`
+- blob `12c5a2d46c0e49b2b80f7a3d2db1bdc6a6a4e2bb`；11节点/10边；类型 text:11；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`ty_zn`、`ty_nz`、`ty_n`、`ty_xz`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_血源诅咒.canvas`
+- blob `3fcd4cb36d5beba3845a7b0d7a7d0e97b802aa46`；11节点/10边；类型 text:11；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`ty_x`、`ty_nx`、`ty_zn`、`ty_xz`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- 工单号候选：无（非归属裁决）。
+
+### `09-给674（我）用的库/概念库/🏞️ 环境概念设计 n+xn 空间承载+规则/🧙 奇幻环境设计 xz+zn 不可能的体系/奇幻_远古创世.canvas`
+- blob `9b90b62a754376d5b5b57dfee3618420d22a7930`；11节点/10边；类型 text:11；重复ID 0；悬空边 0。
+- V4 IDs：`root`、`ty_zn`、`ty_xz`、`ty_z`、`ty_n`、`work_0`、`work_1`、`work_2`、`principle`、`trap`、`seal`。
+- 工单号候选：无（非归属裁决）。
+
+本批成功7/7，77节点/70边；重复ID 0；悬空边 0。
+<!-- CANVAS-V4-BATCH-06A-16-END -->
