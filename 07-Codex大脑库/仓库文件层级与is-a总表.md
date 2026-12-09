@@ -2280,3 +2280,81 @@ archive_source:
 
 本批7/7唯一blob、14路径、214节点/60边；重复ID 0；悬空边 0。
 <!-- CANVAS-V4-BATCH-06A-26-END -->
+
+
+## Canvas V4 节点定位增量｜2026-12-09 R06-A27
+<!-- CANVAS-V4-BATCH-06A-27 -->
+冻结 Canvas 源树 `4a5c18e3a561cf1fc9ec9c811875b733bae75db1`；本批读取7/7个唯一blob，展开14条路径；同blob缓存复用，逐路径登记身份。原始Canvas只读。
+
+### `14-角色库/02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/03_Prada_Fall_2026_Ready-to-Wear.canvas`
+- blob `1678bb1cc085987bc13d47ced0b4b3500f7be663`；63节点/1边；类型 text:62,group:1；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group`、`card-0133`、`card-0134`、`card-0135`、`card-0136`、`card-0137`、`card-0138`、`card-0139`、`card-0140`、`card-0141`、`card-0142`、`card-0143`、`card-0144`、`card-0145`、`card-0146`、`card-0147`、`card-0148`、`card-0149`、`card-0150`、`card-0151`、`card-0152`、`card-0153`、`card-0154`、`card-0155`、`card-0156`、`card-0157`、`card-0158`、`card-0159`、`card-0160`、`card-0161`、`card-0162`、`card-0163`、`card-0164`、`card-0165`、`card-0166`、`card-0167`、`card-0168`、`card-0169`、`card-0170`、`card-0171`、`card-0172`、`card-0173`、`card-0174`、`card-0175`、`card-0176`、`card-0177`、`card-0178`、`card-0179`、`card-0180`、`card-0181`、`card-0182`、`card-0183`、`card-0184`、`card-0185`、`card-0186`、`card-0187`、`card-0188`、`card-0189`、`card-0190`、`card-0191`、`card-0192`、`card-0193`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/03_Prada_Fall_2026_Ready-to-Wear.canvas`
+- blob `1678bb1cc085987bc13d47ced0b4b3500f7be663`；63节点/1边；类型 text:62,group:1；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group`、`card-0133`、`card-0134`、`card-0135`、`card-0136`、`card-0137`、`card-0138`、`card-0139`、`card-0140`、`card-0141`、`card-0142`、`card-0143`、`card-0144`、`card-0145`、`card-0146`、`card-0147`、`card-0148`、`card-0149`、`card-0150`、`card-0151`、`card-0152`、`card-0153`、`card-0154`、`card-0155`、`card-0156`、`card-0157`、`card-0158`、`card-0159`、`card-0160`、`card-0161`、`card-0162`、`card-0163`、`card-0164`、`card-0165`、`card-0166`、`card-0167`、`card-0168`、`card-0169`、`card-0170`、`card-0171`、`card-0172`、`card-0173`、`card-0174`、`card-0175`、`card-0176`、`card-0177`、`card-0178`、`card-0179`、`card-0180`、`card-0181`、`card-0182`、`card-0183`、`card-0184`、`card-0185`、`card-0186`、`card-0187`、`card-0188`、`card-0189`、`card-0190`、`card-0191`、`card-0192`、`card-0193`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/04_Miu_Miu_Spring_2026_Ready-to-Wear.canvas`
+- blob `d249baf0221d69037e4f47fe341eb14dc98b6290`；67节点/1边；类型 text:66,group:1；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group`、`card-0194`、`card-0195`、`card-0196`、`card-0197`、`card-0198`、`card-0199`、`card-0200`、`card-0201`、`card-0202`、`card-0203`、`card-0204`、`card-0205`、`card-0206`、`card-0207`、`card-0208`、`card-0209`、`card-0210`、`card-0211`、`card-0212`、`card-0213`、`card-0214`、`card-0215`、`card-0216`、`card-0217`、`card-0218`、`card-0219`、`card-0220`、`card-0221`、`card-0222`、`card-0223`、`card-0224`、`card-0225`、`card-0226`、`card-0227`、`card-0228`、`card-0229`、`card-0230`、`card-0231`、`card-0232`、`card-0233`、`card-0234`、`card-0235`、`card-0236`、`card-0237`、`card-0238`、`card-0239`、`card-0240`、`card-0241`、`card-0242`、`card-0243`、`card-0244`、`card-0245`、`card-0246`、`card-0247`、`card-0248`、`card-0249`、`card-0250`、`card-0251`、`card-0252`、`card-0253`、`card-0254`、`card-0255`、`card-0256`、`card-0257`、`card-0258`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/04_Miu_Miu_Spring_2026_Ready-to-Wear.canvas`
+- blob `d249baf0221d69037e4f47fe341eb14dc98b6290`；67节点/1边；类型 text:66,group:1；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group`、`card-0194`、`card-0195`、`card-0196`、`card-0197`、`card-0198`、`card-0199`、`card-0200`、`card-0201`、`card-0202`、`card-0203`、`card-0204`、`card-0205`、`card-0206`、`card-0207`、`card-0208`、`card-0209`、`card-0210`、`card-0211`、`card-0212`、`card-0213`、`card-0214`、`card-0215`、`card-0216`、`card-0217`、`card-0218`、`card-0219`、`card-0220`、`card-0221`、`card-0222`、`card-0223`、`card-0224`、`card-0225`、`card-0226`、`card-0227`、`card-0228`、`card-0229`、`card-0230`、`card-0231`、`card-0232`、`card-0233`、`card-0234`、`card-0235`、`card-0236`、`card-0237`、`card-0238`、`card-0239`、`card-0240`、`card-0241`、`card-0242`、`card-0243`、`card-0244`、`card-0245`、`card-0246`、`card-0247`、`card-0248`、`card-0249`、`card-0250`、`card-0251`、`card-0252`、`card-0253`、`card-0254`、`card-0255`、`card-0256`、`card-0257`、`card-0258`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/05_Loewe_Spring_2026_Ready-to-Wear.canvas`
+- blob `3120355ed88b31f806375c6895ac9e9adc2e2c26`；57节点/1边；类型 text:56,group:1；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group`、`card-0259`、`card-0260`、`card-0261`、`card-0262`、`card-0263`、`card-0264`、`card-0265`、`card-0266`、`card-0267`、`card-0268`、`card-0269`、`card-0270`、`card-0271`、`card-0272`、`card-0273`、`card-0274`、`card-0275`、`card-0276`、`card-0277`、`card-0278`、`card-0279`、`card-0280`、`card-0281`、`card-0282`、`card-0283`、`card-0284`、`card-0285`、`card-0286`、`card-0287`、`card-0288`、`card-0289`、`card-0290`、`card-0291`、`card-0292`、`card-0293`、`card-0294`、`card-0295`、`card-0296`、`card-0297`、`card-0298`、`card-0299`、`card-0300`、`card-0301`、`card-0302`、`card-0303`、`card-0304`、`card-0305`、`card-0306`、`card-0307`、`card-0308`、`card-0309`、`card-0310`、`card-0311`、`card-0312`、`card-0313`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/05_Loewe_Spring_2026_Ready-to-Wear.canvas`
+- blob `3120355ed88b31f806375c6895ac9e9adc2e2c26`；57节点/1边；类型 text:56,group:1；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group`、`card-0259`、`card-0260`、`card-0261`、`card-0262`、`card-0263`、`card-0264`、`card-0265`、`card-0266`、`card-0267`、`card-0268`、`card-0269`、`card-0270`、`card-0271`、`card-0272`、`card-0273`、`card-0274`、`card-0275`、`card-0276`、`card-0277`、`card-0278`、`card-0279`、`card-0280`、`card-0281`、`card-0282`、`card-0283`、`card-0284`、`card-0285`、`card-0286`、`card-0287`、`card-0288`、`card-0289`、`card-0290`、`card-0291`、`card-0292`、`card-0293`、`card-0294`、`card-0295`、`card-0296`、`card-0297`、`card-0298`、`card-0299`、`card-0300`、`card-0301`、`card-0302`、`card-0303`、`card-0304`、`card-0305`、`card-0306`、`card-0307`、`card-0308`、`card-0309`、`card-0310`、`card-0311`、`card-0312`、`card-0313`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/06_Loewe_Fall_2026_Ready-to-Wear.canvas`
+- blob `ba418108ba61a26dae8fc02f7e3393dbb592011c`；68节点/1边；类型 text:67,group:1；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group`、`card-0314`、`card-0315`、`card-0316`、`card-0317`、`card-0318`、`card-0319`、`card-0320`、`card-0321`、`card-0322`、`card-0323`、`card-0324`、`card-0325`、`card-0326`、`card-0327`、`card-0328`、`card-0329`、`card-0330`、`card-0331`、`card-0332`、`card-0333`、`card-0334`、`card-0335`、`card-0336`、`card-0337`、`card-0338`、`card-0339`、`card-0340`、`card-0341`、`card-0342`、`card-0343`、`card-0344`、`card-0345`、`card-0346`、`card-0347`、`card-0348`、`card-0349`、`card-0350`、`card-0351`、`card-0352`、`card-0353`、`card-0354`、`card-0355`、`card-0356`、`card-0357`、`card-0358`、`card-0359`、`card-0360`、`card-0361`、`card-0362`、`card-0363`、`card-0364`、`card-0365`、`card-0366`、`card-0367`、`card-0368`、`card-0369`、`card-0370`、`card-0371`、`card-0372`、`card-0373`、`card-0374`、`card-0375`、`card-0376`、`card-0377`、`card-0378`、`card-0379`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/06_Loewe_Fall_2026_Ready-to-Wear.canvas`
+- blob `ba418108ba61a26dae8fc02f7e3393dbb592011c`；68节点/1边；类型 text:67,group:1；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group`、`card-0314`、`card-0315`、`card-0316`、`card-0317`、`card-0318`、`card-0319`、`card-0320`、`card-0321`、`card-0322`、`card-0323`、`card-0324`、`card-0325`、`card-0326`、`card-0327`、`card-0328`、`card-0329`、`card-0330`、`card-0331`、`card-0332`、`card-0333`、`card-0334`、`card-0335`、`card-0336`、`card-0337`、`card-0338`、`card-0339`、`card-0340`、`card-0341`、`card-0342`、`card-0343`、`card-0344`、`card-0345`、`card-0346`、`card-0347`、`card-0348`、`card-0349`、`card-0350`、`card-0351`、`card-0352`、`card-0353`、`card-0354`、`card-0355`、`card-0356`、`card-0357`、`card-0358`、`card-0359`、`card-0360`、`card-0361`、`card-0362`、`card-0363`、`card-0364`、`card-0365`、`card-0366`、`card-0367`、`card-0368`、`card-0369`、`card-0370`、`card-0371`、`card-0372`、`card-0373`、`card-0374`、`card-0375`、`card-0376`、`card-0377`、`card-0378`、`card-0379`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/07_Saint_Laurent_Spring_2026_Ready-to-Wear.canvas`
+- blob `929a9217248dbc1314a10039c6e80f323214c1aa`；52节点/1边；类型 text:51,group:1；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group`、`card-0380`、`card-0381`、`card-0382`、`card-0383`、`card-0384`、`card-0385`、`card-0386`、`card-0387`、`card-0388`、`card-0389`、`card-0390`、`card-0391`、`card-0392`、`card-0393`、`card-0394`、`card-0395`、`card-0396`、`card-0397`、`card-0398`、`card-0399`、`card-0400`、`card-0401`、`card-0402`、`card-0403`、`card-0404`、`card-0405`、`card-0406`、`card-0407`、`card-0408`、`card-0409`、`card-0410`、`card-0411`、`card-0412`、`card-0413`、`card-0414`、`card-0415`、`card-0416`、`card-0417`、`card-0418`、`card-0419`、`card-0420`、`card-0421`、`card-0422`、`card-0423`、`card-0424`、`card-0425`、`card-0426`、`card-0427`、`card-0428`、`card-0429`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/07_Saint_Laurent_Spring_2026_Ready-to-Wear.canvas`
+- blob `929a9217248dbc1314a10039c6e80f323214c1aa`；52节点/1边；类型 text:51,group:1；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group`、`card-0380`、`card-0381`、`card-0382`、`card-0383`、`card-0384`、`card-0385`、`card-0386`、`card-0387`、`card-0388`、`card-0389`、`card-0390`、`card-0391`、`card-0392`、`card-0393`、`card-0394`、`card-0395`、`card-0396`、`card-0397`、`card-0398`、`card-0399`、`card-0400`、`card-0401`、`card-0402`、`card-0403`、`card-0404`、`card-0405`、`card-0406`、`card-0407`、`card-0408`、`card-0409`、`card-0410`、`card-0411`、`card-0412`、`card-0413`、`card-0414`、`card-0415`、`card-0416`、`card-0417`、`card-0418`、`card-0419`、`card-0420`、`card-0421`、`card-0422`、`card-0423`、`card-0424`、`card-0425`、`card-0426`、`card-0427`、`card-0428`、`card-0429`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/08_Saint_Laurent_Fall_2026_Ready-to-Wear.canvas`
+- blob `8edb455869064d376cf78fb9f365962d2fef8782`；51节点/1边；类型 text:50,group:1；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group`、`card-0430`、`card-0431`、`card-0432`、`card-0433`、`card-0434`、`card-0435`、`card-0436`、`card-0437`、`card-0438`、`card-0439`、`card-0440`、`card-0441`、`card-0442`、`card-0443`、`card-0444`、`card-0445`、`card-0446`、`card-0447`、`card-0448`、`card-0449`、`card-0450`、`card-0451`、`card-0452`、`card-0453`、`card-0454`、`card-0455`、`card-0456`、`card-0457`、`card-0458`、`card-0459`、`card-0460`、`card-0461`、`card-0462`、`card-0463`、`card-0464`、`card-0465`、`card-0466`、`card-0467`、`card-0468`、`card-0469`、`card-0470`、`card-0471`、`card-0472`、`card-0473`、`card-0474`、`card-0475`、`card-0476`、`card-0477`、`card-0478`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/08_Saint_Laurent_Fall_2026_Ready-to-Wear.canvas`
+- blob `8edb455869064d376cf78fb9f365962d2fef8782`；51节点/1边；类型 text:50,group:1；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group`、`card-0430`、`card-0431`、`card-0432`、`card-0433`、`card-0434`、`card-0435`、`card-0436`、`card-0437`、`card-0438`、`card-0439`、`card-0440`、`card-0441`、`card-0442`、`card-0443`、`card-0444`、`card-0445`、`card-0446`、`card-0447`、`card-0448`、`card-0449`、`card-0450`、`card-0451`、`card-0452`、`card-0453`、`card-0454`、`card-0455`、`card-0456`、`card-0457`、`card-0458`、`card-0459`、`card-0460`、`card-0461`、`card-0462`、`card-0463`、`card-0464`、`card-0465`、`card-0466`、`card-0467`、`card-0468`、`card-0469`、`card-0470`、`card-0471`、`card-0472`、`card-0473`、`card-0474`、`card-0475`、`card-0476`、`card-0477`、`card-0478`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/02_服装/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/09_Balenciaga_Spring_2026_Ready-to-Wear.canvas`
+- blob `c9638e09a63c179790e88b47645f0b2b9955a138`；56节点/1边；类型 text:55,group:1；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group`、`card-0479`、`card-0480`、`card-0481`、`card-0482`、`card-0483`、`card-0484`、`card-0485`、`card-0486`、`card-0487`、`card-0488`、`card-0489`、`card-0490`、`card-0491`、`card-0492`、`card-0493`、`card-0494`、`card-0495`、`card-0496`、`card-0497`、`card-0498`、`card-0499`、`card-0500`、`card-0501`、`card-0502`、`card-0503`、`card-0504`、`card-0505`、`card-0506`、`card-0507`、`card-0508`、`card-0509`、`card-0510`、`card-0511`、`card-0512`、`card-0513`、`card-0514`、`card-0515`、`card-0516`、`card-0517`、`card-0518`、`card-0519`、`card-0520`、`card-0521`、`card-0522`、`card-0523`、`card-0524`、`card-0525`、`card-0526`、`card-0527`、`card-0528`、`card-0529`、`card-0530`、`card-0531`、`card-0532`。
+- 工单号候选：无（非归属裁决）。
+
+### `14-角色库/现代服装库/06_现代名牌服装真实图片URL库/generated_canvases/09_Balenciaga_Spring_2026_Ready-to-Wear.canvas`
+- blob `c9638e09a63c179790e88b47645f0b2b9955a138`；56节点/1边；类型 text:55,group:1；重复ID 0；悬空边 0。
+- V4 IDs：`title`、`group`、`card-0479`、`card-0480`、`card-0481`、`card-0482`、`card-0483`、`card-0484`、`card-0485`、`card-0486`、`card-0487`、`card-0488`、`card-0489`、`card-0490`、`card-0491`、`card-0492`、`card-0493`、`card-0494`、`card-0495`、`card-0496`、`card-0497`、`card-0498`、`card-0499`、`card-0500`、`card-0501`、`card-0502`、`card-0503`、`card-0504`、`card-0505`、`card-0506`、`card-0507`、`card-0508`、`card-0509`、`card-0510`、`card-0511`、`card-0512`、`card-0513`、`card-0514`、`card-0515`、`card-0516`、`card-0517`、`card-0518`、`card-0519`、`card-0520`、`card-0521`、`card-0522`、`card-0523`、`card-0524`、`card-0525`、`card-0526`、`card-0527`、`card-0528`、`card-0529`、`card-0530`、`card-0531`、`card-0532`。
+- 工单号候选：无（非归属裁决）。
+
+本批7/7唯一blob、14路径、414节点/7边；重复ID 0；悬空边 0。
+<!-- CANVAS-V4-BATCH-06A-27-END -->
