@@ -32,7 +32,7 @@ V为相对参考框架的有序尺度（ordinal scalar），V0是指定基准，
 - 示例验收：输入「291文字树」→实际查询674-291及有效回执，现场生成世界体量树的功能/对象结构，不返回旧会话导航。无访问权限时返回已确认的部分结构并标明缺口。
 
 ## 工单内部字母编号｜294统一路由（USER 2026-12-10）
-- 入口：[674-294](https://linear.app/674/issue/674-294) 内部专项 294-A / ALIAS-ROUTING-01。`issue-vision.mjs` 现通过 `parseIssueReference()` 解析 `4`、`674-4`、`4-QC`、`674-4-QC`、`148-RAF`、`342-L`；精确命中 `LINEAR_ISSUE_REGISTRY.json.internal_alias_registry.entries` 后返回母单与别名路径。CLI 示例：`node issue-vision.mjs 4-QC tree 3`。别名投影只定位真实母单，不伪造独立Linear子工单；别名未登记必须报 `UNKNOWN_ALIAS`，不可退化成母单成功。登记表是别名目录，不是实时状态源；状态仍读母单正文/有效回执。
+- 入口：[674-294](https://linear.app/674/issue/674-294) 内部专项 294-A / ALIAS-ROUTING-01。`issue-vision.mjs` 现通过 `parseIssueReference()` 解析 `4`、`674-4`、`4-QC`、`674-4-QC`、`148-RAF`、`148-RAFG`、`342-L`；精确命中 `LINEAR_ISSUE_REGISTRY.json.internal_alias_registry.entries` 后返回母单与别名路径。CLI 示例：`node issue-vision.mjs 4-QC tree 3`。别名投影只定位真实母单，不伪造独立Linear子工单；别名未登记必须报 `UNKNOWN_ALIAS`，不可退化成母单成功。登记表是别名目录，不是实时状态源；状态仍读母单正文/有效回执。
 - 用户说「编号」「编号化」「工单编号系统」「X全部编号」时，复用现行稳定别名，依据已确认父子目标补缺，写回原母单及294共享路由登记并读回；禁止只交聊天临时树、重复建原生工单、覆盖历史执行键、把轮次或时间当层级。别名冲突或来源不足先核实，不猜。
 - 跨框读取共享源，不假定当前聊天记忆等于全局状态。输出完整编号、名称、已知状态，默认可折叠目录，宿主不支持时等宽文字树。无源访问权限须标缺口，不宣称所有会话配置已生效。
 - 例：4-QC = 674-4 / Qwen4上下文与缓存，子号QCA/QCB/QCC；148-RAF = 674-148 / 日本图解书籍研究；342-L = 674-342 / Canvas排版。具体目标以实时登记为准。原生L/V、冻结75单注册审计、历史R/Q轮次和调度键不变。CLI及机器映射是否已上线，以294-A各轮回执为准。
