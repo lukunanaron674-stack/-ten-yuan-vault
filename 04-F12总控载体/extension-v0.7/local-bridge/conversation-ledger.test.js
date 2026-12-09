@@ -188,3 +188,69 @@ test('low-value conversations stay archived but leave the Linear routing queue',
   assert.match(markdown, /linear_status: "LOW_VALUE_ARCHIVE_ONLY"/);
   assert.match(markdown, /只是简单确认/);
 });
+
+test('new content after Linear linkage reopens sync without changing the primary issue', () => {
+  const archiveRoot = tempArchive();
+  upsertConversationSnapshot({
+    archiveRoot,
+    body: snapshot([{ id: 'u1', role: 'user', text: '原始问题', domIndex: 0 }])
+  });
+  linkConversationToLinear({
+    archiveRoot,
+    conversationId: ID,
+    issueId: '674-77',
+    issueUrl: 'https://linear.app/674/issue/674-77/conversation-ledger'
+  });
+
+  upsertConversationSnapshot({
+    archiveRoot,
+    body: snapshot([
+      { id: 'u1', role: 'user', text: '原始问题', domIndex: 0 },
+      { id: 'a1', role: 'assistant', text: '新增的有效结论', domIndex: 1 }
+    ], { capturedAt: '2026-12-10T00:00:30.000Z' })
+  });
+
+  const pending = listPendingLinear({ archiveRoot });
+  assert.equal(pending.length, 1);
+  assert.equal(pending[0].linearStatus, 'NEEDS_SYNC');
+  assert.equal(pending[0].linearIssueId, '674-77');
+  assert.throws(() => linkConversationToLinear({
+    archiveRoot,
+    conversationId: ID,
+    issueId: '674-78',
+    issueUrl: 'https://linear.app/674/issue/674-78'
+  }), /PRIMARY_ISSUE_CONFLICT/);
+
+  const resynced = linkConversationToLinear({
+    archiveRoot,
+    conversationId: ID,
+    issueId: '674-77',
+    issueUrl: 'https://linear.app/674/issue/674-77/conversation-ledger'
+  });
+  assert.equal(resynced.linearStatus, 'LINKED');
+  assert.equal(listPendingLinear({ archiveRoot }).length, 0);
+});
+
+test('new content after archive-only classification reopens triage', () => {
+  const archiveRoot = tempArchive();
+  upsertConversationSnapshot({
+    archiveRoot,
+    body: snapshot([{ id: 'u1', role: 'user', text: '简单确认', domIndex: 0 }])
+  });
+  classifyConversation({
+    archiveRoot,
+    conversationId: ID,
+    disposition: 'LOW_VALUE_ARCHIVE_ONLY',
+    reason: '没有新问题或成果'
+  });
+  upsertConversationSnapshot({
+    archiveRoot,
+    body: snapshot([
+      { id: 'u1', role: 'user', text: '简单确认', domIndex: 0 },
+      { id: 'a1', role: 'assistant', text: '新增的研究结论', domIndex: 1 }
+    ], { capturedAt: '2026-12-10T00:00:40.000Z' })
+  });
+  const pending = listPendingLinear({ archiveRoot });
+  assert.equal(pending.length, 1);
+  assert.equal(pending[0].linearStatus, 'PENDING_TRIAGE');
+});
