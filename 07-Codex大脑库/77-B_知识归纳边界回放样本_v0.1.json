@@ -1,0 +1,798 @@
+{
+  "fixture_only": true,
+  "schema_version": "77B/0.1",
+  "records": [
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "K-USER-001",
+      "record_type": "knowledge_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:01:00Z",
+      "updated_at": "2026-12-10T00:01:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "domain": "knowledge-boundary"
+      },
+      "provenance": {
+        "producer": "USER",
+        "source_refs": [
+          {
+            "source_type": "chat_turn",
+            "observed_at": "2026-12-10T00:01:00Z",
+            "locator": {
+              "conversation_id": "fixture-knowledge-conversation",
+              "message_id": "fixture-msg-1"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "knowledge_id": "K-USER-001",
+        "claim": "Synthetic fixture: do not silently promote model inference into a user-confirmed rule.",
+        "knowledge_kind": "CONSTRAINT",
+        "epistemic_status": "USER_CONFIRMED",
+        "applicability": "fixture-only",
+        "supporting_evidence_ids": [],
+        "contradicting_evidence_ids": [],
+        "supersedes": [],
+        "conflicts_with": []
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "K-VERIFIED-001",
+      "record_type": "knowledge_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:02:00Z",
+      "updated_at": "2026-12-10T00:02:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "domain": "knowledge-boundary"
+      },
+      "provenance": {
+        "producer": "ASSISTANT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T00:02:00Z",
+            "source_revision": "v2",
+            "locator": {
+              "repository": "example/fixture",
+              "path": "docs/knowledge.md",
+              "commit_sha": "2222222222222222222222222222222222222222"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "knowledge_id": "K-VERIFIED-001",
+        "claim": "Synthetic fixture: the primary source defines the documented field name.",
+        "knowledge_kind": "FACT",
+        "epistemic_status": "SOURCE_VERIFIED",
+        "applicability": "fixture-only",
+        "supporting_evidence_ids": [
+          "E-PRIMARY-001"
+        ],
+        "contradicting_evidence_ids": [],
+        "supersedes": [],
+        "conflicts_with": []
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "K-INFERENCE-001",
+      "record_type": "knowledge_record",
+      "status": "PENDING_REVIEW",
+      "created_at": "2026-12-10T00:03:00Z",
+      "updated_at": "2026-12-10T00:03:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "domain": "knowledge-boundary"
+      },
+      "provenance": {
+        "producer": "ASSISTANT",
+        "source_refs": [
+          {
+            "source_type": "chat_turn",
+            "observed_at": "2026-12-10T00:03:00Z",
+            "locator": {
+              "conversation_id": "fixture-knowledge-conversation",
+              "message_id": "fixture-msg-3"
+            }
+          }
+        ],
+        "derived_from_record_ids": [
+          "E-PRIMARY-001"
+        ]
+      },
+      "payload": {
+        "knowledge_id": "K-INFERENCE-001",
+        "claim": "Synthetic fixture: the observed failure may be caused by the missing validation step.",
+        "knowledge_kind": "LESSON",
+        "epistemic_status": "INFERENCE",
+        "applicability": "fixture-only",
+        "supporting_evidence_ids": [],
+        "contradicting_evidence_ids": [],
+        "supersedes": [],
+        "conflicts_with": []
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "K-HYPOTHESIS-001",
+      "record_type": "knowledge_record",
+      "status": "PENDING_REVIEW",
+      "created_at": "2026-12-10T00:04:00Z",
+      "updated_at": "2026-12-10T00:04:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "domain": "knowledge-boundary"
+      },
+      "provenance": {
+        "producer": "ASSISTANT",
+        "source_refs": [
+          {
+            "source_type": "chat_turn",
+            "observed_at": "2026-12-10T00:04:00Z",
+            "locator": {
+              "conversation_id": "fixture-knowledge-conversation",
+              "message_id": "fixture-msg-4"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "knowledge_id": "K-HYPOTHESIS-001",
+        "claim": "Synthetic fixture: adding a validation gate may reduce this failure mode.",
+        "knowledge_kind": "HYPOTHESIS",
+        "epistemic_status": "HYPOTHESIS",
+        "applicability": "fixture-only",
+        "supporting_evidence_ids": [],
+        "contradicting_evidence_ids": [],
+        "supersedes": [],
+        "conflicts_with": []
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "K-UNKNOWN-001",
+      "record_type": "knowledge_record",
+      "status": "PENDING_REVIEW",
+      "created_at": "2026-12-10T00:05:00Z",
+      "updated_at": "2026-12-10T00:05:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "domain": "knowledge-boundary"
+      },
+      "provenance": {
+        "producer": "ASSISTANT",
+        "source_refs": [
+          {
+            "source_type": "chat_turn",
+            "observed_at": "2026-12-10T00:05:00Z",
+            "locator": {
+              "conversation_id": "fixture-knowledge-conversation",
+              "message_id": "fixture-msg-5"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "knowledge_id": "K-UNKNOWN-001",
+        "claim": "Synthetic fixture: whether the local runtime is deployed is not yet known.",
+        "knowledge_kind": "OPEN_QUESTION",
+        "epistemic_status": "UNKNOWN",
+        "applicability": "fixture-only",
+        "supporting_evidence_ids": [],
+        "contradicting_evidence_ids": [],
+        "supersedes": [],
+        "conflicts_with": []
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "K-CONFLICT-A",
+      "record_type": "knowledge_record",
+      "status": "PENDING_REVIEW",
+      "created_at": "2026-12-10T00:06:00Z",
+      "updated_at": "2026-12-10T00:06:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "domain": "knowledge-boundary"
+      },
+      "provenance": {
+        "producer": "ASSISTANT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T00:06:00Z",
+            "source_revision": "v1",
+            "locator": {
+              "repository": "example/fixture",
+              "path": "docs/knowledge.md",
+              "commit_sha": "1111111111111111111111111111111111111111"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "knowledge_id": "K-CONFLICT-A",
+        "claim": "Synthetic fixture: the feature is enabled in configuration A.",
+        "knowledge_kind": "FACT",
+        "epistemic_status": "CONFLICTED",
+        "applicability": "fixture-only",
+        "supporting_evidence_ids": [
+          "E-CONFLICT-A"
+        ],
+        "contradicting_evidence_ids": [
+          "E-CONFLICT-B"
+        ],
+        "supersedes": [],
+        "conflicts_with": [
+          "K-CONFLICT-B"
+        ]
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "K-CONFLICT-B",
+      "record_type": "knowledge_record",
+      "status": "PENDING_REVIEW",
+      "created_at": "2026-12-10T00:07:00Z",
+      "updated_at": "2026-12-10T00:07:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "domain": "knowledge-boundary"
+      },
+      "provenance": {
+        "producer": "ASSISTANT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T00:07:00Z",
+            "source_revision": "v2",
+            "locator": {
+              "repository": "example/fixture",
+              "path": "docs/knowledge.md",
+              "commit_sha": "2222222222222222222222222222222222222222"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "knowledge_id": "K-CONFLICT-B",
+        "claim": "Synthetic fixture: the feature is disabled in the same configuration A.",
+        "knowledge_kind": "FACT",
+        "epistemic_status": "CONFLICTED",
+        "applicability": "fixture-only",
+        "supporting_evidence_ids": [
+          "E-CONFLICT-B"
+        ],
+        "contradicting_evidence_ids": [
+          "E-CONFLICT-A"
+        ],
+        "supersedes": [],
+        "conflicts_with": [
+          "K-CONFLICT-A"
+        ]
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "K-OLD-001",
+      "record_type": "knowledge_record",
+      "status": "SUPERSEDED",
+      "created_at": "2026-12-10T00:08:00Z",
+      "updated_at": "2026-12-10T00:08:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "domain": "knowledge-boundary"
+      },
+      "provenance": {
+        "producer": "ASSISTANT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T00:08:00Z",
+            "source_revision": "v1",
+            "locator": {
+              "repository": "example/fixture",
+              "path": "docs/knowledge.md",
+              "commit_sha": "1111111111111111111111111111111111111111"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "knowledge_id": "K-OLD-001",
+        "claim": "Synthetic fixture: the old version used field alpha.",
+        "knowledge_kind": "FACT",
+        "epistemic_status": "SUPERSEDED",
+        "applicability": "fixture-only",
+        "supporting_evidence_ids": [
+          "E-OLD-001"
+        ],
+        "contradicting_evidence_ids": [],
+        "supersedes": [],
+        "conflicts_with": []
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "K-NEW-001",
+      "record_type": "knowledge_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:09:00Z",
+      "updated_at": "2026-12-10T00:09:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "domain": "knowledge-boundary"
+      },
+      "provenance": {
+        "producer": "ASSISTANT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T00:09:00Z",
+            "source_revision": "v2",
+            "locator": {
+              "repository": "example/fixture",
+              "path": "docs/knowledge.md",
+              "commit_sha": "2222222222222222222222222222222222222222"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "knowledge_id": "K-NEW-001",
+        "claim": "Synthetic fixture: the current version uses field beta.",
+        "knowledge_kind": "FACT",
+        "epistemic_status": "SOURCE_VERIFIED",
+        "applicability": "fixture-only",
+        "supporting_evidence_ids": [
+          "E-NEW-001"
+        ],
+        "contradicting_evidence_ids": [],
+        "supersedes": [
+          "K-OLD-001"
+        ],
+        "conflicts_with": []
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "K-STALE-001",
+      "record_type": "knowledge_record",
+      "status": "STALE_PENDING_RECHECK",
+      "created_at": "2026-12-10T00:10:00Z",
+      "updated_at": "2026-12-10T00:10:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "domain": "knowledge-boundary"
+      },
+      "provenance": {
+        "producer": "ASSISTANT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T00:10:00Z",
+            "source_revision": "v1",
+            "locator": {
+              "repository": "example/fixture",
+              "path": "docs/knowledge.md",
+              "commit_sha": "1111111111111111111111111111111111111111"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "knowledge_id": "K-STALE-001",
+        "claim": "Synthetic fixture: a previously verified setting may have changed after the source revision moved.",
+        "knowledge_kind": "FACT",
+        "epistemic_status": "STALE_PENDING_RECHECK",
+        "applicability": "fixture-only",
+        "supporting_evidence_ids": [
+          "E-STALE-001"
+        ],
+        "contradicting_evidence_ids": [],
+        "supersedes": [],
+        "conflicts_with": []
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "E-PRIMARY-001",
+      "record_type": "evidence_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:02:00Z",
+      "updated_at": "2026-12-10T00:02:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "domain": "knowledge-boundary"
+      },
+      "provenance": {
+        "producer": "EXTERNAL_IMPORT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T00:02:00Z",
+            "source_revision": "v2",
+            "locator": {
+              "repository": "example/fixture",
+              "path": "docs/knowledge.md",
+              "commit_sha": "2222222222222222222222222222222222222222"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "evidence_id": "E-PRIMARY-001",
+        "evidence_kind": "DOCUMENTATION",
+        "verification_status": "CONTENT_READ",
+        "claim_targets": [
+          "K-VERIFIED-001"
+        ],
+        "supports": [
+          "K-VERIFIED-001"
+        ],
+        "contradicts": [],
+        "limitations": [
+          "Synthetic fixture only"
+        ],
+        "license_status": "UNKNOWN"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "E-CONFLICT-A",
+      "record_type": "evidence_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:06:00Z",
+      "updated_at": "2026-12-10T00:06:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "domain": "knowledge-boundary"
+      },
+      "provenance": {
+        "producer": "EXTERNAL_IMPORT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T00:06:00Z",
+            "source_revision": "v1",
+            "locator": {
+              "repository": "example/fixture",
+              "path": "docs/knowledge.md",
+              "commit_sha": "1111111111111111111111111111111111111111"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "evidence_id": "E-CONFLICT-A",
+        "evidence_kind": "CODE",
+        "verification_status": "CONTENT_READ",
+        "claim_targets": [
+          "K-CONFLICT-A",
+          "K-CONFLICT-B"
+        ],
+        "supports": [
+          "K-CONFLICT-A"
+        ],
+        "contradicts": [
+          "K-CONFLICT-B"
+        ],
+        "limitations": [
+          "Synthetic fixture only; isolated configuration"
+        ],
+        "license_status": "UNKNOWN"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "E-CONFLICT-B",
+      "record_type": "evidence_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:07:00Z",
+      "updated_at": "2026-12-10T00:07:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "domain": "knowledge-boundary"
+      },
+      "provenance": {
+        "producer": "EXTERNAL_IMPORT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T00:07:00Z",
+            "source_revision": "v2",
+            "locator": {
+              "repository": "example/fixture",
+              "path": "docs/knowledge.md",
+              "commit_sha": "2222222222222222222222222222222222222222"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "evidence_id": "E-CONFLICT-B",
+        "evidence_kind": "CODE",
+        "verification_status": "CONTENT_READ",
+        "claim_targets": [
+          "K-CONFLICT-A",
+          "K-CONFLICT-B"
+        ],
+        "supports": [
+          "K-CONFLICT-B"
+        ],
+        "contradicts": [
+          "K-CONFLICT-A"
+        ],
+        "limitations": [
+          "Synthetic fixture only; isolated configuration"
+        ],
+        "license_status": "UNKNOWN"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "E-OLD-001",
+      "record_type": "evidence_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:08:00Z",
+      "updated_at": "2026-12-10T00:08:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "domain": "knowledge-boundary"
+      },
+      "provenance": {
+        "producer": "EXTERNAL_IMPORT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T00:08:00Z",
+            "source_revision": "v1",
+            "locator": {
+              "repository": "example/fixture",
+              "path": "docs/knowledge.md",
+              "commit_sha": "1111111111111111111111111111111111111111"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "evidence_id": "E-OLD-001",
+        "evidence_kind": "DOCUMENTATION",
+        "verification_status": "CONTENT_READ",
+        "claim_targets": [
+          "K-OLD-001"
+        ],
+        "supports": [
+          "K-OLD-001"
+        ],
+        "contradicts": [],
+        "limitations": [
+          "Synthetic old revision"
+        ],
+        "license_status": "UNKNOWN"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "E-NEW-001",
+      "record_type": "evidence_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:09:00Z",
+      "updated_at": "2026-12-10T00:09:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "domain": "knowledge-boundary"
+      },
+      "provenance": {
+        "producer": "EXTERNAL_IMPORT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T00:09:00Z",
+            "source_revision": "v2",
+            "locator": {
+              "repository": "example/fixture",
+              "path": "docs/knowledge.md",
+              "commit_sha": "2222222222222222222222222222222222222222"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "evidence_id": "E-NEW-001",
+        "evidence_kind": "DOCUMENTATION",
+        "verification_status": "CONTENT_READ",
+        "claim_targets": [
+          "K-NEW-001"
+        ],
+        "supports": [
+          "K-NEW-001"
+        ],
+        "contradicts": [],
+        "limitations": [
+          "Synthetic current revision"
+        ],
+        "license_status": "UNKNOWN"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "E-STALE-001",
+      "record_type": "evidence_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:10:00Z",
+      "updated_at": "2026-12-10T00:10:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "domain": "knowledge-boundary"
+      },
+      "provenance": {
+        "producer": "EXTERNAL_IMPORT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T00:10:00Z",
+            "source_revision": "v1",
+            "locator": {
+              "repository": "example/fixture",
+              "path": "docs/knowledge.md",
+              "commit_sha": "1111111111111111111111111111111111111111"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "evidence_id": "E-STALE-001",
+        "evidence_kind": "DOCUMENTATION",
+        "verification_status": "CONTENT_READ",
+        "claim_targets": [
+          "K-STALE-001"
+        ],
+        "supports": [
+          "K-STALE-001"
+        ],
+        "contradicts": [],
+        "limitations": [
+          "Synthetic source revision later changed; recheck required"
+        ],
+        "license_status": "UNKNOWN"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "E-LOCATED-001",
+      "record_type": "evidence_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:11:00Z",
+      "updated_at": "2026-12-10T00:11:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "domain": "knowledge-boundary"
+      },
+      "provenance": {
+        "producer": "EXTERNAL_IMPORT",
+        "source_refs": [
+          {
+            "source_type": "web_page",
+            "observed_at": "2026-12-10T00:11:00Z",
+            "locator": {
+              "uri": "https://example.invalid/located-only"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "evidence_id": "E-LOCATED-001",
+        "evidence_kind": "SECONDARY_SOURCE",
+        "verification_status": "SOURCE_LOCATED",
+        "claim_targets": [],
+        "supports": [],
+        "contradicts": [],
+        "limitations": [
+          "Only source location found; content not read"
+        ],
+        "license_status": "UNKNOWN"
+      }
+    }
+  ],
+  "triage_cases": [
+    {
+      "case_id": "K01_USER_CONFIRMED_CONSTRAINT",
+      "input_summary": "User explicitly confirms a durable working constraint.",
+      "expected": "KEEP_USER_CONFIRMED",
+      "not_allowed": "Do not label it external SOURCE_VERIFIED."
+    },
+    {
+      "case_id": "K02_PRIMARY_SOURCE_READ",
+      "input_summary": "Primary source was opened and directly supports the claim.",
+      "expected": "KEEP_SOURCE_VERIFIED",
+      "not_allowed": "Do not infer beyond source scope."
+    },
+    {
+      "case_id": "K03_MODEL_INFERENCE",
+      "input_summary": "Model derives a likely explanation from observed evidence.",
+      "expected": "KEEP_INFERENCE_PENDING_REVIEW",
+      "not_allowed": "Do not upgrade to SOURCE_VERIFIED."
+    },
+    {
+      "case_id": "K04_TESTABLE_HYPOTHESIS",
+      "input_summary": "A proposal has a possible test and can be falsified.",
+      "expected": "KEEP_HYPOTHESIS",
+      "not_allowed": "Do not present as fact."
+    },
+    {
+      "case_id": "K05_UNKNOWN_RUNTIME_STATE",
+      "input_summary": "No local runtime receipt is available.",
+      "expected": "KEEP_UNKNOWN",
+      "not_allowed": "Do not guess deployed/not deployed."
+    },
+    {
+      "case_id": "K06_EXACT_DUPLICATE",
+      "input_summary": "Same claim, same scope, same version and same source is imported twice.",
+      "expected": "NO_NEW_KNOWLEDGE_ATTACH_SOURCE_TO_EXISTING",
+      "not_allowed": "Do not create a second knowledge_id."
+    },
+    {
+      "case_id": "K07_SAME_WORD_DIFFERENT_SCOPE",
+      "input_summary": "Same term appears in two different projects or software versions.",
+      "expected": "KEEP_SEPARATE",
+      "not_allowed": "Do not merge by wording."
+    },
+    {
+      "case_id": "K08_CONFLICTING_EVIDENCE",
+      "input_summary": "Two sources contradict the same claim under identical scope and time.",
+      "expected": "CONFLICTED_KEEP_BOTH",
+      "not_allowed": "Do not silently choose one."
+    },
+    {
+      "case_id": "K09_SOURCE_REVISION_CHANGED",
+      "input_summary": "A source revision changed after a fact was verified.",
+      "expected": "STALE_PENDING_RECHECK",
+      "not_allowed": "Do not auto-delete or mark false."
+    },
+    {
+      "case_id": "K10_EPHEMERAL_MENTION",
+      "input_summary": "A passing example does not change goal, next action, decision or reusable method.",
+      "expected": "RAW_ONLY_NO_KNOWLEDGE_RECORD",
+      "not_allowed": "Do not promote merely because it was mentioned."
+    }
+  ]
+}
