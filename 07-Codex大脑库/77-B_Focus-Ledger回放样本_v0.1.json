@@ -430,6 +430,144 @@
         "unresolved_items": [],
         "next_action": "Wait for next explicit focus"
       }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "FX-FOCUS-CONTINUE",
+      "record_type": "focus_event",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:02:30Z",
+      "updated_at": "2026-12-10T00:02:30Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "task_alias": "FIXTURE-TASK",
+        "conversation_id": "fixture-conversation-001"
+      },
+      "provenance": {
+        "producer": "USER",
+        "source_refs": [
+          {
+            "source_type": "chat_turn",
+            "observed_at": "2026-12-10T00:02:30Z",
+            "locator": {
+              "conversation_id": "fixture-conversation-001",
+              "message_id": "fixture-message-FX-FOCUS-CONTINUE"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "focus_id": "FOCUS-B",
+        "title": "Continue B with a changed next action",
+        "transition": "CONTINUE",
+        "actor": "USER_EXPLICIT",
+        "approval_state": "USER_CONFIRMED",
+        "changes_primary_focus": false,
+        "trigger": "Synthetic next-action update",
+        "rationale": "The goal is unchanged; only the next action is updated",
+        "previous_focus_ids": [
+          "FOCUS-B"
+        ],
+        "current_focus_id": "FOCUS-B",
+        "related_focus_ids": [],
+        "unresolved_items": [],
+        "next_action": "Complete the next B milestone"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "FX-FOCUS-RESUME-SIDE",
+      "record_type": "focus_event",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:04:30Z",
+      "updated_at": "2026-12-10T00:04:30Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "task_alias": "FIXTURE-TASK",
+        "conversation_id": "fixture-conversation-001"
+      },
+      "provenance": {
+        "producer": "USER",
+        "source_refs": [
+          {
+            "source_type": "chat_turn",
+            "observed_at": "2026-12-10T00:04:30Z",
+            "locator": {
+              "conversation_id": "fixture-conversation-001",
+              "message_id": "fixture-message-FX-FOCUS-RESUME-SIDE"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "focus_id": "FOCUS-D",
+        "title": "Resume D as a side branch",
+        "transition": "RESUME",
+        "actor": "USER_EXPLICIT",
+        "approval_state": "USER_CONFIRMED",
+        "changes_primary_focus": false,
+        "trigger": "Synthetic branch resume",
+        "rationale": "Resume D without taking primary status from B",
+        "previous_focus_ids": [
+          "FOCUS-D",
+          "FOCUS-B"
+        ],
+        "current_focus_id": "FOCUS-B",
+        "related_focus_ids": [
+          "FOCUS-B"
+        ],
+        "unresolved_items": [],
+        "next_action": "Continue D as side branch"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "FX-FOCUS-EXPAND",
+      "record_type": "focus_event",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:07:30Z",
+      "updated_at": "2026-12-10T00:07:30Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "task_alias": "FIXTURE-TASK",
+        "conversation_id": "fixture-conversation-001"
+      },
+      "provenance": {
+        "producer": "USER",
+        "source_refs": [
+          {
+            "source_type": "chat_turn",
+            "observed_at": "2026-12-10T00:07:30Z",
+            "locator": {
+              "conversation_id": "fixture-conversation-001",
+              "message_id": "fixture-message-FX-FOCUS-EXPAND"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "focus_id": "FOCUS-C",
+        "title": "Expand C scope",
+        "transition": "EXPAND",
+        "actor": "USER_EXPLICIT",
+        "approval_state": "USER_CONFIRMED",
+        "changes_primary_focus": false,
+        "trigger": "Synthetic scope expansion",
+        "rationale": "Expand the same focus scope without creating a new focus identity",
+        "previous_focus_ids": [
+          "FOCUS-C"
+        ],
+        "current_focus_id": "FOCUS-C",
+        "related_focus_ids": [],
+        "unresolved_items": [],
+        "next_action": "Validate the expanded scope"
+      }
     }
   ],
   "classification_cases": [
@@ -488,6 +626,20 @@
       "expected": "CLOSE_TO_NO_ACTIVE_FOCUS",
       "primary_before": "FOCUS-B",
       "primary_after": "NO_ACTIVE_FOCUS"
+    },
+    {
+      "case_id": "C09_RESUME_SIDE_BRANCH",
+      "input_summary": "Resume a paused branch without making it primary.",
+      "expected": "RESUME_WITHOUT_PRIMARY_CHANGE",
+      "primary_before": "FOCUS-B",
+      "primary_after": "FOCUS-B"
+    },
+    {
+      "case_id": "C10_EXPAND_SAME_FOCUS_ID",
+      "input_summary": "Expand the scope of the same goal without creating a new independent goal.",
+      "expected": "EXPAND_KEEP_FOCUS_ID",
+      "primary_before": "FOCUS-C",
+      "primary_after": "FOCUS-C"
     }
   ]
 }
