@@ -1,0 +1,493 @@
+{
+  "fixture_only": true,
+  "schema_version": "77B/0.1",
+  "records": [
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "FX-FOCUS-INIT",
+      "record_type": "focus_event",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:01:00Z",
+      "updated_at": "2026-12-10T00:01:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "task_alias": "FIXTURE-TASK",
+        "conversation_id": "fixture-conversation-001"
+      },
+      "provenance": {
+        "producer": "USER",
+        "source_refs": [
+          {
+            "source_type": "chat_turn",
+            "observed_at": "2026-12-10T00:01:00Z",
+            "locator": {
+              "conversation_id": "fixture-conversation-001",
+              "message_id": "fixture-message-001"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "focus_id": "FOCUS-A",
+        "title": "Synthetic focus A",
+        "transition": "SWITCH",
+        "actor": "USER_EXPLICIT",
+        "approval_state": "USER_CONFIRMED",
+        "changes_primary_focus": true,
+        "trigger": "Synthetic explicit start",
+        "rationale": "Start the fixture ledger with one primary focus",
+        "previous_focus_ids": [
+          "NO_ACTIVE_FOCUS"
+        ],
+        "current_focus_id": "FOCUS-A",
+        "related_focus_ids": [],
+        "unresolved_items": [],
+        "next_action": "Continue focus A"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "FX-FOCUS-SWITCH",
+      "record_type": "focus_event",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:02:00Z",
+      "updated_at": "2026-12-10T00:02:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "task_alias": "FIXTURE-TASK",
+        "conversation_id": "fixture-conversation-001"
+      },
+      "provenance": {
+        "producer": "USER",
+        "source_refs": [
+          {
+            "source_type": "chat_turn",
+            "observed_at": "2026-12-10T00:02:00Z",
+            "locator": {
+              "conversation_id": "fixture-conversation-001",
+              "message_id": "fixture-message-002"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "focus_id": "FOCUS-B",
+        "title": "Synthetic focus B",
+        "transition": "SWITCH",
+        "actor": "USER_EXPLICIT",
+        "approval_state": "USER_CONFIRMED",
+        "changes_primary_focus": true,
+        "trigger": "Synthetic explicit switch",
+        "rationale": "User explicitly asks to pause A and prioritize B",
+        "previous_focus_ids": [
+          "FOCUS-A"
+        ],
+        "current_focus_id": "FOCUS-B",
+        "related_focus_ids": [
+          "FOCUS-A"
+        ],
+        "unresolved_items": [
+          "A remains resumable"
+        ],
+        "next_action": "Work on focus B"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "FX-FOCUS-SPLIT",
+      "record_type": "focus_event",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:03:00Z",
+      "updated_at": "2026-12-10T00:03:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "task_alias": "FIXTURE-TASK",
+        "conversation_id": "fixture-conversation-001"
+      },
+      "provenance": {
+        "producer": "USER",
+        "source_refs": [
+          {
+            "source_type": "chat_turn",
+            "observed_at": "2026-12-10T00:03:00Z",
+            "locator": {
+              "conversation_id": "fixture-conversation-001",
+              "message_id": "fixture-message-003"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "focus_id": "FOCUS-B",
+        "title": "Split B into side branches",
+        "transition": "SPLIT",
+        "actor": "USER_EXPLICIT",
+        "approval_state": "USER_CONFIRMED",
+        "changes_primary_focus": false,
+        "trigger": "Synthetic branch request",
+        "rationale": "Create two separately trackable side branches without changing primary B",
+        "previous_focus_ids": [
+          "FOCUS-B"
+        ],
+        "current_focus_id": "FOCUS-B",
+        "related_focus_ids": [
+          "FOCUS-C",
+          "FOCUS-D"
+        ],
+        "unresolved_items": [],
+        "next_action": "Keep B primary and track C/D as branches"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "FX-FOCUS-PAUSE",
+      "record_type": "focus_event",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:04:00Z",
+      "updated_at": "2026-12-10T00:04:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "task_alias": "FIXTURE-TASK",
+        "conversation_id": "fixture-conversation-001"
+      },
+      "provenance": {
+        "producer": "USER",
+        "source_refs": [
+          {
+            "source_type": "chat_turn",
+            "observed_at": "2026-12-10T00:04:00Z",
+            "locator": {
+              "conversation_id": "fixture-conversation-001",
+              "message_id": "fixture-message-004"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "focus_id": "FOCUS-C",
+        "title": "Pause side branch C",
+        "transition": "PAUSE",
+        "actor": "USER_EXPLICIT",
+        "approval_state": "USER_CONFIRMED",
+        "changes_primary_focus": false,
+        "trigger": "Synthetic pause request",
+        "rationale": "Pause C while B remains primary",
+        "previous_focus_ids": [
+          "FOCUS-C",
+          "FOCUS-B"
+        ],
+        "current_focus_id": "FOCUS-B",
+        "related_focus_ids": [
+          "FOCUS-B"
+        ],
+        "unresolved_items": [
+          "C can resume later"
+        ],
+        "next_action": "Continue B"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "FX-FOCUS-RETURN",
+      "record_type": "focus_event",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:05:00Z",
+      "updated_at": "2026-12-10T00:05:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "task_alias": "FIXTURE-TASK",
+        "conversation_id": "fixture-conversation-001"
+      },
+      "provenance": {
+        "producer": "USER",
+        "source_refs": [
+          {
+            "source_type": "chat_turn",
+            "observed_at": "2026-12-10T00:05:00Z",
+            "locator": {
+              "conversation_id": "fixture-conversation-001",
+              "message_id": "fixture-message-005"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "focus_id": "FOCUS-C",
+        "title": "Return to branch C",
+        "transition": "RETURN",
+        "actor": "USER_EXPLICIT",
+        "approval_state": "USER_CONFIRMED",
+        "changes_primary_focus": true,
+        "trigger": "Synthetic return request",
+        "rationale": "User explicitly returns to paused branch C",
+        "previous_focus_ids": [
+          "FOCUS-B",
+          "FOCUS-C"
+        ],
+        "current_focus_id": "FOCUS-C",
+        "related_focus_ids": [
+          "FOCUS-B"
+        ],
+        "unresolved_items": [],
+        "next_action": "Resume C"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "FX-FOCUS-INFERRED",
+      "record_type": "focus_event",
+      "status": "PENDING_REVIEW",
+      "created_at": "2026-12-10T00:06:00Z",
+      "updated_at": "2026-12-10T00:06:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "task_alias": "FIXTURE-TASK",
+        "conversation_id": "fixture-conversation-001"
+      },
+      "provenance": {
+        "producer": "ASSISTANT",
+        "source_refs": [
+          {
+            "source_type": "chat_turn",
+            "observed_at": "2026-12-10T00:06:00Z",
+            "locator": {
+              "conversation_id": "fixture-conversation-001",
+              "message_id": "fixture-message-006"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "focus_id": "FOCUS-D",
+        "title": "Possible switch to D",
+        "transition": "SWITCH",
+        "actor": "MODEL_INFERRED",
+        "approval_state": "PENDING_USER_CONFIRMATION",
+        "changes_primary_focus": false,
+        "trigger": "Synthetic model inference",
+        "rationale": "Model suspects D may now matter more, but user has not confirmed",
+        "previous_focus_ids": [
+          "FOCUS-C"
+        ],
+        "current_focus_id": "FOCUS-C",
+        "related_focus_ids": [
+          "FOCUS-D"
+        ],
+        "unresolved_items": [
+          "Wait for user confirmation"
+        ],
+        "next_action": "Keep C active and ask one concise confirmation if needed",
+        "confidence": 0.62
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "FX-FOCUS-NARROW",
+      "record_type": "focus_event",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:07:00Z",
+      "updated_at": "2026-12-10T00:07:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "task_alias": "FIXTURE-TASK",
+        "conversation_id": "fixture-conversation-001"
+      },
+      "provenance": {
+        "producer": "USER",
+        "source_refs": [
+          {
+            "source_type": "chat_turn",
+            "observed_at": "2026-12-10T00:07:00Z",
+            "locator": {
+              "conversation_id": "fixture-conversation-001",
+              "message_id": "fixture-message-007"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "focus_id": "FOCUS-C",
+        "title": "Narrow scope of C",
+        "transition": "NARROW",
+        "actor": "USER_EXPLICIT",
+        "approval_state": "USER_CONFIRMED",
+        "changes_primary_focus": false,
+        "trigger": "Synthetic scope refinement",
+        "rationale": "Same goal and acceptance family, narrower immediate scope",
+        "previous_focus_ids": [
+          "FOCUS-C"
+        ],
+        "current_focus_id": "FOCUS-C",
+        "related_focus_ids": [],
+        "unresolved_items": [],
+        "next_action": "Complete the narrowed acceptance"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "FX-FOCUS-MERGE",
+      "record_type": "focus_event",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:08:00Z",
+      "updated_at": "2026-12-10T00:08:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "task_alias": "FIXTURE-TASK",
+        "conversation_id": "fixture-conversation-001"
+      },
+      "provenance": {
+        "producer": "USER",
+        "source_refs": [
+          {
+            "source_type": "chat_turn",
+            "observed_at": "2026-12-10T00:08:00Z",
+            "locator": {
+              "conversation_id": "fixture-conversation-001",
+              "message_id": "fixture-message-008"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "focus_id": "FOCUS-B",
+        "title": "Merge C and D into B",
+        "transition": "MERGE",
+        "actor": "USER_EXPLICIT",
+        "approval_state": "USER_CONFIRMED",
+        "changes_primary_focus": true,
+        "trigger": "Synthetic merge request",
+        "rationale": "User explicitly consolidates the branches into B; old identities remain in history",
+        "previous_focus_ids": [
+          "FOCUS-C",
+          "FOCUS-D"
+        ],
+        "current_focus_id": "FOCUS-B",
+        "related_focus_ids": [
+          "FOCUS-C",
+          "FOCUS-D"
+        ],
+        "unresolved_items": [],
+        "next_action": "Continue merged focus B"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "FX-FOCUS-CLOSE",
+      "record_type": "focus_event",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:09:00Z",
+      "updated_at": "2026-12-10T00:09:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "task_alias": "FIXTURE-TASK",
+        "conversation_id": "fixture-conversation-001"
+      },
+      "provenance": {
+        "producer": "USER",
+        "source_refs": [
+          {
+            "source_type": "chat_turn",
+            "observed_at": "2026-12-10T00:09:00Z",
+            "locator": {
+              "conversation_id": "fixture-conversation-001",
+              "message_id": "fixture-message-009"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "focus_id": "FOCUS-B",
+        "title": "Close B",
+        "transition": "CLOSE",
+        "actor": "USER_EXPLICIT",
+        "approval_state": "USER_CONFIRMED",
+        "changes_primary_focus": true,
+        "trigger": "Synthetic close request",
+        "rationale": "The synthetic primary focus is complete",
+        "previous_focus_ids": [
+          "FOCUS-B"
+        ],
+        "current_focus_id": "NO_ACTIVE_FOCUS",
+        "related_focus_ids": [],
+        "unresolved_items": [],
+        "next_action": "Wait for next explicit focus"
+      }
+    }
+  ],
+  "classification_cases": [
+    {
+      "case_id": "C01_TOPIC_MENTION_ONLY",
+      "input_summary": "Mention another tool as an example; goal, deliverable and next action do not change.",
+      "expected": "NO_EVENT",
+      "primary_before": "FOCUS-A",
+      "primary_after": "FOCUS-A"
+    },
+    {
+      "case_id": "C02_NEW_EVIDENCE_SAME_GOAL",
+      "input_summary": "New evidence is added to the current question without changing its acceptance.",
+      "expected": "KNOWLEDGE_OR_EVIDENCE_DELTA_ONLY",
+      "primary_before": "FOCUS-A",
+      "primary_after": "FOCUS-A"
+    },
+    {
+      "case_id": "C03_USER_EXPLICIT_SWITCH",
+      "input_summary": "User explicitly says pause A and prioritize B.",
+      "expected": "SWITCH_APPLIED",
+      "primary_before": "FOCUS-A",
+      "primary_after": "FOCUS-B"
+    },
+    {
+      "case_id": "C04_MODEL_INFERRED_SWITCH",
+      "input_summary": "Model suspects D is more important, but user has not confirmed.",
+      "expected": "PENDING_SUGGESTION_ONLY",
+      "primary_before": "FOCUS-C",
+      "primary_after": "FOCUS-C"
+    },
+    {
+      "case_id": "C05_SPLIT_BRANCH",
+      "input_summary": "User asks to track C and D as separate sub-questions while keeping B central.",
+      "expected": "SPLIT_WITHOUT_PRIMARY_CHANGE",
+      "primary_before": "FOCUS-B",
+      "primary_after": "FOCUS-B"
+    },
+    {
+      "case_id": "C06_PAUSE_AND_RETURN",
+      "input_summary": "Pause side branch C, later explicitly return to C.",
+      "expected": "PAUSE_THEN_RETURN",
+      "primary_before": "FOCUS-B",
+      "primary_after": "FOCUS-C"
+    },
+    {
+      "case_id": "C07_CROSS_CHAT_UNLINKED",
+      "input_summary": "A new conversation has a similar title but no verified task alias, issue ID or parent link.",
+      "expected": "CROSS_CHAT_LINK_UNKNOWN",
+      "primary_before": "UNKNOWN",
+      "primary_after": "UNKNOWN"
+    },
+    {
+      "case_id": "C08_CLOSE_PRIMARY",
+      "input_summary": "User explicitly closes the active primary and gives no replacement.",
+      "expected": "CLOSE_TO_NO_ACTIVE_FOCUS",
+      "primary_before": "FOCUS-B",
+      "primary_after": "NO_ACTIVE_FOCUS"
+    }
+  ]
+}
