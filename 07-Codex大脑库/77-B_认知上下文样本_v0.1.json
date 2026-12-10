@@ -1,0 +1,251 @@
+{
+  "fixture_only": true,
+  "schema_version": "77B/0.1",
+  "records": [
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "FIX-FOCUS-001",
+      "record_type": "focus_event",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:00:00Z",
+      "updated_at": "2026-12-10T00:00:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "domain": "context"
+      },
+      "provenance": {
+        "producer": "USER",
+        "source_refs": [
+          {
+            "source_type": "user_statement",
+            "observed_at": "2026-12-10T00:00:00Z",
+            "locator": {
+              "uri": "urn:fixture:chat:turn-001"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "focus_id": "FOCUS-001",
+        "title": "Test primary focus",
+        "transition": "SWITCH",
+        "actor": "USER_EXPLICIT",
+        "approval_state": "USER_CONFIRMED",
+        "changes_primary_focus": true,
+        "trigger": "Synthetic fixture only",
+        "rationale": "Positive contract fixture",
+        "previous_focus_ids": [
+          "FOCUS-000"
+        ],
+        "current_focus_id": "FOCUS-001",
+        "related_focus_ids": [],
+        "unresolved_items": [
+          "Synthetic unknown"
+        ],
+        "next_action": "Run fixture checks"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "FIX-KNOWLEDGE-001",
+      "record_type": "knowledge_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:00:00Z",
+      "updated_at": "2026-12-10T00:00:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "domain": "context"
+      },
+      "provenance": {
+        "producer": "ASSISTANT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T00:00:00Z",
+            "source_revision": "fixture",
+            "locator": {
+              "repository": "example/fixture",
+              "path": "README.md",
+              "commit_sha": "0000000000000000000000000000000000000000"
+            }
+          }
+        ],
+        "derived_from_record_ids": [
+          "FIX-EVIDENCE-001"
+        ]
+      },
+      "payload": {
+        "knowledge_id": "K-FIXTURE-001",
+        "claim": "Synthetic claim used only to test schema wiring.",
+        "knowledge_kind": "METHOD",
+        "epistemic_status": "SOURCE_VERIFIED",
+        "applicability": "fixture-only",
+        "supporting_evidence_ids": [
+          "E-FIXTURE-001"
+        ],
+        "contradicting_evidence_ids": [],
+        "supersedes": [],
+        "conflicts_with": []
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "FIX-EVIDENCE-001",
+      "record_type": "evidence_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:00:00Z",
+      "updated_at": "2026-12-10T00:00:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "domain": "context"
+      },
+      "provenance": {
+        "producer": "EXTERNAL_IMPORT",
+        "source_refs": [
+          {
+            "source_type": "github_commit",
+            "observed_at": "2026-12-10T00:00:00Z",
+            "source_revision": "fixture",
+            "locator": {
+              "repository": "example/fixture",
+              "commit_sha": "0000000000000000000000000000000000000000"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "evidence_id": "E-FIXTURE-001",
+        "evidence_kind": "CODE",
+        "verification_status": "CONTENT_READ",
+        "claim_targets": [
+          "K-FIXTURE-001"
+        ],
+        "supports": [
+          "K-FIXTURE-001"
+        ],
+        "contradicts": [],
+        "limitations": [
+          "Synthetic fixture only"
+        ],
+        "license_status": "UNKNOWN"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "FIX-TASK-001",
+      "record_type": "task_checkpoint",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:00:00Z",
+      "updated_at": "2026-12-10T00:00:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "task_alias": "FIXTURE-TASK"
+      },
+      "provenance": {
+        "producer": "SYSTEM",
+        "source_refs": [
+          {
+            "source_type": "linear_issue",
+            "observed_at": "2026-12-10T00:00:00Z",
+            "locator": {
+              "linear_issue_id": "FIXTURE-ISSUE",
+              "internal_alias": "FIXTURE-TASK"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "task_ref": {
+          "native_issue_id": "FIXTURE-ISSUE",
+          "internal_alias": "FIXTURE-TASK"
+        },
+        "goal": "Synthetic checkpoint fixture",
+        "scope_summary": "Fixture only",
+        "acceptance_criteria": [
+          "Record can be parsed",
+          "Source is traceable"
+        ],
+        "checkpoint_status": "IN_PROGRESS",
+        "milestones": [
+          {
+            "milestone_id": "M1",
+            "title": "Fixture milestone",
+            "status": "IN_PROGRESS",
+            "depends_on": []
+          }
+        ],
+        "dependencies": [],
+        "completed_artifacts": [],
+        "blockers": [],
+        "next_action": "Run contract lint",
+        "last_verified_at": "2026-12-10T00:00:00Z",
+        "owner_role": "CHAT_THINKING"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "FIX-BUNDLE-001",
+      "record_type": "context_bundle",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T00:00:00Z",
+      "updated_at": "2026-12-10T00:00:00Z",
+      "scope": {
+        "workspace_id": "fixture",
+        "project_id": "fixture-only",
+        "domain": "context"
+      },
+      "provenance": {
+        "producer": "ASSISTANT",
+        "source_refs": [
+          {
+            "source_type": "user_statement",
+            "observed_at": "2026-12-10T00:00:00Z",
+            "locator": {
+              "uri": "urn:fixture:query:001"
+            }
+          }
+        ],
+        "derived_from_record_ids": [
+          "FIX-KNOWLEDGE-001",
+          "FIX-EVIDENCE-001"
+        ]
+      },
+      "payload": {
+        "query": "Synthetic context assembly fixture",
+        "active_focus_id": "FOCUS-001",
+        "included_refs": [
+          "FIX-KNOWLEDGE-001",
+          "FIX-EVIDENCE-001"
+        ],
+        "excluded_refs": [
+          {
+            "record_id": "FIX-TASK-OLD",
+            "reason": "Out of scope in fixture"
+          }
+        ],
+        "token_budget": {
+          "max_tokens": 4000,
+          "estimated_tokens": 900,
+          "actual_tokens": null
+        },
+        "selection_log": [
+          {
+            "record_id": "FIX-KNOWLEDGE-001",
+            "tier": "CTX-2",
+            "selected": true,
+            "reason": "Directly relevant fixture record",
+            "estimated_tokens": 300
+          }
+        ],
+        "assembled_at": "2026-12-10T00:00:00Z"
+      }
+    }
+  ]
+}
