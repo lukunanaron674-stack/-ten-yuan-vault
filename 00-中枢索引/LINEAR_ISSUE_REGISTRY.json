@@ -7889,7 +7889,6 @@
     "status": "ALLOCATED_LOCAL_ACTIVE",
     "available": [
       "674-29",
-      "674-128",
       "674-130",
       "674-131",
       "674-132",
@@ -7913,7 +7912,7 @@
       "674-80",
       "674-212"
     ],
-    "available_count": 24,
+    "available_count": 23,
     "hold": {
       "674-55": "OPEN Q-SYS-001/001.2 still bind old number",
       "674-175": "driver package prepared; OOBE acceptance missing",
@@ -8114,6 +8113,16 @@
         ],
         "duplicateOf": null,
         "verified_at": "2026-12-03"
+      },
+      "674-128": {
+        "title": "无向量尺表｜全工单系统地基",
+        "status": "Backlog",
+        "execution_key": "SCALE-FOUNDATION-01",
+        "verified_at": "2026-12-10",
+        "duplicateOf": null,
+        "protection": "LIVE_ACTIVE_CONTRACT_NO_REALLOCATION",
+        "source": "https://linear.app/674/issue/674-128",
+        "note": "远端已启用；本次仅修正可复用池保护，不确认本机引用/运行验收。旧P-01仍归118，历史快照及legacy_routes保留。"
       }
     },
     "paper_archive": {
