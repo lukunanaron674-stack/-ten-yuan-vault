@@ -3,11 +3,11 @@ on:
   push:
     branches: [main]
     paths:
-      - "07-Codex大脑库/77-B_恢复与装配候选*.mjs"
+      - "07-Codex大脑库/77-B_*.mjs"
       - ".github/workflows/77-b-context-candidate-ci.yml"
   pull_request:
     paths:
-      - "07-Codex大脑库/77-B_恢复与装配候选*.mjs"
+      - "07-Codex大脑库/77-B_*.mjs"
       - ".github/workflows/77-b-context-candidate-ci.yml"
 permissions:
   contents: read
@@ -25,3 +25,6 @@ jobs:
           node --check 77-B_恢复与装配候选.mjs
           node --check 77-B_恢复与装配候选.test.mjs
           node 77-B_恢复与装配候选.test.mjs
+          node --check 77-B_归档接入候选.mjs
+          node 77-B_归档接入候选.test.mjs
+          node 77-B_R7_回执重建.test.mjs
