@@ -16,9 +16,9 @@
       "x": 1580,
       "y": 1470,
       "width": 1500,
-      "height": 2060,
+      "height": 3150,
       "color": "2",
-      "label": "04｜本机存储层级（R04）"
+      "label": "04｜本机存储层级 + C盘逻辑排版 R1"
     },
     {
       "id": "g-a",
@@ -233,7 +233,7 @@
     {
       "id": "cae0f83b15316c86",
       "type": "text",
-      "text": "## 01｜空间占用较大\n\n• ComfyUI · 299.6 GiB\n• 安装软件 · 238.9 GiB\n• Ollama · 220.0 GiB\n• 用户文件 · 178.0 GiB\n• 工作区 · 136.6 GiB",
+      "text": "## 01｜空间占用较大｜12/08逻辑快照（STALE）\n\n• ComfyUI · 299.59 GiB\n• 安装软件 · 238.94 GiB\n• Ollama · 220.00 GiB\n• 用户文件 · 178.05 GiB\n• 工作区 · 136.55 GiB\n\nrun14历史快照；不是当前Top20。\n逻辑分配量，不与物理目录相加。",
       "x": 1610,
       "y": 1960,
       "width": 250,
@@ -307,6 +307,26 @@
       "x": 1610,
       "y": 2465,
       "width": 1420,
+      "height": 1000,
+      "color": "3"
+    },
+    {
+      "id": "sv-c-drive-layout-left-20261210",
+      "type": "text",
+      "text": "# C盘排版 R1｜八区逻辑映射（1/2）\n\n**口径：** 这是逻辑分类，不搬物理路径；一个文件只计一次物理占用，可以有多个项目标签。物理目录大小与逻辑领域分配量不可相加。\n\n## 01｜系统底座\nWindows系统 84.68 GiB（逻辑，12/06）；Windows根目录31.75 GiB（物理，12/06）。根目录pagefile 36 GiB + hiberfil 25.5 GiB；System卷拒绝访问，Reserved未挂载。全部保护。\n\n## 02｜软件与运行环境\n安装软件239.76 GiB（逻辑）；Program Files (x86) 232.90 GiB（物理，Steam 225.43）；应用数据59.27 GiB。不同统计口径，不相加。软件运行依赖保护。\n\n## 03｜AI生产环境\nComfyUI 299.59 GiB、Ollama 220.00 GiB、H3 21.73 GiB（逻辑）；ComfyUI_portable 304.95 GiB（物理）。模型、节点、工作流、队列默认保护。\nB2精确复核：17个零引用候选30.82 GiB（待用户圈选）；9个复核8.12 GiB；H3硬编码模型0.055 GiB KEEP；8个预览VAE SKIP。未授权删除=0。\n\n## 04｜开发与代理\n工作区136.56 GiB、Codex 77.11 GiB、WorkBuddy 51.49 GiB（逻辑）；work 308.17 GiB（物理）。Hermes运行时归此区，实际大小UNKNOWN。Git仓库与活跃工作树保护。\n\n**来源：** 12/06独立os.walk物理统计 + SQLite逻辑聚合；属于历史快照，不是12/10实时目录排序。",
+      "x": 1610,
+      "y": 3500,
+      "width": 680,
+      "height": 1000,
+      "color": "3"
+    },
+    {
+      "id": "sv-c-drive-layout-right-20261210",
+      "type": "text",
+      "text": "# C盘排版 R1｜八区逻辑映射（2/2）\n\n## 05｜知识与项目正本\nLibTV 29.43 GiB、黎黎隆19.08 GiB、Obsidian18.28 GiB（逻辑）；十元、青山、Canvas及项目正本归此区。未给出独立大小的项目保持UNKNOWN。\n\n## 06｜个人资料与素材\n用户文件178.05 GiB（逻辑）；Users 573.84 GiB（物理）。两者口径不同，不相加。个人文档、图片、视频默认保护。\n\n## 07｜输入、下载、缓存与暂存\n下载内容39.21 GiB、回收站96.76 GiB、新机迁移15.40 GiB、AI共享9.94 GiB、R4暂存6.36 GiB（逻辑）；回收站97.29 GiB、新机迁移27.54 GiB（物理）。下载未完成项和回收站不自动处理。\n\n## 08｜索引、日志与证据\nStorage Vision SQLite、索引、健康报告、运行回执、日志、仓库注册表。大小UNKNOWN；本机私有索引不上传GitHub。\n\n## 99｜未知与待判定\n25个领域中，12/06快照只列出18个聚合领域；其余7个、权限受限卷、未跟随reparse、缺失路径继续UNKNOWN。不按名称或共同出现推断所有权。\n\n## 物理根目录样本｜12/06独立os.walk\nUsers573.84；work308.17；ComfyUI_portable304.95；Program Files (x86)232.90；回收站97.29；根文件61.50（pagefile36 + hiberfil25.5）；Windows31.75；下载28.97；新机迁移27.54 GiB。历史样本，不是当前Top20。\n\n## C盘健康｜12/10 04:55\n总量2047.179 GB；剩余460.763 GB = 429.119 GiB（22.507%），GREEN。每日任务LastTaskResult=0；周度样本跨度3.09天，增长WAIT_BASELINE。run14记录仍STALE；run13为complete_with_gaps；R10.1 PARTIAL。不得宣称当前目录Top20或完整7日增长。\n\n**治理规则：** 一个文件一个物理位置；跨项目引用作为逻辑标签；硬链接按文件身份去重；未知不补猜。本次只更新逻辑排版，不移动、不删除、不重命名。",
+      "x": 2350,
+      "y": 3500,
+      "width": 680,
       "height": 1000,
       "color": "3"
     }
@@ -442,6 +462,26 @@
       "toSide": "top",
       "color": "2",
       "label": "本机真实层级文字树 R4"
+    },
+    {
+      "id": "sv-c-drive-layout-edge-20261210",
+      "fromNode": "sv-hierarchy-text-tree-20261204",
+      "fromSide": "bottom",
+      "toNode": "sv-c-drive-layout-left-20261210",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "2",
+      "label": "C盘八区逻辑排版 R1"
+    },
+    {
+      "id": "sv-c-drive-layout-continue-edge-20261210",
+      "fromNode": "sv-c-drive-layout-left-20261210",
+      "fromSide": "right",
+      "toNode": "sv-c-drive-layout-right-20261210",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "2",
+      "label": "分栏续页"
     }
   ],
   "metadata": {
