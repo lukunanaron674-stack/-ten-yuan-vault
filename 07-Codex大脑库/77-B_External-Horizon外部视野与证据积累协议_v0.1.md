@@ -117,8 +117,8 @@ source_revision 未知时明确留空/UNKNOWN；不得把 main/latest 伪装成�
 - evidence_id、evidence_kind、verification_status；
 - source_type、canonical locator、observed_at、published_at（可得时）；
 - source_revision / commit SHA / DOI version；
-- claim_targets：该来源正在核验的命题；
-- supports / contradicts：它支持或反驳哪些 KnowledgeRecord；
+- claim_targets：用简短文字记录来源实际提出/描述的主张，必须限定为“README/文档声称……”而非模型替来源背书；
+- supports / contradicts：它支持或反驳哪些 KnowledgeRecord ID；尚未建立知识关系时保持空数组；
 - limitations：只读 README、未审代码、未本机运行、版本未知、样本不足等；
 - license_status：UNKNOWN / ALLOWED / RESTRICTED / NOT_APPLICABLE。
 
