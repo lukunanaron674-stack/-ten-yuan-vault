@@ -34,7 +34,9 @@
         "evidence_id": "E-EXT-OPENVIKING-README",
         "evidence_kind": "DOCUMENTATION",
         "verification_status": "CONTENT_READ",
-        "claim_targets": [],
+        "claim_targets": [
+          "README 声称 OpenViking 是面向 Agent 的上下文数据库/虚拟文件系统，组织 knowledge、memory 和 skills。"
+        ],
         "supports": [],
         "contradicts": [],
         "limitations": [
@@ -76,7 +78,9 @@
         "evidence_id": "E-EXT-OPENVIKING-SESSION",
         "evidence_kind": "DOCUMENTATION",
         "verification_status": "CONTENT_READ",
-        "claim_targets": [],
+        "claim_targets": [
+          "Session 文档说明 commit 会同步归档消息，并异步生成摘要、抽取长期记忆及写入 memory_diff.json。"
+        ],
         "supports": [],
         "contradicts": [],
         "limitations": [
@@ -118,7 +122,9 @@
         "evidence_id": "E-EXT-OPENVIKING-COMPILE",
         "evidence_kind": "DOCUMENTATION",
         "verification_status": "CONTENT_READ",
-        "claim_targets": [],
+        "claim_targets": [
+          "Compile 文档说明可用 Skill 将来源目录编排为 Wiki、知识图谱、日报或知识蒸馏结果，任务异步执行并返回 task_id。"
+        ],
         "supports": [],
         "contradicts": [],
         "limitations": [
@@ -160,7 +166,9 @@
         "evidence_id": "E-EXT-OPENVIKING-LICENSE",
         "evidence_kind": "PRIMARY_SOURCE",
         "verification_status": "CONTENT_READ",
-        "claim_targets": [],
+        "claim_targets": [
+          "LICENSE 文件文本标识 GNU Affero General Public License version 3 (AGPLv3)。"
+        ],
         "supports": [],
         "contradicts": [],
         "limitations": [
@@ -202,7 +210,9 @@
         "evidence_id": "E-EXT-COGNEE",
         "evidence_kind": "DOCUMENTATION",
         "verification_status": "CONTENT_READ",
-        "claim_targets": [],
+        "claim_targets": [
+          "README 声称 Cognee 可将文档、代码、对话转成可跨会话检索的自托管知识图谱/长期记忆。"
+        ],
         "supports": [],
         "contradicts": [],
         "limitations": [
@@ -244,7 +254,9 @@
         "evidence_id": "E-EXT-PAPERQA2",
         "evidence_kind": "DOCUMENTATION",
         "verification_status": "CONTENT_READ",
-        "claim_targets": [],
+        "claim_targets": [
+          "README 声称 PaperQA2 面向科学文献 RAG，提供文内引用、文档元数据、引用指标/撤稿检查和本地全文检索。"
+        ],
         "supports": [],
         "contradicts": [],
         "limitations": [
@@ -286,7 +298,9 @@
         "evidence_id": "E-EXT-GITINGEST",
         "evidence_kind": "DOCUMENTATION",
         "verification_status": "CONTENT_READ",
-        "claim_targets": [],
+        "claim_targets": [
+          "README 声称 Gitingest 可把 Git 仓库或子目录生成 prompt-friendly 文本 digest，并默认跳过 .gitignore 文件。"
+        ],
         "supports": [],
         "contradicts": [],
         "limitations": [
@@ -328,7 +342,9 @@
         "evidence_id": "E-EXT-REPOMIX",
         "evidence_kind": "DOCUMENTATION",
         "verification_status": "CONTENT_READ",
-        "claim_targets": [],
+        "claim_targets": [
+          "README 声称 Repomix 可将远端仓库固定到 branch/tag/commit；watch mode 仅支持本地目录，并提供 include/ignore、Token 统计与 Secretlint。"
+        ],
         "supports": [],
         "contradicts": [],
         "limitations": [
@@ -370,7 +386,9 @@
         "evidence_id": "E-EXT-LIGHTRAG",
         "evidence_kind": "DOCUMENTATION",
         "verification_status": "CONTENT_READ",
-        "claim_targets": [],
+        "claim_targets": [
+          "README 声称 LightRAG 支持增量更新、选择性删除、实体关系与 source chunk 关联，并提供引用追踪能力。"
+        ],
         "supports": [],
         "contradicts": [],
         "limitations": [
@@ -412,7 +430,9 @@
         "evidence_id": "E-EXT-GRAPHITI",
         "evidence_kind": "DOCUMENTATION",
         "verification_status": "CONTENT_READ",
-        "claim_targets": [],
+        "claim_targets": [
+          "README 声称 Graphiti 的时间上下文图记录事实有效时间窗口、来源 episode，并支持语义/关键词/图遍历检索。"
+        ],
         "supports": [],
         "contradicts": [],
         "limitations": [
@@ -454,7 +474,9 @@
         "evidence_id": "E-EXT-MNEMON",
         "evidence_kind": "DOCUMENTATION",
         "verification_status": "CONTENT_READ",
-        "claim_targets": [],
+        "claim_targets": [
+          "README 声称 Mnemon 提供运行时记忆、项目档案、记忆空间分层，并在每轮展示实际读写来源。"
+        ],
         "supports": [],
         "contradicts": [],
         "limitations": [
@@ -496,7 +518,9 @@
         "evidence_id": "E-EXT-CONTEXT-TREE",
         "evidence_kind": "DOCUMENTATION",
         "verification_status": "CONTENT_READ",
-        "claim_targets": [],
+        "claim_targets": [
+          "README 声称 Context Tree 使用精确 turn/end 检查点和有限跨会话召回；其新鲜度按年龄判断，Git/文件版本失效仍属后续工作。"
+        ],
         "supports": [],
         "contradicts": [],
         "limitations": [
