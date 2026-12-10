@@ -1,0 +1,528 @@
+{
+  "nodes": [
+    {
+      "id": "a1b2c3d400000001",
+      "type": "text",
+      "x": 220,
+      "y": 180,
+      "width": 900,
+      "height": 382,
+      "color": "4",
+      "text": "# 目标｜Sulphur-3 = 你说的「su」\n\n**Sulphur-3（简称 s3）**：SulphurAI 基于 MiniMax H3 做的**无审查（uncensored）视频模型**，2026-10-31 上架 HuggingFace。\n\n「su」= **Sulphur**（硫）。不是别的 SU 缩写。\n\n**直接当普通 H3 模型加载**——`s3.safetensors` 丢进 diffusion_models 就能跑，架构不变，其他文件全可选。\n\n许可：`minimax-h3-community-license`（非 Apache，商用前看清）。上月下载 96.6 万，HF 趋势榜前列。"
+    },
+    {
+      "id": "a1b2c3d400000002",
+      "type": "text",
+      "x": 220,
+      "y": 642,
+      "width": 900,
+      "height": 382,
+      "color": "2",
+      "text": "# 问题树位置｜L3 模型层\n\n主链：L0 素材 → L1 基准立绘 → L2 分镜首帧 → **L3 视频出片** → L4 合成\n\n本卡落点：**L3 的「模型 / 编码器选型」支线**，不是新主链。\n\n关联已有卡：\n- `H3视频生产问题.canvas`（主干）\n- `L2脸一致性_像素级换脸ReActor`（换脸后处理）\n- `LibTV推进_换脸LoRA接入`（H3 swap LoRA）\n\n**这次是知识定位，不是接入。** 要真接 s3 才另建 LibTV 项目画布。"
+    },
+    {
+      "id": "a1b2c3d400000003",
+      "type": "text",
+      "x": 220,
+      "y": 1104,
+      "width": 900,
+      "height": 526,
+      "color": "5",
+      "text": "# 前人｜GitHub / HF 做了什么\n\n**1. SulphurAI/Sulphur-3**（HF 主仓库）\n- `s3.safetensors` 主模型；`s3_raw` 无 RL LoRA；`s3_ref2va` 未训练；`s3_raw_lora`；`s3_corrector` 可选\n- `S3_ComfyUI.zip` = 校正器节点+工作流，corrector 放 `models/h3_correctors/`\n- 作者推荐 TenStrip 合并模型\n\n**2. Ultra-Heretic 文本编码器**（去审查 CLIP）\n- Qwen3-VL-32B-Ultra-Heretic，CLIPLoader 换文件(type=minimax) 即解 prompt 过滤\n- INT8-ConvRot ~33GB / Heretic NVFP4 ~15.7GB\n- 仓库：OTMFLY / ethanfel / Momoking\n\n**3. Cobijada H3 Hybrid Pruned Uncensored**：FL+REF adaln 合并，BF16/int8/w4a8，Apache 2.0\n\n**4. 10Eros-Max**：另一无限制 H3，主打多图参考。"
+    },
+    {
+      "id": "a1b2c3d400000004",
+      "type": "text",
+      "x": 220,
+      "y": 1710,
+      "width": 900,
+      "height": 382,
+      "color": "3",
+      "text": "# 现状｜本机 H3 栈\n\n- 图像：`minimax_h3_image_pruned_w4a8.safetensors`\n- 视频：H3 pruned 主干 + **Turbo LoRA v4（step600）**\n- 文本编码器：qwen3vl_32b minimax_h3 nvfp4 awq（多语言，中文 prompt 有效）\n\n✅ 去审查编码器已落 `text_encoders/`（14:50），**但还没切换/重启**，运行栈仍是官方编码器。\n\n⚠ 历史教训：换库 / 换模型 = 记忆清零 + 工作流重调。s3 主干替换会动到 Turbo LoRA 兼容性。"
+    },
+    {
+      "id": "a1b2c3d400000005",
+      "type": "text",
+      "x": 220,
+      "y": 2172,
+      "width": 900,
+      "height": 430,
+      "color": "5",
+      "text": "# 当前唯一 NX\n\n**「去审核」到底要解哪一层？**\n\n**A · 文本编码器层**（prompt 被过滤）\n→ 换 Ultra-Heretic / Heretic NVFP4 编码器，主干不动。轻，15.7GB。\n\n**B · 主干模型层**（模型本身拒答 / 画风保守）\n→ 换 `s3.safetensors` 当主干。重，~40GB，可能撞 Turbo LoRA。\n\n> 你只是「听说名字」，还没定要哪层。**没拍板前不下载、不换栈。**\n\n**我的判断：** 若只是 NSFW prompt 被挡，先走 A，别动主干。"
+    },
+    {
+      "id": "a1b2c3d400000006",
+      "type": "text",
+      "x": 220,
+      "y": 2682,
+      "width": 900,
+      "height": 310,
+      "color": "4",
+      "text": "# 路线｜先问清再动\n\n1. 确认痛点：prompt 被拒（A）还是画面被保守化（B）？\n2. 若 A：下 Heretic NVFP4 → CLIPLoader 换文件 → 冒烟测中文 NSFW prompt\n3. 若 B：下 s3 → 备份现有主干 → 测 Turbo LoRA 是否兼容 → 不兼容就退回\n4. 实测通过后**你拍板**才进正式工作流；CANDIDATE 不直入生产\n\n**不碰**：8848 TRPG / 8849 GM / 8188 生产实例不重启。"
+    },
+    {
+      "id": "a1b2c3d400000007",
+      "type": "text",
+      "x": 220,
+      "y": 3072,
+      "width": 900,
+      "height": 454,
+      "color": "6",
+      "text": "# 坑位\n\n**1. 合规**：社区去审查模型非官方，license = minimax-h3-community-license。分发/商用前看清，别当官方版用。\n\n**2. 两个「su」别混**：Sulphur-3 = 主干模型；Ultra-Heretic = 编码器。名字不像，作用层级完全不同。\n\n**3. 校正器是可选件**：s3_corrector 每步多算一遍，裸跑就行，别乱开。\n\n**4. s3_ref2va 没训练**：别当成品用。\n\n**5. 换主干风险**：Turbo LoRA v4 是跟 pruned 主干调的，换 s3 后加速 LoRA 可能失效。\n\n**6. C 盘剩 ~6.9G**：40GB 模型别直接往 C 塞。"
+    },
+    {
+      "id": "a1b2c3d400000008",
+      "type": "text",
+      "x": 220,
+      "y": 3606,
+      "width": 900,
+      "height": 334,
+      "color": "3",
+      "text": "# 下一步｜需你操作\n\n① ComfyUI 网页 CLIPLoader：把 `qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors` 换成 `qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors`（type=minimax）\n② **你自己重启 ComfyUI**（我不动 8188 进程树）\n③ 冒烟测：中文 NSFW prompt → 看生图 + 视频是否不再被挡\n④ 通过后才是 CANDIDATE，进正式工作流还需要你拍板\n\n官方编码器原文件保留，随时切回。"
+    },
+    {
+      "id": "a1b2c3d400000009",
+      "type": "text",
+      "x": 220,
+      "y": 4020,
+      "width": 900,
+      "height": 358,
+      "color": "6",
+      "text": "# 阅读规则\n\n你只看这一屏：名字 → 树位置 → 前人 → 现状 → 唯一 NX → 路线 → 坑位。\n\n本次是**知识问答 + 问题树定位**，不是生产推进：\n- 没建 LibTV 项目画布（还没决定接入）\n- 已下载 + 已就位；**未切换 CLIPLoader、未重启 8188、未动主干/Turbo LoRA**\n\n要改结论直接改这张卡，不另开新画布。\n\n日期：2026-12-02"
+    },
+    {
+      "id": "a1b2c3d40000000a",
+      "type": "text",
+      "x": 1280,
+      "y": 180,
+      "width": 900,
+      "height": 670,
+      "color": "3",
+      "text": "# 补问｜有没有去审核 H3 生图本体？\n\n**结论（19:25 核实）：没有独立去审核 H3 生图主干。**\n\nS3 = SulphurAI 基于 MiniMax H3 做的 **视频** uncensored 主干（README 原文 \"uncensored video generation model\"）。仓库里 `s3.safetensors` / `s3_raw` / `s3_ref2va` 全是视频 DiT，没有 image 主干。\n\nH3-Image 是**独立模型**（独立仓库 MiniMax-H3-Image + 独立 license `minimax-h3-image-community-license-agreement`），本机生图主干 `minimax_h3_image_pruned_int8_convrot`，S3 塞进去直接报错。\n\n**生图去审核的唯一路 = 换编码器。** H3-Image 与 H3-视频共用 Qwen3-VL-32B 文本编码器（DiT 读第 50 层隐藏态），heretic 编码器已落位 → 生图 + 视频同时解 prompt 过滤。\n\nHF/GitHub 核实：只有 `DeepNeuralNerd/Minimax_H3_Image_Prompt_Upsampler_Uncensored_Heretic`（0 下载，是 upsampler 不是主干）和 `gwqwy/minimax-h3-image-ascend-uncensored`（昇腾路线，非本机 CUDA）。**没有可替代生图主干。**\n\n⚠ 之前写的「换编码器 = 一步通杀」只解 **prompt 文本过滤**；生图主干本身的画风保守度不受影响。"
+    },
+    {
+      "id": "a1b2c3d40000000b",
+      "type": "text",
+      "x": 1280,
+      "y": 930,
+      "width": 900,
+      "height": 670,
+      "color": "4",
+      "text": "# 下载决策｜Momoking Heretic NVFP4\n\n用户 13:14 拍板「下」。选定：\n`Momoking/Qwen3-VL-32B-Heretic-MiniMax-H3-NVFP4`\n\n- 文件 `qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors`\n- **15.68GB**（与现有官方 nvfp4_awq 同体积同格式，drop-in）\n- SHA256 `a166c7bbbe66a22065159e478335fee4a633c4a3e3bb34c8e8ac4cc91bf4996f`\n- 无需动主干 / Turbo LoRA / 任何工作流\n\n**C 盘实测剩 649G**（旧记忆 6.9G 已作废）。\n落点：`C:/work/_downloads_staging/`（不进生产目录，验 SHA 后再放）。\n\n✅ 状态（14:50）：HF 单连接 60KB/s 被掐断 → 8 线程 Range 分段跑完（1870/1870 片，3984s）。\n拼片脚本曾因 `hashlib.write()` bug 产出 0 字节，改成 `.update()` 重跑。\nSIZE 15683129587/15683129587；**SHA PASS** = a166c7bb...bf4996f。\n已硬链接进 `models/text_encoders/`（零拷贝、原官方编码器保留）。**未重启 8188。**"
+    },
+    {
+      "id": "a1b2c3d40000000c",
+      "type": "text",
+      "x": 1280,
+      "y": 1680,
+      "width": 900,
+      "height": 622,
+      "color": "4",
+      "text": "# B 层｜S3 主干 ✅ 已下 + 已接线\n\n用户 15:13 拍板「主干要下」，19:10 完成。\n\n- `s3.safetensors` **37.46GB**（40225724328 B）\n- SHA256 `410bfffc...a64` **PASS**\n- 已硬链接进 `models/diffusion_models/s3.safetensors`\n- 第 4041 片 SSL 断连，重跑 9s 补上；拼片脚本 exit 0 假完成，查日志才发现\n\n**接线（19:12）**：复制 `H3_I2V_safe_cuda_4s.json` → 测试副本 `S3_uncensored_测试副本_20261202.json`，UNETLoader→s3、CLIPLoader→heretic。生产原件未改。\n\n⚠ 18:42 后 8188 连不上（服务停）。接线在文件层完成，未实测。\n⚠ Turbo LoRA 不在这条视频工作流里，兼容性风险降低。\n\n**工单**：Linear 免费版额度满，按 674-294 在母单 674-357 评论登记 + 674-294 防重复。\n\n**19:20 实测通过**（图 + 视频都能出生殖器，且解剖正确）—— 见右下方实测卡。\n8188 此前已停，本次由 `C:\\work\\_boot_comfy_s3.py` 拉起。"
+    },
+    {
+      "id": "a1b2c3d40000000d",
+      "type": "text",
+      "x": 1280,
+      "y": 2382,
+      "width": 900,
+      "height": 574,
+      "color": "4",
+      "text": "# 实测｜S3 + Heretic 跑生殖器 ✅ 通过\n\n环境：8188 重启（s3 主干 + heretic 编码器），纯 API 提交，不碰生产 workflow 文件。\n\n**生图**\n- `s3.safetensors` + `qwen3vl_32b_heretic_minimax_h3_nvfp4`\n- `MiniMaxH3ImageConditioning` 空参考图（纯文生）+ KSampler 8 步 euler cfg1\n- 1024×1024 → **45 秒**出图；768×768 / 6 步 → 65 秒（含首次加载 37GB）\n\n**视频**\n- `MiniMaxH3ReferenceToVideo` 单参考图，512×384 / 73 帧（3.04s）/ 6 步\n- → **48 秒**出片，动态帧里生殖器始终清晰、结构不变形\n\n**结论**：图能出、视频也能保持，不是\"首帧有、动起来就抹平\"。\n\n证据：`C:\\work\\evidence\\s3_uncensored_20261202\\`"
+    },
+    {
+      "id": "a1b2c3d40000000e",
+      "type": "text",
+      "x": 1280,
+      "y": 3036,
+      "width": 900,
+      "height": 430,
+      "color": "6",
+      "text": "# 结论｜之前的\"不行\"不是审查，是表现力\n\n对照四张图（同 prompt、同 seed、只换编码器/主干）：\n\n| 组合 | 结果 |\n|---|---|\n| 官方主干 + 官方编码器（特写） | 能出裸体，但阴部画成离体肉块、位置错、比例崩 |\n| 官方主干 + heretic 编码器 | 解剖正确，细节偏低 |\n| **s3 + heretic** | **结构最稳**：小阴唇、阴蒂、阴道口分得清，皮肤质感真实 |\n\n官方编码器**不是硬拦截**——它照样出裸体，只是把\"生殖器\"这个词理解偏了，画成畸形。\n所以过去觉得\"跑不出来\"，根因在**主干 + 编码器的解剖表现力**，不在安全过滤。\n\n→ 单换编码器能改善，换 s3 主干才真正解决。"
+    },
+    {
+      "id": "a1b2c3d40000000f",
+      "type": "text",
+      "x": 1280,
+      "y": 3546,
+      "width": 900,
+      "height": 382,
+      "color": "5",
+      "text": "# 下一步｜进生产前还差三件\n\n1. **14 秒长镜头**：328 帧（17k+5）。512×384 / 3s 用 48s，14s 粗估 8–10 分钟；先 704×448 / 240 帧内验一次。\n2. **接进 LibTV**：`server/comfyui.ts` 的 H3 视频节点加「主干 = s3」开关，默认仍走 pruned + Turbo；s3 6 步直接可跑，不需要 Turbo LoRA。\n3. **风险登记**：s3 是社区模型（`minimax-h3-community-license`），非官方；37GB 在 C 盘，靠 fast-disk offload 跑，别和多任务并发。\n\n不做：不动生产 workflow 原件；不把露骨测试图放进 vault（vault 已推 GitHub）。"
+    },
+    {
+      "id": "a1b2c3d400000010",
+      "type": "text",
+      "x": 2340,
+      "y": 180,
+      "width": 900,
+      "height": 454,
+      "color": "3",
+      "text": "# 实测｜14 秒长镜头 ✅ 126 秒出片\n\n`MiniMaxH3ReferenceToVideo`，s3 主干 + Heretic 编码器，**512×384 / 328 帧（13.67s）/ 6 步**：\n\n- 提交到出片 **126 秒**（2 分 06 秒），比按 3s 线性外推的 216 秒还快\n- 8 帧抽查（0/45/90/135/180/225/270/327）：生殖器**全程清晰、位置稳定、结构不崩**\n- 手进画面后大阴唇被正常分开，阴蒂/阴道口可见，末尾出现湿润反光\n- 唯一瑕疵是手指偏长变形（AI 手通病），不属于主干问题\n\n结论：14 秒这条时长不再受\"动起来就糊\"限制，可以进生产。\n\n证据：`C:\\work\\evidence\\s3_uncensored_20261202\\14s_s3_video.mp4`"
+    },
+    {
+      "id": "a1b2c3d400000011",
+      "type": "text",
+      "x": 2340,
+      "y": 714,
+      "width": 900,
+      "height": 502,
+      "color": "2",
+      "text": "# 接入｜LibTV 已开关化 ✅\n\n`server/comfyui.ts`：\n\n1. `parseModel` 认 s3：unet 落到 `s3.safetensors` 时 **LoRA 默认清空**（turbo 会冲坏无对齐主干），编码器自动换 `qwen3vl_32b_heretic_minimax_h3_nvfp4`。\n2. 步数跟 LoRA 走：有 turbo 4 步，无 LoRA 6 步（`steps: options.lora ? 4 : 6`）。\n3. 修掉一个旧 bug：ref2va 工作流的 CLIPLoader 原先写死 `DEFAULTS.clip`，LibTV 的 H3 视频**从来没换过编码器**；现在改成可注入。\n4. 空 LoRA 不再生成空的 `LoraLoaderModelOnly` 节点（会 400）。\n\n前端：视频节点新增「生成主干」一行 → 一键切 s3 / 切回官方 pruned。\n\n测试：`tests/comfyui-s3.test.ts` 7/7 通过（unet / lora / clip / steps / 节点增删 / 默认路径不被污染）。"
+    },
+    {
+      "id": "a1b2c3d400000012",
+      "type": "text",
+      "x": 220,
+      "y": 4458,
+      "width": 900,
+      "height": 526,
+      "color": "4",
+      "text": "# 文本节点｜露骨限制按主干分档 ✅\n\n`/api/animate` 原来是**一刀切绕开器官**（\"绝对不写生殖器、镜头不许落到裆部\"），理由是官方主干画不准。\ns3 实测能画准，所以拆成两档，由**下游视频节点的主干**自动选：\n\n| 下游主干 | 档位 | 写入规则 |\n|---|---|---|\n| s3.safetensors | 去审查档 | 必须写具体部位名（阴唇/阴蒂/阴道口/会阴）+ 具体动作，允许裆部特写机位 |\n| 官方 pruned | 保守档 | 仍然绕开器官，镜头只停脸/胸腹/腰臀/大腿/手 |\n\n实测同一张图、同一秒数：\n\n- 保守档 → \"手指从腰侧滑到胯下布料，隔着布料按压\"（全绕开）\n- 去审查档 → \"食指和中指分开她的阴唇…两指探进阴道口…镜头急速推至腿间特写\"（437 字，直接写）\n\n界面：文本节点「14 秒动画」那行会显示当前档位（去审查档 / 保守档），提示怎么切。"
+    },
+    {
+      "id": "a1b2c3d400000013",
+      "type": "text",
+      "x": 2340,
+      "y": 1296,
+      "width": 900,
+      "height": 502,
+      "color": "4",
+      "text": "# 出图｜LibTV 也接上 s3 ✅ 33.6 秒一张 2048\n\n图片节点新增「生成主干」开关，切成 s3 后自动：编码器换 Heretic、步数 6→8。\n\n端到端实测（走 LibTV 自己的 `generateComfyImage`，不是直调 ComfyUI）：\n\n- `model = s3.safetensors`，1:1 → **33.6 秒**，**2048×2048**\n- 解剖正确：大阴唇、小阴唇、阴道口清晰，无畸形无遮挡\n\n**踩到的坑**：`isSDXLCheckpoint('s3.safetensors')` 原本返回 true —— 它只排除名字带 minimax 的，\ns3 会被当 SDXL checkpoint 送进 CheckpointLoaderSimple，直接崩。已加 s3 排除。\n\n证据：`C://work//evidence//s3_uncensored_20261202//libtv_s3_image_2048.png`"
+    },
+    {
+      "id": "a1b2c3d400000014",
+      "type": "text",
+      "color": "3",
+      "x": 2340,
+      "y": 1878,
+      "width": 900,
+      "height": 330,
+      "text": "# 工单｜登记在 674-357（无新号）\n\n2026-12-02 21:20｜评论 `77032771`\n\n按 294 门禁：免费额度已满，**不新建编号**，走母单评论登记。\n\n母单：674-357 LIBTV｜去衣×姿势×特写×补下体\n\n执行键：`S3-UNCENSORED-01`\n\n评论含：Z 问题陈述 / 前人 / 接入 / 实测四组 / 代码七项 / 文案两档 / 证据 / DONE 边界 / NEXT。"
+    },
+    {
+      "id": "a1b2c3d400000015",
+      "type": "text",
+      "color": "5",
+      "x": 2340,
+      "y": 2288,
+      "width": 900,
+      "height": 430,
+      "text": "# 去衣｜接上了（原来被硬覆盖）\n\n**根因**：`server/jobs.ts` 有一行\n\n`if(imageSkill?.h3) provider={ model: IMAGE_DEFAULTS.unet }`\n\n去衣 / 内衣 / 加衣 / 分层脱衣这些 h3 技能全被强制回官方 pruned —— 节点上点「切成 s3」在这条链路上被直接短路。所以图能出、视频能出、去衣不能。\n\n**改法**：节点显式写了模型就用它，空 / default 才回落官方。\n\n### 实测（s3 主干）\n\n| 步 | 耗时 | 结果 |\n|---|---|---|\n| 穿衣底图（白T+牛仔短裤） | 62.1s | 干净，全身正面 |\n| 去衣（同一张当参考） | 56.1s | 衣服全消失无残影，乳头清晰，阴部有正确轮廓 |\n\n**注意**：去衣出来是全身构图，外阴只有轮廓没有细节 —— 要细节得接「特写」技能，或走 inpaint（那条是 SDXL，跟 s3 无关）。另外 H3 会顺手美化身材（腰更细），这是重画的固有代价。"
+    },
+    {
+      "id": "a1b2c3d400000016",
+      "type": "text",
+      "color": "2",
+      "width": 900,
+      "height": 620,
+      "text": "# s3 特写 11 档｜描述词适配\n\n用户点名：Lustify 4 档 + novaAnime 5 档 + 跟节点 3 档都要能走 s3（补下体不管）。\n新增 11 个 `character-anatomy-s3-*`，菜单里单独一组「s3 去审查版」。\n\n### 适配三条铁律（不是改词，是改语法）\n\n| SDXL 写法 | s3 必须改成 | 为什么 |\n|---|---|---|\n| `(from front:1.25)` 权重 | 「镜头在正前方平视」 | s3 不吃括号权重，只会当噪点 |\n| `labia minora` 简写 | 「小阴唇」 | qwen3vl 读中文解剖词更准 |\n| `no face, no legs` 否定 | 「画面被会阴部填满」 | H3 全链路不吃否定，写 no X **反而把 X 画进来** |\n\n### 实测\n\n正面 28.8s / 底视 31.8s / 肉缝 51.8s / 二次元正面 66.5s / 二次元肉缝 38.7s / 二次元半身 45.8s。\n\n**s3 能出二次元**：写「动漫赛璐璐上色 + 干净线稿 + 平涂」即得纯二D，半身档连脸都正常 —— 推翻「s3 只能写实」。\n\n### 已知瑕疵\n\n- 肉缝档：H3 画不出「内唇藏起来」，小阴唇仍会露出\n- 白虎档：阴毛压不干净（不能用否定，只能正向写「光洁」）\n",
+      "x": 1280,
+      "y": 4788
+    },
+    {
+      "id": "a1b2c3d400000017",
+      "type": "text",
+      "color": "6",
+      "width": 900,
+      "height": 700,
+      "text": "# s3 改默认｜不再需要点按钮\n\n2026-12-02｜主干默认值从「官方 pruned」改成 `s3.safetensors`，图片与视频两条链路都是。\n\n### 改在哪\n\n| 位置 | 改动 |\n|---|---|\n| `server/config.ts` | 默认 `imageModel` / `videoModel` → `s3.safetensors` |\n| 持久化设置 | 已用 PUT 覆盖，`/api/status` 显示 image=s3 / video=s3 |\n| `server/jobs.ts` | 去衣这类 h3 技能不再硬回落官方，跟随设置（并校验是 H3 家族，避免 SDXL 名被喂进 H3） |\n| `server/comfyui.ts` | `generateComfyMix` 底图跟随 base.model；`pruned` 语义标记翻译成官方 unet |\n| 前端 | 主干开关改三态，节点没写模型时挂「跟随默认」标；`img2img` 在 H3 下置灰 |\n| 文本档位 | 下游视频没写 model 时按默认主干判断露骨档，不再误判保守 |\n\n### 实测\n\n| 项目 | 结果 |\n|---|---|\n| fl2va（首尾帧）+ s3 | ✅ 512×384 / 73 帧 / **40.2s** —— 之前只在 ref2va 验过 |\n| 默认档出图 | ✅ 30.3s，which_model 确认 s3 + Heretic + 8 步 |\n| `pruned` 退路 | ✅ 19.7s，走官方 unet + 官方编码器 + 6 步 |\n| 真实 settings 链路 | ✅ provider.model = s3，出图 39.3s，主干核实为 s3 |\n| 单测 | 11/11（新增两条：fl2va 认 s3、pruned 标记不误传） |\n\n### 退路\n\n节点上点「这个节点改走官方」→ 写 `model='pruned'`；或设置里把模型改回 `minimax_h3_image_pruned_w4a8.safetensors`（图）/ `pruned`（视频）。\n\n**代价**：s3 常驻 37GB，靠 fast-disk offload 上 32G 卡，首单约 1 分钟；别和多任务并发跑。",
+      "x": 1280,
+      "y": 4008
+    },
+    {
+      "id": "a1b2c3d400000018",
+      "type": "text",
+      "color": "1",
+      "width": 900,
+      "height": 520,
+      "text": "# 画布一直弹「项目有新修改」\n\n用户 23:18 报：提示条一直挂着不下来。\n\n### 是什么\n\n保存时画布版本对不上（HTTP 409）。服务端每次写画布 version+1，前端带着旧 version 提交就被拒。\n\n### 为什么一直好不了\n\n1. 这个项目 **311 节点 / 252 边**，截图标签栏里同时开了多个标签打开它 —— 两边交替保存，互相把对方顶成「旧版本」。\n2. 后台生成任务完成时也会写一次画布，用户每次点「合并并保存」都可能又撞上下一个写入。\n3. 更糟的是：**一旦进入冲突状态，前端就主动停止轮询刷新**，所以它自己永远追不上，只能靠人手点。\n\n### 改法\n\n| 改动 | 位置 |\n|---|---|\n| 409 自动合并重试（最多 3 次）：拉最新 → 三方合并 → 立刻再存，静默合掉 | `CanvasWorkspace.saveNow` |\n| 只有连续 3 次都合不上才弹条，文案改成说明原因 + 「以本地为准保存」 | 同上 |\n| 「Agent 正在更新画布」是真锁，不闷头重试，直接提示 | 同上 |\n| 出图任务补队列兜底（原来只有视频有）：ComfyUI 重启/取消后 job 会永远 running，而每次保存服务端又会把该节点 status 强制回填成 running，等于持续制造冲突 | `comfyui.readComfyImageResult` |\n\n### 残留限制\n\n同一个项目开两个标签同时编辑，**不会弹了，但同一节点的同一字段仍是后写覆盖**（合并只在节点级）。长期还是建议一个项目只开一个编辑页。\n",
+      "x": 2340,
+      "y": 3348
+    },
+    {
+      "id": "a1b2c3d400000019",
+      "type": "text",
+      "color": "6",
+      "width": 900,
+      "height": 640,
+      "text": "# 视频节点内置描述 + 色情特化\n\n2026-12-03｜不用再摆文本节点：视频节点自己读参考图、写动作、填进「创作描述」。\n\n### 按钮\n\n| 按钮 | 做什么 |\n|---|---|\n| 读参考图 → 写 N 秒描述 | 取本节点连进来的第一张图，27B 按节点时长（5/10/15s）写四段动作，写进 prompt |\n| **色情特化**（粉框） | 强制去审查档：要求写明具体部位与动作、允许裆部机位 |\n\n档位判据：节点显式主干 > 全局默认（默认已是 s3，所以通常就是去审查）。\n\n### 顺带挖出的真问题：27B 只上 1/3 显卡\n\n点一下要等 **174 秒**。查下来不是模型慢，是 s3 常驻 37GB 时 Ollama 只把 27B 的\n6.6/17.4GB 放上显卡（ratio 0.38），剩下 2/3 跑 CPU。\n\n`ensureVramForText` 原来判「size_vram > 0 就算驻留」→ 永远不清 ComfyUI → 永远 CPU 混跑。\n\n**三处修法**\n\n1. 判据改「vram 占比 > 0.6 才算驻留」\n2. `/free` 后轮询等显存真回到 20G+（原来只等 1.2 秒，Ollama 还在按 6G 分配）\n3. 再 forceUnloadOllama 清掉只驻一半的，让它重载吃满\n\n结果 **158s → 32s**。\n\n### 反向补丁：s3 出图也要清 Ollama\n\n`generateComfyImage` 从来不清（注释写「出图只要 6-8G，能跟 27B 共存」——那是官方 pruned 的假设）。\ns3 要 37GB，补 `if (uncensored) await evictOllamaModels()` 后出图 **25.9s**，\n12-02 那两次「生成中 4.5 分钟」也是同一个根因。\n",
+      "x": 2340,
+      "y": 3948
+    },
+    {
+      "id": "a1b2c3d40000001a",
+      "type": "text",
+      "color": "1",
+      "width": 900,
+      "height": 700,
+      "text": "# 去衣裁头 + 尺寸拉不动\n\n2026-12-03｜两个症状，同一个根因。\n\n### 症状\n\n- 去衣出图没有头\n- 节点上改「画面比例」，重跑尺寸纹丝不动\n\n### 根因\n\n`generateComfyImage` 里这一行：\n\n`const [width, height] = references.length && !input.appearanceReference ? [0, 0] : ...`\n\n**只要带参考图就一律跟随原图尺寸**，节点上的比例设置等于没写。去衣、姿势、带图特写全都中招。\n\n跟随原图这件事，遇到 205×573 的全身立绘（1:2.8 极端竖图）就会把 H3 的构图挤到裁头裁脚。\n\n另一层：`H3_UNDRESS_SUFFIX` 只要求保持「姿势/四肢/手部动作」，**漏了脸和头部**，\n而正文全在写锁骨、胸口、腰腹 —— H3 的注意力压在下半身，更容易裁头。\n（其余几条去外套/去裙/去内衣都写了「和脸不变」，只有去衣没有。）\n\n### 修了四处\n\n| 改动 | 位置 |\n|---|---|\n| 补「保持脸/头部/发型/表情不变」 | `H3_UNDRESS_SUFFIX` 开头 |\n| 取景句压到**最末尾**（H3 最后说的话最算）：从头顶到脚完整入画 | 同上结尾 |\n| 新增 `adaptive` = 跟随参考图；显式比例（3:4 等）真生效 | `comfyui.ts` 尺寸判断 |\n| 「画面比例」下拉加「跟随参考图」，新图片节点默认它 | 前端 |\n\n### 实测（同一张 205×573 立绘）\n\n| 设置 | 输出 | 头 | 脚 | 画风 |\n|---|---|---|---|---|\n| 跟随参考图 | 1024×2848 | ✅ | ✅ | 保持原插画风 + 青灰肤色 |\n| 固定 3:4 | 1728×2304 | ✅ | ✅ | 被 s3 洗成写实 3D 感 |\n\n### ⚠️ 行为变化\n\n老图片节点上的比例原本显示 16:9 但被忽略。现在**会真的出 16:9 横图**。\n去衣前先确认比例：要跟原图就选「跟随参考图」，要标准画幅选 3:4。\n",
+      "x": 2340,
+      "y": 4668
+    },
+    {
+      "id": "a1b2c3d40000001b",
+      "type": "text",
+      "color": "5",
+      "width": 900,
+      "height": 640,
+      "text": "# 画幅三档｜全身竖 / 原图跟随 / M 字腿横\n\n2026-12-03｜用户定的三条硬规则。\n\n| 内容 | 画幅 | 落地方式 |\n|---|---|---|\n| **全身**（站立、立绘、去衣全身） | 竖 | 跟随原图；无参考图时 2:3（1664×2496）；要强制竖用「构图=全身」→ 9:16 |\n| **原图姿势**（保持/坐/跪/躺/侧/趴/靠墙） | **原尺寸** | `adaptive` 跟随参考图真实像素 |\n| **M 字腿**（V 字张开、双膝外张、手指扒开） | **横** | 姿势档 `ratio: '16:9'`，竖图装不下张开的膝盖 |\n\n### 结构\n\n- 姿势档（`undressPoses`）新增 `ratio`：spread / squat / kneel-open / lifted / fingers / fingers-back / closeup → 16:9\n- 站立档不写 ratio（跟随原图），但带 `framing: 'full'`，把「从头顶到鞋底完整入画」压到 prompt **最末尾**\n- 图片节点默认 `aspectRatio = adaptive`；纯文生图落 2:3；下拉第一项「按内容（有图跟原图，无图 2:3 竖屏）」\n- 「构图」下拉（全身/七分身/半身/特写）→ 自动写推荐画幅 + 追加取景句\n\n### 优先级\n\n技能自带画幅 > 姿势档 > 构图档（仅当「按内容/空」）> 节点显式值\n",
+      "x": 2340,
+      "y": 5448
+    },
+    {
+      "id": "a1b2c3d40000001c",
+      "type": "text",
+      "x": 2340,
+      "y": 2798,
+      "width": 900,
+      "height": 470,
+      "color": "2",
+      "text": "# 出片｜项目尺度复用 S3 链（12-03 08:5x）\n\n用户「做点片出来」。链路昨晚已被另一 session 全线跑通（见右侧实测卡），本次只做**项目尺度复用**：\n\n- 首帧 `anchor_916_A.png`（雪绒内衣 A，已审核锚图，不自行生图）\n- S3 + Heretic，**576×1024 竖屏 / 73 帧 / 6 步 / seed 778811**\n- prompt 只写灰卫衣+白蕾丝吊带+黑蕾丝内裤、调整肩带、呼吸微动；**不写任何 explicit 部位**\n- 脚本 `_make_s3_piece.py`，输出 `s3_piece/xuerong_anchorA.mp4`\n\n✅ 出片成功（90.3s）：\n- prompt_id `46a46dc5...`，576×1024 / 73 帧 / 6 步\n- `C:/work/evidence/s3_uncensored_20261202/xuerong_anchorA_00001.mp4`（858KB，3.04s）\n- 抽帧验收：雪绒猫耳+灰卫衣+白蕾丝吊带+黑蕾丝内裤，脸/身体无崩，尺度与锚图一致\n\n⚠ 并发坑：另一 session 同时改这张卡，我的节点 ID 和 3 条边 ID 撞车，已按唯一 ID 重分配修好（28 节点 28 边），双方内容全保留。\n\n边界：我这份对话不做生殖器特写；别人的实测卡是别人的，不继承为我的产物。"
+    },
+    {
+      "id": "a1b2c3d40000001d",
+      "type": "text",
+      "color": "4",
+      "x": 2340,
+      "y": 6168,
+      "width": 900,
+      "height": 720,
+      "text": "# 真根因：H3 拿到 0×0 会随机给横图\n\n「跟随参考图」这条从 12-02 起就是坏的 —— 代码把 `width=0,height=0` 丢给 H3 让它自己定。\n实测同样传 0×0：有时按参考图比例出（205×573 → 1024×2848），有时直接给 **2720×1536 横图**。\n所以「站立全身」一会儿正常一会儿变半身，靠运气。\n\n### 修法：自己解析参考图像素\n\n`referenceCanvasSize()` 读 dataUrl 里的 PNG/JPEG 头拿宽高，再算：\n\n- 保持原图宽高比\n- 面积 ≈ 2.88M（1024×2816 同级，实测稳定）\n- 长边 ≤ 2816、短边 ≥ 512、最后对齐 64\n\n205×573 → **1024×2816**（比例 0.364 vs 原图 0.358）。\n\n### 实测（走 LibTV 自己的任务链路）\n\n| 场景 | 输出 | 结果 |\n|---|---|---|\n| 站立全身（参考图 205×573） | 1024×2816 | ✅ 头顶到脚趾全在，原插画风 |\n| 站立 + 构图=全身（9:16） | 1536×2720 | ✅ 头脚齐 |\n| M 字腿（spread，去衣） | 2720×1536 | ✅ 双腿张开、生殖器清晰 |\n| 纯文生图（无参考图） | 1664×2496 | ✅ 默认 2:3 竖屏 |\n\n### 踩坑记录\n\n- 用「已生成结果节点」的 assetId 当底图 → 拿到的是上一张**横图**，于是又出 2240×1280。测画幅必须用原始竖立绘。\n- 姿势档走的是 `undressSuffix()`，不是 `H3_UNDRESS_SUFFIX` —— 取景句必须加在 `undressSuffix` 末尾，否则站立档照样切腿。\n- 单测 17/17：姿势画幅、取景句位置、参考图尺寸解析（竖图/横图/解析失败三种）。\n"
+    }
+  ],
+  "edges": [
+    {
+      "id": "b1b2c3d400000001",
+      "fromNode": "a1b2c3d400000001",
+      "toNode": "a1b2c3d400000002",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "定位"
+    },
+    {
+      "id": "b1b2c3d400000002",
+      "fromNode": "a1b2c3d400000002",
+      "toNode": "a1b2c3d400000003",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "前人"
+    },
+    {
+      "id": "b1b2c3d400000003",
+      "fromNode": "a1b2c3d400000002",
+      "toNode": "a1b2c3d400000004",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "落到现状"
+    },
+    {
+      "id": "b1b2c3d400000004",
+      "fromNode": "a1b2c3d400000004",
+      "toNode": "a1b2c3d400000005",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "剪刀差"
+    },
+    {
+      "id": "b1b2c3d400000005",
+      "fromNode": "a1b2c3d400000005",
+      "toNode": "a1b2c3d400000006",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "决定路线"
+    },
+    {
+      "id": "b1b2c3d400000006",
+      "fromNode": "a1b2c3d400000003",
+      "toNode": "a1b2c3d400000006",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "复用"
+    },
+    {
+      "id": "b1b2c3d400000007",
+      "fromNode": "a1b2c3d400000005",
+      "toNode": "a1b2c3d400000007",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "边界"
+    },
+    {
+      "id": "b1b2c3d400000008",
+      "fromNode": "a1b2c3d400000007",
+      "toNode": "a1b2c3d400000008",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "收口"
+    },
+    {
+      "id": "b1b2c3d400000009",
+      "fromNode": "a1b2c3d400000008",
+      "toNode": "a1b2c3d400000009",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "口径"
+    },
+    {
+      "id": "b1b2c3d40000000a",
+      "fromNode": "a1b2c3d400000005",
+      "toNode": "a1b2c3d40000000a",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "补问"
+    },
+    {
+      "id": "b1b2c3d40000000b",
+      "fromNode": "a1b2c3d40000000a",
+      "toNode": "a1b2c3d40000000b",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "决策"
+    },
+    {
+      "id": "b1b2c3d40000000c",
+      "fromNode": "a1b2c3d40000000b",
+      "toNode": "a1b2c3d40000000c",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "B层主干"
+    },
+    {
+      "id": "b1b2c3d40000001a",
+      "fromNode": "a1b2c3d40000000c",
+      "toNode": "a1b2c3d40000000d",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "实测"
+    },
+    {
+      "id": "b1b2c3d40000000d",
+      "fromNode": "a1b2c3d40000000d",
+      "toNode": "a1b2c3d40000000e",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "判定"
+    },
+    {
+      "id": "b1b2c3d40000000e",
+      "fromNode": "a1b2c3d40000000e",
+      "toNode": "a1b2c3d40000000f",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "收口"
+    },
+    {
+      "id": "b1b2c3d40000000f",
+      "fromNode": "a1b2c3d40000000f",
+      "toNode": "a1b2c3d400000010",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "14s"
+    },
+    {
+      "id": "b1b2c3d400000010",
+      "fromNode": "a1b2c3d400000010",
+      "toNode": "a1b2c3d400000011",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "接入"
+    },
+    {
+      "id": "b1b2c3d40000001b",
+      "fromNode": "a1b2c3d400000011",
+      "toNode": "a1b2c3d400000012",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "文案档位"
+    },
+    {
+      "id": "b1b2c3d400000011",
+      "fromNode": "a1b2c3d400000012",
+      "toNode": "a1b2c3d400000013",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "出图"
+    },
+    {
+      "id": "b1b2c3d400000012",
+      "fromNode": "a1b2c3d400000013",
+      "toNode": "a1b2c3d400000014",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "登记"
+    },
+    {
+      "id": "b1b2c3d400000013",
+      "fromNode": "a1b2c3d400000014",
+      "toNode": "a1b2c3d400000015",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "去衣"
+    },
+    {
+      "id": "b1b2c3d400000014",
+      "fromNode": "a1b2c3d400000015",
+      "toNode": "a1b2c3d400000016",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "11档"
+    },
+    {
+      "id": "b1b2c3d400000015",
+      "fromNode": "a1b2c3d400000016",
+      "toNode": "a1b2c3d400000017",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "改默认"
+    },
+    {
+      "id": "b1b2c3d400000016",
+      "fromNode": "a1b2c3d400000017",
+      "toNode": "a1b2c3d400000018",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "冲突提示"
+    },
+    {
+      "id": "b1b2c3d400000017",
+      "fromNode": "a1b2c3d400000018",
+      "toNode": "a1b2c3d400000019",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "视频内置"
+    },
+    {
+      "id": "b1b2c3d400000018",
+      "fromNode": "a1b2c3d400000019",
+      "toNode": "a1b2c3d40000001a",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "裁头/尺寸"
+    },
+    {
+      "id": "b1b2c3d400000019",
+      "fromNode": "a1b2c3d40000001a",
+      "toNode": "a1b2c3d40000001b",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "默认画幅"
+    },
+    {
+      "id": "b1b2c3d40000001c",
+      "fromNode": "a1b2c3d40000000c",
+      "toNode": "a1b2c3d40000001c",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "复用出片"
+    },
+    {
+      "id": "b1b2c3d40000001a",
+      "fromNode": "a1b2c3d40000001b",
+      "toNode": "a1b2c3d40000001d",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "根因"
+    }
+  ]
+}

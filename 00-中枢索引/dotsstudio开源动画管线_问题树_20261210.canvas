@@ -1,0 +1,200 @@
+{
+  "nodes": [
+    {
+      "id": "3f8a1c2d4e5b6071",
+      "type": "text",
+      "x": 60,
+      "y": 60,
+      "width": 580,
+      "height": 64,
+      "text": "# 目标：把 dotsstudio 开源动画管线接上 H3/LibTV 动画线",
+      "color": "1"
+    },
+    {
+      "id": "7b2e9d4f1a8c3560",
+      "type": "text",
+      "x": 60,
+      "y": 150,
+      "width": 580,
+      "height": 390,
+      "text": "公众号文章（7.GAME 转 Higgsfield 团队）：《Passport Rush》9人4周、戛纳向，Blender 预演 + AI 混合流程，分镜/预演/全套资产公开。\n\n** GitHub 前人**：[edotheDev/ai-animation-workflow-by-dotsstudio](https://github.com/edotheDev/ai-animation-workflow-by-dotsstudio)（0 star，2026-09-12 更新，MIT 文本）——把整套流程拆成 **8 阶段门禁式 Agent Skills**：\n\n`0 STORY → 1 VOICE → 2 TIMING → 3 STYLE LOCK → 4 CAST → 5 STILLS → 6 CLIPS → 7 ASSEMBLE → 8 QC`\n\n7 个 skill + orchestrator + 37 条教训（docs/LESSONS）+ 36 帧完整实例（Ep01 Red Bull，123.4s）。\n\n**判定标准**：产出「8 阶段 × LibTV/H3 现状」映射表，标明哪些阶段本地现成、哪些缺、哪些只能借思想。",
+      "color": "1"
+    },
+    {
+      "id": "9c4f1e2b7d0a5683",
+      "type": "text",
+      "x": 700,
+      "y": 60,
+      "width": 580,
+      "height": 64,
+      "text": "# 进度",
+      "color": "2"
+    },
+    {
+      "id": "20ed1e9da7eb445e",
+      "type": "text",
+      "x": 700,
+      "y": 150,
+      "width": 580,
+      "height": 390,
+      "text": "- [x] 定位问题树：新主题，无现成节点；最近亲缘 = [[疍家风云AI长片方法论_问题状态树_20261210]]（同为 AI 动画方法论）\n- [x] GitHub 前人检索：dotsstudio 仓库 README 全文读透（8 阶段门禁管线 + 10 条核心规则）\n- [x] **重要更新**：疍家风云树坑位写「GitHub 前人空白，只有 2-star 级 skill」→ 现在被 dotsstudio 补上（虽 0 star 但内容完整）\n- [x] clone 仓库到 C:/work/ai-animation-workflow，7 个 SKILL.md 全读（共 943 行）\n- [x] 「8 阶段 × LibTV L0-L4」映射表落盘：00-中枢索引/dotsstudio管线×LibTV映射表_20261210.md\n- [ ] **待 74 拍板**：A 移植成 WorkBuddy skill / B 只留参考\n- [ ] 拍板后定稿 AutoDirector 首帧锚改造方案（与疍家风云树 NX-1 合并）",
+      "color": "2"
+    },
+    {
+      "id": "547b24f9dde845ec",
+      "type": "text",
+      "x": 1340,
+      "y": 60,
+      "width": 580,
+      "height": 64,
+      "text": "# 当前唯一 NX",
+      "color": "3"
+    },
+    {
+      "id": "c8461fbd413a461f",
+      "type": "text",
+      "x": 1340,
+      "y": 150,
+      "width": 580,
+      "height": 390,
+      "text": "**NX-1 已完成**（clone + 7 skill 全读 + 映射表落盘）。\n\n**NX-2：待 74 拍板 A/B**\n- A 移植：7 个 SKILL.md 拷进 `~/.workbuddy/skills/`（纯 Markdown，WorkBuddy 直接可读；删目录即回滚）\n- B 只留参考：仓库在 `C:/work/ai-animation-workflow`，映射表已落盘，不动 skills\n\n拍板后下一步（两案相同）：把 camera block C2 + contact sheet 整批评 + 首帧锚写进 AutoDirector 改造方案，与疍家风云树 NX-1 合并定稿。\n\n**验收**：映射表已落盘 = NX-1 验收通过；A 案验收 = skills 目录可被加载；B 案验收 = 无。",
+      "color": "3"
+    },
+    {
+      "id": "4d3e18303846482c",
+      "type": "text",
+      "x": 60,
+      "y": 540,
+      "width": 580,
+      "height": 64,
+      "text": "# 诊断证据链",
+      "color": "5"
+    },
+    {
+      "id": "fc1175303d4a41d3",
+      "type": "text",
+      "x": 60,
+      "y": 630,
+      "width": 580,
+      "height": 410,
+      "text": "- dotsstudio 核心论点：**AI 动画看着一样不是渲染问题，是「没人替模型做决定」**。所有规则都来自真实翻车帧，多数带数字。\n- 10 条关键规则：①voice 先行且实测时长 ②cast 先于静帧 ③风格靠参考图 carries，文字描述画风反而打架 ④每镜自己做镜头决定 ⑤每个 prompt 写城市名 ⑥negative 不点名风格 ⑦静帧当一整张 contact sheet 评 ⑧每个角色要有完整动作 ⑨单镜不超 5s ⑨一轮一图、不主动出视频\n- **命中 AutoDirector 死穴**：4 镜各自独立 t2i 重掷 = 无锚。dotsstudio 的解法 = CAST（剪影法+硬特征）+ STYLE LOCK（冻结配方）+ keyframes contact sheet 批量评。\n- 与疍家风云树互证：曹汉「三维定构图，AI 在确定边界内生成」≈ dotsstudio「decision made in advance, gate between stages」。两树结论同向：**一致性靠事先决策+锚，不靠抽卡**。",
+      "color": "5"
+    },
+    {
+      "id": "5e25ed93c23d4ddb",
+      "type": "text",
+      "x": 700,
+      "y": 540,
+      "width": 580,
+      "height": 64,
+      "text": "# 路线",
+      "color": "4"
+    },
+    {
+      "id": "5e25ed93c23d4dd0",
+      "type": "text",
+      "x": 700,
+      "y": 630,
+      "width": 580,
+      "height": 410,
+      "text": "1. clone → `C:/work/ai-animation-workflow`\n2. 读 orchestrator + LESSONS（37 条）+ prompt-dna\n3. 映射表：8 阶段 × LibTV L0-L4（L0 前置素材 / L1 基准立绘 / L2 分镜首帧 / L3 视频出片 / L4 成片合成）\n4. 判定移植 vs 参考：skill 是纯 SKILL.md，WorkBuddy 可直接读格式\n5. 把「首帧锚 + contact sheet 批量评」写进 AutoDirector 改造方案（与疍家风云树 NX-1 合并推进）\n\n**回滚**：只 clone 不动生产库，零风险。",
+      "color": "4"
+    },
+    {
+      "id": "cbbe4d024f1c4a30",
+      "type": "text",
+      "x": 1340,
+      "y": 540,
+      "width": 580,
+      "height": 64,
+      "text": "# 坑位",
+      "color": "1"
+    },
+    {
+      "id": "79c6e9a822c84fa1",
+      "type": "text",
+      "x": 1340,
+      "y": 630,
+      "width": 580,
+      "height": 410,
+      "text": "⛔ **别按 star 数判断**：0 star 但内容完整（README 级文档 + 36 帧实例）；新仓库≠水货，但也别当成熟框架，先读 LESSONS 再信。\n⛔ **工具链不可直接复用**：他们走 Higgsfield nano_banana_pro + Seedance 2.0 + ElevenLabs（海外付费），本地 H3 线只能借方法论，不能照搬工具。\n⛔ **「voice 先行」与 H3 线相反**：H3 是图先行无旁白，别硬套顺序，借「实测/锚」思想即可。\n⛔ 36 帧实例是 Red Bull 编辑片，素材别混进黎黎隆世界观资产。\n⛔ 疍家风云树结论仍成立：一致性靠手搓，别指望一键成片。\n⛔ Linear 免费版工单封顶，新工单先查余额再建。",
+      "color": "1"
+    },
+    {
+      "id": "de39368a17f94b34",
+      "type": "text",
+      "x": 60,
+      "y": 1020,
+      "width": 580,
+      "height": 64,
+      "text": "# 阅读规则 / 出处",
+      "color": "6"
+    },
+    {
+      "id": "a1b2c3d4e5f60718",
+      "type": "text",
+      "x": 60,
+      "y": 1110,
+      "width": 580,
+      "height": 410,
+      "text": "- 从左到右：目标 → 进度 → 唯一 NX → 诊断证据 → 路线 → 坑位 → 规则。只看 NX 就知道下一步。\n- **NX 只有一个**，动了先改这里\n- 数字必带出处，不凭印象\n\n## 出处\n- 公众号 7.GAME《别盲目抽卡了！9人4周造出全网爆款AI动画…》（Higgsfield《Passport Rush》）\n- GitHub [edotheDev/ai-animation-workflow-by-dotsstudio](https://github.com/edotheDev/ai-animation-workflow-by-dotsstudio)\n- dotsstudio.io/blog/ai-animation-without-slop/\n\n## 关联树\n- [[疍家风云AI长片方法论_问题状态树_20261210]]（同题材方法论，其「前人空白」坑位由本树补上）\n- [[H3视频生产问题.canvas]] L2/L3 分支",
+      "color": "6"
+    }
+  ],
+  "edges": [
+    {
+      "id": "1a2b3c4d5e6f7081",
+      "fromNode": "3f8a1c2d4e5b6071",
+      "fromSide": "bottom",
+      "toNode": "7b2e9d4f1a8c3560",
+      "toSide": "top"
+    },
+    {
+      "id": "2b3c4d5e6f708192",
+      "fromNode": "9c4f1e2b7d0a5683",
+      "fromSide": "bottom",
+      "toNode": "20ed1e9da7eb445e",
+      "toSide": "top"
+    },
+    {
+      "id": "3c4d5e6f70819203",
+      "fromNode": "547b24f9dde845ec",
+      "fromSide": "bottom",
+      "toNode": "c8461fbd413a461f",
+      "toSide": "top"
+    },
+    {
+      "id": "4d5e6f7081920314",
+      "fromNode": "4d3e18303846482c",
+      "fromSide": "bottom",
+      "toNode": "fc1175303d4a41d3",
+      "toSide": "top"
+    },
+    {
+      "id": "5e6f708192031425",
+      "fromNode": "5e25ed93c23d4ddb",
+      "fromSide": "bottom",
+      "toNode": "5e25ed93c23d4dd0",
+      "toSide": "top"
+    },
+    {
+      "id": "6f70819203142536",
+      "fromNode": "cbbe4d024f1c4a30",
+      "fromSide": "bottom",
+      "toNode": "79c6e9a822c84fa1",
+      "toSide": "top"
+    },
+    {
+      "id": "7081920314253647",
+      "fromNode": "de39368a17f94b34",
+      "fromSide": "bottom",
+      "toNode": "a1b2c3d4e5f60718",
+      "toSide": "top"
+    }
+  ],
+  "viewport": {
+    "x": 0,
+    "y": 0,
+    "zoom": 0.65
+  }
+}

@@ -1,0 +1,606 @@
+{
+  "nodes": [
+    {
+      "id": "aaaaaaaaaaaaaaa1",
+      "type": "group",
+      "x": -1070,
+      "y": -35,
+      "width": 1020,
+      "height": 820,
+      "color": "4",
+      "label": "A｜青山 · 武侠：地点先于事件"
+    },
+    {
+      "id": "aaaaaaaaaaaaaaa2",
+      "type": "group",
+      "x": 90,
+      "y": -35,
+      "width": 1020,
+      "height": 820,
+      "color": "5",
+      "label": "B｜《梦猫连结》 · 校园：道具先触发，关系来决定后果"
+    },
+    {
+      "id": "aaaaaaaaaaaaaaa3",
+      "type": "group",
+      "x": -1070,
+      "y": 865,
+      "width": 2180,
+      "height": 535,
+      "color": "6",
+      "label": "共用能力链｜输入来源、可视化、跑团、保存与复验"
+    },
+    {
+      "id": "aaaaaaaaaaaaaaa4",
+      "type": "group",
+      "x": -1070,
+      "y": 1480,
+      "width": 1020,
+      "height": 580,
+      "color": "3",
+      "label": "74 学习板｜看局、比较、做选择"
+    },
+    {
+      "id": "aaaaaaaaaaaaaaa5",
+      "type": "group",
+      "x": 90,
+      "y": 1480,
+      "width": 1020,
+      "height": 580,
+      "color": "2",
+      "label": "小奶学习板｜找真素材、跑真回合、能迁移"
+    },
+    {
+      "id": "c000000000000001",
+      "type": "group",
+      "x": 1190,
+      "y": -35,
+      "width": 1020,
+      "height": 1435,
+      "label": "C｜《工地恋歌2024》 · 双人跑团：同一件事，两套视角",
+      "color": "1"
+    },
+    {
+      "id": "aaaaaaaaaaaaaaa6",
+      "type": "text",
+      "x": -530,
+      "y": -365,
+      "width": 1100,
+      "height": 275,
+      "color": "6",
+      "text": "# 674-359｜三项目跑团 × 双向学习\n青山：地点给行动条件；《梦猫连结》：道具让关系产生新选择；《工地恋歌2024》：同一日常事实如何被两个人不同理解。\n绿＝青山，青＝梦猫，红＝工地恋歌，紫＝共用能力，黄＝74练习，橙＝小奶练习。颜色不当十元标签。\n\n**两把尺：** 思考端把约 7 成问题体量解决到可施工、可验收；解法来源约 8 成复用成熟经验、2 成 Codex 补洞。两把尺可重叠，不加总；是分工目标，不是完成率。每个叶项标「可直接用／待证／需补」，先给出处和实测。"
+    },
+    {
+      "id": "aaaaaaaaaaaaaaa7",
+      "type": "text",
+      "x": -1030,
+      "y": 20,
+      "width": 940,
+      "height": 190,
+      "color": "4",
+      "text": "## 青山 · 已读回场景清单\n本机 `placements_qingshan.json` 可读：14 个场景，以下编号来自清单。它们是布置候选，不把条目当作人物户籍或故事事实。\n[原场景编排回执](https://linear.app/674/issue/674-359#comment-68d280dd-b0b2-489e-8e6d-64d9848dba62)｜[[黎黎隆项目/00_总览/世界体量可视化_接跑团面板_20261202.canvas|已有世界体量画布]]"
+    },
+    {
+      "id": "aaaaaaaaaaaaaaa8",
+      "type": "text",
+      "x": -1030,
+      "y": 290,
+      "width": 285,
+      "height": 185,
+      "color": "4",
+      "text": "### QS-14 市井长街\n角色编号：13、22、26、28。\n要看：开阔处目击者、流动与不同路线。"
+    },
+    {
+      "id": "aaaaaaaaaaaaaaa9",
+      "type": "text",
+      "x": -700,
+      "y": 290,
+      "width": 285,
+      "height": 185,
+      "color": "4",
+      "text": "### QS-13 卤味摊\n角色编号：9、5、14、29。\n要看：交易点、谁看过物件、谁能给证词。"
+    },
+    {
+      "id": "aaaaaaaaaaaaaaaa",
+      "type": "text",
+      "x": -375,
+      "y": 290,
+      "width": 285,
+      "height": 185,
+      "color": "4",
+      "text": "### QS-12 灰白木桩小屋\n角色编号：12、7。\n要看：私密处、访问条件、谁能现场交谈。"
+    },
+    {
+      "id": "aaaaaaaaaaaaaaab",
+      "type": "text",
+      "x": -1030,
+      "y": 550,
+      "width": 940,
+      "height": 190,
+      "color": "4",
+      "text": "### 首轮训练 · 两段地点切换（原创测试）\n长街拾到错投包裹 → 要在卤味摊核对收件人 → 选「当面问」或「先核证」。进摊后只带入当前清单，不把长街角色偷偷带进来。通过条件：缘由、在场者、一次事件和原始素材出处都能点回。图卡路径待进一步核对，不假填。"
+    },
+    {
+      "id": "aaaaaaaaaaaaaaac",
+      "type": "text",
+      "x": 130,
+      "y": 20,
+      "width": 940,
+      "height": 190,
+      "color": "5",
+      "text": "## 《梦猫连结》 · 第二个正式试验项目\n[讲谈社原作](https://www.kodansha.co.jp/titles/1000047894)：高宫游日的校园生活受娜诺的外星道具打破。白石香奈为用户已确认的金发普通班长。\n[角色研究原记录](https://chatgpt.com/c/6ad1ffc5-18f0-83ee-bfbf-b261c8ba0024?messageId=d17142e8-e9e0-4e59-8a6c-b07e35333fa6)｜[官方动画资料](https://sh-anime.shochiku.co.jp/yumeconne-anime/)。原记录不等于已归档原图。"
+    },
+    {
+      "id": "aaaaaaaaaaaaaaad",
+      "type": "text",
+      "x": 130,
+      "y": 290,
+      "width": 285,
+      "height": 185,
+      "color": "5",
+      "text": "### YN-A01 教室【试验】\n白石香奈、高宫游日。定位日常职责和公开选择；场景编号为设计值。"
+    },
+    {
+      "id": "aaaaaaaaaaaaaaae",
+      "type": "text",
+      "x": 460,
+      "y": 290,
+      "width": 285,
+      "height": 185,
+      "color": "5",
+      "text": "### YN-A02 走廊【试验】\n游日、娜诺。定位道具误触与先问谁；不把路径写成官方地图。"
+    },
+    {
+      "id": "aaaaaaaaaaaaaaaf",
+      "type": "text",
+      "x": 785,
+      "y": 290,
+      "width": 285,
+      "height": 185,
+      "color": "5",
+      "text": "### 原创道具：失物指针\n只指一次，配一条使用限制；禁止把它当已核原梗。图卡缺件先显示待补。"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa10",
+      "type": "text",
+      "x": 130,
+      "y": 550,
+      "width": 940,
+      "height": 190,
+      "color": "5",
+      "text": "### 首轮训练 · 一次误触（原创测试，不是原作复述）\n失物指针误亮 → 玩家选「让班长发失物公告」或「先请娜诺解释」 → 信任/知情范围只变一项。换场前后把在场者与道具状态留在各自项目，做校园日常与友情互动。"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa11",
+      "type": "text",
+      "x": -1030,
+      "y": 925,
+      "width": 455,
+      "height": 205,
+      "color": "6",
+      "text": "### 01 来源与素材\nproject／scene／character／asset 四级稳定 ID；区分原作、项目证据与 WHAT_IF。把人、地图、图片链接跟到来源；未得到原图就状态待补，不能用同名猜。"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa12",
+      "type": "text",
+      "x": -490,
+      "y": 925,
+      "width": 455,
+      "height": 205,
+      "color": "6",
+      "text": "### 02 四种视野\n项目地图：去哪；场景顶视图：谁在哪；关系视图：谁影响谁；回合时间线：发生什么。只把真实空间边用于地图，把测试所用路线画成虚线语义，不能当原著地图。"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa13",
+      "type": "text",
+      "x": 50,
+      "y": 925,
+      "width": 455,
+      "height": 205,
+      "color": "6",
+      "text": "### 03 跑团输入\n带入当前场景、在场人、道具和一次可玩选择；先预览，再隔离执行。复用 356/357 原入口，不设第二套 GM。"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa14",
+      "type": "text",
+      "x": 590,
+      "y": 925,
+      "width": 455,
+      "height": 205,
+      "color": "6",
+      "text": "### 04 读回与迁移\n两案各跑 1 回合；A→B→A 回到原场景，ID、资产和会话不串。错绑同名场景、缺图、回合重复提交都是反例。回合存档重开必须读回同一事件 ID。"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa15",
+      "type": "text",
+      "x": -1030,
+      "y": 1200,
+      "width": 2075,
+      "height": 150,
+      "color": "6",
+      "text": "### 视野发散｜下一件可复用什么？\n武侠最值得复用「地点限制选择」；校园最值得复用「一个道具改变关系」。再试推理漫画的证据视图、群像番的来往时间表、动画制作的镜头→场景→素材索引，先迁移一项能力，不新开三套系统。"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa16",
+      "type": "text",
+      "x": -1030,
+      "y": 1535,
+      "width": 940,
+      "height": 200,
+      "color": "3",
+      "text": "### 学习 1｜同题对照，先看空间再看人\n把「交还一件误拿物」放进两案：青山换一处地点，校园换一位知情人。先预测哪个选择会消失，再看图谱和回合记录是否支持。只需对比产物，不需要你替我找素材或维护表。"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa17",
+      "type": "text",
+      "x": -1030,
+      "y": 1800,
+      "width": 940,
+      "height": 234,
+      "color": "3",
+      "text": "### 学习 2｜扩视野不是堆标签\n对照地图（可走处）、关系（可说服谁）、时间（谁先知道）、镜头（观众看见什么）。关键判据：先遮掉地图、再遮掉关系，看丢失哪一种判断。能解释差别，再决定哪些视图默认打开。\n加一题：交换智史/智子视角后，判断改变是因为新证据，还是因为同一证据被另一人理解？"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa18",
+      "type": "text",
+      "x": 130,
+      "y": 1535,
+      "width": 940,
+      "height": 200,
+      "color": "2",
+      "text": "### 学习 1｜独立取证，别让 74 补作业\n先从 172/359 的回执和本机清单核场景人数与卡片来源；梦猫用出版社资料、已确认标记和角色原研究。能读就挂链接，缺素材只记精确缺件；已登记≠可打开，已可打开≠已跑团。"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa19",
+      "type": "text",
+      "x": 130,
+      "y": 1800,
+      "width": 940,
+      "height": 234,
+      "color": "2",
+      "text": "### 学习 2｜把反例验成可重用能力\n本轮已做：场景源清单拆读、双案设计、学习画布。未做：UI 真接入、图片定位逐条读回、两案各一回合。验收：同名不同项目不串、仅当前场景入团、重开事件一致、原战役不变。\n双人负例：智子私心事进了智史的输入，即使剧情好看也判失败。"
+    },
+    {
+      "id": "c000000000000002",
+      "type": "text",
+      "x": 1230,
+      "y": 20,
+      "width": 940,
+      "height": 195,
+      "color": "1",
+      "text": "## 新作来源：赤灯えれじい2024\n[《Young Magazine》官方介绍](https://magazine.yanmaga.jp/c/sekito2024/)：延续智史与智子婚后及与女儿的家庭日常，不是旧篇《东京物语》或《いもうと》。\n[[AI问题解决Canvas/674-308_工地恋歌与赛博小说_R1-R4_联合Canvas.canvas|旧研究板只读引用]]。下方是原创可玩试件；主视角结构按新作研究，不伪称复述原篇。"
+    },
+    {
+      "id": "c000000000000003",
+      "type": "text",
+      "x": 1230,
+      "y": 285,
+      "width": 450,
+      "height": 210,
+      "color": "1",
+      "text": "### A｜柳川智史视角\n公开事实：今晚约好一起吃饭；他还没到，双方没有确认改约。\n只有 A 知道（合成）：路上收到临时延误通知；回复打了一半，想先把事解决。\n可选：现在发一句具体时间，或晚点回家再解释。"
+    },
+    {
+      "id": "c000000000000004",
+      "type": "text",
+      "x": 1720,
+      "y": 285,
+      "width": 450,
+      "height": 210,
+      "color": "1",
+      "text": "### B｜秋山智子视角\n同一公开事实：饭已备好；她还没收到明确改约。\n只有 B 知道（合成）：她在意的是没法按时安排，不确定他是否忘了。\n可选：直接问什么时候到，或先安排饭局，不替对方猜动机。"
+    },
+    {
+      "id": "c000000000000005",
+      "type": "text",
+      "x": 1230,
+      "y": 560,
+      "width": 940,
+      "height": 220,
+      "color": "1",
+      "text": "### 单回合｜两份视角，提交后才回合合并\n1. 各自读「共享事实＋自身私有」并选动作，不能读另一人的私有解释。\n2. 两人提交后，只有真实说出或行动可见的内容写入共享事实。记录谁知道、何时知道、哪个动作造成变化。\n3. 回合结束写一条共同事实和各一条可修订理解。下一回只检索当前选择用得到的记录。"
+    },
+    {
+      "id": "c000000000000006",
+      "type": "text",
+      "x": 1230,
+      "y": 850,
+      "width": 940,
+      "height": 210,
+      "color": "1",
+      "text": "### 情感上下文桥｜先复用能力，不冒认插件\n照原话保留事实证据，读到澄清后另写理解 v2，并连回上一版；只提取当前人、当前场景、当前回合相关的片段。被新消息打断，只暂停被打断的视角和任务，复位后从原回合断点继续。\n「金鱼娘／续的蓝色鱼」的具体实现待定位；这里不写为已安装、已连通。"
+    },
+    {
+      "id": "c000000000000007",
+      "type": "text",
+      "x": 1230,
+      "y": 1120,
+      "width": 940,
+      "height": 225,
+      "color": "1",
+      "text": "### 双人跑团验收门\n正控：A 发出延误通知后 B 才知道；B 的「被忘了」保留为旧理解并可被新证据修订。负控：没有发送，B 不应知道；A 不得引用 B 从未说出的感受。\n中断/重开：同一 event_id 与两份私有视角仍各归其主。待在隔离跑团宿主实测，未动正式战役。"
+    }
+  ],
+  "edges": [
+    {
+      "id": "aaaaaaaaaaaaaa1a",
+      "fromNode": "aaaaaaaaaaaaaaa6",
+      "toNode": "aaaaaaaaaaaaaaa7",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "真实空间样本",
+      "color": "4"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa1b",
+      "fromNode": "aaaaaaaaaaaaaaa6",
+      "toNode": "aaaaaaaaaaaaaaac",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "跨题材样本",
+      "color": "5"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa1c",
+      "fromNode": "aaaaaaaaaaaaaaa7",
+      "toNode": "aaaaaaaaaaaaaaa8",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "摘录",
+      "color": "4"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa1d",
+      "fromNode": "aaaaaaaaaaaaaaa8",
+      "toNode": "aaaaaaaaaaaaaaa9",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "测试路线",
+      "color": "4"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa1e",
+      "fromNode": "aaaaaaaaaaaaaaa9",
+      "toNode": "aaaaaaaaaaaaaaaa",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "可扩展",
+      "color": "4"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa1f",
+      "fromNode": "aaaaaaaaaaaaaaa9",
+      "toNode": "aaaaaaaaaaaaaaab",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "先验地点",
+      "color": "4"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa20",
+      "fromNode": "aaaaaaaaaaaaaaac",
+      "toNode": "aaaaaaaaaaaaaaad",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "人物落场",
+      "color": "5"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa21",
+      "fromNode": "aaaaaaaaaaaaaaad",
+      "toNode": "aaaaaaaaaaaaaaae",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "换场",
+      "color": "5"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa22",
+      "fromNode": "aaaaaaaaaaaaaaae",
+      "toNode": "aaaaaaaaaaaaaaaf",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "触发",
+      "color": "5"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa23",
+      "fromNode": "aaaaaaaaaaaaaaae",
+      "toNode": "aaaaaaaaaaaaaa10",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "先验关系",
+      "color": "5"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa24",
+      "fromNode": "aaaaaaaaaaaaaaab",
+      "toNode": "aaaaaaaaaaaaaa11",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "来源",
+      "color": "6"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa25",
+      "fromNode": "aaaaaaaaaaaaaa10",
+      "toNode": "aaaaaaaaaaaaaa14",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "迁移检验",
+      "color": "6"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa26",
+      "fromNode": "aaaaaaaaaaaaaa11",
+      "toNode": "aaaaaaaaaaaaaa12",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "定位",
+      "color": "6"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa27",
+      "fromNode": "aaaaaaaaaaaaaa12",
+      "toNode": "aaaaaaaaaaaaaa13",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "选场",
+      "color": "6"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa28",
+      "fromNode": "aaaaaaaaaaaaaa13",
+      "toNode": "aaaaaaaaaaaaaa14",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "核结果",
+      "color": "6"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa29",
+      "fromNode": "aaaaaaaaaaaaaa13",
+      "toNode": "aaaaaaaaaaaaaa15",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "扩展",
+      "color": "6"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa2a",
+      "fromNode": "aaaaaaaaaaaaaa15",
+      "toNode": "aaaaaaaaaaaaaa16",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "看与判",
+      "color": "3"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa2b",
+      "fromNode": "aaaaaaaaaaaaaa15",
+      "toNode": "aaaaaaaaaaaaaa18",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "做与验",
+      "color": "2"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa2c",
+      "fromNode": "aaaaaaaaaaaaaa16",
+      "toNode": "aaaaaaaaaaaaaa17",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "练习",
+      "color": "3"
+    },
+    {
+      "id": "aaaaaaaaaaaaaa2d",
+      "fromNode": "aaaaaaaaaaaaaa18",
+      "toNode": "aaaaaaaaaaaaaa19",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "反例",
+      "color": "2"
+    },
+    {
+      "id": "d000000000000001",
+      "fromNode": "aaaaaaaaaaaaaaa6",
+      "toNode": "c000000000000002",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "第三项目",
+      "color": "1"
+    },
+    {
+      "id": "d000000000000002",
+      "fromNode": "c000000000000002",
+      "toNode": "c000000000000003",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "主视角 A",
+      "color": "1"
+    },
+    {
+      "id": "d000000000000003",
+      "fromNode": "c000000000000002",
+      "toNode": "c000000000000004",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "主视角 B",
+      "color": "1"
+    },
+    {
+      "id": "d000000000000004",
+      "fromNode": "c000000000000003",
+      "toNode": "c000000000000005",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "A 的可见动作",
+      "color": "1"
+    },
+    {
+      "id": "d000000000000005",
+      "fromNode": "c000000000000004",
+      "toNode": "c000000000000005",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "B 的可见动作",
+      "color": "1"
+    },
+    {
+      "id": "d000000000000006",
+      "fromNode": "c000000000000005",
+      "toNode": "c000000000000006",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "保留与修订",
+      "color": "1"
+    },
+    {
+      "id": "d000000000000007",
+      "fromNode": "c000000000000006",
+      "toNode": "c000000000000007",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "验不串",
+      "color": "1"
+    },
+    {
+      "id": "d000000000000008",
+      "fromNode": "c000000000000007",
+      "toNode": "aaaaaaaaaaaaaa14",
+      "fromSide": "left",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "label": "同一回读门",
+      "color": "1"
+    }
+  ]
+}

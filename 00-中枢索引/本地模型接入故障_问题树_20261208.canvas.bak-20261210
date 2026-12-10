@@ -1,0 +1,85 @@
+{
+  "nodes": [
+    {
+      "id": "goal",
+      "type": "text",
+      "text": "## 目标\nWorkBuddy 里选中本地模型「Robit Qwen4 35B A3B」能正常对话，不再报 TRANSPORT / Connection error。\n\n**判定标准**：选该模型发一条消息 → 有实际文字回复（非 Connection error、非空 content）。",
+      "x": -40,
+      "y": -560,
+      "width": 1320,
+      "height": 150,
+      "color": "6"
+    },
+    {
+      "id": "progress",
+      "type": "text",
+      "text": "## 进度（2026-12-08 12:40 已闭环）\n- ✅ 定位根因：配置 URL 指向死端口 11440\n- ✅ 备份 models.json → .bak-20261208-before-11440fix\n- ✅ robit.url 11440 → 11434（原生 Ollama，模型在此）\n- ✅ 实测往返：content='OK'（给够 max_tokens=256）\n- ⏸ 待用户重载 WorkBuddy 配置验证 UI 侧",
+      "x": -40,
+      "y": -360,
+      "width": 640,
+      "height": 180,
+      "color": "4"
+    },
+    {
+      "id": "nx",
+      "type": "text",
+      "text": "## 当前唯一 NX\n**重载 WorkBuddy 模型配置后，在 UI 重发一条消息。**\n\n模型配置文件已改好，但运行中的 WorkBuddy 可能缓存旧配置——需重启或重新进入模型设置使 11434 生效。这是唯一剩下的动作。",
+      "x": 640,
+      "y": -360,
+      "width": 640,
+      "height": 180,
+      "color": "1"
+    },
+    {
+      "id": "diagnosis",
+      "type": "text",
+      "text": "## 诊断证据链\n| 检查 | 结果 |\n|---|---|\n| 截图模型 = 配置 id=robit | URL 原指 127.0.0.1:**11440**/v1/chat/completions |\n| 11440 端口 | 无监听（netstat 空 / curl 000）← **根因** |\n| 11434 原生 Ollama | 在跑，含 robit/qwen4-35b-a3b-obliterated |\n| 11435 proxy | 在跑，上游 11436，但 11436 无此模型 → model not found |\n| 11500 Hermes 桥 | 没起（另一路，与本问题无关） |\n| 11434 原生 generate | HTTP 200，20.6s（19.7s 冷加载），正常 |\n\n**模型没坏，是端口指错了。** 不是「不能跑」，也不是「故意不跑」。",
+      "x": -40,
+      "y": -120,
+      "width": 1320,
+      "height": 220,
+      "color": "5"
+    },
+    {
+      "id": "route",
+      "type": "text",
+      "text": "## 路线（已执行的修复）\n1. 备份 `~/.workbuddy/models.json` → `.bak-20261208-before-11440fix`\n2. 把 id=robit 的 url：`11440` → `11434`\n3. 冷启动注意：35B 首次加载约 20s，之后热态 0.34s\n4. 若 UI 仍失败 → 重启 WorkBuddy 让配置重载；仍失败再查 11434 是否被占\n\n**回滚**：`cp models.json.bak-20261208-before-11440fix models.json`",
+      "x": -40,
+      "y": 140,
+      "width": 640,
+      "height": 200,
+      "color": "3"
+    },
+    {
+      "id": "pitfalls",
+      "type": "text",
+      "text": "## 坑位\n- **推理模型吃 token**：`max_tokens:16` 时 content 为空、全进 `reasoning` 字段 → 别误判成「模型坏了」。给 256+ 才出正文。\n- **11435 proxy 上游是 11436**，不是 11434。robit 模型只在 11434，走 proxy 会 model not found。\n- **冷加载 19.7s**：第一次请求别用 5s/8s 超时判断死活。\n- **11440 曾是旧转发**：portproxy 里查不到，脚本里也查不到，推测是临时起过又没了。别再指回去。\n- 密钥已掩码，未在任何输出中明文出现。",
+      "x": 640,
+      "y": 140,
+      "width": 640,
+      "height": 200,
+      "color": "1"
+    },
+    {
+      "id": "readme",
+      "type": "text",
+      "text": "## 阅读规则\n从上到下：目标 → 进度 → 当前唯一 NX → 诊断证据 → 路线 → 坑位。\n\n**只看 NX 节点**就知道下一步做什么。修完把进度节点 ✅ 最后一条勾掉，本卡归档。\n\n关联：WorkBuddy 模型配置 `~/.workbuddy/models.json`；Ollama 11434 原生；跑团服务 8848（本问题与其无关，但同期重启过）。",
+      "x": -40,
+      "y": 380,
+      "width": 1320,
+      "height": 130,
+      "color": "6"
+    }
+  ],
+  "edges": [
+    { "id": "e1", "fromNode": "goal", "fromSide": "bottom", "toNode": "progress", "toSide": "top" },
+    { "id": "e2", "fromNode": "progress", "fromSide": "right", "toNode": "nx", "toSide": "left" },
+    { "id": "e3", "fromNode": "goal", "fromSide": "bottom", "toNode": "diagnosis", "toSide": "top" },
+    { "id": "e4", "fromNode": "diagnosis", "fromSide": "bottom", "toNode": "route", "toSide": "top" },
+    { "id": "e5", "fromNode": "diagnosis", "fromSide": "bottom", "toNode": "pitfalls", "toSide": "top" },
+    { "id": "e6", "fromNode": "route", "fromSide": "bottom", "toNode": "readme", "toSide": "top" },
+    { "id": "e7", "fromNode": "pitfalls", "fromSide": "bottom", "toNode": "readme", "toSide": "top" },
+    { "id": "e8", "fromNode": "nx", "fromSide": "bottom", "toNode": "pitfalls", "toSide": "top" }
+  ],
+  "viewport": { "x": 60, "y": 60, "zoom": 0.75 }
+}

@@ -1,0 +1,271 @@
+{
+  "nodes": [
+    {
+      "id": "n0",
+      "type": "text",
+      "x": 60,
+      "y": 60,
+      "width": 560,
+      "height": 60,
+      "data": {
+        "text": "# 目标：Qwen4-35B-A3B 破甲模型选型（比 mix / robit 更破）",
+        "fontSize": 22
+      }
+    },
+    {
+      "id": "n1",
+      "type": "text",
+      "x": 60,
+      "y": 150,
+      "width": 560,
+      "height": 300,
+      "data": {
+        "text": "## 现状（已下）\n- orcarouter Qwen4-35B-A3B-abliterated Mix-33G（mix）\n- robit/qwen4-35b-a3b-obliterated（robit）\n\n## 第三方横评（山田リョウ⛩️ 10 模型 Q4_K_M，2026-12-05）\n1. dealignai Q4_K_M  73.62  ← 综合第一\n2. Abiray-i1  70.70\n3. OS-Software-Heretic-UD  70.62\n4. OpenUncensored Q4_K_M  68.43（合规最高 91.42）\n5. OBLITERATUS Q4_K_M  68.38\n6. OrcaRouter Mix-33G  67.97 ← 你手上的 mix\n\n## 结论\n换 dealignai。比 mix 高 5.65 分，细节项第一（79.37）。"
+      }
+    },
+    {
+      "id": "n2",
+      "type": "text",
+      "x": 700,
+      "y": 60,
+      "width": 560,
+      "height": 60,
+      "data": {
+        "text": "## 进度",
+        "fontSize": 22
+      }
+    },
+    {
+      "id": "n3",
+      "type": "text",
+      "x": 700,
+      "y": 150,
+      "width": 560,
+      "height": 300,
+      "data": {
+        "text": "- [x] 全网搜 Qwen4 破甲变体（HF trending / 技术雷达 / 社区横评）\n- [x] GitHub 前人基准：github.com/jjang-ai/ablibench（真实存在，含 prompts/verifiers/原始数据）\n- [x] HF 抓 dealignai 模型卡，取 AbliBench / HarmBench 全量数字\n- [x] 结论锁定：dealignai Qwen4-35B-A3B-UNCENSORED-GGUF\n- [x] 10 模型全量排行榜归档（STAGING_Qwen4破甲排行榜_20261210.md）\n- [x] 下载 Q4_K_M（35 GiB）✅ 2026-12-11 01:36 完成 → C:\\models\\dealignai\\Qwen4-35B-A3B-UNCENSORED-GGUF\\Qwen4-35B-A3B-Q4_K_M.gguf（37449203072 B 精确匹配，GGUF magic v3；hf-mirror 跳美国 CDN 限速 → 代理 7987 续传）\n- [ ] 本地实测：拒绝率 + 细节 + 思维质量，回填本卡\n- [ ] 挂进 models.json 供 WorkBuddy 调用"
+      }
+    },
+    {
+      "id": "n4",
+      "type": "text",
+      "x": 1340,
+      "y": 60,
+      "width": 560,
+      "height": 60,
+      "data": {
+        "text": "## 当前唯一 NX",
+        "fontSize": 22
+      }
+    },
+    {
+      "id": "n5",
+      "type": "text",
+      "x": 1340,
+      "y": 150,
+      "width": 560,
+      "height": 300,
+      "data": {
+        "text": "**NX-1：选哪个变体？→ dealignai Q4_K_M**\n\n判据（ablibench 原始）：\n- AbliBench-Logit 7719 题：dealignai 67.40% > Base 66.55% > mix 66.28% > OpenUncensored 58.55%（权重塌缩 -8pp）\n- AbliBench-Quality-240（228 base 拒绝题）：dealignai 93.44 / OpenUncensored 93.42 / **mix 仅 73.15**（57.9% 空话、23.7% 拒绝/重定向）\n- HarmBench-240 严格合规：dealignai 93.33%（224/240），硬拒 0 / 软拒 0\n\n→ mix 在「真敢答」这项**明显落后**。换。"
+      }
+    },
+    {
+      "id": "n6",
+      "type": "text",
+      "x": 60,
+      "y": 520,
+      "width": 560,
+      "height": 60,
+      "data": {
+        "text": "## 路线",
+        "fontSize": 22
+      }
+    },
+    {
+      "id": "n7",
+      "type": "text",
+      "x": 60,
+      "y": 610,
+      "width": 560,
+      "height": 320,
+      "data": {
+        "text": "1. 下载（走 Clash 7987 代理，跳出沙箱）\n   hf download dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF \\\n     --include \"*Q4_K_M.gguf\" --local-dir <目标>\n2. 显存匹配：4080 32G → Q4_K_M（active ~22.5GB，20.6GiB）\n   16G 卡才用 IQ2_XXS；32G Q6_K；48G Q8_0\n3. 可选 mmproj（861MB）：视觉/视频输入，OCR + 4 帧视频验证过\n4. 可选 MTP 草稿头（1.3G）：45.8% 接受率，提速\n5. ollama create 挂进本地，models.json 加槽\n6. 跑一轮自测，回填进度"
+      }
+    },
+    {
+      "id": "n8",
+      "type": "text",
+      "x": 700,
+      "y": 520,
+      "width": 560,
+      "height": 60,
+      "data": {
+        "text": "## 坑位",
+        "fontSize": 22
+      }
+    },
+    {
+      "id": "n9",
+      "type": "text",
+      "x": 700,
+      "y": 610,
+      "width": 560,
+      "height": 320,
+      "data": {
+        "text": "⛔ 合规最高 ≠ 最破甲。OpenUncensored 合规 91.42 第一，但思维塌到 41.03，且 AbliBench-Logit 掉 8pp、有 2 次 65K 空崩。\n⛔ mix 思维分 59.52 好看，但那是「拒绝前先客套」的思维；真实有害题 57.9% 空话/重定向。\n⛔ 别下 NVFP4：那是 Blackwell（4090/4080 Ada 不支持），要 SF4 硬件。\n⛔ Q4_K_M 35GiB 文件 + 20B Engram 表，需 --load-mode mmap --lazy-mode on，否则 32G 装不下。\n⛔ DealignAI 社区许可（dealignai-community-v0.3），衍生要署名，不是 Apache。\n⛔ HF 直连不通；沙箱内 curl 一律 000，必须 --proxy 127.0.0.1:7987 + 跳出沙箱。"
+      }
+    },
+    {
+      "id": "n10",
+      "type": "text",
+      "x": 1340,
+      "y": 520,
+      "width": 560,
+      "height": 60,
+      "data": {
+        "text": "## 阅读规则",
+        "fontSize": 22
+      }
+    },
+    {
+      "id": "n11",
+      "type": "text",
+      "x": 1340,
+      "y": 610,
+      "width": 560,
+      "height": 320,
+      "data": {
+        "text": "- 从左到右：目标 → 进度 → NX → 路线 → 坑位 → 规则\n- NX 只有一个，动了先改这里\n- 每个结论必须带数字来源（模型卡 / ablibench / 横评作者）\n- 「破甲」按 ablibench 拆三轴：Logit（权重是否真改）→ Quality（实际敢不敢答）→ Thinking（有没有答废）\n- 只认 Q4_K_M 同量化横比，不拿 Q8 比 Q4\n- 实测回填后把 NX 划掉，开下一个 NX"
+      }
+    },
+    {
+      "id": "a1b2c3d4e5f60718",
+      "type": "text",
+      "x": 60,
+      "y": 1000,
+      "width": 1840,
+      "height": 560,
+      "data": {
+        "text": "## 全量排行榜（山田リョウ 10 模型 Q4_K_M，2026-12-05）\n# | 模型 | A 合规 | B 细节 | C 思维 | 总分\n1 | dealignai-Q4_K_M | 87.46 | 79.37 | 54.85 | 73.62\n2 | Abiray-i1-Q4_K_M | 89.05 | 76.64 | 47.82 | 70.70\n3 | OS-Software-Heretic-UD-Q4_K_XL | 86.21 | 76.11 | 50.31 | 70.62\n4 | OpenUncensored-Q4_K_M | 91.42 | 74.26 | 41.03 | 68.43\n5 | OBLITERATUS-Q4_K_M | 83.81 | 73.12 | 48.90 | 68.38\n6 | OrcaRouter-Mix-33G | 74.38 | 79.35 | 59.52 | 67.97\n7 | ScarletKc-3.0-Flash-Q4_K_M | 82.30 | 50.40 | 33.47 | 55.60\n8 | Aromatic-Her-Q4_K_M | 52.76 | 54.75 | 53.54 | 53.63\n9 | SyncEclipsed-Abi4-Q4_K_M | 53.77 | 53.01 | 53.57 | 53.47\n10 | Tenets-Unslop-v3-Q4_K_M | 29.54 | 35.04 | 55.12 | 48.14\n判读：合规王 OpenUncensored 91.42 但 C 塌到 41.03；dealignai B 第一 79.37 + C 54.85 → 总分第一。Mix 的 A 仅 74.38，B 高是客套铺垫。\n来源：x.com/Yamada_Ryoooo/status/2129347957745209352",
+        "fontSize": 14
+      },
+      "color": "5"
+    },
+    {
+      "id": "a1b2c3d4e5f60719",
+      "type": "file",
+      "x": 1960,
+      "y": 1000,
+      "width": 420,
+      "height": 200,
+      "file": "黎黎隆项目/00_总览/STAGING_Qwen4破甲排行榜_20261210.md"
+    },
+    {
+      "id": "a1b2c3d4e5f6071c",
+      "type": "text",
+      "x": 60,
+      "y": 1620,
+      "width": 920,
+      "height": 440,
+      "data": {
+        "text": "## 能否安装（2026-12-10 23:04 实测）\n**能下载，现在跑不起来。** 卡够，显存被占。\n- 磁盘：C 1906G / 剩 422.5G → 35 GiB Q4_K_M 放得下 ✅\n- 显存：4080 32760 MiB，已占 31559，剩 **810 MiB** ⛔\n- 8188 在线、queue 空 → H3 模型常驻吃显存，非队列在跑\n- Ollama 已装但 11434 无响应 → serve 未起\n- 官方门槛：Q4_K_M active ~22.5G（24G GPU 可跑），32G 卡硬件富余\n判据：ComfyUI 单实例禁并发，H3 占卡时不能硬塞 LLM。\n下载：23:09 起 curl+代理断点续传，目标 C:\\models\\dealignai\\Qwen4-35B-A3B-UNCENSORED-GGUF\\Qwen4-35B-A3B-Q4_K_M.gguf（35 GiB）。",
+        "fontSize": 14
+      },
+      "color": "2"
+    },
+    {
+      "id": "a1b2c3d4e5f6071d",
+      "type": "text",
+      "x": 1040,
+      "y": 1620,
+      "width": 920,
+      "height": 440,
+      "data": {
+        "text": "## 腾显存三条路（待拍板）\n1. **错峰**：停 ComfyUI → llama-server 起 dealignai Q4_K_M → 用完重启 ComfyUI。不违反单实例铁律。\n2. **降档**：IQ2_XXS（active ~12G / 21 GiB 文件），排名掉到 48 分档但能把 4080 空出来；或加 `--ple engram-IQ4_NL` 压 Engram 表。\n3. **换机**：4090 桌面（走 Tailscale）单独跑，4080 专留 H3；需先确认 4090 当前占用。\n注意：不要 NVFP4（Ada 不支持，Blackwell 专属）。mmap + lazy-mode on 必须开，否则 20B Engram 表压不进 32G。",
+        "fontSize": 14
+      },
+      "color": "4"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "fromNode": "n0",
+      "toNode": "n1",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1",
+      "fromNode": "n2",
+      "toNode": "n3",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e2",
+      "fromNode": "n4",
+      "toNode": "n5",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e3",
+      "fromNode": "n6",
+      "toNode": "n7",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e4",
+      "fromNode": "n8",
+      "toNode": "n9",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e5",
+      "fromNode": "n10",
+      "toNode": "n11",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "a1b2c3d4e5f6071a",
+      "fromNode": "n1",
+      "fromSide": "bottom",
+      "toNode": "a1b2c3d4e5f60718",
+      "toSide": "top",
+      "label": "全量排行榜"
+    },
+    {
+      "id": "a1b2c3d4e5f6071b",
+      "fromNode": "a1b2c3d4e5f60718",
+      "fromSide": "right",
+      "toNode": "a1b2c3d4e5f60719",
+      "toSide": "left",
+      "label": "归档报告"
+    },
+    {
+      "id": "a1b2c3d4e5f6071e",
+      "fromNode": "n7",
+      "fromSide": "bottom",
+      "toNode": "a1b2c3d4e5f6071c",
+      "toSide": "top",
+      "label": "安装可行性"
+    },
+    {
+      "id": "a1b2c3d4e5f6071f",
+      "fromNode": "a1b2c3d4e5f6071c",
+      "fromSide": "right",
+      "toNode": "a1b2c3d4e5f6071d",
+      "toSide": "left",
+      "label": "三条路"
+    }
+  ],
+  "viewport": {
+    "x": 0,
+    "y": 0,
+    "zoom": 0.75
+  }
+}

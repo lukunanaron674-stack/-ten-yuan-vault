@@ -1,0 +1,314 @@
+{
+  "nodes": [
+    {
+      "id": "goal000000000001",
+      "type": "text",
+      "text": "## 目标（✅ 主体完成 · 黑框/空回转取证与根治）\n\n用《问题妹妹恋上我》建独立妹妹团，不碰青山真存档。\n\n判定标准：\n1. 8851 能开局、能连续跑轮，角色/关系/场景来自妹妹库。\n2. LibTV 能直接打开，且能选青山团 / 妹妹团。\n3. 与 8848 青山真存档物理隔离（独立 VAULT / SESS）。\n4. 黑框与「模型没有返回内容」不再复发，且复发时能定位到进程级证据。",
+      "x": -40,
+      "y": -600,
+      "width": 1340,
+      "height": 160,
+      "color": "6"
+    },
+    {
+      "id": "progress0000002",
+      "type": "text",
+      "text": "## 进度（2026-12-11 05:40）\n\n- ✅ 妹妹库 116 人 / 203 边 / 14 派系 / 17 场；服务器 8851 独立 SESS。\n- ✅ LibTV 双团入口（青山 / 妹妹）。\n- ✅ 楚缘立绘已入角色卡。\n- ✅ BB2 计划任务黑框：pythonw 隐藏启动器（登录复验待自然登录）。\n- ✅ BB4 复读定性：用户输入自带换行，非 GM 复读。\n- ✅ BB5 空回复（幽灵 9B）：`TRPG_AUTO_GPU=0` 永久锁 robit。\n- ✅ BB6 常驻哨兵已布（50ms 窗口轮询）。\n- ✅ BB7 空回复真因 = 看护 ctx 误杀；BB8 再补模型名不一致 + 冷启动并发。\n- ✅ **11440 看护开机常驻**（pythonw daemon + 2 分钟自愈），热态 0.1–0.3s。\n- ⏭ 待办：8851 实跑 10 轮验收（NX-3）。",
+      "x": -40,
+      "y": -400,
+      "width": 660,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "nx0000000000003",
+      "type": "text",
+      "text": "## 当前唯一 NX\n\n**NX-1 · 让 11440 的看护开机常驻 —— ✅ 已完成（BB8）**\n计划任务 `robit-11440-Daemon`：pythonw 跑 `robit_daemon.py`，2 分钟重复触发做自愈；实测崩后 73s 恢复。\n\n**NX-2 · 抓一次真黑框**（并行，低优先）\n黑框再现时读 `C:/work/trpg/terminal_sentinel.jsonl` 末行定位父进程。\n\n**NX-3 · 让妹妹团自己跑一局验收**\n8851 面板实际连打 10 轮不空回、不复读，把耗时与字数记进 BB8 节点。",
+      "x": 640,
+      "y": -400,
+      "width": 660,
+      "height": 200,
+      "color": "1"
+    },
+    {
+      "id": "diagnosis0004",
+      "type": "text",
+      "text": "## 诊断证据链（按时间）\n\n- `wenmei-doc` README 纯文档 → 自建抽取；关系图 PDF 有文本层；原文 gbk 编码。\n- 116 人 / 203 边 / 14 派系 / 17 场，来源可回溯。\n- BB2：两个计划任务 XML 的 Action 都是 node.exe 直拉 → 改 pythonw 启动器，`LastResult=0x00041301`，`MainWindowHandle` 全 0。\n- BB3：曾判「工具调用弹终端」，50ms × 8 次高频采样 0 捕获 → **定性作废**。\n- BB5：`pick_runtime()` 在显存不足时把 robit 换成 11440 上不存在的 9B → 请求空。\n- BB7：看护 30s 周期 `ctx mismatch` 击杀 11440；日志时间戳与失败轮存档同刻（04:26:30 ↔ 楚南-20261211-0426.json）。\n- 反向证据：11440 直连 3/3 通、8852 隔离 2/2 通 → 排除模型/上下文/降级三条假设。",
+      "x": -40,
+      "y": -160,
+      "width": 1340,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "route0000000005",
+      "type": "text",
+      "text": "## 路线（v3）\n\n1. ✅ 定位：导出计划任务 XML，确认 Action 直拉 node.exe。\n2. ✅ 妹妹库抽取 + 独立 SESS + LibTV 双入口。\n3. ✅ 黑框 v1：pythonw 启动器（去 `CREATE_BREAKAWAY_FROM_JOB`，Job 会拒 5）。\n4. ✅ 空回 v1：锁 robit + `TRPG_AUTO_GPU=0`。\n5. ✅ 黑框 v2：常驻哨兵 50ms 取证。\n6. ✅ **空回 v2（BB7）**：看护 ctx 口径对齐 65536 + 越界判定改 `>` + gpu 读取兜底 + 启动器换 python.exe。\n7. ⏭ NX-1：看护开机常驻（python + CREATE_NO_WINDOW，禁 pythonw）。\n\n回滚点：改前 `qwen4_profile.json` 备份在原目录；`server.py` 改动集中在 `_stream_reply` 与 `ollama_stream` 两处。",
+      "x": -40,
+      "y": 100,
+      "width": 660,
+      "height": 230,
+      "color": "3"
+    },
+    {
+      "id": "pitfalls0006",
+      "type": "text",
+      "text": "## 坑位 + 约束（⛔ 必读）\n\n- ⛔ 计划任务 Action 绝不直写 node.exe / cmd.exe / python.exe（可见 conhost 黑框）。\n- ⛔ 看护绝对不要用 pythonw 拉起：派生的 ollama 加载 GPU 模型必报 `llama-server exit status 5`（CUDA 枚举失败）。\n- ⛔ 无控制台进程里 `subprocess capture_output` 可能拿到空串（nvidia-smi 会恒 -1）→ 用 stdout→文件兜底。\n- ⛔ 看护判 stale 用 `!=` 会误杀合法的小 ctx 请求；只能 `rctx > nc`。\n- ⛔ 单实例：`allow_reuse_address=False`，多进程绑同端口会随机分流。\n- ⛔ 8848 / 8851 的 SESS 必须隔离，`current.json` 不按端口分区。\n- ⛔ 空回绝不允许把空 assistant 写进历史（会顶替「上一段」进查重、并合并玩家的 user）。",
+      "x": 640,
+      "y": 100,
+      "width": 660,
+      "height": 230,
+      "color": "1"
+    },
+    {
+      "id": "readme0000007",
+      "type": "text",
+      "text": "## 阅读规则\n\n目标 → 进度 → 当前唯一 NX → 诊断证据 → 路线 → 坑位 → BB2 → BB7。\n只看 NX 就知道下一步；只看 BB7 就知道空回复为什么复发过。",
+      "x": -40,
+      "y": 370,
+      "width": 1340,
+      "height": 130,
+      "color": "6"
+    },
+    {
+      "id": "b3ac2f1e8d470a62",
+      "type": "text",
+      "text": "## BB2 · 黑框 v2 专档（2026-12-11 03:03）\n\n**症状**：登录后在桌面/任务栏冒出一个黑色终端窗口，关掉还会再来。\n\n**根因**：两个计划任务 Action 都直接执行 `node.exe C:\\work\\libtv-studio\\scripts\\keep-local-services.mjs`。Task Scheduler 以 InteractiveToken 启动控制台程序时必然附加可见 conhost；任务 XML 的 `<Hidden>` 只隐藏任务列表项，不隐藏窗口。`LibTV 本机服务常驻` 带 LogonTrigger，所以每次登录必现。\n\n**修法**：Action 改成 `pythonw.exe C:\\work\\libtv-studio\\scripts\\keep_local_hidden.py <node路径>`。pythonw 是 GUI 子系统无控制台；启动器用 CREATE_NO_WINDOW 拉 mjs，并把 stdio 落到 `%LOCALAPPDATA%/LibTVStudio/logs/keep-local-services-wrapper.log`。\n\n**证据**：\n- 改前 XML：Command=node.exe，Arguments=keep-local-services.mjs\n- 改后 XML：Command=pythonw.exe，Arguments=\"keep_local_hidden.py\" \"node.exe\"\n- 进程：pythonw PID 41620（无窗口）→ node PID 8052（无窗口）\n- 守护日志 19:03:23Z：11436/11435/3100/8188/8848/8851 六个服务全部拉起",
+      "x": 1340,
+      "y": -400,
+      "width": 660,
+      "height": 730,
+      "color": "1"
+    },
+    {
+      "id": "183c9e93b95f4d9d",
+      "type": "text",
+      "x": 1340,
+      "y": 360,
+      "width": 660,
+      "height": 300,
+      "color": "1",
+      "text": "## BB3 · 第三类黑框：工具调用弹的 Windows Terminal（2026-12-11 03:08）\n\n**症状**：用户截图再冒黑框，标题 `C:\\Users\\19308\\AppData\\Loca...`，带标签栏和 `+` 按钮。\n\n**定性**：这是 **Windows Terminal**，不是上次修的 conhost。计划任务修完后 pythonw/node 仍 `MainWindowHandle=0`；两次计划任务都没有复活。\n**证据**：截图时间 19:08:27Z（本地 03:08:27）落在本轮工具调用窗口（03:08:13 起）；标题工作目录在 AppData\\Local 下，与 WorkBuddy 的 shell 启动目录一致。\n**结论**：**是 AI 工具执行本地命令时弹出的终端，属于工具机制，不是项目服务。**三轮共三类：① 工具 conhost 一闪 ② relaunch DETACHED（已修）③ 计划任务直拉 node（已修）④ 本条工具 Windows Terminal。"
+    },
+    {
+      "id": "51a32847e6dc4c12",
+      "type": "text",
+      "x": 1340,
+      "y": 700,
+      "width": 660,
+      "height": 300,
+      "color": "5",
+      "text": "## BB4 · 「同一句重复 3 次」是输入带换行，不是 GM 复读（2026-12-11 03:08）\n\n**症状**：用户气泡里「问她刚才手机屏幕上显示的是什么内容」重复 3 行 + 一行 `1`。\n\n**硬证据**：8851 `/api/state` history 第 11 条 user 原文 = `问她刚才手机屏幕上显示的是什么内容\\n1\\n1`；第 6 条 = `把手收回来假装什么都没发生过\\n把手收回来假装什么都没发生过`。\n**根因**：用户输入时按了 Shift+Enter 或粘贴带入换行；`web/index.html:1636` 的 `send()` 只做 `.trim()`，中间换行原样进 history，`white-space:pre-wrap` 把一条消息渲染成多行，看起来像发了 3 次。\n**边界**：GM 回复无整句复用；不属于 `TRPG复读故障_问题树.canvas` 的引擎复读。\n**可选修法（未动代码）**：`send()` 里把 `t` 按 `\\n` 切分、去重连续相同行再拼回；或输入框禁用 Shift+Enter 多行。等用户拍板。"
+    },
+    {
+      "id": "21cbc8d49a264b58",
+      "type": "text",
+      "x": 1340,
+      "y": 1040,
+      "width": 660,
+      "height": 500,
+      "color": "1",
+      "text": "## BB5 · 「模型没有返回内容」= GPU 自适应降到幽灵模型（2026-12-11 03:40）\n\n**症状**：用户点开局，前端只显示 `模型没有返回内容`；无任何报错弹窗。\n\n**根因链**：\n1. nvidia-smi：显存仅剩 4860 MiB（ComfyUI 占 27.5G）\n2. `server.py:1297 pick_runtime()` 见显存不足 → 把 `robit:latest` 降级成 `TRPG_MODEL_FALLBACK` 默认 `sbg-v2-9b-cpu:latest`，`num_gpu=0`\n3. 但 8848/8851 的 `TRPG_OLLAMA=11440`，而 11440 上**只有 robit / mix**，没有这个 9B\n4. 请求 11440 拿不存在的模型 → 空响应 → 前端 `模型没有返回内容`\n5. 与用户硬约束「只用 robit 64k」直接冲突\n\n**排除的假设**：think 通道吃掉正文（实测 `think:false` 23.8s 出 `今天是星期三`，正文非空）；11440 服务挂了（tags/ps 都 200，robit 22.4G 在显存里，ctx 131072）。\n\n**修法**：`_relaunch_robit_common.py` 加 `TRPG_AUTOGPU: 0`，`pick_runtime()` 首行直接 `return want, None`，关闭显存自适应降级。11440 是独立实例 + watchdog 自管显存，不需 8848/8851 替它让路。\n\n**验收**：停两团旧进程 → 守护用新 env 重拉 → `/api/state modelEffective` 双团均 `robit:latest`（改前均 `sbg-v2-9b-cpu:latest`）→ 8851 `/api/new pc=楚南 who=楚缘` 实测出正文，137.2s（含冷加载+重试），FINAL 非空。\n\n**坑位**：⛔ 设了 TRPG_OLLAMA=11440 就必须同时关 AUTO_GPU，否则 fallback 指向 11440 不存在的模型，静默空响应最难查。"
+    },
+    {
+      "id": "bb6term00000001",
+      "type": "text",
+      "x": 60,
+      "y": 3480,
+      "width": 640,
+      "height": 640,
+      "text": "## BB6 · 「每次交流都冒终端」——旧定性被推翻 + 常驻哨兵（2026-12-11 03:47）\n\n**症状**：用户反馈每次对话都冒终端窗口，很难受。\n\n**⛔ 推翻 BB3 旧结论**：03:45–03:47 两段高频实测（250ms + 50ms 轮询 EnumWindows），期间连续触发 8 次 Bash/PowerShell 工具调用（探针 T1–T8），抓到 **0 个**可见终端窗口（仅系统“设置”“Windows 输入体验”的 UWP 窗口）。⇒ **AI 工具调用本身不弹窗**（WorkBuddy 走 `-NoProfile -NonInteractive` + 隐藏子进程），BB3 的「工具 Windows Terminal」归因不成立，作为反例保留。\n\n**当前定性（未closed，等现行）**：黑框来源仍未锁定；候选 ① 某计划任务/守护在特定事件重拉 ② 登录触发器路径 ③ 其它程序（ReActor / Hermes QQ / 手动 cmd）临时控制台。不再凭时间戳猜测，改为取证。\n\n**GitHub 前人做法（已接上）**：\n- `RudyCity/superagent` docs/guides/windows-subprocess-spawn-policy.md：GUI host 下 spawn 控制台程序必须 `windowsHide:true`（=CREATE_NO_WINDOW），并区分 headless/capturedInteractive/visibleTerminal 三种意图。\n- `tkadauke/syrus` desktop/electron/main.ts：`windowsHide:true` everywhere a console binary runs from GUI process。\n- `MuseLinn/MusePi` pty-bridge.cjs：ConPTY 伪控制台永不分配可见 conhost，从根上消除闪窗。\n⇒ 三处独立印证：真凶是**某个进程 spawn 控制台程序时没带 CREATE_NO_WINDOW**，修复 = 给那个 spawn 点加 windowsHide（或改走 ConPTY）。\n\n**我现在能先做的（已交付）**：\n- `C:/work/trpg/terminal_sentinel.py`：pythonw 常驻，50ms 轮询，任何可见控制台/终端窗口出现即记录 `时间 / PID / 进程名 / 父PID / 父进程名 / 窗口类名 / 标题` → `C:/work/trpg/terminal_sentinel.jsonl`。PID 34892 已起、`MainWindowHandle=0` 无窗口。\n- 下次冒黑框时读该日志最后几行 → 谁弹的、父进程是谁，一次定位，不再猜。\n\n**验收**：用户下次看到黑框 → 报时间 → 查 `terminal_sentinel.jsonl` 命中记录 →按进程名/父进程补 `windowsHide:true` → 再观察一轮不冒。\n\n**待用户配合（唯一缺项）**：抓一次现行——黑框出现后别立刻关，告诉我大致时间；若哨兵未命中则说明是 ConPTY 内嵌或更快闪窗，需升级到 ETW/ProcessStart 事件订阅。",
+      "color": "1"
+    },
+    {
+      "id": "ea9009ae7e20a9cd",
+      "type": "text",
+      "text": "## BB7 · 「模型没有返回内容」真因：看护每 30s 误杀 11440（2026-12-11 05:0x）\n\n**症状**\n跑团面板偶发空白气泡 + 「模型没有返回内容」；Ollama 侧 content 全空、`eval_count=1`（只吐 1 token 就 EOS）。\n\n**三层证据**\n1. 11440 直连 robit 连打 3 次全通（24.5 / 42.3 / 2.7s，prompt 5223 tok）；8852 克隆实例端到端 2/2 通 → 与模型路由、显存降级、64k 上下文长度都无关。\n2. `kv_evidence/qwen4_watchdog.log` 每 30–70s 一行 `ctx mismatch 65536 != 131072; reconfigure` → `11440 down -> restart` → `restarted pid=xxx`。\n3. 04:26:30 那条 mismatch 正压在用户失败轮（`楚南-20261211-0426.json`）上。\n\n**根因**\n`run_qwen4_prod.py --watchdog` 用 `rctx != nc` 比对 `/api/ps` 已加载 ctx 与硬编码 131072。GM 按 `TRPG_NUM_CTX=65536` 请求 → ollama 以 65536 加载 → 看护判越界 → `kill_on_port(11440)`。**生成中的那轮 HTTP 流被掐断 = 空白气泡。**\n附：`load_profile()` 只认档位名、ctx 永远取硬编码值 → 改 profile 文件无效。\n\n**修复（已验收）**\n1. `load_profile()` 认文件里 model/parallel/ctx 覆盖。\n2. 越界判定改 **`rctx > nc`**：请求级 ctx 小于服务端档位合法，不该杀。\n3. `gpu_free_mib()` 加 stdout→文件兜底：无控制台进程 `capture_output` 读不到 nvidia-smi（原来恒 -1 → 永远 `skip restart`）。\n4. 看护启动器 **pythonw → python.exe + CREATE_NO_WINDOW**：pythonw 派生的 ollama 加载 GPU 模型必报 `llama-server exit status 5`。\n5. `qwen4_profile.json` 131072 → **65536**，全链路一种加载尺寸，杜绝 ctx 抖动重载。\n6. `server.py` 空回兜底：`[空回] eval/prompt/model/attempt` 打点；逃生梯度（抬温度 → 剥指令尾巴）；三轮全空回滚 user、不写历史。\n7. `web/index.html`：失败/空回把原话放回输入框，回车即重发。\n\n**验收**\n- 11440 连续 90s 零误杀，`/api/ps` 稳定 `robit:latest @ 65536`，同 ctx 二次请求 0.1s 命中缓存。\n- 8852 克隆实例两轮真实回合：14.9s / 10.3s，正文 522 / 480 字。\n- `TRPG_FAKE_EMPTY=1`：SSE 回 `err`，存档 24 → 24 不变（user 回滚生效）。\n\n**遗留**\n- 看护由 `C:/work/trpg/_start_robit_watchdog.py` 手动拉起，未开机常驻（计划任务走 pythonw 必踩第 4 条）。\n- 8852 是验证用克隆（`C:/work/_妹妹库_8852`），可删。\n",
+      "x": 1340,
+      "y": 1580,
+      "width": 660,
+      "height": 720,
+      "color": "6"
+    },
+    {
+      "id": "b2cfc0c7a887b806",
+      "type": "text",
+      "text": "## BB8 · 11440 看护已开机常驻（NX-1 落地，2026-12-11 05:35）\n\n**起源**：BB7 修完 ctx 判据后，pythonw 链拉起看护仍稳定 `exit status 5`，继续二分再挖出两处。\n\n**新增三条证据**\n1. `MODELS[\"robit\"]` 写全名 `robit/qwen4-35b-…`，GM 用短名 `robit:latest` → 探针按全名加载、GM 按短名请求 → ollama 判「换模型」→ 卸载重载 → 必崩。改短名后对齐。\n2. 冷启动并发首打：11440 刚起、模型没进显存时，GM 与 **WorkBuddy 自身的 `/v1/chat/completions`**（`~/.workbuddy/models.json` 两个模型都指 11440）同时首打 → 竞争加载 → exit 5。日志里那条 53764 token 的 `/v1` 请求就是 WorkBuddy 流量。\n3. `CREATE_NO_WINDOW` 与 `STARTUPINFO(SW_HIDE)` 叠加 → llama-server 250ms 内直接退出；单传 `CREATE_NO_WINDOW` 正常。\n\n**落地**\n- 新增 `C:/work/trpg/robit_daemon.py`：单进程看护，自己就是 ollama 的父进程；判据沿用 BB7（`rctx > nc` 才杀）、显存读不到也照试、**拉起后先独占 warmup 把模型灌进显存再对外**。\n- `run_qwen4_prod.py`：`MODELS[\"robit\"]` 改短名；`start()` detach 统一 `CREATE_NO_WINDOW|NEW_PROCESS_GROUP`。\n- 计划任务 **`robit-11440-Daemon`**：Action `pythonw.exe C:\\work\\trpg\\robit_daemon.py`；触发器 每日 00:00 起每 2 分钟重复 + 登录触发；`IgnoreNew`、不限时长。\n\n**验收**\n- 热态请求 0.3 / 0.3 / 0.1 / 0.1s。\n- 自愈：05:32:47 杀 daemon+11440 → 05:34:00 任务自动重跑 → 05:34:21 预热完成（73s），`/api/ps = robit:latest @ 65536`。\n- `Get-Process pythonw,ollama,python | MainWindowHandle` 全 0（无黑框）。\n\n**判据（别重复踩）**\n- `exit status 5`：250ms 内退出 = 启动环境（控制台标志/父子链）；10s 后退出 = 加载（显存/模型名）。\n- 11440 是**共享实例**，服务端 ctx 与模型名必须全链路统一 `robit:latest @ 65536`。\n",
+      "x": 1340,
+      "y": 2330,
+      "width": 660,
+      "height": 660,
+      "color": "4"
+    }
+  ],
+  "edges": [
+    {
+      "id": "eee0000000000001",
+      "fromNode": "goal000000000001",
+      "fromSide": "bottom",
+      "toNode": "progress0000002",
+      "toSide": "top"
+    },
+    {
+      "id": "eee0000000000002",
+      "fromNode": "progress0000002",
+      "fromSide": "right",
+      "toNode": "nx0000000000003",
+      "toSide": "left"
+    },
+    {
+      "id": "eee0000000000003",
+      "fromNode": "goal000000000001",
+      "fromSide": "bottom",
+      "toNode": "diagnosis0004",
+      "toSide": "top"
+    },
+    {
+      "id": "eee0000000000004",
+      "fromNode": "diagnosis0004",
+      "fromSide": "bottom",
+      "toNode": "route0000000005",
+      "toSide": "top"
+    },
+    {
+      "id": "eee0000000000005",
+      "fromNode": "diagnosis0004",
+      "fromSide": "bottom",
+      "toNode": "pitfalls0006",
+      "toSide": "top"
+    },
+    {
+      "id": "eee0000000000006",
+      "fromNode": "route0000000005",
+      "fromSide": "bottom",
+      "toNode": "readme0000007",
+      "toSide": "top"
+    },
+    {
+      "id": "eee0000000000007",
+      "fromNode": "pitfalls0006",
+      "fromSide": "bottom",
+      "toNode": "readme0000007",
+      "toSide": "top"
+    },
+    {
+      "id": "eee0000000000008",
+      "fromNode": "nx0000000000003",
+      "fromSide": "bottom",
+      "toNode": "pitfalls0006",
+      "toSide": "top"
+    },
+    {
+      "id": "e_bb2_01",
+      "fromNode": "diagnosis0004",
+      "fromSide": "right",
+      "toNode": "b3ac2f1e8d470a62",
+      "toSide": "left",
+      "label": "v2 根因展开"
+    },
+    {
+      "id": "e_bb2_02",
+      "fromNode": "b3ac2f1e8d470a62",
+      "fromSide": "bottom",
+      "toNode": "pitfalls0006",
+      "toSide": "right",
+      "label": "写入约束"
+    },
+    {
+      "id": "255e69bb6efc4ae3",
+      "fromNode": "b3ac2f1e8d470a62",
+      "fromSide": "bottom",
+      "toNode": "183c9e93b95f4d9d",
+      "toSide": "top",
+      "label": "第三类黑框"
+    },
+    {
+      "id": "ec446ddc368c4289",
+      "fromNode": "b3ac2f1e8d470a62",
+      "fromSide": "bottom",
+      "toNode": "51a32847e6dc4c12",
+      "toSide": "top",
+      "label": "重复消息误判"
+    },
+    {
+      "id": "83923c73ff824a69",
+      "fromNode": "183c9e93b95f4d9d",
+      "fromSide": "bottom",
+      "toNode": "pitfalls0006",
+      "toSide": "right",
+      "label": "写入约束"
+    },
+    {
+      "id": "1655880e90914823",
+      "fromNode": "progress0000002",
+      "fromSide": "bottom",
+      "toNode": "21cbc8d49a264b58",
+      "toSide": "top",
+      "label": "BB5 模型空响应"
+    },
+    {
+      "id": "bb6refute0000001",
+      "fromNode": "bb6term00000001",
+      "toNode": "183c9e93b95f4d9d",
+      "fromSide": "left",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "label": "推翻BB3归因"
+    },
+    {
+      "id": "bb6diag00000002",
+      "fromNode": "diagnosis0004",
+      "toNode": "bb6term00000001",
+      "fromSide": "left",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "label": "实测证据"
+    },
+    {
+      "id": "bb6nx000000003",
+      "fromNode": "nx0000000000003",
+      "toNode": "bb6term00000001",
+      "fromSide": "left",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "label": "唯一NX"
+    },
+    {
+      "id": "d086e0f191c5315d",
+      "fromNode": "diagnosis0004",
+      "toNode": "ea9009ae7e20a9cd",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "6480218f4cf4215e",
+      "fromNode": "21cbc8d49a264b58",
+      "toNode": "ea9009ae7e20a9cd",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "c3b29ee81224be2a",
+      "fromNode": "ea9009ae7e20a9cd",
+      "toNode": "b2cfc0c7a887b806",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "967bb62415c348e2",
+      "fromNode": "diagnosis0004",
+      "toNode": "b2cfc0c7a887b806",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow"
+    }
+  ],
+  "viewport": {
+    "x": 60,
+    "y": 60,
+    "zoom": 0.7
+  }
+}

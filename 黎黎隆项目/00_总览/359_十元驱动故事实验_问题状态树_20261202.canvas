@@ -1,0 +1,84 @@
+{
+	"nodes": [
+		{
+			"id": "goal",
+			"type": "text",
+			"text": "# 目标｜十元驱动故事实验（674-359）\n\n把《黎黎隆》角色小世界的「人物目标 × 场景限制 → 玩家选择 → 事件状态变化 → 新关系 → 十元感受对照」迁入《青山》跑团，在本地 27B Q4 上验证：**十元关系能真实驱动事件，而不是事后贴标签。**\n\n**目标体量：9/10**（Q-GEN-001.1 volume）\n**可行度：3/10**（三门 0/3，本机新轮次 0/10）",
+			"x": 220,
+			"y": 180,
+			"width": 1350,
+			"height": 520
+		},
+		{
+			"id": "tree",
+			"type": "text",
+			"text": "# 问题树位置｜先定位再动手\n\n**G7**（目标感受→AI 反向生成，WAITING_DATA）\n→ **Q-GEN-001**（D1｜十元不能稳定转化为有趣可看的生成结果，OPEN）\n→ **Q-GEN-001.1**（D2｜十元作为自动故事发动机中间结构不足，OPEN）\n→ **674-359**（本地能力集成与实测，In Progress）\n\n359 是 Q-GEN-001.1 在本机落地的执行卡。兄弟卡：354 理论/证据、356 GM、357 LibTV 投喂、355 分镜。\n\nDONE 条件：固定成熟叙事方法 + 十元关系骨架 + 素材检索组合流程，在陌生角色上持续产生可接受故事。",
+			"x": 1750,
+			"y": 180,
+			"width": 1500,
+			"height": 520
+		},
+		{
+			"id": "progress",
+			"type": "text",
+			"text": "# 当前进度｜设计过剩，实测为零\n\nV2→V6 五轮策略、11+ commit、APP-R07–R20 排程齐全。\n本机：新轮次 **0/10**，真实 GM 输出 **0**，自主指挥未验证。\n\n三门 0/3：\n- A 视觉识别：A30 留出 66/84 **FAIL**\n- B 角色判元：EVO-R05 15/15、0 修复、6 硬错 **FAIL**\n- C 关系事件：APP-R08 3/3 有硬错 **FAIL**；R10 **WAIT**（缺独立评审+人工时间）\n\n每轮以「登记排程」结束，不产生可复现回执——这是真病根。",
+			"x": 3440,
+			"y": 180,
+			"width": 940,
+			"height": 520
+		},
+		{
+			"id": "nx",
+			"type": "text",
+			"text": "# 当前唯一 NX｜APP-R11-0 → 已冒烟 PASS（机制层）\n\n**2026-12-02 实测**：隔离运行器 `r11_runner.py`（SHA `2385e706b861544a`）跑通 Q4 自主闭环——run_test(FAIL) → read×2 → write 修 `a-b`→`a+b` → run_test(PASS) → 自主 STOP。越权拦截 / 预算 STOP / 断点恢复三探针全过。8 次真实调用账本在 `_r11_lab/`。\n\n**边界**：这是 WorkBuddy 本会话的机制冒烟，不是 Luna 正式 R11-0，不是 R11 独立评审就绪，不接生产、不碰 8849/H3。**不代表三门通过**（A/B/C 仍 0/3）。本机正式轮次仍 0/10。\n\n下一步：Luna 独立会话按工单跑正式 R11-0 + R11 评审接口；**不得**拿本冒烟当放权依据，也不加 R21 设计。",
+			"x": 220,
+			"y": 760,
+			"width": 2500,
+			"height": 650
+		},
+		{
+			"id": "next",
+			"type": "text",
+			"text": "# 路线｜执行链（不再设计新轮次）\n\nR11-0 运行器门 → R11 评审门 → R12 事件机制/叙事拆分 → R13 人×人 → R14 人×场景 → R15 五轮动态链 → R16/R17 判元 → R18/R19 视觉 → R20 Luna/Chat 独立审计定档。\n\n依赖：R11-0/R11 通过才授权 Q4；R12→13/14→15；R16→17；R18→19。失败依赖不硬跑。\n\n**前人 commit（本地对象库 8/8 可 cat-file -t）**：c8e1372 规约 / 5cdbae1 U01-06 / fb6c75f V3 教学 / c9ef36d0 事件接口 / 24076d2 V5 创作收益优先。规约 §11 EVENT_RELATION_TURN_V1、§12 V5 已本地 git 回读。",
+			"x": 2940,
+			"y": 760,
+			"width": 1440,
+			"height": 650
+		},
+		{
+			"id": "pit",
+			"type": "text",
+			"text": "# 坑位｜保护与硬门\n\n不碰 8849（GM 生产）/ 356 资源 / H3 8188 / 355 / 77。独立 Ollama 隔离端口，GPU 错峰，不下载模型，不发素材到外部。\n\n旧 Q8_0_L 已取消，不恢复。冻结题与留出集不调参、不复用。\n\n验收：85 分且无硬错；每轮 ≤2 次单根因修复，无增益即 STOP/回滚；独立断言 + 冻结评审；原始 IO / digest / trace / before-after 全留档。C_ASSISTED 不算独立判元，沙盒不升格原著事实，AI-H 不冒充 F3/E5。",
+			"x": 220,
+			"y": 1470,
+			"width": 1350,
+			"height": 560
+		},
+		{
+			"id": "prev",
+			"type": "text",
+			"text": "# 前人｜GitHub 接上了什么（复用，不重造）\n\n**674-354**：AG11 角色、AG02 场景、EV01–10 事件、20 条原创沙盒关系事件。\n**674-356**：GM v1.1.3、意图分流、概念树、两段调用、状态字段与实体绑定、回归方法。\n**674-359 自身**：R1–R5 基线（Q6 68/100、Q8 63/100）、TY-TEACH-001 教学包、来源门/实体绑定/状态账隔离原型、APP-R07–R10 实测回执。\n\n规约原位：`09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/青山_人物场景十元化/青山_TRPG十元小世界_关系事件实验规约_20261124.md`（§11/§12 已回读）。",
+			"x": 1750,
+			"y": 1470,
+			"width": 1500,
+			"height": 560
+		},
+		{
+			"id": "rule",
+			"type": "text",
+			"text": "# 阅读规则 / 需要你吗\n\n你只看这一屏：树位置 → 现状 → 唯一 NX → 路线 → 坑位。XN / PATH / SHA / 日志在 AI 后台。\n\n**需要你吗？** 目前不用。只有两种情形找你：① 真实设定冲突或作者裁定；② 独立评审与人眼时间缺口需要真人补位。\n\n状态口径：未跑就是 0，设计完成 ≠ 实验通过；等待不记通过；独立能力 0/3 不粉饰。冒烟 PASS ≠ 能力门 PASS。\n\n**本次交付**：问题向定位 + GitHub 前人接回 + 唯一 NX 判定 + R11-0 隔离冒烟实测（PASS，SHA `2385e706b861544a`）+ 本画布。回执：`_r11_lab/R11-0_RECEIPT.md`。",
+			"x": 3440,
+			"y": 1470,
+			"width": 940,
+			"height": 560
+		}
+	],
+	"edges": [
+		{ "id": "e-goal-tree", "fromNode": "goal", "toNode": "tree", "fromSide": "right", "toSide": "left", "label": "定位" },
+		{ "id": "e-tree-progress", "fromNode": "tree", "toNode": "progress", "fromSide": "right", "toSide": "left", "label": "落到现状" },
+		{ "id": "e-progress-nx", "fromNode": "progress", "toNode": "nx", "fromSide": "bottom", "toSide": "top", "label": "剪刀差=真病根" },
+		{ "id": "e-nx-next", "fromNode": "nx", "toNode": "next", "fromSide": "right", "toSide": "left", "label": "决定路线" },
+		{ "id": "e-prev-next", "fromNode": "prev", "toNode": "next", "fromSide": "top", "toSide": "bottom", "label": "前人支撑" },
+		{ "id": "e-pit-rule", "fromNode": "pit", "toNode": "rule", "fromSide": "right", "toSide": "left", "label": "边界" }
+	]
+}

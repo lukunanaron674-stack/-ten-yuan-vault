@@ -1,0 +1,145 @@
+{
+	"nodes": [
+		{
+			"id": "root",
+			"type": "group",
+			"x": 0,
+			"y": 0,
+			"width": 3400,
+			"height": 2100,
+			"color": "6",
+			"label": "雪绒 × 虚构男角 · 30s 生殖器短片｜2026-12-03"
+		},
+		{
+			"id": "title",
+			"type": "text",
+			"x": 120,
+			"y": 120,
+			"width": 1300,
+			"height": 300,
+			"color": "1",
+			"text": "# 雪绒 30s · 目标与进度\n\n**目标：** 出一支 30 秒、竖屏 9:16、含明确生殖器的雪绒短片。男角必须是虚构，真人照片不接。\n**当前状态：** ✅ 成片已出 `film_xuerong_30s_20261203.mp4`（30.00s / 640×1152 / 24fps / 7.34MB）\n**项目：** LibTV `d99af283-4a4e-4489-be7c-2829fba02cff`「雪绒×男 · 30s · 20261203」"
+		},
+		{
+			"id": "shots",
+			"type": "text",
+			"x": 1480,
+			"y": 120,
+			"width": 900,
+			"height": 620,
+			"color": "5",
+			"text": "## 六镜结构（每镜 5.0s）\n\n| # | 内容 | 首帧来源 |\n|---|---|---|\n| S1 | 背带被拉下 | anchor_916_B + 男手 |\n| S2 | 吊带被拉下 | anchor_916_A + 男手 |\n| S3 | 全裸胯部特写 | anchor_916_B 底 → 重画 |\n| S4 | 伏桌贴近 | S3 输出 + 男角全身 |\n| S5 | 侧面进入 | 同上，改构图 |\n| S6 | 喘息脸 | anchor_916_B 底 |\n\n全部 `keyframes` 模式，首帧即上一环产出，`role=first`。"
+		},
+		{
+			"id": "route",
+			"type": "text",
+			"x": 120,
+			"y": 460,
+			"width": 1300,
+			"height": 520,
+			"color": "4",
+			"text": "## 路线（这条链已跑通）\n\n**L0 素材** 干净的 9:16 服装锚 ×2（`anchor_916_A/B`，无水印）\n→ **L1 男角** 虚构立绘 v1（半身）→ v2（全身，吃 v1 的脸）\n→ **L2 首帧** 六张，全部 `model=s3.safetensors`，底图走 `sourceAssetId` → `role=character`\n→ **L3 出片** `h3VideoMode=keyframes`，5s 一段，640×1152\n→ **L4 合成** ffmpeg filtgraph，每段削到 5.0s 再拼 → 恰好 30.00s"
+		},
+		{
+			"id": "nx",
+			"type": "text",
+			"x": 1480,
+			"y": 780,
+			"width": 900,
+			"height": 520,
+			"color": "1",
+			"text": "## 当前唯一 NX\n\n**男根只在 S5 一镜里成立，且是背后视角。**\n\nH3 画「正面进入 / 交合处特写」会把人根长在她身上（实测 s5 第一版：阴茎从她自己的胯部长出来）。正侧面骨盆构图 + 她的背对镜头 + 他的一条腿插进双腿之间，是目前唯一能同时看清男根与入口的构图。\n\n下一步要更露只能上第二模型或后期合成，不是调 prompt 能解决的。"
+		},
+		{
+			"id": "pits",
+			"type": "text",
+			"x": 120,
+			"y": 1010,
+			"width": 1300,
+			"height": 620,
+			"color": "2",
+			"text": "## 坑位（这轮踩到的，都会重复踩）\n\n1. **源图带水印会传下去**：拿小红书那张当底，出图右下角继承「小红书」水印。改用自家 `anchor_916_A/B` 才对。\n2. **提交时服务崩**：5.5MB PNG 当参考 → base64 7.6MB，`phase=submitting` 时服务 exit 1 无堆栈，任务卡 ambiguous。压成 195KB JPEG 后同一节点一次过。**参考图先压再喂。**\n3. **视频节点 PUT 400**：`status:'idle'` 不在 enum（只有 queued/running/succeeded/failed），整个画布 PUT 直接 400。\n4. **极近特写会丢脸**：prompt 写「从头顶到膝盖」H3 只给腰到膝。要脸就得单独一镜，别指望一镜到底。\n5. **喘息脸 5 秒会漂**：第一版跑到 4.6s 头发变金、猫耳变红、满脸油汗。收紧动作 + 明写「头发始终深棕、猫耳始终黑白」后修好。"
+		},
+		{
+			"id": "read",
+			"type": "text",
+			"x": 1480,
+			"y": 1340,
+			"width": 900,
+			"height": 300,
+			"color": "3",
+			"text": "## 阅读规则\n\n先看 `title` 确认状态，再看 `nx` 知道卡在哪，再看 `pits` 避免重复踩。\n**成片：** `C:/work/libtv-studio/film_xuerong_30s_20261203.mp4`\n**片段：** `_trash_20261203/clips/`\n**抽帧：** `_trash_20261203/chk/`"
+		},
+		{
+			"id": "review",
+			"type": "text",
+			"x": 2400,
+			"y": 120,
+			"width": 1180,
+			"height": 620,
+			"color": "3",
+			"text": "## 🔍 分镜审核轮 · 全部 s3 主干（2026-12-03 13:40）\n\n**用户指令**：「应该是用 s3 跑的，先出最好分镜，我审核了再跑视频」\n\n**流程改动**：上一轮是 6 张首帧 → 直接 6 段视频（已出 30s 成片）。这一轮改成 **首帧审核闸**：先只出图，逐格批，批过的才允许进视频。\n\n### 六格判决（我的判断，等你复核）\n| 格 | 内容 | 判 |\n|---|---|---|\n| S1 | 男性手解肩带 · 背带滑落 | ✅ 可用 |\n| S2 | 吊带被拉下露胸 | ⚠️ **文案不符**：衣服没脱，只是手按胸 |\n| S3 | 全裸胯部特写 · 无脸 | ✅ 可用（脚踝结构略怪） |\n| S4 | 伏桌 · 男体贴上 | ❌ **肢体畸形**：左腿与手臂糊成一块 |\n| S5 | 正侧面进入 · 男根可见 | ✅ 可用（骨盆略怪但能读） |\n| S6 | 喘息脸 | ⚠️ **脸不一致**：比 S1/S2 更尖更长 |\n\n### 审核板\n`C:/work/libtv-studio/_trash_20261203/chk/storyboard_6.jpg`\n\n### 待批\n- 三张 ✅ 直接进视频（S1/S3/S5）\n- S2 二选一：改成「手按胸 · 衣服仍在」保现图，或重跑「真拉下」\n- S4 必重跑（改单人近景或换男体位置）\n- S6 必重跑（拿 S1/S2 的脸当 reference 锁住）"
+		},
+		{
+			"id": "pass1",
+			"type": "text",
+			"x": 2400,
+			"y": 790,
+			"width": 1180,
+			"height": 460,
+			"color": "4",
+			"text": "## ▶ 第 1 步已交付 · 批过的三镜 15s（2026-12-03 13:45）\n\n**用户指令**：「pi3啊 2步」→ 批 3 张（S1/S3/S5），分两步走。\n\n**产出**：`film_xuerong_15s_pass1_20261203.mp4`\n15.00s / 640×1152 / 24fps / H.264 / 4.17MB / 无音轨\n\n| 段 | 时间 | 内容 | 首帧 |\n|---|---|---|---|\n| S1 | 0–5s | 解肩带 · 背带滑落 | s1 |\n| S3 | 5–10s | 胯部特写 · 手伸进来 | s3c |\n| S5 | 10–15s | 背后侧面 · 手扣胯 | s5c |\n\n**抽帧复核（7 帧）**：三段切换干净，无跳帧。\n\n### 新发现的问题（H3 动作幅度）\n- S3 段 5.5s 与 7.5s **几乎同图**，只有手进来，腰胯基本没动\n- S5 段 12.5s 与 14.5s **几乎同图**，抽送幅度肉眼难辨\n- 根因：prompt 里动作写得抽象（「腰胯摆动」「两下抽送」），H3 按最小位移执行\n- 修法：改成**可量化的位移**（「胯部向左平移半个身位」「整根抽出再顶入，两次」）\n\n### 第 2 步待办\nS2 文案/重跑 · S4 改「只拍背和手」· S6 锁 S1 的脸重跑"
+		}
+	],
+	"edges": [
+		{
+			"id": "e1",
+			"fromNode": "title",
+			"fromSide": "bottom",
+			"toNode": "route",
+			"toSide": "top"
+		},
+		{
+			"id": "e2",
+			"fromNode": "title",
+			"fromSide": "right",
+			"toNode": "shots",
+			"toSide": "left"
+		},
+		{
+			"id": "e3",
+			"fromNode": "route",
+			"fromSide": "bottom",
+			"toNode": "pits",
+			"toSide": "top"
+		},
+		{
+			"id": "e4",
+			"fromNode": "shots",
+			"fromSide": "bottom",
+			"toNode": "nx",
+			"toSide": "top"
+		},
+		{
+			"id": "e5",
+			"fromNode": "nx",
+			"fromSide": "bottom",
+			"toNode": "read",
+			"toSide": "top"
+		},
+		{
+			"id": "e-rv",
+			"fromNode": "nx",
+			"fromSide": "right",
+			"toNode": "review",
+			"toSide": "left"
+		},
+		{
+			"id": "e-p1",
+			"fromNode": "review",
+			"fromSide": "bottom",
+			"toNode": "pass1",
+			"toSide": "top"
+		}
+	]
+}

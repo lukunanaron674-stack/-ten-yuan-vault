@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "g1",
+      "type": "group",
+      "label": "雪绒 10 镜 · 技能与配方复用索引 20261201",
+      "x": -40,
+      "y": -100,
+      "width": 720,
+      "height": 2700
+    },
+    {
+      "id": "n1",
+      "type": "text",
+      "text": "# 目标\n\n把「雪绒 10 大镜头」这条链路上用到的每个技能、每份 prompt、每种视频模式，固定成**可查、可调、可复制**的登记项。目的是：三个月后我不靠翻画布也能重跑一遍。\n\n## 交付物\n- 技能清单（LibTV 27 技能里到底用了哪几个）\n- 视频模式配方（references / keyframes / continue 何时用哪个）\n- prompt 全表落盘\n- Linear 工单入口 + vault 卡片入口\n",
+      "x": 0,
+      "y": 0,
+      "width": 640,
+      "height": 260
+    },
+    {
+      "id": "n2",
+      "type": "text",
+      "text": "# 进度（2026-12-01 03:20 实测）\n\n| 项 | 状态 | 位置 |\n|---|---|---|\n| 成片 v2 | ✅ 55.5s / 640×1152 / 24fps | `C:\\work\\libtv-studio\\雪绒_10大镜头_v2_20261128.mp4` |\n| 成片 v1（04-10 段） | ✅ 51.1s | `雪绒_10大镜头_04-10_v1_20261128.mp4` |\n| 技能目录 | ✅ v1.3.0 / 27 图像技能 | `libtv-studio\\shared\\agent-skill-catalog.json` |\n| 技能总工单 | ✅ 存在 | Linear 674-357 |\n| 链路工单 | ✅ 存在 | Linear 674-341 |\n| 雪绒配方卡 | ❌ 无 | 只散在画布 8745d0e5 的 195 个节点里 |\n| vault 雪绒文件 | ❌ 零 | 全库 find 无「雪绒」命中 |\n\n**结论：技能有登记，这条片的配方没登记。**\n",
+      "x": 0,
+      "y": 300,
+      "width": 640,
+      "height": 400
+    },
+    {
+      "id": "n3",
+      "type": "text",
+      "text": "# 当前唯一 NX\n\n**「技能登记」和「配方登记」是两件事，之前只做了前一件。**\n\n- 技能目录回答「有哪些工具」\n- 配方卡回答「这条片具体怎么拼出来的」\n\n目录里 27 个技能，雪绒这条片实际只碰了 **1 个（faceid，2 次）**，其余全是纯 t2i 白盒 prompt + 视频 references 模式。所以光看技能目录根本复现不出来。\n",
+      "x": 0,
+      "y": 740,
+      "width": 640,
+      "height": 240
+    },
+    {
+      "id": "n4",
+      "type": "text",
+      "text": "# 路线：三层登记\n\n## 第 1 层 · 技能目录（已存在）\n`shared/agent-skill-catalog.json` — 27 图像技能 / 11 解剖视角 / 15 脱衣姿势 / 6 工作流。这是**工具层**，不是配方层。\n\n## 第 2 层 · Linear 工单（已存在）\n- **674-357** LIBTV｜去衣×姿势×特写×补下体×青山聊天投喂｜总记录台\n- **674-341** LibTV × Obsidian Canvas｜内置生图原位回填＋本地4080 H3视频\n\n## 第 3 层 · 配方卡（本次新建）\n`00_总览/雪绒10镜配方_STAGING_20261201.md` — 每镜一行的表：镜号 / 图像 skill / 锚图 assetId / 视频模式 / 角色图 role / prompt 全文。\n\n## 复用三条路\n1. **最省事** — LibTV 打开画布 `8745d0e5`，克隆雪绒节点直接改\n2. **API** — `libtv_apply_skill(skillId=\"faceid\", sourceNodeId=<t2i锚图>, generate=true)`\n3. **纯手搓** — 按配方卡表重建，注意锚图先裁 9:16\n",
+      "x": 0,
+      "y": 1020,
+      "width": 640,
+      "height": 470
+    },
+    {
+      "id": "n5",
+      "type": "text",
+      "text": "# 雪绒链路实测用量（关键事实）\n\n## 图像侧\n| 技能 | 次数 | 用途 |\n|---|---|---|\n| `faceid` | 2 | 内衣正面锁脸、角色正面锁脸 |\n| 无 skill（纯 t2i） | 其余全部 | 排构图 + 锁服装 |\n\n**没用过** undress / underwear / character-anatomy 任何一项。那些 45+35 次调用发生在另一个项目 `46a3b04c`（角色特写 v1.7.0），跟雪绒无关。\n\n## 视频侧\n- 模式一律 `h3VideoMode = references`\n- 角色图 role = `character`\n- 目标态图 role = `reference`\n- 没有用 keyframes 和 continue（那两种在别的片里用过）\n- duration 4–5 秒，aspectRatio 9:16\n\n## 配方拆解\n1. 纯 t2i 出「正面全身 + 指定服装」锚图\n2. faceid 把已验证脸换上去\n3. 锚图裁成 9:16 再当 sourceAssetId\n4. 视频节点 references，两张图分工 character / reference\n",
+      "x": 0,
+      "y": 1520,
+      "width": 640,
+      "height": 470
+    },
+    {
+      "id": "n6",
+      "type": "text",
+      "text": "# 坑位清单 · 勿重复踩\n\n1. **画幅** — H3 出图尺寸跟第一张参考图宽高比，`aspectRatio` 字段在有关键帧时不生效。锚图必须先裁 9:16。\n2. **底模** — 默认模型必须是 `minimax_h3_image_pruned_w4a8.safetensors`。SDXL 不认中文，服装全漂。\n3. **单一技能做不到三件事** — 锁脸 + 锁服装 + 重排姿态，只能两步：t2i 排构图 → faceid 换脸。\n4. **同画布混风格** — `8745d0e5` 里同时有「写实半厚涂」和「日系二次元手绘」两套 prompt，还有宁朝古装别的角色。取 prompt 时认镜号，别按画布整体取。\n5. **无脸镜** — 胯部/腰腹镜头 prompt 里写死「不要出现头部/脸/猫耳，取景从胸口下方开始」，脸不在画面就不会漂。\n6. **prompt 里的「构图」「画幅」会被服务端删** — 返回 strippedLayoutWords 会列出被删词。\n",
+      "x": 0,
+      "y": 2020,
+      "width": 640,
+      "height": 420
+    },
+    {
+      "id": "n7",
+      "type": "text",
+      "text": "# 阅读规则\n\n- 先看 n2 确认现状，再看 n5 拿用量事实，n4 是复用入口。\n- 本卡只描述**雪绒这条片**。别的角色/别的片不要套这里的分镜与服装描述。\n- 配方全文在 `雪绒10镜配方_STAGING_20261201.md`，prompt 原表在 `_prompts_8745d0e5.txt`（107 条去重）。\n- STAGING = 未经拍板，正式工单待开。\n- 新增镜号只追加行，不改旧行。\n",
+      "x": 0,
+      "y": 2470,
+      "width": 640,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {"id": "e1", "fromNode": "n1", "fromSide": "bottom", "toNode": "n2", "toSide": "top"},
+    {"id": "e2", "fromNode": "n2", "fromSide": "bottom", "toNode": "n3", "toSide": "top"},
+    {"id": "e3", "fromNode": "n3", "fromSide": "bottom", "toNode": "n4", "toSide": "top"},
+    {"id": "e4", "fromNode": "n4", "fromSide": "bottom", "toNode": "n5", "toSide": "top"},
+    {"id": "e5", "fromNode": "n5", "fromSide": "bottom", "toNode": "n6", "toSide": "top"},
+    {"id": "e6", "fromNode": "n6", "fromSide": "bottom", "toNode": "n7", "toSide": "top"}
+  ]
+}

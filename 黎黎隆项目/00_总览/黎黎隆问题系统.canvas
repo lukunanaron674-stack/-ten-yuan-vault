@@ -1,23 +1,128 @@
 {
-	"nodes":[
-		{"id":"root","type":"group","x":0,"y":0,"width":4600,"height":2600,"color":"6","label":"黎黎隆分控｜人类阅读版"},
-		{"id":"goal","type":"text","x":220,"y":180,"width":1350,"height":520,"color":"1","text":"# 目标\n\n把《黎黎隆》从角色、场景、镜头到视频生产收束成稳定、持续、可复用的完整项目链。\n\n**目标体量：10/10**\n**可行度：8/10**"},
-		{"id":"subgoals","type":"text","x":1750,"y":180,"width":1500,"height":520,"color":"2","text":"# 分目标\n\n1. 角色 / 场景 / 世界观的有效正本不互相冲突\n2. 问题闭环能自动收束到真实下一步\n3. 角色、场景、镜头能顺利交给 B端 / H3 生产"},
-		{"id":"progress","type":"text","x":3440,"y":180,"width":940,"height":520,"color":"4","text":"# 当前进度\n\n结构骨架已建立；674-116 继续做增量问题闭环；674-282 本轮角色链已落地。"},
-		{"id":"nx","type":"text","x":220,"y":930,"width":2500,"height":650,"color":"5","text":"# 当前唯一 NX\n\n**项目级唯一 NX：** 现在各模块已经能分别工作，但“角色 → 场景 → 镜头 → H3 → 审核反馈”能否长期保持同一套状态、不中途分叉或漂移，还需要继续用真实生产闭环验证。\n\n> 这里只保留当前最卡脖子的未知；其它 NX、XN、PATH、证据全部在 AI 后台。"},
-		{"id":"next","type":"text","x":2940,"y":930,"width":1440,"height":650,"color":"3","text":"# 下一步\n\n继续让 674-116、B端和 H3 在同一套 canonical 状态上跑；发现分叉时只修后台，不把复杂度推给你。\n\n# 需要你吗？\n\n目前不用。只有出现 Canon / 主参考 / 审美冲突时再找你。"},
-		{"id":"home","type":"file","file":"黎黎隆项目/00_总览/674总览.canvas","x":220,"y":1840,"width":1200,"height":320,"color":"4"},
-		{"id":"backend","type":"file","file":"黎黎隆项目/00_总览/AI后台/01_项目问题执行.md","x":1700,"y":1840,"width":1600,"height":320,"color":"6"},
-		{"id":"rule","type":"text","x":3440,"y":1840,"width":940,"height":320,"color":"6","text":"# 阅读规则\n\n你只看这一屏。\n不展示 XN / PATH / SHA / 日志。"}
-	],
-	"edges":[
-		{"id":"e1","fromNode":"goal","fromSide":"right","toNode":"subgoals","toSide":"left"},
-		{"id":"e2","fromNode":"subgoals","fromSide":"right","toNode":"progress","toSide":"left"},
-		{"id":"e3","fromNode":"goal","fromSide":"bottom","toNode":"nx","toSide":"top"},
-		{"id":"e4","fromNode":"nx","fromSide":"right","toNode":"next","toSide":"left"}
-	],
-	"metadata":{
-		"version":"1.0-1.0",
-		"frontmatter":{}
-	}
+  "nodes": [
+    {
+      "id": "root",
+      "type": "group",
+      "x": 0,
+      "y": 0,
+      "width": 4600,
+      "height": 2600,
+      "color": "6",
+      "label": "黎黎隆分控｜人类阅读版"
+    },
+    {
+      "id": "goal",
+      "type": "text",
+      "x": 220,
+      "y": 180,
+      "width": 1350,
+      "height": 520,
+      "color": "1",
+      "text": "# 目标\n\n把《黎黎隆》从角色、场景、镜头到视频生产收束成稳定、持续、可复用的完整项目链。\n\n**目标体量：10/10**\n**可行度：8/10**"
+    },
+    {
+      "id": "subgoals",
+      "type": "text",
+      "x": 1750,
+      "y": 180,
+      "width": 1500,
+      "height": 520,
+      "color": "2",
+      "text": "# 分目标\n\n1. 角色 / 场景 / 世界观的有效正本不互相冲突\n2. 问题闭环能自动收束到真实下一步\n3. 角色、场景、镜头能顺利交给 B端 / H3 生产"
+    },
+    {
+      "id": "progress",
+      "type": "text",
+      "x": 3440,
+      "y": 180,
+      "width": 940,
+      "height": 520,
+      "color": "4",
+      "text": "# 当前进度\n\n结构骨架已建立；674-116 增量问题闭环；674-282 角色链回执已落地。674-298：正式图库实屏已接入，当前缓存 2,064 条可定位记录、1,309 个唯一 SHA、0 个 MISSING；实屏 1,388 个分类图卡、936 个待归属。用户指定 H12 龟甲粗黑线风格为主动画风格；水彩设定板只作参考且保留。青山数据独立，342复用、354接口预留。\n\n仍待完成：293 正本角色稳定ID/多图版本全量清点，291世界树交接包，地域/场景语义与交叉筛选覆盖。遵守173用户审核裁决，不代作世界观登记。674-298保持 In Progress；不将图库里程碑写成母单完成。\n\nR01隔离删除追溯：测试库旧索引75行受影响项拆为71条关系记录（65条有SOURCE_RECORDED精确来源，6条无来源匹配）+4条关系变化历史；不整库恢复，未改293/173。核查单在298 outputs。"
+    },
+    {
+      "id": "nx",
+      "type": "text",
+      "x": 220,
+      "y": 930,
+      "width": 2500,
+      "height": 650,
+      "color": "5",
+      "text": "# 当前唯一 NX\n\n**项目级唯一 NX：** 现在各模块已经能分别工作，但“角色 → 场景 → 镜头 → H3 → 审核反馈”能否长期保持同一套状态、不中途分叉或漂移，还需要继续用真实生产闭环验证。\n\n> 这里只保留当前最卡脖子的未知；其它 NX、XN、PATH、证据全部在 AI 后台。"
+    },
+    {
+      "id": "next",
+      "type": "text",
+      "x": 2940,
+      "y": 930,
+      "width": 1440,
+      "height": 650,
+      "color": "3",
+      "text": "# 下一步\n\n继续让 674-116、B端和 H3 在同一套 canonical 状态上跑；发现分叉时只修后台，不把复杂度推给你。\n\n# 需要你吗？\n\n目前不用。只有出现 Canon / 主参考 / 审美冲突时再找你。"
+    },
+    {
+      "id": "home",
+      "type": "file",
+      "file": "黎黎隆项目/00_总览/674总览.canvas",
+      "x": 220,
+      "y": 1840,
+      "width": 1200,
+      "height": 320,
+      "color": "4"
+    },
+    {
+      "id": "backend",
+      "type": "file",
+      "file": "黎黎隆项目/00_总览/AI后台/01_项目问题执行.md",
+      "x": 1700,
+      "y": 1840,
+      "width": 1600,
+      "height": 320,
+      "color": "6"
+    },
+    {
+      "id": "rule",
+      "type": "text",
+      "x": 3440,
+      "y": 1840,
+      "width": 940,
+      "height": 320,
+      "color": "6",
+      "text": "# 阅读规则\n\n你只看这一屏。\n不展示 XN / PATH / SHA / 日志。"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "goal",
+      "fromSide": "right",
+      "toNode": "subgoals",
+      "toSide": "left"
+    },
+    {
+      "id": "e2",
+      "fromNode": "subgoals",
+      "fromSide": "right",
+      "toNode": "progress",
+      "toSide": "left"
+    },
+    {
+      "id": "e3",
+      "fromNode": "goal",
+      "fromSide": "bottom",
+      "toNode": "nx",
+      "toSide": "top"
+    },
+    {
+      "id": "e4",
+      "fromNode": "nx",
+      "fromSide": "right",
+      "toNode": "next",
+      "toSide": "left"
+    }
+  ],
+  "metadata": {
+    "version": "1.0-1.0",
+    "frontmatter": {}
+  }
 }

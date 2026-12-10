@@ -1,0 +1,245 @@
+{
+  "nodes": [
+    {
+      "id": "goal",
+      "type": "text",
+      "text": "# 目标｜四宫格按钮能用\n\n用户问：现在四宫格按钮能用了吗？\n\n**答案：不能用。** 按钮代码已改好并 build 进产物，但服务端 3100 每隔一段时间就假死（端口 LISTENING、HTTP 无响应），点击后前端拿不到任何返回。\n\n目标：点一次按钮 → 前端立即有响应 → 出图 → 服务不假死。",
+      "x": 220,
+      "y": 180,
+      "width": 1200,
+      "height": 460
+    },
+    {
+      "id": "tree",
+      "type": "text",
+      "text": "# 问题树位置｜先定位再动手\n\n**L0** 四宫格功能本身 → DONE（两版图已出，2048²，succeeded）\n→ **L1** 按钮提示骗人（说 2 分钟，实际 7–10 分钟）→ DONE（已改文案 + ⚡ 缓存卡标记）\n→ **L2** 服务端假死 → **OPEN ← 当前唯一卡点**\n  → L2.1 现象：3100 LISTENING，HTTP 000，CLOSE_WAIT 堆积，守护看端口以为正常\n  → L2.2 根因：studio.sqlite 3.49 GB，jobs 表 3.24 GB\n  → L2.3 放大：GET /api/projects/:id 把 jobs 全量读进内存同步解析\n→ **L3** 守护健康探测缺失 → OPEN（只看端口，不看 HTTP）\n→ **L4** 闭环：修库 + 守护探测 + 回归跑一次四宫格\n\n**当前位置：L2.2 → L2.3，先修库，再修守护。**",
+      "x": 1560,
+      "y": 180,
+      "width": 1400,
+      "height": 460
+    },
+    {
+      "id": "progress",
+      "type": "text",
+      "text": "# 当前进度｜实测证据\n\n19:03 实测：3100 HTTP 000（10s 超时），PID 14536 LISTENING，CLOSE_WAIT 5。\n守护日志：19:01:47 才重启过一次，1 分钟后又死。\n\n19:01 前一次：PID 2844 从 01:40 假死到 17:06，被手动杀掉后恢复。\n\nDB 实测：\n- studio.sqlite = 3,491,852,288 B\n- jobs 表 = 3,319 MB（dbstat），1904 行\n- input_json 单条最大 **15.2 MB**，500 行平均 **615 KB**\n- result_json 全 NULL（不是图片数据）\n- freelist 仅 6.8 MB（不是空闲页未回收，是真实数据）\n- Python 抽样查询 90s+ 超时\n\n前端产物：dist/assets/CanvasWorkspace-*.js 已含「用缓存个性卡」新文案（grep 命中 1）。",
+      "x": 3200,
+      "y": 180,
+      "width": 1100,
+      "height": 460
+    },
+    {
+      "id": "next",
+      "type": "text",
+      "text": "# 当前唯一 NX｜清 jobs.input_json + 守护 HTTP 探测\n\n**NX-1**：把 jobs 表里历史 input_json 清成 NULL（只留元数据），VACUUM 回收到几 MB。保留最近 N 条的 input_json 供调试。\n备份已存在：data/backups/studio_20261204_170617_before_restart.sqlite（3.49 GB）\n\n**NX-2**：守护 keep-local-services.mjs 的探活从「端口 LISTENING」改成「HTTP /api/projects 200 且 <3s」，假死自动重启。\n\n**NX-3**：回归——重跑一次四宫格 R18，确认按钮点下去 1–2 分钟出图、服务不假死。",
+      "x": 220,
+      "y": 700,
+      "width": 1500,
+      "height": 460
+    },
+    {
+      "id": "route",
+      "type": "text",
+      "text": "# 路线｜执行顺序\n\n1. 备份（已完成）→ 2. 停守护 + 停 studio → 3. SQLite 清理 jobs.input_json（保留最近 100 条）→ 4. VACUUM → 5. 改守护探活 → 6. 重启三件套 → 7. 实测 HTTP 延迟 → 8. 跑一次四宫格回归 → 9. 归档\n\n不可逆操作前置：DB 已备份；清理只动 input_json 一个字段，不删行、不删素材、不删画布。",
+      "x": 1900,
+      "y": 700,
+      "width": 1300,
+      "height": 460
+    },
+    {
+      "id": "pit",
+      "type": "text",
+      "text": "# 坑位｜保护与硬门\n\n- **不要 taskkill /F 硬杀 studio** 后让它自己起来：守护 30s 拉起会双实例写同一 DB → database disk image is malformed。要停就连守护一起停。\n- 3.49 GB DB 的 VACUUM 需要额外临时空间，C 盘已近满，先确认剩余空间。\n- 清 input_json 只清历史，保留最近 100 条；不删行（job 状态和 error 要留审计）。\n- 8188 ComfyUI 单实例串行，别并发跑。\n- 守护当前 Ollama 反复 exited:1，另案，不在这次修。\n- 前端改动需刷新浏览器；dist 已 build。",
+      "x": 3420,
+      "y": 700,
+      "width": 1100,
+      "height": 460
+    },
+    {
+      "id": "prior",
+      "type": "text",
+      "text": "# 前人｜GitHub 接上了什么（复用，不重造）\n\n**better-sqlite3 是同步的**：慢查询冻结整个 Node 事件循环。GitHub `neoagenthermes-es/box-yard` docs/perf/server-event-loop.md 实测：prepare 占 29% self-time，加 LRU 语句缓存后 p99 延迟 -59%、max -67%。\n\n**社区一致方案**：① 加索引 + PRAGMA 调优（WAL / synchronous=normal / temp_store=memory）；② 重查询搬到 worker_threads，主线程只做调度。\n\n**我们的选择**：先做最省事的——把 3.3 GB 的 input_json 清掉（数据本身就是垃圾，不是查询模式问题），DB 瘦回几 MB 后同步查询天然快。worker_threads 改造留作下一档，不在这次做。",
+      "x": 220,
+      "y": 1240,
+      "width": 2000,
+      "height": 420
+    },
+    {
+      "id": "readme",
+      "type": "text",
+      "text": "# 阅读规则 / 需要你吗\n\n你只看这一屏：树位置 → 现状 → 唯一 NX → 路线 → 坑位。\n\n**需要你吗？** 不需要。这是纯工程修复，不改设定、不碰生产素材、不动 8188。做完我会回报实测延迟和四宫格回归结果。\n\n只有一种情况找你：清库会丢历史 input_json 的调试能力（保留最近 100 条，其余清成 NULL）——如果你要保全所有历史 input，告诉我，我改用 worker_threads 方案而不清库。",
+      "x": 2440,
+      "y": 1240,
+      "width": 2100,
+      "height": 420
+    },
+    {
+      "id": "goal_jobidnull",
+      "type": "text",
+      "text": "# 目标｜画布保存失败（jobId:null）\n\n2026-12-06 03:31 用户全停队列后，UI 顶部报「保存失败·点击重试」，错误：nodes.88/91.data.jobId expected string received null。\n\n目标：带 null 的画布能保存，且 null 不落库。",
+      "x": 1800,
+      "y": 180,
+      "width": 1200,
+      "height": 420
+    },
+    {
+      "id": "tree_jobidnull",
+      "type": "text",
+      "text": "# 问题树位置\n\n**L0** 全停操作 → DONE（队列已清、任务 stopped）\n→ **L1** 写入层把 jobId 置 null → DONE（确认 out_g27/out_g28 status=failed + jobId:null）\n→ **L2** 画布 PUT 被 zod 拒 → **OPEN←当时卡点**\n  · L2.1 nodeDataSchema jobId: idSchema.optional() 只吃 undefined 不吃 null\n  · L2.2 单节点 null 让整张 119 节点画布 400\n→ **L3** schema 边界清洗 → DONE（z.preprocess 删顶层 null）\n→ **L4** 端到端回归 + 归档 → DONE\n\n**根因在 L2.1，不在网络、不在 DB。**",
+      "x": 3100,
+      "y": 180,
+      "width": 1400,
+      "height": 460
+    },
+    {
+      "id": "progress_jobidnull",
+      "type": "text",
+      "text": "# 进度｜实测证据\n\nschema.ts:17 `jobId: idSchema.optional()`；节点 out_g27/out_g28 error=「stopped-by-user 03:31」+ jobId:null。\n修复：schema.ts 加 `nodeDataInput = z.preprocess(删顶层 null, nodeDataSchema)`，nodeSchema.data 改用它。\n验证：tsc --noEmit PASS；zod safeParse(jobId:null/error:null/imageDenoise:null) → success=true 且 null 键被删；端到端 PUT 脏 payload → 200 saved version 141；REST 读回 jobId 键不存在。\nstudio 无热重载：优雅停 PID 37580 → 守护 12s 拉起 PID 14924（03:41:59）。",
+      "x": 1800,
+      "y": 660,
+      "width": 1250,
+      "height": 500
+    },
+    {
+      "id": "next_jobidnull",
+      "type": "text",
+      "text": "# 当前唯一 NX\n\n无 OPEN 项。观察点：全停逻辑（谁把 jobId 写成 null）尚未定位到具体源码行——本次在 schema 边界做了防御，脏 null 不再能让画布存不了；但写入端若还在产 null，建议下次定位 stopped-by-user 的写入点改成 undefined 或删键。\n\n工单：归 674-357（LibTV 总记录台），不新建。",
+      "x": 3100,
+      "y": 700,
+      "width": 1400,
+      "height": 420
+    },
+    {
+      "id": "route_jobidnull",
+      "type": "text",
+      "text": "# 路线\n\n问题向标准流程：\n1. 定位问题树位置（L2 持久化层 schema）\n2. GitHub 查前人：zod `.optional()` 不吞 null；`.nullish().transform(v=>v??undefined)` 或边界 preprocess 归一化；别在业务代码到处判 null\n3. 接上修根因：schema 边界清洗\n4. 端到端回归：注入脏 payload PUT\n5. 归档：本 canvas + 日志 + 工单",
+      "x": 1800,
+      "y": 1200,
+      "width": 1250,
+      "height": 460
+    },
+    {
+      "id": "pit_jobidnull",
+      "type": "text",
+      "text": "# 坑位\n\n1. **SQLite `canvases.document` 不是正本**：version=None/112 节点，REST 是 version=122/112 节点；改 DB document 对服务无效。正本在 REST 读写路径。\n2. 我一度误改 DB document 的 version，已还原。\n3. studio 无热重载；不能 `taskkill /F`（守护双实例写坏 DB），用优雅 Stop-Process 让守护自愈。\n4. `optional()` ≠ `nullable()`：JSON 保留 null，optional 只吃 undefined。\n5. schema 只删**顶层** null，嵌套 agentRunHistory 里的合法 nullable 字段不动。",
+      "x": 3100,
+      "y": 1180,
+      "width": 1400,
+      "height": 500
+    },
+    {
+      "id": "readme_jobidnull",
+      "type": "text",
+      "text": "# 阅读规则\n\n本组是 2026-12-06 画布保存失败（jobId:null）的归档，追加在「服务端假死」问题卡里，同属 LibTV 稳定性。\n先读 tree 定位 L2.1，再读 progress 看验证，pit 看踩过的坑。\n与旧组（假死/DB 膨胀）独立，不混用状态。",
+      "x": 1800,
+      "y": 1720,
+      "width": 2650,
+      "height": 240
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "goal",
+      "toNode": "tree",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "定位"
+    },
+    {
+      "id": "e2",
+      "fromNode": "tree",
+      "toNode": "progress",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "证据"
+    },
+    {
+      "id": "e3",
+      "fromNode": "tree",
+      "toNode": "next",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "当前 NX"
+    },
+    {
+      "id": "e4",
+      "fromNode": "next",
+      "toNode": "route",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "执行"
+    },
+    {
+      "id": "e5",
+      "fromNode": "route",
+      "toNode": "pit",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "保护"
+    },
+    {
+      "id": "e6",
+      "fromNode": "prior",
+      "toNode": "next",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "label": "前人方案"
+    },
+    {
+      "id": "e7",
+      "fromNode": "next",
+      "toNode": "readme",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "归档条件"
+    },
+    {
+      "id": "e1_jobidnull",
+      "fromNode": "goal_jobidnull",
+      "toNode": "tree_jobidnull",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "定位"
+    },
+    {
+      "id": "e2_jobidnull",
+      "fromNode": "tree_jobidnull",
+      "toNode": "progress_jobidnull",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "验证"
+    },
+    {
+      "id": "e3_jobidnull",
+      "fromNode": "progress_jobidnull",
+      "toNode": "next_jobidnull",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "当前 NX"
+    },
+    {
+      "id": "e4_jobidnull",
+      "fromNode": "tree_jobidnull",
+      "toNode": "route_jobidnull",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "路线"
+    },
+    {
+      "id": "e5_jobidnull",
+      "fromNode": "route_jobidnull",
+      "toNode": "pit_jobidnull",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "坑位"
+    },
+    {
+      "id": "e6_jobidnull",
+      "fromNode": "pit_jobidnull",
+      "toNode": "readme_jobidnull",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "阅读"
+    }
+  ]
+}

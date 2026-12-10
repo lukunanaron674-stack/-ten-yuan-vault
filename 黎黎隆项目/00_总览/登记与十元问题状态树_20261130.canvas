@@ -1,0 +1,852 @@
+{
+ "nodes": [
+  {
+   "id": "root",
+   "type": "text",
+   "text": "# 登记与十元｜问题状态树 2026-11-30\n\n问题起点：关系库只有 16 人，图与判断散在 E 盘 / 网页 / canvas 三处。",
+   "x": 0,
+   "y": 0,
+   "width": 480,
+   "height": 150,
+   "color": "5"
+  },
+  {
+   "id": "q1",
+   "type": "text",
+   "text": "## Q1｜人不够\n\n库里只有 16 人，视觉候选与未定批没进关系库。",
+   "x": -900,
+   "y": 300,
+   "width": 360,
+   "height": 160,
+   "color": "4"
+  },
+  {
+   "id": "q2",
+   "type": "text",
+   "text": "## Q2｜图没登记\n\nE 盘审核仓库、293 资产索引、审核网页各有一套。",
+   "x": -300,
+   "y": 300,
+   "width": 360,
+   "height": 160,
+   "color": "4"
+  },
+  {
+   "id": "q3",
+   "type": "text",
+   "text": "## Q3｜十元空缺\n\n关系库 17 人十元是「待验证」或空。",
+   "x": 300,
+   "y": 300,
+   "width": 360,
+   "height": 160,
+   "color": "4"
+  },
+  {
+   "id": "q4",
+   "type": "text",
+   "text": "## Q4｜资料对不上\n\n231 条 E: 路径被误判为「本地无副本」。",
+   "x": 900,
+   "y": 300,
+   "width": 360,
+   "height": 160,
+   "color": "4"
+  },
+  {
+   "id": "a1",
+   "type": "text",
+   "text": "全量清点 → 282 人入库\nH30 + N30 + S19 + NPC7 + 未定批180",
+   "x": -900,
+   "y": 560,
+   "width": 360,
+   "height": 150,
+   "color": "2"
+  },
+  {
+   "id": "a2",
+   "type": "text",
+   "text": "三册登记：173-05 人 / 293 v1 资产 / 173-06 判断",
+   "x": -300,
+   "y": 560,
+   "width": 360,
+   "height": 150,
+   "color": "2"
+  },
+  {
+   "id": "a3",
+   "type": "text",
+   "text": "按图设计 10 人 + NPC 正本 7 人 → 17 人回填",
+   "x": 300,
+   "y": 560,
+   "width": 360,
+   "height": 150,
+   "color": "3"
+  },
+  {
+   "id": "a4",
+   "type": "text",
+   "text": "E 盘 425 文件镜像本地，SHA 425/425 匹配",
+   "x": 900,
+   "y": 560,
+   "width": 360,
+   "height": 150,
+   "color": "2"
+  },
+  {
+   "id": "f1",
+   "type": "text",
+   "text": "人物索引.md\n282 人 / 832 关系 / 0 孤立",
+   "x": -1050,
+   "y": 880,
+   "width": 320,
+   "height": 130,
+   "color": "6"
+  },
+  {
+   "id": "f2",
+   "type": "text",
+   "text": "173-05 未定批180 角色登记\nSHA 170/180",
+   "x": -650,
+   "y": 880,
+   "width": 320,
+   "height": 130,
+   "color": "6"
+  },
+  {
+   "id": "f3",
+   "type": "text",
+   "text": "293_资产登记册_v1\n345 条 / 本地可达 345",
+   "x": -250,
+   "y": 880,
+   "width": 320,
+   "height": 130,
+   "color": "6"
+  },
+  {
+   "id": "f4",
+   "type": "text",
+   "text": "173-06 审核正本登记\n288 条 / 红心18 / 灵感48",
+   "x": 150,
+   "y": 880,
+   "width": 320,
+   "height": 130,
+   "color": "6"
+  },
+  {
+   "id": "f5",
+   "type": "text",
+   "text": "十元设计_按图候选10人\n依据 + 反证 + 图源",
+   "x": 550,
+   "y": 880,
+   "width": 320,
+   "height": 130,
+   "color": "6"
+  },
+  {
+   "id": "f6",
+   "type": "text",
+   "text": "E_MIRROR_20261130\n196MB / 已 gitignore",
+   "x": 950,
+   "y": 880,
+   "width": 320,
+   "height": 130,
+   "color": "6"
+  },
+  {
+   "id": "arch",
+   "type": "text",
+   "text": "# 归档｜00_登记总表_20261130.md\n\n四层入口已建：人 / 资产 / 判断 / 十元。",
+   "x": -300,
+   "y": 1180,
+   "width": 520,
+   "height": 130,
+   "color": "2"
+  },
+  {
+   "id": "block",
+   "type": "text",
+   "text": "# 五缺口已裁决归档（2026-11-30，674 授权）\n\n- 17 人十元 → 定案，无 CANDIDATE 后缀\n- 4 条阵营 → 黎黎隆红 / 澈双属 / 逃票学徒红 / 洛维恩红\n- H02 → 红色船员副手（674 10-08 改判）\n- 10 张图 → PERMANENTLY_MISSING，全盘 0 命中\n- 3 条空源行 → VOID，有效审核 288→285\n\n依据：候选角色/裁决记录_五缺口_20261130.md",
+   "x": 500,
+   "y": 1180,
+   "width": 520,
+   "height": 230,
+   "color": "2"
+  },
+  {
+   "id": "plug",
+   "type": "text",
+   "text": "# 插件改造｜青山十元工作台 0.3.0\n\n图墙从「只读」改为「可加入图」：\n- ＋ 加入图片（本地多选）\n- 拖放图片到图墙\n- 按 Vault 路径批量加入\n- 自动 SHA256 + 来源标 USER_ADDED\n\nmain.js 备份 .bak-before-addimage",
+   "x": 1050,
+   "y": 1180,
+   "width": 520,
+   "height": 230,
+   "color": "2"
+  },
+  {
+   "id": "q5",
+   "type": "text",
+   "text": "## Q5｜档案没有图\n\n674-342：测试 Vault 人物档案只有文字，截图里 CH 角色看不到图像。",
+   "x": 1650,
+   "y": 300,
+   "width": 360,
+   "height": 160,
+   "color": "4"
+  },
+  {
+   "id": "a5",
+   "type": "text",
+   "text": "282 人 + 3 组织卡导入 rw-test-vault\n344 段全部有图：86 视觉槽 + 170 未定批 + 13 核心CH + 15 新候选 + 60 新批\n16 个无图角色 + 75 条关系边已删",
+   "x": 1650,
+   "y": 560,
+   "width": 360,
+   "height": 150,
+   "color": "2"
+  },
+  {
+   "id": "f7",
+   "type": "text",
+   "text": "rw-test-vault/人物索引.md\n344 段 / 全部有图 / 0 悬空关系",
+   "x": 1600,
+   "y": 880,
+   "width": 320,
+   "height": 130,
+   "color": "6"
+  },
+  {
+   "id": "f8",
+   "type": "text",
+   "text": "90_图像档案/\n280 张硬链接 / 0 字节复制 / manifest",
+   "x": 2000,
+   "y": 880,
+   "width": 320,
+   "height": 130,
+   "color": "6"
+  },
+  {
+   "id": "v342",
+   "type": "text",
+   "text": "# 674-342｜图像模块落地（2026-11-30）\n\n- 三层图源：01_视觉候选总表 86 槽 / E_MIRROR 未定批 170 / 06_assets 核心CH\n- Vault 本地硬链接，原图未复制/移动，0 字节额外占用\n- 173 审核、asset_index 原字节未动，不改插件 main.js\n- 已删 16 个无图角色：3 核心CH + 10 未定批永久缺 + 3 组织卡\n\n备份：_backup_rw-test-vault_20261130_0125",
+   "x": 1650,
+   "y": 1180,
+   "width": 520,
+   "height": 230,
+   "color": "2"
+  },
+  {
+   "id": "q6",
+   "type": "text",
+   "text": "## Q6｜列表看不出图\n\n数据已挂，但 main.js 的 renderChars 没写 img 渲染，详情弹窗也只输出纯文本。",
+   "x": 2250,
+   "y": 300,
+   "width": 360,
+   "height": 160,
+   "color": "4"
+  },
+  {
+   "id": "a6",
+   "type": "text",
+   "text": "定位 main.js:5394 + renderFieldRow\n出最小补丁：6 行 + CSS，未落地（工单342禁止并行改插件）",
+   "x": 2250,
+   "y": 560,
+   "width": 360,
+   "height": 150,
+   "color": "3"
+  },
+  {
+   "id": "f9",
+   "type": "text",
+   "text": "674-342_UI改造方案_角色卡缩略图\n含 diff / 风险 / 验收 / 两选项",
+   "x": 2380,
+   "y": 880,
+   "width": 320,
+   "height": 130,
+   "color": "6"
+  },
+  {
+   "id": "f10",
+   "type": "text",
+   "text": "登记_269人挂图_20261130\nLinear 674-293 + 674-342 已回执",
+   "x": 2780,
+   "y": 880,
+   "width": 320,
+   "height": 130,
+   "color": "6"
+  },
+  {
+   "id": "v6",
+   "type": "text",
+   "text": "# 674-342 UI｜待 674 授权\n\n- 选项A：USER 自贴 6 行 + CSS\n- 选项B：授权我备份后打补丁\n- 验收：Obsidian 实屏看缩略图\n\n数据侧已 269/269 就绪",
+   "x": 2250,
+   "y": 1180,
+   "width": 520,
+   "height": 230,
+   "color": "3"
+  },
+  {
+   "id": "q7",
+   "type": "text",
+   "text": "## Q7｜图散在多处\n\n06_assets / 头像切片79 / E_MIRROR / 173 副本，四个地方各一套，没有总入口。",
+   "x": 3200,
+   "y": 300,
+   "width": 360,
+   "height": 160,
+   "color": "4"
+  },
+  {
+   "id": "a7",
+   "type": "text",
+   "text": "建 00_视觉资产总库：三层分目录\n核心CH 13 / 视觉槽 86 / 未定批 170，全部硬链接收拢",
+   "x": 3200,
+   "y": 560,
+   "width": 360,
+   "height": 150,
+   "color": "2"
+  },
+  {
+   "id": "f11",
+   "type": "text",
+   "text": "00_索引.md\n人读：三层分组 / 阵营 / 图路径",
+   "x": 3150,
+   "y": 880,
+   "width": 320,
+   "height": 130,
+   "color": "6"
+  },
+  {
+   "id": "f12",
+   "type": "text",
+   "text": "00_索引.json + _manifest.json\n机器：305 图引用 0 失效",
+   "x": 3550,
+   "y": 880,
+   "width": 320,
+   "height": 130,
+   "color": "6"
+  },
+  {
+   "id": "v7",
+   "type": "text",
+   "text": "# 674-298 视觉资产总库\n\n- 279 实体 / 269 有图 / 唯一 SHA 303\n- 硬链接 0 字节额外占用\n- 原图未移动，293 事实源未改\n- 删除 16 人台账已登记\n\nWAIT_LOCAL_UI",
+   "x": 3200,
+   "y": 1180,
+   "width": 520,
+   "height": 230,
+   "color": "2"
+  },
+  {
+   "id": "q8",
+   "type": "text",
+   "text": "## Q8｜新素材未入库\n\nUSER 粘贴 15 头像 3x5 母图，库里没有（MSE 最接近 3125，尺寸不符）。",
+   "x": 3950,
+   "y": 300,
+   "width": 360,
+   "height": 160,
+   "color": "4"
+  },
+  {
+   "id": "a8",
+   "type": "text",
+   "text": "投影低谷切分：行 297/587/876/1166 列 330/671\n15 张入库 04_新候选，全部硬链接",
+   "x": 3950,
+   "y": 560,
+   "width": 360,
+   "height": 150,
+   "color": "2"
+  },
+  {
+   "id": "f13",
+   "type": "text",
+   "text": "新批次_3x5_20261130_登记\n15 格逐条视觉描述 + SHA16",
+   "x": 3900,
+   "y": 880,
+   "width": 320,
+   "height": 130,
+   "color": "6"
+  },
+  {
+   "id": "f14",
+   "type": "text",
+   "text": "04_新候选_20261130/\n15 张，UNREVIEWED 未认领",
+   "x": 4300,
+   "y": 880,
+   "width": 320,
+   "height": 130,
+   "color": "6"
+  },
+  {
+   "id": "v8",
+   "type": "text",
+   "text": "# 新批次待 173 审核\n\n- 全库 294 实体 / 284 有图 / 320 引用 0 失效\n- 不并入 H/N/S 槽，不按外观配身份\n- 不得作 H3 参考（未审）\n\n等作者逐格认领",
+   "x": 3950,
+   "y": 1180,
+   "width": 520,
+   "height": 200,
+   "color": "3"
+  },
+  {
+   "id": "q9",
+   "type": "text",
+   "text": "## Q9｜60 格要切要设计\n\n4 张母图（5x3/5x3/3x5/5x3），没有身份、没有阵营、没有十元。",
+   "x": 4700,
+   "y": 300,
+   "width": 360,
+   "height": 160,
+   "color": "4"
+  },
+  {
+   "id": "a9",
+   "type": "text",
+   "text": "墨量低谷切 60 格 → 逐格设计阵营/十元/主次/身份\n红23 青20 粉8 白8 黑1，主要配角 11",
+   "x": 4700,
+   "y": 560,
+   "width": 360,
+   "height": 170,
+   "color": "2"
+  },
+  {
+   "id": "f15",
+   "type": "text",
+   "text": "设计表_60人_20261130\n60 条：视觉/阵营/十元/主次/身份/疑似同人",
+   "x": 4650,
+   "y": 900,
+   "width": 320,
+   "height": 150,
+   "color": "6"
+  },
+  {
+   "id": "f16",
+   "type": "text",
+   "text": "05_新批4图_20261130/\n60 张硬链接 + _design.json",
+   "x": 5050,
+   "y": 900,
+   "width": 320,
+   "height": 150,
+   "color": "6"
+  },
+  {
+   "id": "v9",
+   "type": "text",
+   "text": "# 60 人已入档，全部 CANDIDATE\n\n- 人物索引 284 → 344 段，全有图\n- 阵营红125 青83 粉50 白63 黑6 待定16\n- 疑似同人 2 组（NB-005/018、NB-008/023）未合并\n- 不得作 H3 参考，待作者裁决",
+   "x": 4700,
+   "y": 1180,
+   "width": 520,
+   "height": 230,
+   "color": "3"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e-root-q1",
+   "fromNode": "root",
+   "toNode": "q1",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-root-q2",
+   "fromNode": "root",
+   "toNode": "q2",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-root-q3",
+   "fromNode": "root",
+   "toNode": "q3",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-root-q4",
+   "fromNode": "root",
+   "toNode": "q4",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-q1-a1",
+   "fromNode": "q1",
+   "toNode": "a1",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-q2-a2",
+   "fromNode": "q2",
+   "toNode": "a2",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-q3-a3",
+   "fromNode": "q3",
+   "toNode": "a3",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-q4-a4",
+   "fromNode": "q4",
+   "toNode": "a4",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-a1-f1",
+   "fromNode": "a1",
+   "toNode": "f1",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-a2-f2",
+   "fromNode": "a2",
+   "toNode": "f2",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-a2-f4",
+   "fromNode": "a2",
+   "toNode": "f4",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-a3-f5",
+   "fromNode": "a3",
+   "toNode": "f5",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-a3-f6",
+   "fromNode": "a3",
+   "toNode": "f6",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-a4-f6",
+   "fromNode": "a4",
+   "toNode": "f6",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-f1-arch",
+   "fromNode": "f1",
+   "toNode": "arch",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-f2-arch",
+   "fromNode": "f2",
+   "toNode": "arch",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-f3-arch",
+   "fromNode": "f3",
+   "toNode": "arch",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-f4-arch",
+   "fromNode": "f4",
+   "toNode": "arch",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-f5-arch",
+   "fromNode": "f5",
+   "toNode": "arch",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-f6-arch",
+   "fromNode": "f6",
+   "toNode": "arch",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-arch-block",
+   "fromNode": "arch",
+   "toNode": "block",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-arch-plug",
+   "fromNode": "arch",
+   "toNode": "plug",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-root-q5",
+   "fromNode": "root",
+   "toNode": "q5",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-q5-a5",
+   "fromNode": "q5",
+   "toNode": "a5",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-a5-f7",
+   "fromNode": "a5",
+   "toNode": "f7",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-a5-f8",
+   "fromNode": "a5",
+   "toNode": "f8",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-f7-v342",
+   "fromNode": "f7",
+   "toNode": "v342",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-f8-v342",
+   "fromNode": "f8",
+   "toNode": "v342",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-root-q6",
+   "fromNode": "root",
+   "toNode": "q6",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-q6-a6",
+   "fromNode": "q6",
+   "toNode": "a6",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-a6-f9",
+   "fromNode": "a6",
+   "toNode": "f9",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-a6-f10",
+   "fromNode": "a6",
+   "toNode": "f10",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-f9-v6",
+   "fromNode": "f9",
+   "toNode": "v6",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-f10-v6",
+   "fromNode": "f10",
+   "toNode": "v6",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-root-q7",
+   "fromNode": "root",
+   "toNode": "q7",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-q7-a7",
+   "fromNode": "q7",
+   "toNode": "a7",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-a7-f11",
+   "fromNode": "a7",
+   "toNode": "f11",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-a7-f12",
+   "fromNode": "a7",
+   "toNode": "f12",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-f11-v7",
+   "fromNode": "f11",
+   "toNode": "v7",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-f12-v7",
+   "fromNode": "f12",
+   "toNode": "v7",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-root-q8",
+   "fromNode": "root",
+   "toNode": "q8",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-q8-a8",
+   "fromNode": "q8",
+   "toNode": "a8",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-a8-f13",
+   "fromNode": "a8",
+   "toNode": "f13",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-a8-f14",
+   "fromNode": "a8",
+   "toNode": "f14",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-f13-v8",
+   "fromNode": "f13",
+   "toNode": "v8",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-f14-v8",
+   "fromNode": "f14",
+   "toNode": "v8",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-root-q9",
+   "fromNode": "root",
+   "toNode": "q9",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-q9-a9",
+   "fromNode": "q9",
+   "toNode": "a9",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-a9-f15",
+   "fromNode": "a9",
+   "toNode": "f15",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-a9-f16",
+   "fromNode": "a9",
+   "toNode": "f16",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-f15-v9",
+   "fromNode": "f15",
+   "toNode": "v9",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  },
+  {
+   "id": "e-f16-v9",
+   "fromNode": "f16",
+   "toNode": "v9",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": ""
+  }
+ ]
+}

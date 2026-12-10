@@ -1,0 +1,954 @@
+{
+  "nodes": [
+    {
+      "id": "banner",
+      "type": "text",
+      "text": "# 291｜世界体量树 · 问题状态树\n\n**2026-12-01 · 树二（体量树×三树×事件链）**\n\n问题起点：344 段角色已建档，但「人 → 组织 → 区域 → 事件 → 可拍故事 → H3 出片」只跑通到「事件写出来」，**没有一条真实出片**。\n\n本轮判定：Q11 卡在「原 S04 首帧几何不成立」。",
+      "x": 0,
+      "y": 0,
+      "width": 2080,
+      "height": 190,
+      "color": "5"
+    },
+    {
+      "id": "h1",
+      "type": "text",
+      "text": "## ① 结构｜树可信吗",
+      "x": 0,
+      "y": 210,
+      "width": 480,
+      "height": 80,
+      "color": "6"
+    },
+    {
+      "id": "h2",
+      "type": "text",
+      "text": "## ② 事件｜拍得成吗",
+      "x": 560,
+      "y": 210,
+      "width": 480,
+      "height": 80,
+      "color": "6"
+    },
+    {
+      "id": "h3",
+      "type": "text",
+      "text": "## ③ 出片｜现在能跑吗",
+      "x": 1120,
+      "y": 210,
+      "width": 480,
+      "height": 80,
+      "color": "6"
+    },
+    {
+      "id": "h4",
+      "type": "text",
+      "text": "## ④ 边界｜坑位与规则",
+      "x": 1680,
+      "y": 210,
+      "width": 480,
+      "height": 80,
+      "color": "6"
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "text": "### Q10｜三树可信吗\n\n121 节点 / 123 边。\n\n**过**：重复主ID 0、悬空边 0、自环 0、包含成环 0。\n\n**不够**：31/123 条边没有 ID；18 个孤立节点；36 次来源写成自然语言。\n\n→ 够生成事件，**不够当稳定正本**。",
+      "x": 0,
+      "y": 310,
+      "width": 480,
+      "height": 300,
+      "color": "1"
+    },
+    {
+      "id": "audit",
+      "type": "text",
+      "text": "### 审计硬结果（脚本可复跑）\n\n孤立 18 个：\n- world_structure 7→4 连通（G3 断裂带 / G4 雾与未知区 / G7 七色浮陆）\n- scene_candidate 19→10 连通（SC-01/03/06/07/08/09/10/11/18 九格未挂区域）\n- person_identity 4→1（澈 / 洛维恩 / 逃票学徒）\n- F3 调查队 · T6 翻身周期 · GALLERY 快照\n\n**纪律：不造边。** 只补 `unresolved_relation_ledger`，逐条写「为什么现在没边」。",
+      "x": 0,
+      "y": 660,
+      "width": 480,
+      "height": 340,
+      "color": "2"
+    },
+    {
+      "id": "f1",
+      "type": "text",
+      "text": "**证据**\n\n`_291/audit_291_tree.py`\n`_291/audit_291_tree_report.txt`\n`_291/tree_origin_main.json`\n\n参数化路径，可直接对其他树 JSON 跑。",
+      "x": 0,
+      "y": 1040,
+      "width": 480,
+      "height": 280,
+      "color": "6"
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "text": "### Q11｜事件拍得成吗\n\nR10 判原 S04 = `SOURCE_GEOMETRY_RISK`：\n\nP3 门槛上站的**是主教本人**，身后信众被门扇切到只剩上半身与兜帽。\n\n**不是机位问题，是画里没有那个信众。**",
+      "x": 560,
+      "y": 310,
+      "width": 480,
+      "height": 300,
+      "color": "1"
+    },
+    {
+      "id": "fix",
+      "type": "text",
+      "text": "### 293 门禁｜本地结案\n\n五件资产 SHA 逐字节全中台账：\n- 母板 `941daa3f…d0c729`\n- P3 `469a387d…8e98c4`\n- P4 `34de1d31…c2bde`\n\n173 审核链已落账（96c8bc90 终审 / 62c0db04 取格），无需重问用户。\n\n**A 路 = CLOSED_EMPTY**：现有已审资产内 0 张「信众全身 + 门槛两侧」。阻塞方是端C 新图，不是 293 回执。",
+      "x": 560,
+      "y": 660,
+      "width": 480,
+      "height": 340,
+      "color": "2"
+    },
+    {
+      "id": "f2",
+      "type": "text",
+      "text": "**证据**\n\n`00_总览/291_三树结构审计_H06P3P4资产实证_20261201.md`\n\n本地路径：\n`…/03_审核数据/173/derived/H06_back_cell3.jpg`\n`…/H06_back_cell4.jpg`",
+      "x": 560,
+      "y": 1040,
+      "width": 480,
+      "height": 280,
+      "color": "6"
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "text": "### Q12｜现在能跑吗\n\n**不能。**\n\n4080:8188 在线（ComfyUI 0.45.3 / 64G RAM），但 `queue_running` 非空 —— 正被 LibTV 任务占用。\n\n296 A_READY 未回。本轮 0 job、0 出片。",
+      "x": 1120,
+      "y": 310,
+      "width": 480,
+      "height": 300,
+      "color": "1"
+    },
+    {
+      "id": "nx",
+      "type": "text",
+      "text": "### 唯一 NX｜B 路一镜可读性\n\nP4（`34de1d31…c2bde`）单镜 ~124f / 24fps。\n\n五条验收按**空间关系可读**判，不按十元证明判：\n1. 重心改变 + 脚部接地\n2. 手臂在人群与坠落之间形成阻挡\n3. ≥2 名可辨成员同步俯身\n4. 无新增人/构件、无切镜\n5. 删危险或删响应后仍只读出「宣讲」→ 返 286",
+      "x": 1120,
+      "y": 660,
+      "width": 480,
+      "height": 340,
+      "color": "3"
+    },
+    {
+      "id": "f3",
+      "type": "text",
+      "text": "**排队顺序**\n\n① 等 queue_running 空\n② 296 出 A_READY\n③ 286 冻结唯一 READY 包\n④ 216 只跑这一短块\n⑤ 173 人工看片\n\nB 草案不当 READY。",
+      "x": 1120,
+      "y": 1040,
+      "width": 480,
+      "height": 280,
+      "color": "6"
+    },
+    {
+      "id": "pit",
+      "type": "text",
+      "text": "### 坑位\n\n1. **中文叙述与图不符**：R10 写「拦住身后成员」，P4 里群体在**前下方**。以英文 prompt 与实图为准。\n2. **293 四个选格 notes 全写 `CELL_3`**，按 notes 取 P4 会拿错，须按文件名。\n3. **version 全 UNKNOWN**，建议填 `sha8:34de1d31`。\n4. 非路径来源 36 次，机器不可解析。",
+      "x": 1680,
+      "y": 310,
+      "width": 480,
+      "height": 300,
+      "color": "3"
+    },
+    {
+      "id": "read",
+      "type": "text",
+      "text": "### 阅读规则\n\n- 正本只读，新增走 STAGING\n- 候选不自动进 Canon\n- 无证据不造边，标 UNKNOWN\n- 未渲染不算完成，只有分镜稿也不算\n- 每轮只做一组，不同时开其他组织",
+      "x": 1680,
+      "y": 660,
+      "width": 480,
+      "height": 340,
+      "color": "5"
+    },
+    {
+      "id": "chain",
+      "type": "text",
+      "text": "### R01–R10 已做\n\nR01 基线 → R02 采集 → R03 三树 → R04 缺口 → R05 体量 → R06 交付 → R07 职业/事件域 → R08 红粉流动 → R09 事件试点图 → R10 实读 173 图。\n\n⚠️ 全在 `origin/main`；本地工作树**没有 `黎黎隆项目/世界观/` 目录**，本地这条线未推送。",
+      "x": 1680,
+      "y": 1040,
+      "width": 480,
+      "height": 280,
+      "color": "6"
+    },
+    {
+      "id": "scene-head",
+      "type": "text",
+      "text": "## ⑤ 场景候选｜本轮 7 次提交 / 4 张可用\n\n2026-12-01 18:19–18:30，4080 队列空闲时段跑。全部 `environment-only`、无人、STAGING / WHAT_IF，不冒充已审资产。\n工作流复用 history `ff14c8da`（UNET h3_image_pruned_w4a8 / CLIP qwen3vl_32b / 2048×1152 / steps 6 / cfg 1.0 / denoise 1.0）。",
+      "x": 0,
+      "y": 1400,
+      "width": 2080,
+      "height": 110,
+      "color": "5"
+    },
+    {
+      "id": "sc-img-0",
+      "type": "file",
+      "file": "黎黎隆项目/00_总览/291_场景候选_20261201/A05_threshold_inside_candidate_00001_.png",
+      "x": 0,
+      "y": 1520,
+      "width": 280,
+      "height": 160
+    },
+    {
+      "id": "sc-txt-0",
+      "type": "text",
+      "text": "**A05｜正对关门**\n\nPARTIAL\n门微开一条缝，与 A03 信息重复，不作首帧",
+      "x": 0,
+      "y": 1700,
+      "width": 280,
+      "height": 150,
+      "color": "3"
+    },
+    {
+      "id": "sc-img-1",
+      "type": "file",
+      "file": "黎黎隆项目/00_总览/291_场景候选_20261201/A05b_assembly_nave_candidate_00001_.png",
+      "x": 300,
+      "y": 1520,
+      "width": 280,
+      "height": 160
+    },
+    {
+      "id": "sc-txt-1",
+      "type": "text",
+      "text": "**A05b｜中殿纵深**\n\nUSABLE_STRONG\n两排列柱向门外汇聚，门缩成远处发光出口。T0「队伍在门内集结」底图",
+      "x": 300,
+      "y": 1700,
+      "width": 280,
+      "height": 150,
+      "color": "2"
+    },
+    {
+      "id": "sc-img-2",
+      "type": "file",
+      "file": "黎黎隆项目/00_总览/291_场景候选_20261201/A06_altar_podium_candidate_00001_.png",
+      "x": 600,
+      "y": 1520,
+      "width": 280,
+      "height": 160
+    },
+    {
+      "id": "sc-txt-2",
+      "type": "text",
+      "text": "**A06｜祭坛讲台**\n\nUSABLE\n抬升台座+小讲台+红白双幡+顶部天光。对应 P2 宣讲位",
+      "x": 600,
+      "y": 1700,
+      "width": 280,
+      "height": 150,
+      "color": "2"
+    },
+    {
+      "id": "sc-img-3",
+      "type": "file",
+      "file": "黎黎隆项目/00_总览/291_场景候选_20261201/A07_congregation_hall_candidate_00001_.png",
+      "x": 900,
+      "y": 1520,
+      "width": 280,
+      "height": 160
+    },
+    {
+      "id": "sc-txt-3",
+      "type": "text",
+      "text": "**A07｜首版失败**\n\nNOT_USABLE\n跑成长廊，与 A04 维护廊道功能重复",
+      "x": 900,
+      "y": 1700,
+      "width": 280,
+      "height": 150,
+      "color": "1"
+    },
+    {
+      "id": "sc-img-4",
+      "type": "file",
+      "file": "黎黎隆项目/00_总览/291_场景候选_20261201/A07b_congregation_wide_candidate_00001_.png",
+      "x": 1200,
+      "y": 1520,
+      "width": 280,
+      "height": 160
+    },
+    {
+      "id": "sc-txt-4",
+      "type": "text",
+      "text": "**A07b｜二版失败**\n\nNOT_USABLE\n横向了但柱少、侧墙开窗，仓库感，不像圣堂",
+      "x": 1200,
+      "y": 1700,
+      "width": 280,
+      "height": 150,
+      "color": "1"
+    },
+    {
+      "id": "sc-img-5",
+      "type": "file",
+      "file": "黎黎隆项目/00_总览/291_场景候选_20261201/A07c_congregation_hall_v3_candidate_00001_.png",
+      "x": 1500,
+      "y": 1520,
+      "width": 280,
+      "height": 160
+    },
+    {
+      "id": "sc-txt-5",
+      "type": "text",
+      "text": "**A07c｜三版合格**\n\nUSABLE\n宽厅+两排列柱+高天花+深青藻井+尽头双窗。换 A02 做参考才成",
+      "x": 1500,
+      "y": 1700,
+      "width": 280,
+      "height": 150,
+      "color": "2"
+    },
+    {
+      "id": "sc-img-6",
+      "type": "file",
+      "file": "黎黎隆项目/00_总览/291_场景候选_20261201/A08_supply_vestibule_candidate_00001_.png",
+      "x": 1800,
+      "y": 1520,
+      "width": 280,
+      "height": 160
+    },
+    {
+      "id": "sc-txt-6",
+      "type": "text",
+      "text": "**A08｜补给间**\n\nUSABLE\n木箱/布卷/绳盘/圆筒+高窗光带。偏空，可再压细节",
+      "x": 1800,
+      "y": 1700,
+      "width": 280,
+      "height": 150,
+      "color": "2"
+    },
+    {
+      "id": "scene-lesson",
+      "type": "text",
+      "text": "### 可复用结论（这轮最值钱的一条）\n\n**H3 场景图的机位与空间尺度由参考图构图决定，prompt 只能改内容，改不了取景。**\n\nA07 三次实验：首版写「尽头有一小片门的光」→ H3 读成透视走廊；二版贴左墙横向看 → 变成矮天花仓库；三版**换成 A02 主厅当参考**、文字只改地面职能 → 一次就对。\n\n推论：要横向大厅就必须先有一张横向大厅图；想靠文字把门视角改成大厅视角，永远不成立。\n\n**边界**：本批全为环境候选。带人物的门槛首帧（A 路要的那张）本轮**未跑** —— 那属于首帧，按红线只能取自已审核资产，须 286 定向后再出。",
+      "x": 0,
+      "y": 1890,
+      "width": 2080,
+      "height": 220,
+      "color": "6"
+    },
+    {
+      "id": "style-head",
+      "type": "text",
+      "text": "## ⑥ 风格修复｜Q13 建筑语言脱靶\n\nQ11-b 的 4 张不是「缺房间」，是**风格全错**（现代矩形板墙+维护缝+机房语言）。\n\n根因四条：① prompt 全是零件词、零轮廓词；② `clean color masses` 把厚涂洗平；③ 拿已污染的 A03 当参考图自我强化；④ 完全没用 P00 五色。\n\n修法：回到 `场景氛围概念背景_常用描述词_v1.0` + R6 冻结稿 + P00，纯文生图，撤掉「门」这个概念。",
+      "x": 0,
+      "y": 2180,
+      "width": 2080,
+      "height": 150,
+      "color": "1"
+    },
+    {
+      "id": "st-img-0",
+      "type": "file",
+      "file": "黎黎隆项目/00_总览/291_风格变体_20261201/A03_V1d_bone_cavity_candidate_00001_.png",
+      "x": 0,
+      "y": 2360,
+      "width": 470,
+      "height": 264
+    },
+    {
+      "id": "st-txt-0",
+      "type": "text",
+      "text": "**V1d 肋骨腔**\n\n中上：肋端一短一长一开岔。肋骨排太密像柱廊",
+      "x": 0,
+      "y": 2650,
+      "width": 470,
+      "height": 130,
+      "color": "3"
+    },
+    {
+      "id": "st-img-1",
+      "type": "file",
+      "file": "黎黎隆项目/00_总览/291_风格变体_20261201/A03_V2d_root_burrow_candidate_00001_.png",
+      "x": 500,
+      "y": 2360,
+      "width": 470,
+      "height": 264
+    },
+    {
+      "id": "st-txt-1",
+      "type": "text",
+      "text": "**V2d 活体根穴**\n\n最佳：巨根绞成洞，根压弯成下坠弧+根瘤堵角",
+      "x": 500,
+      "y": 2650,
+      "width": 470,
+      "height": 130,
+      "color": "2"
+    },
+    {
+      "id": "st-img-2",
+      "type": "file",
+      "file": "黎黎隆项目/00_总览/291_风格变体_20261201/A03_V3d_no_frame_shell_candidate_00001_.png",
+      "x": 1000,
+      "y": 2360,
+      "width": 470,
+      "height": 264
+    },
+    {
+      "id": "st-txt-2",
+      "type": "text",
+      "text": "**V3d 螺旋壳腔**\n\n最佳：壳缘内卷后断开，左右错开半层，上沿是斜的",
+      "x": 1000,
+      "y": 2650,
+      "width": 470,
+      "height": 130,
+      "color": "2"
+    },
+    {
+      "id": "st-img-3",
+      "type": "file",
+      "file": "黎黎隆项目/00_总览/291_风格变体_20261201/A03_V4d_fracture_span_candidate_00001_.png",
+      "x": 1500,
+      "y": 2360,
+      "width": 470,
+      "height": 264
+    },
+    {
+      "id": "st-txt-3",
+      "type": "text",
+      "text": "**V4d 断裂断面**\n\n弱：层叠结构像砌块墙+工字钢，矮而空",
+      "x": 1500,
+      "y": 2650,
+      "width": 470,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "style-law",
+      "type": "text",
+      "text": "### 两条新硬规律\n\n**A｜题面里有「门」，H3 必画矩形门框。** V2c 直接给科幻舱门。负面词写满也压不住 —— 问题不在负面，在题面。撤掉「门」、改成「结构在中央收拢留出的不规则空隙」后一次成功。\n\n**B｜构图必须量化。** 「巨大门洞」会压过「宽占三分之一」。要写 `central one-third / bottom third / corners cropped`。与上一轮「参考图管取景」同族：**机位和尺度只能用量和参考图给，修饰语无效。**\n\n反面样本留框：V1c 石枕门 / V2c 科幻舱门 / V3c 金属框 / V4c 骨质框。不得复用。",
+      "x": 0,
+      "y": 2820,
+      "width": 2080,
+      "height": 230,
+      "color": "6"
+    },
+    {
+      "id": "a03-head",
+      "type": "text",
+      "text": "## ⑦ A03 门槛正式版｜母图候选 R1b–R4b\n\n母图语言 = V3d 壳腔 + 吸收 V1d 骨架节奏。四张只改一段、其余全同，对齐四个比较维度。\n\n补两个设定：「青镜」= S10 的一对**低反光目镜**（强光厅读席位卡），不是装饰镜 → 落成内凹暗青绿镜槽 + 铜色席位卡插槽 + 主位可退出圆线；O1 既有语言「外露管线**如管风琴**」。",
+      "x": 0,
+      "y": 3090,
+      "width": 2080,
+      "height": 150,
+      "color": "5"
+    },
+    {
+      "id": "a03-img-0",
+      "type": "file",
+      "file": "黎黎隆项目/00_总览/A03门槛正式版_20261201/A03-V3d-R1b_00001_.png",
+      "x": 0,
+      "y": 3270,
+      "width": 470,
+      "height": 264
+    },
+    {
+      "id": "a03-txt-0",
+      "type": "text",
+      "text": "**R1b 门洞轮廓**\n\n不合格：上方压出横向过梁，通道成透视隧道",
+      "x": 0,
+      "y": 3560,
+      "width": 470,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "a03-img-1",
+      "type": "file",
+      "file": "黎黎隆项目/00_总览/A03门槛正式版_20261201/A03-V3d-R2b_00001_.png",
+      "x": 500,
+      "y": 3270,
+      "width": 470,
+      "height": 264
+    },
+    {
+      "id": "a03-txt-1",
+      "type": "text",
+      "text": "**R2b 仪式感**\n\n推荐主母图：肋骨纵深+双青镜+主位可退出",
+      "x": 500,
+      "y": 3560,
+      "width": 470,
+      "height": 130,
+      "color": "2"
+    },
+    {
+      "id": "a03-img-2",
+      "type": "file",
+      "file": "黎黎隆项目/00_总览/A03门槛正式版_20261201/A03-V3d-R3b_00001_.png",
+      "x": 1000,
+      "y": 3270,
+      "width": 470,
+      "height": 264
+    },
+    {
+      "id": "a03-txt-2",
+      "type": "text",
+      "text": "**R3b 钢铁介入**\n\n最佳备选：箍件/编号/可拆缺口，仍读得出拆得下来",
+      "x": 1000,
+      "y": 3560,
+      "width": 470,
+      "height": 130,
+      "color": "3"
+    },
+    {
+      "id": "a03-img-3",
+      "type": "file",
+      "file": "黎黎隆项目/00_总览/A03门槛正式版_20261201/A03-V3d-R4b_00001_.png",
+      "x": 1500,
+      "y": 3270,
+      "width": 470,
+      "height": 264
+    },
+    {
+      "id": "a03-txt-3",
+      "type": "text",
+      "text": "**R4b 内外关系**\n\n可用：门外广场+远端残柱；骨面偏奶油色",
+      "x": 1500,
+      "y": 3560,
+      "width": 470,
+      "height": 130,
+      "color": "3"
+    },
+    {
+      "id": "a03-law",
+      "type": "text",
+      "text": "### ⭐ 第六条硬规律：精确度量词会杀死笔触\n\n第一轮 R1–R4 塞满「五分之二」「四到五倍」「等距」「对称」→ 四张全变**粗描边平涂插画**：对称、干净、发白，游戏关卡概念图感。\n第二轮删掉全部数字与均值词、改成带偏差的叙事 → 厚涂笔触、污渍锈迹、不对称全部回来。\n\n**正确分工：构图用数量和坐标锁，材质排布用偏差和叙事写。** 量化一旦渗进材质和排布，画面就死了。\n\n与定理 1（参考图管取景与材质）、定理 2（构图必须量化）同族。",
+      "x": 0,
+      "y": 3730,
+      "width": 2080,
+      "height": 230,
+      "color": "6"
+    },
+    {
+      "id": "scene4-head",
+      "type": "text",
+      "text": "## ⑧ 四场景｜青镜圣堂 A03/A01/A02/A04\n\n2026-12-01 21:00–21:25。**11 次提交才打通**。AI 无关人物、无字、2048×1152/16:9、STAGING。\n\n统一四锚：`R1-10 异种村庄`（画风+形态语言）/ FORM 铁律 / MATERIAL / P00 五色；denoise 0.88 让构图由 prompt 定。",
+      "x": 0,
+      "y": 3960,
+      "width": 2080,
+      "height": 150,
+      "color": "5"
+    },
+    {
+      "id": "s4-img-0",
+      "type": "file",
+      "file": "黎黎隆项目/00_总览/291_四场景_青镜圣堂_20261201/A03_threshold_00001_.png",
+      "x": 0,
+      "y": 4140,
+      "width": 470,
+      "height": 264
+    },
+    {
+      "id": "s4-txt-0",
+      "type": "text",
+      "text": "**A03 门槛 · 母图**\n\n可用·四张最弱\n对称偏重、壳壁滑向石雕",
+      "x": 0,
+      "y": 4430,
+      "width": 470,
+      "height": 130,
+      "color": "3"
+    },
+    {
+      "id": "s4-img-1",
+      "type": "file",
+      "file": "黎黎隆项目/00_总览/291_四场景_青镜圣堂_20261201/A01_exterior_00001_.png",
+      "x": 500,
+      "y": 4140,
+      "width": 470,
+      "height": 264
+    },
+    {
+      "id": "s4-txt-1",
+      "type": "text",
+      "text": "**A01 外景 · ZX**\n\n最好\n连绵甲壳群溢出画框、栈桥外伸、底部暗豁口",
+      "x": 500,
+      "y": 4430,
+      "width": 470,
+      "height": 130,
+      "color": "2"
+    },
+    {
+      "id": "s4-img-2",
+      "type": "file",
+      "file": "黎黎隆项目/00_总览/291_四场景_青镜圣堂_20261201/A02_main_hall_r2_00001_.png",
+      "x": 1000,
+      "y": 4140,
+      "width": 470,
+      "height": 264
+    },
+    {
+      "id": "s4-txt-2",
+      "type": "text",
+      "text": "**A02 主殿 · ZN/XN**\n\n可用\n巨骨拱顶、光柱、席位偏左",
+      "x": 1000,
+      "y": 4430,
+      "width": 470,
+      "height": 130,
+      "color": "3"
+    },
+    {
+      "id": "s4-img-3",
+      "type": "file",
+      "file": "黎黎隆项目/00_总览/291_四场景_青镜圣堂_20261201/A04_maintenance_00001_.png",
+      "x": 1500,
+      "y": 4140,
+      "width": 470,
+      "height": 264
+    },
+    {
+      "id": "s4-txt-3",
+      "type": "text",
+      "text": "**A04 维护侧廊 · NZ**\n\n细节最足\n维护台/铺位/挂衣/斜光；建议当材质母图",
+      "x": 1500,
+      "y": 4430,
+      "width": 470,
+      "height": 130,
+      "color": "2"
+    },
+    {
+      "id": "s4-root",
+      "type": "text",
+      "text": "### ⭐⭐ 三条真病根（11 张的学费）\n\n**病根1｜「一层层/一排排」+ 弧形 = 波纹钢板。** 我写「钙质生长纹顺着弧度横着走」→ 模型读成等距横向纹理 → 直接出波纹金属板。层理必须写成「厚薄不匀、随时断裂、局部互相压住，不成平行条纹」。\n\n**病根2｜「钢铁接管」被翻译成「箍带+螺栓+管线+检修口」= 现代工业。** 回看 R2-01 的实际做法：钢铁接管是**架在遗蜕上的栈桥、平台、斜撑、悬挂环**，是人爬上去搭的东西，不是贴在骨头上的补丁。\n\n**病根3｜cfg=1.0 + ConditioningZeroOut → 负向词从未参与采样。** 所有「不要工字钢/不要波纹板/不要矩形门框」从第一轮起就是死字，不是没压住，是没进计算。**排除项必须写成正向陈述。**\n\n**附｜风格锚选错也致命：** A03 自身当锚=错误自我强化；R2-01 当锚=钢平台权重过高全带向工业；最终 `R1-10 异种村庄` 才对。",
+      "x": 0,
+      "y": 4600,
+      "width": 2080,
+      "height": 300,
+      "color": "6"
+    },
+    {
+      "id": "s4-next",
+      "type": "text",
+      "text": "### 下一轮唯一正确动作\n\n**不要再抽卡。** 四张统一度只到「同色调同笔触」，材质语言各自偏差（石雕/雪鳞/砖块/洞穴）= **同一世界，不是同一建筑**。\n\n正确路径：选一张「材质母图」→ 把它的材质写成可复用锚 → 用它重绘另外三张。\n\n建议用 **A04 的壳壁**当材质母图（四张里唯一把「有机膜+磨秃+潮痕」画出来的），移植到 A03/A02。",
+      "x": 0,
+      "y": 4930,
+      "width": 2080,
+      "height": 180,
+      "color": "4"
+    },
+    {
+      "id": "view-head",
+      "type": "text",
+      "x": 0,
+      "y": 5250,
+      "width": 2080,
+      "height": 110,
+      "color": "5",
+      "text": "## ⑨ 六层视野｜STAGING（342 工单·2026-12-02）\n\n不是六张画布/六层平铺，是随当前层 k 移动的可见窗口；本分区为需求与设计登记，非本地 PASS。"
+    },
+    {
+      "id": "view-window",
+      "type": "text",
+      "x": 0,
+      "y": 5380,
+      "width": 480,
+      "height": 380,
+      "color": "6",
+      "text": "### 窗口规则\n\n`visible_depth = min(k+2, 6)`\n\n| k | 可见 |\n|---|---|\n| L1 | L1–L3 |\n| L2 | L2–L4 |\n| L3 | L3–L5 |\n| L4 | L4–L6 |\n| L5 | L5–L6 |\n| L6 | L6 |\n\n超窗真实关系只留可跳转边界提示。"
+    },
+    {
+      "id": "view-weight",
+      "type": "text",
+      "x": 560,
+      "y": 5380,
+      "width": 480,
+      "height": 380,
+      "color": "3",
+      "text": "### 三级权重（离散语义缩放）\n\n- **d=0 当前层**：多个体量中心，主中心最强、主角略大\n- **d=1 下一层**：次级局部展开，可折叠\n- **d=2 再下一层**：最弱，默认可视可折叠\n- **d>2 超窗**：不做完整节点，仅边界代理跳转\n\n同层多中心等权，不把别层中心与当前层并列。"
+    },
+    {
+      "id": "view-sep",
+      "type": "text",
+      "x": 1120,
+      "y": 5380,
+      "width": 480,
+      "height": 380,
+      "color": "1",
+      "text": "### 三维度严格分离（用户明令）\n\n1. **包含深度** L1–L6：来自 291 真实包含关系\n2. **关系跳数**：一跳默认、二跳按需，与深度无关\n3. **人物主次**：场景内职责（主要/次要/未定），≠ 全局主角等级\n\n禁止因关系线或角色等级把人物自动变成地理/组织包含子节点。"
+    },
+    {
+      "id": "view-state",
+      "type": "text",
+      "x": 1680,
+      "y": 5380,
+      "width": 480,
+      "height": 380,
+      "color": "4",
+      "text": "### 状态模型 + NX\n\n独立保存、不改 291 事实层级：\n- `focus_scope` 当前作用域\n- `active_depth` 当前层 k\n- `visible_depth` 派生 = min(k+2,6)\n- `layout_state` 每层坐标/缩放/展开/自由拖动\n\n可见节点 = f(唯一事实源, k, 窗口, 展开集, 跳数)。\n\n**NX**：隔离 companion 实现派生函数+三级权重，A1–A11 实屏验收。未实测=WAIT_LOCAL_UI。"
+    },
+    {
+      "id": "4793e15e2dfab5f9",
+      "type": "text",
+      "text": "## ⑩ 342 TY-COLOR-01 关系视图｜Canvas 落地（2026-12-05）\n\n**STAGING · NON_AUTHORITATIVE · UNREVIEWED · WAIT_LOCAL_UI**\n\n本分区只登记本轮实际动作与结论，不改 291/298/293/173 正本，不写正式 Vault。\n",
+      "x": 0,
+      "y": 5900,
+      "width": 2080,
+      "height": 110
+    },
+    {
+      "id": "402b3e250f714ddf",
+      "type": "text",
+      "text": "### 根因｜UI 门不是指针失败，是目标缺失\n\n上一轮 B342 回执把状态记为 `WAIT_NATIVE_POINTER / WAIT_TARGET_VIEW`，实测打开的是「人物索引」Markdown 页。\n\n真实根因：**TY-COLOR-01 从来没有产出过 `.canvas` 文件**。隔离目录里只有 `relation-weaver-projection.staging.json`。目标 Canvas 不存在，指针门当然打不开。\n\n本轮动作：把该投影落成真实 JSON Canvas 1.0 文件，并注册为隔离 vault 的 active leaf。",
+      "x": 0,
+      "y": 6050,
+      "width": 400,
+      "height": 560
+    },
+    {
+      "id": "e6841262dfc0ac2f",
+      "type": "text",
+      "text": "### 本轮实际产出\n\n- 生成器 `build-ty-color-canvas.mjs`\n- 画布 `rw-test-vault-isolated/674-342-canvas-test/B342-TY-COLOR-01_关系视图_STAGING.canvas`\n  SHA-256 `16ce6751af865c87ece788eab1b55797e230d7750848fc0217b9c279bcd2bbac`\n- id 映射 `ty-color-canvas-idmap.json`\n  SHA-256 `fb24dcb314c70f993cf3ed55dc0bdc4c4e3806b0dbf908d6cbf1c1aa3387799b`\n- 结构：11 节点 / 12 有向边 / 10 实体 + 1 说明卡\n- 隔离 workspace 新增 leaf `342tyc0105a01` 并设为 active（改前已备份）",
+      "x": 420,
+      "y": 6050,
+      "width": 400,
+      "height": 560
+    },
+    {
+      "id": "633093dec6be8468",
+      "type": "text",
+      "text": "### 结构验收（脚本可复跑）\n\n自建校验：0 重叠 / 0 悬空边 / 0 自环 / 0 非 10 倍数坐标 / 实体 ID 与 label 全部守恒。\n\n官方排版 Skill 独立复核\n`obsidian-canvas-layout/scripts/layout.py --audit-only`\n→ `cardOverlaps=[] crossCenterEdges=[] groupOverlaps=[]`\n\n`ungroupedNodes` 属预期：本画布是单中心 hub 布局，未使用 group。",
+      "x": 840,
+      "y": 6050,
+      "width": 400,
+      "height": 560
+    },
+    {
+      "id": "d1730f42b936b011",
+      "type": "text",
+      "text": "### 颜色边界（硬）\n\n**全部 UNMAPPED，零 hex。**\n\n青山 QSLAB 样本不适用黎黎隆 P00 五色。节点与边均不写 `color` 字段，卡面显式标注「颜色映射：UNMAPPED」。\n\n十元字段只有 QSP-0010 小满带 `X并Z / N`，证据等级 `AUTHORIZED_WHAT_IF`，不进 Canon；其余全 UNKNOWN。",
+      "x": 1260,
+      "y": 6050,
+      "width": 400,
+      "height": 560
+    },
+    {
+      "id": "86bb80d5624d7a99",
+      "type": "text",
+      "text": "### 下一动作（唯一）\n\nObsidian 当前未运行。workspace 已把目标 Canvas 设为 active leaf。\n\n在已授权的 `rw-test-vault-isolated` 窗口启动 Obsidian → 直接落在该 Canvas → 执行\n**打开 → 保存 → 关闭 → 重开 → 读回**。\n\n未做这一步之前，UI 状态一律 `WAIT_LOCAL_UI`，不得记实屏 PASS。不操作系统安全提示。",
+      "x": 1680,
+      "y": 6050,
+      "width": 400,
+      "height": 560
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-b-q10",
+      "fromNode": "banner",
+      "toNode": "q10",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": ""
+    },
+    {
+      "id": "e-b-q11",
+      "fromNode": "banner",
+      "toNode": "q11",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": ""
+    },
+    {
+      "id": "e-b-q12",
+      "fromNode": "banner",
+      "toNode": "q12",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": ""
+    },
+    {
+      "id": "e-q10-audit",
+      "fromNode": "q10",
+      "toNode": "audit",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "机检"
+    },
+    {
+      "id": "e-audit-f1",
+      "fromNode": "audit",
+      "toNode": "f1",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": ""
+    },
+    {
+      "id": "e-q11-fix",
+      "fromNode": "q11",
+      "toNode": "fix",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "本地实证"
+    },
+    {
+      "id": "e-fix-f2",
+      "fromNode": "fix",
+      "toNode": "f2",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": ""
+    },
+    {
+      "id": "e-q12-nx",
+      "fromNode": "q12",
+      "toNode": "nx",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "唯一可推进"
+    },
+    {
+      "id": "e-nx-f3",
+      "fromNode": "nx",
+      "toNode": "f3",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": ""
+    },
+    {
+      "id": "e-audit-pit",
+      "fromNode": "audit",
+      "toNode": "pit",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "缺陷来源"
+    },
+    {
+      "id": "e-fix-pit",
+      "fromNode": "fix",
+      "toNode": "pit",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "看图纠错"
+    },
+    {
+      "id": "e-nx-read",
+      "fromNode": "nx",
+      "toNode": "read",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "受约束于"
+    },
+    {
+      "id": "e-read-chain",
+      "fromNode": "read",
+      "toNode": "chain",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": ""
+    },
+    {
+      "id": "e-fix-scene",
+      "fromNode": "fix",
+      "toNode": "scene-head",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "补缺图"
+    },
+    {
+      "id": "e-scene-style",
+      "fromNode": "scene-head",
+      "toNode": "style-head",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "风格不对，回退重做"
+    },
+    {
+      "id": "e-style-a03",
+      "fromNode": "style-head",
+      "toNode": "a03-head",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "定 V3d 母图"
+    },
+    {
+      "id": "e-a03-s4",
+      "fromNode": "a03-head",
+      "toNode": "scene4-head",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "定母图后派生四场景"
+    },
+    {
+      "id": "e-s4next-view",
+      "fromNode": "s4-next",
+      "toNode": "view-head",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "需求登记"
+    },
+    {
+      "id": "e-view-window",
+      "fromNode": "view-head",
+      "toNode": "view-window",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": ""
+    },
+    {
+      "id": "e-view-weight",
+      "fromNode": "view-head",
+      "toNode": "view-weight",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": ""
+    },
+    {
+      "id": "e-view-sep",
+      "fromNode": "view-head",
+      "toNode": "view-sep",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": ""
+    },
+    {
+      "id": "e-view-state",
+      "fromNode": "view-head",
+      "toNode": "view-state",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": ""
+    },
+    {
+      "id": "36f2821880be19b3",
+      "fromNode": "view-state",
+      "fromSide": "bottom",
+      "toNode": "4793e15e2dfab5f9",
+      "toSide": "top",
+      "label": "342 UI 门解阻"
+    },
+    {
+      "id": "75b093526df9adec",
+      "fromNode": "4793e15e2dfab5f9",
+      "fromSide": "bottom",
+      "toNode": "402b3e250f714ddf",
+      "toSide": "top"
+    },
+    {
+      "id": "02490e15cacf8fbd",
+      "fromNode": "402b3e250f714ddf",
+      "fromSide": "right",
+      "toNode": "e6841262dfc0ac2f",
+      "toSide": "left",
+      "label": "本轮施工"
+    },
+    {
+      "id": "0842d54fd51734a3",
+      "fromNode": "e6841262dfc0ac2f",
+      "fromSide": "right",
+      "toNode": "633093dec6be8468",
+      "toSide": "left",
+      "label": "机检"
+    },
+    {
+      "id": "fe631c80ce55687a",
+      "fromNode": "633093dec6be8468",
+      "fromSide": "right",
+      "toNode": "d1730f42b936b011",
+      "toSide": "left",
+      "label": "边界"
+    },
+    {
+      "id": "403ad4c768818486",
+      "fromNode": "d1730f42b936b011",
+      "fromSide": "right",
+      "toNode": "86bb80d5624d7a99",
+      "toSide": "left",
+      "label": "唯一 NX"
+    }
+  ]
+}

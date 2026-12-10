@@ -1,0 +1,199 @@
+{
+ "nodes": [
+  {
+   "id": "banner",
+   "type": "text",
+   "text": "# 世界体量可视化 · 接进跑团 8848 面板\n\n**2026-12-02 · 用户拍板三项：Linear 674 登记 / 291 三树数据 / 跑团自带 web 面板**\n\n状态：工单已登记（674-291 两条评论 + 674-359 交叉），**三树 JSON 已落盘，阻塞解除**，等 ChatGPT 写 UI。本卡只做展示层，不改引擎、不碰 H3。",
+   "x": 0,
+   "y": 0,
+   "width": 2080,
+   "height": 190,
+   "color": "5"
+  },
+  {
+   "id": "h1",
+   "type": "text",
+   "text": "## ① 数据｜拿得到吗",
+   "x": 0,
+   "y": 210,
+   "width": 480,
+   "height": 80,
+   "color": "6"
+  },
+  {
+   "id": "h2",
+   "type": "text",
+   "text": "## ② 接口｜拼得上吗",
+   "x": 560,
+   "y": 210,
+   "width": 480,
+   "height": 80,
+   "color": "6"
+  },
+  {
+   "id": "h3",
+   "type": "text",
+   "text": "## ③ UI｜怎么展示",
+   "x": 1120,
+   "y": 210,
+   "width": 480,
+   "height": 80,
+   "color": "6"
+  },
+  {
+   "id": "h4",
+   "type": "text",
+   "text": "## ④ 边界｜坑位与验收",
+   "x": 1680,
+   "y": 210,
+   "width": 480,
+   "height": 80,
+   "color": "6"
+  },
+  {
+   "id": "q1",
+   "type": "text",
+   "text": "### Q1｜三树正本在哪\n\n**已落盘** `黎黎隆项目/世界观/LLL_WORLD_SCALE_TREE_R01-R05_20261130_STAGING.json`（commit `b612ffed` 取回）。\n\n实际 **118 节点 / 117 边**（R08）；审计报告的 121/123 是 R09（`c416a28b` 加了 H06 试点节点）。\n\nschema `LLL_WORLD_SCALE_TREE/0.1`。",
+   "x": 0,
+   "y": 310,
+   "width": 480,
+   "height": 300,
+   "color": "1"
+  },
+  {
+   "id": "p1",
+   "type": "text",
+   "text": "### 现状｜审计硬结果\n\n- 31/123 条边没有 ID\n- **18 个孤立节点**（G3/G4/G7、SC-01 等）\n- 36 次来源写成自然语言\n\n→ 够看，不够当稳定正本。可视化时**不造边，缺关系标 UNKNOWN**。",
+   "x": 0,
+   "y": 660,
+   "width": 480,
+   "height": 340,
+   "color": "2"
+  },
+  {
+   "id": "f1",
+   "type": "text",
+   "text": "**证据（本地已存在）**\n\n`291_tools/audit_291_tree.py`\n\n`291_tools/audit_291_report_R10_20261201.txt`\n\n报告头：nodes 121 / edges 123。",
+   "x": 0,
+   "y": 1040,
+   "width": 480,
+   "height": 280,
+   "color": "6"
+  },
+  {
+   "id": "q2",
+   "type": "text",
+   "text": "### Q2｜现有接口够不够\n\n- `GET /api/state` → **scene**（当前地点）+ **cast**（在场人物）\n- `GET /api/vault` → chars（人物表）+ events\n- `GET /api/concept` → groups（场所/势力/人物）\n\n→ 「现在在哪、有谁」链路**已通**，缺的只是 UI 把它们和体量树拼起来。",
+   "x": 560,
+   "y": 310,
+   "width": 480,
+   "height": 300,
+   "color": "2"
+  },
+  {
+   "id": "p2",
+   "type": "text",
+   "text": "### 要补的只读接口\n\n`GET /api/world?region=xxx`\n\n- 读 `tree_origin_main.json`\n- 按 `world_structure`（区域）分组\n- 过滤下属 scene / person\n\n只读，不写回概念树。",
+   "x": 560,
+   "y": 660,
+   "width": 480,
+   "height": 340,
+   "color": "3"
+  },
+  {
+   "id": "f2",
+   "type": "text",
+   "text": "**落点**\n\n`server.py` 加只读路由。\n\n前端 8848 加「世界速览」面板。\n\n**不新建独立 app**（LoreWeaver/Worldsmith 只抄交互，不搬代码）。",
+   "x": 560,
+   "y": 1040,
+   "width": 480,
+   "height": 280,
+   "color": "6"
+  },
+  {
+   "id": "q3",
+   "type": "text",
+   "text": "### Q3｜表格还是地图\n\n- **区域下拉/侧栏** → 选区域只显示该区域的场景+人物\n- 表格列：`名称 / 类型 / 状态 / 所属区域 / 一句话`\n- 下半区：当前 `scene` + `cast` 高亮\n\n先给 CANDIDATE，674 拍板再上正式。",
+   "x": 1120,
+   "y": 310,
+   "width": 480,
+   "height": 300,
+   "color": "3"
+  },
+  {
+   "id": "p3",
+   "type": "text",
+   "text": "### 前人方案（已检索）\n\n- **LoreWeaver**：world→region→location 三级下钻 + NPC 钉地图 + JSON 导入导出\n- **Worldsmith**：SVG 地图 + 动态状态栏（HP/好感度）\n\n只抄交互模式；数据必须走 `tree_origin_main.json` + `/api/state`。",
+   "x": 1120,
+   "y": 660,
+   "width": 480,
+   "height": 340,
+   "color": "2"
+  },
+  {
+   "id": "f3",
+   "type": "text",
+   "text": "**验收**\n\n1. 选区域后表格数量与 JSON 挂载一致（不造边）\n2. scene 高亮、cast 名字高亮\n3. 18 孤立节点独立标识区\n4. 打开即见，不拖慢 /api/state 轮询",
+   "x": 1120,
+   "y": 1040,
+   "width": 480,
+   "height": 280,
+   "color": "3"
+  },
+  {
+   "id": "q4",
+   "type": "text",
+   "text": "### Q4｜会踩什么\n\n1. 三树无 ID 边 / 孤立节点 / 自然语言来源\n2. `_CAST_REJECT` 黑名单（被摸者/身后人/官爷）不是人名，展示必须过滤\n3. 默认模式 cast 可能为空 → 显示「无在场板数据」\n4. 别触发 8188 生图",
+   "x": 1680,
+   "y": 310,
+   "width": 480,
+   "height": 300,
+   "color": "1"
+  },
+  {
+   "id": "p4",
+   "type": "text",
+   "text": "### 分工\n\n- **WorkBuddy（已完成）**：问题定位、数据源/API 盘点、前人检索、规格、工单登记\n- **ChatGPT**：取回三树 JSON → `/api/world` → 前端面板 → 按验收自测\n- **674**：UI 形态拍板",
+   "x": 1680,
+   "y": 660,
+   "width": 480,
+   "height": 340,
+   "color": "5"
+  },
+  {
+   "id": "f4",
+   "type": "text",
+   "text": "**阅读规则**\n\n- 只做展示层，不改引擎 prompt、不碰 H3\n- 不造边，缺关系标 UNKNOWN\n- 只读，不改 vault 正本、不写回概念树\n- 候选先给 CANDIDATE，674 拍板后才列入正式",
+   "x": 1680,
+   "y": 1040,
+   "width": 480,
+   "height": 280,
+   "color": "5"
+  },
+  {
+   "id": "nx",
+   "type": "text",
+   "text": "### ✅ NX 已解除｜三树 JSON 已落盘\n\n从 commit `b612ffed` 取回 → `黎黎隆项目/世界观/LLL_WORLD_SCALE_TREE_R01-R05_20261130_STAGING.json`（118 节点/117 边，STAGING_R08）。\n\n**`region_model.active_regions = cyan / red / pink`** —— 区域维度现成，不用另造；**`metrics` + `world_scale_model`** —— 体量数现成。\n\n→ ChatGPT 可直接开工，无阻塞。剩下纯粹是 `/api/world` + 前端面板。",
+   "x": 0,
+   "y": 1360,
+   "width": 2080,
+   "height": 200,
+   "color": "4"
+  }
+ ],
+ "edges": [
+  {"id": "e-b-q1", "fromNode": "banner", "toNode": "q1", "fromSide": "bottom", "toSide": "top"},
+  {"id": "e-b-q2", "fromNode": "banner", "toNode": "q2", "fromSide": "bottom", "toSide": "top"},
+  {"id": "e-b-q3", "fromNode": "banner", "toNode": "q3", "fromSide": "bottom", "toSide": "top"},
+  {"id": "e-b-q4", "fromNode": "banner", "toNode": "q4", "fromSide": "bottom", "toSide": "top"},
+  {"id": "e-q1-p1", "fromNode": "q1", "toNode": "p1", "fromSide": "bottom", "toSide": "top", "label": "机检"},
+  {"id": "e-p1-f1", "fromNode": "p1", "toNode": "f1", "fromSide": "bottom", "toSide": "top"},
+  {"id": "e-q2-p2", "fromNode": "q2", "toNode": "p2", "fromSide": "bottom", "toSide": "top", "label": "补接口"},
+  {"id": "e-p2-f2", "fromNode": "p2", "toNode": "f2", "fromSide": "bottom", "toSide": "top"},
+  {"id": "e-q3-p3", "fromNode": "q3", "toNode": "p3", "fromSide": "bottom", "toSide": "top", "label": "抄交互"},
+  {"id": "e-p3-f3", "fromNode": "p3", "toNode": "f3", "fromSide": "bottom", "toSide": "top"},
+  {"id": "e-q4-p4", "fromNode": "q4", "toNode": "p4", "fromSide": "bottom", "toSide": "top", "label": "分工"},
+  {"id": "e-p4-f4", "fromNode": "p4", "toNode": "f4", "fromSide": "bottom", "toSide": "top"},
+  {"id": "e-p1-nx", "fromNode": "p1", "toNode": "nx", "fromSide": "bottom", "toSide": "top", "label": "数据缺失=唯一阻塞"}
+ ]
+}

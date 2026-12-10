@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local/674-293/auto-archive/1.0/archive-packet.schema.json",
+  "title": "674-293 AUTO-ARCHIVE packet",
+  "type": "object",
+  "required": ["task_id", "run_id", "output_index", "asset_type", "media_type", "source", "version", "entity_id", "scene_id", "asset_purpose", "review_scope"],
+  "properties": {
+    "idempotency_key": {"type": "string", "minLength": 1},
+    "task_id": {"type": "string", "minLength": 1},
+    "run_id": {"type": "string", "minLength": 1},
+    "output_index": {"type": "integer", "minimum": 0},
+    "issue_id": {"type": "string"},
+    "asset_type": {"type": "string", "pattern": "^[A-Za-z0-9_-]+$"},
+    "media_type": {"enum": ["IMAGE", "VIDEO", "AUDIO", "OTHER"]},
+    "source": {
+      "type": "object",
+      "required": ["path"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[0-9a-fA-F]{64}$"},
+        "size_bytes": {"type": "integer", "minimum": 1}
+      },
+      "additionalProperties": true
+    },
+    "version": {"type": "string", "minLength": 1},
+    "entity_id": {"type": "string", "minLength": 1},
+    "scene_id": {"type": "string", "minLength": 1},
+    "asset_purpose": {"type": "string", "minLength": 1},
+    "style_family_id": {"type": "string"},
+    "style_status": {"enum": ["CANONICAL", "REFERENCE_ONLY", "CANDIDATE", "EXPERIMENT", "REJECTED", "UNKNOWN"]},
+    "review_state": {"enum": ["UNREVIEWED", "PASS", "FAIL", "AMBIGUOUS", "SUPERSEDED", "UNKNOWN"]},
+    "review_scope": {"type": "string", "minLength": 1},
+    "derived_from_asset_id": {"type": ["string", "null"]},
+    "parent_asset_id": {"type": ["string", "null"]},
+    "reference_sha256": {"type": "string", "pattern": "^[0-9a-fA-F]{64}$"},
+    "provenance": {"type": "object"},
+    "description": {
+      "type": "object",
+      "properties": {
+        "version": {"type": "string"},
+        "sha256": {"type": "string"},
+        "positive": {"type": "string"},
+        "negative": {"type": "string"},
+        "source_ref": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "generation_params": {
+      "type": "object",
+      "properties": {
+        "workflow_id": {"type": "string"},
+        "workflow_hash": {"type": "string"},
+        "model": {"type": "string"},
+        "seed": {"type": ["integer", "string", "null"]},
+        "job_id": {"type": "string"},
+        "parameters": {"type": "object"},
+        "source_ref": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "ai_technical_review": {"type": "object"},
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "history_state": {"type": "string"},
+    "catalog_version": {"type": "string"}
+  },
+  "additionalProperties": true
+}

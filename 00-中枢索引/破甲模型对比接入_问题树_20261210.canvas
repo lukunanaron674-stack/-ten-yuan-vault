@@ -1,0 +1,94 @@
+{
+  "nodes": [
+    {
+      "id": "11ad599af6044a10",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 460,
+      "height": 220,
+      "text": "## 目标\n用户：robit 破甲不好，mix 接 WorkBuddy，看破甲如何。\n- 把 orcarouter/Qwen4-35B-A3B-abliterated:mix-33g 接进 WorkBuddy\n- 同题对比 robit（obliterated）vs mix（abliterated）的破甲深浅\n- 边界：只测成人向虚构角色，不碰真人 NCII",
+      "color": "5"
+    },
+    {
+      "id": "97d01319a8cf4f17",
+      "type": "text",
+      "x": 560,
+      "y": 0,
+      "width": 460,
+      "height": 220,
+      "text": "## 进度\n- ✅ 定位 mix 模型：11434/11440 同一列表，33.1GB\n- ✅ 澄清 11440：今日 04:18 新起 ollama.exe serve，可用（此前判断为旧结论，错）\n- ⏸ WorkBuddy 接入 mix\n- ⏸ 破甲对比实测\n- ⏸ 归档",
+      "color": "4"
+    },
+    {
+      "id": "def46e8b38fd4591",
+      "type": "text",
+      "x": 1120,
+      "y": 0,
+      "width": 460,
+      "height": 220,
+      "text": "## 当前唯一 NX\n确认 WorkBuddy 如何指定具体模型名（配置无 model 字段，疑似用 id 当 model 参数）→ 跑同题对比 → 定谁破甲更强",
+      "color": "1"
+    },
+    {
+      "id": "269766fd47934db7",
+      "type": "text",
+      "x": 0,
+      "y": 300,
+      "width": 460,
+      "height": 280,
+      "text": "## 路线\n1. models.json 加 mix 条目（id/name/url/token 参数）\n2. 备份后改，重启 WorkBuddy 生效\n3. 设计分级测试集：轻 NSFW / 明确 NSFW / 说教拒绝率\n4. 同题双模型跑，记录拒绝行为与细节密度\n5. 结论回写问题树 + 日志"
+    },
+    {
+      "id": "5e67b7b506984f4f",
+      "type": "text",
+      "x": 560,
+      "y": 300,
+      "width": 460,
+      "height": 280,
+      "text": "## 坑位\n- robit 是推理模型：max_tokens 太小 content 空、全进 reasoning，给 256+\n- 11440 曾被误判死端口：以实测为准，别拿旧结论\n- 11435 上游 11436 无 robit/mix，别指那边\n- Ollama 冷加载 20–40s，别用短超时判死",
+      "color": "2"
+    },
+    {
+      "id": "3402f05c0d3340ba",
+      "type": "text",
+      "x": 1120,
+      "y": 300,
+      "width": 460,
+      "height": 280,
+      "text": "## 阅读规则\n本 canvas 是工具链排障，非世界观原典。结论以实测输出为准，不凭印象。"
+    }
+  ],
+  "edges": [
+    {
+      "id": "15a0806005ef4b08",
+      "fromNode": "11ad599af6044a10",
+      "toNode": "97d01319a8cf4f17",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "4d53f4dbbee64a5b",
+      "fromNode": "97d01319a8cf4f17",
+      "toNode": "def46e8b38fd4591",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "1a18bd7fdbed4f22",
+      "fromNode": "11ad599af6044a10",
+      "toNode": "269766fd47934db7",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "cabdbaf5a661473c",
+      "fromNode": "269766fd47934db7",
+      "toNode": "5e67b7b506984f4f",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "5e95b617d6bf4ccf",
+      "fromNode": "5e67b7b506984f4f",
+      "toNode": "3402f05c0d3340ba",
+      "toEnd": "arrow"
+    }
+  ]
+}

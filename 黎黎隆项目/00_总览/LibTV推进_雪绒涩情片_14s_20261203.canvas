@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "g1",
+      "type": "group",
+      "label": "LibTV 推进｜雪绒涩情片 14s 单镜头 L3 出片",
+      "x": -40,
+      "y": -100,
+      "width": 700,
+      "height": 2560
+    },
+    {
+      "id": "n1",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 620,
+      "height": 250,
+      "text": "# 目标\n\n跑雪绒涩情片，**14s 单镜头**，含三要素：\n\n1. 男人冲撞她（往复/冲击动作）\n2. 男人握住奈子（抓握胸部）\n3. 脱衣服（卫衣滑脱状态）\n\n首帧用已审核锚图 `anchor_916_A.png`（红线：不自行生首帧图）。\n\n映射阶段：**L3 视频出片**。"
+    },
+    {
+      "id": "n2",
+      "type": "text",
+      "x": 0,
+      "y": 290,
+      "width": 620,
+      "height": 480,
+      "text": "# 进度\n\n| 环节 | 状态 |\n|---|---|\n| 链路验证（3s 基线） | ✅ 2026-12-03 08:55 `xuerong_anchorA_00001.mp4`，90.3s 渲染 |\n| S3 主干 + heretic 编码器 | ✅ 落位 `s3.safetensors` / `qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors` |\n| 锚图就绪 | ✅ `C:/work/libtv-studio/anchor_916_A.png`（893,739 B） |\n| 14s 脚本 | ✅ `_make_xuerong_14s.py`（576×1024 / 336f / 6 步 / seed 778811 / fps 24） |\n| ComfyUI 8188 | ✅ LISTENING（队列 1 running + 1 pending = 本次 14s） |\n| 渲染中 | ⏸ prompt_id `e30ac878-ac55-48bc-b29f-34ac151f6561` |\n| 抽帧验收 | ⏸ 待渲染完成 |\n| 出片产物 | ⏸ 预计 `C:/ComfyUI_portable/.../output/s3_piece/xuerong_14s_00001.mp4` |"
+    },
+    {
+      "id": "n3",
+      "type": "text",
+      "x": 0,
+      "y": 820,
+      "width": 620,
+      "height": 280,
+      "text": "# 当前唯一 NX\n\n**336 帧渲染时长未实测**。\n\n基线 73 帧 = 90.3s（含上传/轮询），纯渲染 ~85s。336 帧按线性推算 ≈ 4.6× = **4–5 分钟渲染 + 等待**。\n\n若 GPU 排队等前面 H3 图像任务完成，总耗时可能 **6–8 分钟**。\n\n验收标准：男人存在 + 冲撞动作连续 + 握奈动作可见 + 卫衣脱衣状态 + 雪绒脸不崩。"
+    },
+    {
+      "id": "n4",
+      "type": "text",
+      "x": 0,
+      "y": 1140,
+      "width": 620,
+      "height": 440,
+      "text": "# 参数决策\n\n## 为什么 336 帧而不是 140 或 280\n\nS3 视频工作流 **fps 固定 24**（`CreateVideo` 节点写死）。\n\n14s × 24fps = 336 帧，无其他取值。\n\n## 为什么 6 步\n\n基线 `_make_s3_piece.py` 用 6 步出片成功（73 帧 / 3.04s），S3 uncensored 主干的少步数设计（蒸馏/快速推理路线），**不是标准 30 步 DiT**。\n\n6 步在 73 帧下质量可接受；336 帧下若质量下降，下一步试 8–10 步。\n\n## 为什么 seed 778811\n\n基线已验证的 seed，保持身份/风格一致性。换 seed 会引入新变量。"
+    },
+    {
+      "id": "n5",
+      "type": "text",
+      "x": 0,
+      "y": 1620,
+      "width": 620,
+      "height": 520,
+      "text": "# 坑位清单\n\n1. **fps 是 24 不是 16 或 25**\n   上次 73 帧出片 3.04s，反推 73/3.04 ≈ 24fps，与 `CreateVideo` 节点 `fps:24.0` 一致。14s 必须 336 帧，不能按 16fps 算成 224 帧。\n\n2. **prompt 里画风描述无效**\n   H3/S3 以首帧参考图为主导（记忆事实 4），prompt 里写「写实摄影/柔光」几乎不影响画面风格，只影响动作/状态描述。\n\n3. **男人是 prompt 引入的，不在锚图里**\n   锚图只有雪绒单人，男人完全靠 prompt 生成。S3 uncensored 编码器对「男人冲撞/握奈」的语义理解需实测验证，若男人消失或变形，需改 prompt 加强或加第二参考图。\n\n4. **脱衣是渐进状态，不是两帧切换**\n   prompt 写「卫衣滑脱/单袖垂落」，不是「先穿衣再脱」。H3/S3 做的是连续动作，不是分镜剪辑。\n\n5. **队列里有 H3 图像任务**\n   2026-12-03 队列 running 的是 H3 男性全身照（8 步 img2img），不是视频任务，会很快完成（~30–50s），不阻塞太久。"
+    },
+    {
+      "id": "n6",
+      "type": "text",
+      "x": 0,
+      "y": 2180,
+      "width": 620,
+      "height": 320,
+      "text": "# 阅读规则\n\n- 渲染完成后**先抽 3 帧**（第 1 帧 / 中帧 / 末帧）验脸 + 验男人 + 验动作，不要直接看全片\n- 男人冲撞动作若只在中间段出现（开头/结尾没有），说明 prompt 的时序控制不足，需改「slow, deep, rhythmic throughout」\n- 若雪绒脸崩（变成男人脸/猫耳消失），检查是否 S3 对参考图的脸部保真度不够，需换 faceid 链路\n- **下一批**：男人正脸特写 / 双人正面 / 床场景，需第二参考图（男人脸锚）"
+    },
+    {
+      "id": "n7",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1,
+      "text": "# 关联资产\n\n| 资产 | 路径 |\n|---|---|\n| 基线出片 | `C:/work/evidence/s3_uncensored_20261202/xuerong_anchorA_00001.mp4` |\n| 基线脚本 | `C:/work/evidence/s3_uncensored_20261202/_make_s3_piece.py` |\n| 14s 脚本 | `C:/work/evidence/s3_uncensored_20261202/_make_xuerong_14s.py` |\n| 锚图 | `C:/work/libtv-studio/anchor_916_A.png` |\n| S3 主干 | `ComfyUI/models/diffusion_models/s3.safetensors` |\n| heretic 编码器 | `ComfyUI/models/text_encoders/qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors` |"
+    }
+  ],
+  "edges": [
+    {"id": "e1", "sourceNode": "n1", "targetNode": "n2", "labels": ["目标 → 进度"]},
+    {"id": "e2", "sourceNode": "n2", "targetNode": "n3", "labels": ["进度 → 唯一 NX"]},
+    {"id": "e3", "sourceNode": "n3", "targetNode": "n4", "labels": ["NX → 参数"]},
+    {"id": "e4", "sourceNode": "n4", "targetNode": "n5", "labels": ["参数 → 坑位"]},
+    {"id": "e5", "sourceNode": "n5", "targetNode": "n6", "labels": ["坑位 → 规则"]},
+    {"id": "e6", "sourceNode": "n6", "targetNode": "n7", "labels": ["规则 → 资产"]}
+  ]
+}

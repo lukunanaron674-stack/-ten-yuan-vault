@@ -1,0 +1,28 @@
+{
+	"nodes":[
+		{"id":"8a5354bd1e7509c4","type":"text","text":"## 总｜Camera 联合视觉尺标\n画幅 · 景别 · 线重\n原图默认归到各自的目标页","x":520,"y":0,"width":400,"height":115,"color":"5"},
+		{"id":"3eac915d3a2846aa","type":"text","text":"### 🖼️ 画幅\n[[01 画幅|展开目标及原图]]","x":0,"y":245,"width":300,"height":110,"color":"1"},
+		{"id":"77e402516ded8707","type":"text","text":"### 🎥 景别\n[[02 景别|展开目标及原图]]","x":560,"y":245,"width":300,"height":110,"color":"2"},
+		{"id":"6b4a929b02c10b8b","type":"text","text":"### ⚖️ 线重\n[[03 线重与体量|展开目标及原图]]","x":1120,"y":245,"width":300,"height":110,"color":"3"},
+		{"id":"775102ee4c5d3382","type":"text","text":"### 📏 一根线的 P 差\n[[04 像素P差|展开目标及原图]]","x":120,"y":505,"width":380,"height":110,"color":"3"},
+		{"id":"ec1210f3535f0bb0","type":"text","text":"### 🎨 一根线表达什么结构\n[[05 结构与验收|展开目标及原图]]","x":920,"y":505,"width":380,"height":110,"color":"3"},
+		{"id":"d5a920594604e8d5","type":"text","text":"## 总｜统一视觉尺度转换\n联合实画待验 · [[Camera-完整实验画布.canvas|完整实验和原图]]","x":480,"y":760,"width":500,"height":130,"color":"3"},
+		{"id":"6664bc3a8dcd9558","type":"file","file":"Camera-lineweight-v2/分目标/原框-四种线重结构.svg","x":-500,"y":60,"width":390,"height":480},
+		{"id":"a90a78eeb18cbb53","type":"file","file":"Camera-lineweight-v2/分目标/原框-景别线重五档.svg","x":1620,"y":115,"width":380,"height":570}
+	],
+	"edges":[
+		{"id":"8707df8e31bddae5","fromNode":"8a5354bd1e7509c4","fromSide":"left","toNode":"3eac915d3a2846aa","toSide":"right","color":"1"},
+		{"id":"ad46dc0c41d39fd2","fromNode":"8a5354bd1e7509c4","fromSide":"bottom","toNode":"77e402516ded8707","toSide":"top","color":"2"},
+		{"id":"53ab5122da934be7","fromNode":"8a5354bd1e7509c4","fromSide":"right","toNode":"6b4a929b02c10b8b","toSide":"left","color":"3"},
+		{"id":"f5cc7ff06e67912c","fromFloating":false,"fromNode":"3eac915d3a2846aa","fromSide":"bottom","toNode":"775102ee4c5d3382","toSide":"top","color":"3"},
+		{"id":"efacb45063867f04","fromNode":"6b4a929b02c10b8b","fromSide":"left","toNode":"775102ee4c5d3382","toSide":"right","color":"5"},
+		{"id":"34762beb57fae557","fromNode":"77e402516ded8707","fromSide":"right","toNode":"ec1210f3535f0bb0","toSide":"left","color":"3"},
+		{"id":"aed8b5641f7a99e7","fromNode":"6b4a929b02c10b8b","fromSide":"bottom","toNode":"ec1210f3535f0bb0","toSide":"top","color":"5"},
+		{"id":"71019764516df555","fromNode":"775102ee4c5d3382","fromSide":"right","toNode":"d5a920594604e8d5","toSide":"left","color":"3"},
+		{"id":"987dde62664228df","fromNode":"ec1210f3535f0bb0","fromSide":"left","toNode":"d5a920594604e8d5","toSide":"right","color":"3"}
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}

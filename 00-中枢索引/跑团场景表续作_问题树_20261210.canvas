@@ -1,0 +1,137 @@
+{
+  "nodes": [
+    {
+      "id": "goal",
+      "type": "text",
+      "text": "## 目标\n让「跑团场景表」从 14 个地名升级为能驱动 GM 出文的工具：进不同场景，NPC 行为有区分（钞关查船记账 / 清吟小班劝酒 / 武庙论剑），不是每场都用同一套通用动作。\n\n**判定标准**：同一句玩家输入，分别在「龙江关钞关」和「白衣巷清吟小班」跑 → GM 首个 NPC 动作分属不同主场类型。",
+      "x": -40,
+      "y": -580,
+      "width": 1340,
+      "height": 150,
+      "color": "6"
+    },
+    {
+      "id": "progress",
+      "type": "text",
+      "text": "## 进度（2026-12-10 00:2x）\n- ✅ 8848 挂过 → 已拉起，v1.7.2 / 14 场景在线\n- ✅ 场景表本体完整：14 处 × 34 角色（每景 2-4 人）\n- ✅ 定位卡点：GM prompt 明确「场所已定·只写人」，禁写屋子/光/摆设（trpg_local_gm.py:1757）\n- ✅ 定位可用入口：场景主场速查表 locs[].home（trpg_local_gm.py:264）已实现但**跑团没填**，数据源 TRPG_TEN_DIR 未设 → 速查表恒空\n- ✅ 14 场景补 home\n✅ 注入链接通：current_home() → free_tail(home=) → 【此地主场】\n✅ 修 scene/enter 写概念树（否则 scene_known=False）\n✅ 修换场清板 + who 切换 + cast_scene + system 重建\n✅ 终验：新局进清吟小班，GM 写霜樱 + 出「廊下听曲儿」（主场生效）\n⏸ 遗留：旧存档前文污染会续写旧人 → 换场须开新局；流式尾部膨胀偶发",
+      "x": -40,
+      "y": -380,
+      "width": 660,
+      "height": 190,
+      "color": "4"
+    },
+    {
+      "id": "nx",
+      "type": "text",
+      "text": "## 当前唯一 NX\n**完成，可归档。** 下次换场景记得先 /api/new 开新局——旧存档前文会拽住旧角色，不是 home 失效。\n\n流式尾部偶发乱码词是独立问题，另开工单查。",
+      "x": 640,
+      "y": -380,
+      "width": 660,
+      "height": 190,
+      "color": "1"
+    },
+    {
+      "id": "diagnosis",
+      "type": "text",
+      "text": "## 诊断证据链\n- 场景表字段仅 id/name/side/note/cast，无 home、无图、无 canon 锚点\n- `scene_known` 为真时，prompt 强制「一个字都不写它：不写屋子、不写光、不写地面和摆设」→ 补陈设/图无效\n- 唯一放行细节的口子：用户点名描写（items 非空），走「同一个场面看更细」\n- 已实现的差异化机制：`【场景主场速查】地名=这里最便宜的动作类型`（只判代价，不写进正文），读 `locs[].home`\n- 但 `load_ten()` 的 locs 来自 `TRPG_TEN_DIR/十元_地点.json`，8848 启动脚本未设该变量 → 速查表空转\n\n**结论**：机制现成，缺的是数据 + 接线。",
+      "x": -40,
+      "y": -140,
+      "width": 1340,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "route",
+      "type": "text",
+      "text": "## 路线\n1. 给 14 场景定 home（从青山 canon 的职掌推，不造设定）：\n   钞关=查船记账 / 京仓=过秤入库 / 贡院=搜身号舍 / 会同馆=验牒接待 / 朝天宫=记名上香 / 文胆堂=拟稿议事 / 清吟小班=劝酒点曲 / 五猖兵马坛=叩问驱遣 / 城隍庙=掷筶求签 / 陆浑山庄=迎客设席 / 武庙=论剑比试 / 木桩小屋=守望藏身 / 卤味摊=招呼赊账 / 市井长街=叫卖闲逛\n2. 写进场景表 `home` 字段\n3. server 出 prompt 时把当前场景的 home 注入 GM（只判代价那条规则）\n4. 隔离端口实测两场景出文差异\n5. 不动 8848 真存档，测试用独立端口/存档\n\n**回滚**：场景表备份 + server.py 快照",
+      "x": -40,
+      "y": 120,
+      "width": 660,
+      "height": 210,
+      "color": "3"
+    },
+    {
+      "id": "pitfalls",
+      "type": "text",
+      "text": "## 坑位\n- ⛔ 别给场景补陈设/气味/光线：GM 规则明令禁写，喂了也出不来。\n- ⛔ 不要对真实战役调 /api/new、reset、clear、批量覆写（674-359 硬约束）。测试只在独立端口。\n- 8848 会话内进程随会话回收，挂了用 `_relaunch_8848.py`。重启前确认 messages=0。\n- CAST_MAX=4 硬上限，全员同场做不到。\n- home 是「动作代价倾向」，不是场景描写词——别写成「古朴庄严」这类无实物词。",
+      "x": 640,
+      "y": 120,
+      "width": 660,
+      "height": 210,
+      "color": "1"
+    },
+    {
+      "id": "readme",
+      "type": "text",
+      "text": "## 阅读规则\n目标 → 进度 → 当前唯一 NX → 诊断证据 → 路线 → 坑位。只看 NX 就知道下一步。\n\n场景表源：`C:/work/青山关系库/02_跑团战役/场景编排.json`；GM 规则：`C:/work/trpg/trpg_local_gm.py`；跑团服务 `C:/work/trpg/server.py` 8848。\n\n关联工单：674-172（主）/ 674-359（次）。",
+      "x": -40,
+      "y": 370,
+      "width": 1340,
+      "height": 120,
+      "color": "6"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "goal",
+      "fromSide": "bottom",
+      "toNode": "progress",
+      "toSide": "top"
+    },
+    {
+      "id": "e2",
+      "fromNode": "progress",
+      "fromSide": "right",
+      "toNode": "nx",
+      "toSide": "left"
+    },
+    {
+      "id": "e3",
+      "fromNode": "goal",
+      "fromSide": "bottom",
+      "toNode": "diagnosis",
+      "toSide": "top"
+    },
+    {
+      "id": "e4",
+      "fromNode": "diagnosis",
+      "fromSide": "bottom",
+      "toNode": "route",
+      "toSide": "top"
+    },
+    {
+      "id": "e5",
+      "fromNode": "diagnosis",
+      "fromSide": "bottom",
+      "toNode": "pitfalls",
+      "toSide": "top"
+    },
+    {
+      "id": "e6",
+      "fromNode": "route",
+      "fromSide": "bottom",
+      "toNode": "readme",
+      "toSide": "top"
+    },
+    {
+      "id": "e7",
+      "fromNode": "pitfalls",
+      "fromSide": "bottom",
+      "toNode": "readme",
+      "toSide": "top"
+    },
+    {
+      "id": "e8",
+      "fromNode": "nx",
+      "fromSide": "bottom",
+      "toNode": "pitfalls",
+      "toSide": "top"
+    }
+  ],
+  "viewport": {
+    "x": 60,
+    "y": 60,
+    "zoom": 0.7
+  }
+}

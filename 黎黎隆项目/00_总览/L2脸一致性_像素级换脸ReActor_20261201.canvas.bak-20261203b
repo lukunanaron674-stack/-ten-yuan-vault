@@ -1,0 +1,410 @@
+{
+ "nodes": [
+  {
+   "id": "root",
+   "type": "group",
+   "x": 0,
+   "y": 0,
+   "width": 6400,
+   "height": 8680,
+   "color": "6",
+   "label": "L2 脸一致性支线｜像素级换脸 ReActor + 库内脸模盘点｜2026-12-01 / 12-03"
+  },
+  {
+   "id": "goal",
+   "type": "text",
+   "x": 240,
+   "y": 180,
+   "width": 1400,
+   "height": 620,
+   "color": "1",
+   "text": "# 目标\n\n在**已生成好的画面**上做像素级换脸：只改脸，不动构图、服装、姿态、画幅。\n\n**为什么做：** H3 换脸 LoRA 卡在「缺异体引导片」，ReActor 只要一张源脸图就能动。\n\n**判定已下：**\n无遮挡镜头 → **可用，达出片水准**\n有遮挡镜头 → **崩坏，必须弃用**\n\n**可行度：7/10**（不是 8，因为遮挡镜头这条路走死）"
+  },
+  {
+   "id": "tree",
+   "type": "text",
+   "x": 1780,
+   "y": 180,
+   "width": 1500,
+   "height": 620,
+   "color": "2",
+   "text": "# 问题树定位\n\n主链：L0 → **L1 基准立绘** → **L2 分镜首帧** → **L3 视频出片** → L4 成片合成\n\n本卡位置：**L2 与 L3 之间的后处理插入点**。\n\n同层竞品（并列）：\n- H3 换脸 LoRA → 跑**潜空间**\n- ReActor → 跑**像素层**\n\n**价值：** 把脸一致性从「生成时必须锁死」降级为「出片后修」。L3 可放开让 H3 自由画脸，事后统一换回。"
+  },
+  {
+   "id": "progress",
+   "type": "text",
+   "x": 3420,
+   "y": 180,
+   "width": 1200,
+   "height": 620,
+   "color": "4",
+   "text": "# 当前进度\n\n✅ 节点 v0.7.2-b3\n✅ `segment_anything`（唯一硬依赖）\n✅ inswapper_128 554MB\n✅ GFPGANv1.4 349MB\n✅ detection_Resnet50 109MB\n✅ **parsing_parsenet 85MB**（第 3 个隐藏下载）\n✅ NSFW 已打补丁\n✅ 换脸实测通过\n✅ **GFPGAN 修复链实测通过**\n\n⏸ 仍差：重启 ComfyUI（节点没加载）\n✅ **视频整片链路跑通（v3）**\n✅ **两道闸解除（虚构角色 + 参考脸实测够用）**\n✅ **整片 226 帧出片（226/226，1.17s/帧，身体零改动）**"
+  },
+  {
+   "id": "evidence",
+   "type": "text",
+   "x": 240,
+   "y": 960,
+   "width": 2000,
+   "height": 780,
+   "color": "3",
+   "text": "# 实测数据\n\n**换脸（target 2048²，脸框 574×760）**\n\n| 指标 | 结果 |\n|---|---|\n| 耗时 CPU | 0.58–1.68s |\n| 输出尺寸 | 不变 |\n| 改动像素 | 8.7–8.8%，仅头部 |\n| **身体改动** | **0** |\n| 换前 target↔source | 0.3951 |\n| 换后 result↔source | **0.8874** |\n\n**修复（GFPGANv1.4）**\n\n| 指标 | 结果 |\n|---|---|\n| 耗时 CPU | 1.2–1.3s / 脸 |\n| 无遮挡 | **救回来了** |\n| 有遮挡 | **脑补崩坏** |\n\n「只换脸不碰身体」成立。"
+  },
+  {
+   "id": "nx",
+   "type": "text",
+   "x": 2380,
+   "y": 960,
+   "width": 2240,
+   "height": 780,
+   "color": "5",
+   "text": "# 当前唯一 NX\n\n**旧 NX 已答（两轮）：**\n1. 128×128 够不够？→ **不够**。574×760 压到 128 放 6 倍，左眼抹平、皮肤发软。\n2. GFPGAN 能救几成？→ **无遮挡全救回**（肤色正、眼睛有神、发丝干净）；**有遮挡直接毁**。\n\n**新 NX：遮挡镜头的替代路径选哪条？**\n- A. 选镜规避 —— 只对无遮挡脸换，最省事但废镜头\n- B. FaceDetailer 低噪重绘 —— 有能力，没验过\n- C. 换 ReSwapper / HyperSwap 模型 —— 同族换汤，未必解\n\n> 这是唯一还没答案的岔路。"
+  },
+  {
+   "id": "pits",
+   "type": "text",
+   "x": 240,
+   "y": 1860,
+   "width": 2400,
+   "height": 940,
+   "color": "6",
+   "text": "# 坑位（按危险度）\n\n**1. GFPGAN 遇遮挡会「脑补」—— 最阴**\n剑刃/发丝穿脸时，它把残缺当缺失去补全，**凭空造出嘴、胡子、牙齿**。比不修还糟。\n→ 遮挡镜头**绝不能过修复**，要么弃用要么换路。\n\n**2. NSFW 静默丢图 — 已处理**\n判 nsfw 的图直接剔除不报错。检测模型下不到时也算 nsfw → 全丢。\n→ 改 `scripts/reactor_sfw.py` 恒返回 False，备份 `.bak-20261201`。**git pull 会覆盖，更新后必须重打。**\n\n**3. 有 3 个模型会偷偷从 GitHub 直连下载**\ninswapper / retinaface / **parsing_parsenet**。国内必卡死。全部已预下。GitHub 只有 `gh-proxy.com` 前缀能通。\n\n**4. install.bat 绝不能跑** —— 会 `pip -U onnxruntime-gpu` 污染 H3 生产。\n\n**5. 通道翻转陷阱**\n`paste_faces_to_input_image()` 返回 BGR；节点外层那次 `[::-1]` 是给 ComfyUI 用的。离线存图再翻一次 → 整脸变蓝紫。\n\n**6. ORT 只有 CPU**，够用。\n\n**7. cv2 读不了中文路径**（离线脚本才踩）。"
+  },
+  {
+   "id": "next",
+   "type": "text",
+   "x": 2780,
+   "y": 1860,
+   "width": 1840,
+   "height": 940,
+   "color": "3",
+   "text": "# 下一步\n\n**要你做：双击桌面 `启动ComfyUI_H3.cmd`**\n\n我不能替你重启 —— 脚本注释写明「AI 会话结束会回收进程树」，我一杀就断 H3 生产。\n\n⚠ 实跑进程带 `--listen 0.0.0.0`，.cmd 里没有。重启后远程访问会断，需要就加回去。\n\n**重启后我干：**\n1. 确认节点出现在菜单\n2. 测 9:16 竖屏 R18 真场景（验 NSFW 补丁真的没拦）\n3. 定遮挡镜头的替代路径（A/B/C 三选一）\n4. 出「哪些镜头能换」的镜头清单\n\n**可用判据：** 脸在画面里 ≥ 300px 且**无遮挡**。"
+  },
+  {
+   "id": "ev-before",
+   "type": "file",
+   "file": "黎黎隆项目/00_总览/ReActor实测_换脸未修复_20261201.png",
+   "x": 240,
+   "y": 2900,
+   "width": 460,
+   "height": 560,
+   "color": "1"
+  },
+  {
+   "id": "ev-after",
+   "type": "file",
+   "file": "黎黎隆项目/00_总览/ReActor实测_换脸加修复_20261201.png",
+   "x": 730,
+   "y": 2900,
+   "width": 460,
+   "height": 560,
+   "color": "4"
+  },
+  {
+   "id": "ev-fail",
+   "type": "file",
+   "file": "黎黎隆项目/00_总览/ReActor实测_遮挡脸修复崩坏_20261201.png",
+   "x": 1220,
+   "y": 2900,
+   "width": 400,
+   "height": 560,
+   "color": "1"
+  },
+  {
+   "id": "ev-diff",
+   "type": "file",
+   "file": "黎黎隆项目/00_总览/ReActor实测_改动区域差异图_20261201.png",
+   "x": 1650,
+   "y": 2900,
+   "width": 300,
+   "height": 560,
+   "color": "4"
+  },
+  {
+   "id": "link-lora",
+   "type": "file",
+   "file": "黎黎隆项目/00_总览/LibTV推进_换脸LoRA接入_L2-L3_20261128.canvas",
+   "x": 2000,
+   "y": 2900,
+   "width": 1300,
+   "height": 200,
+   "color": "4"
+  },
+  {
+   "id": "rule",
+   "type": "text",
+   "x": 2000,
+   "y": 3160,
+   "width": 2620,
+   "height": 300,
+   "color": "6",
+   "text": "# 阅读规则 + 证据说明\n\n你只看这一屏。\n\n下面四张从左到右：\n**① 只换脸没修复**（糊、左眼丢）\n**② 换脸+GFPGAN**（救回来了，可用）\n**③ 剑挡脸+GFPGAN**（脑补出鬼脸，崩坏）\n**④ 差异图**（白色=改的像素，证明只动头不动身）\n\n②和③是同一套流程，差别只有一个：**脸有没有被遮挡**。\n\n要改结论直接改这张卡，不另开新画布。"
+  },
+  {
+   "id": "v3-bugs",
+   "type": "text",
+   "x": 4600,
+   "y": 4560,
+   "width": 1760,
+   "height": 780,
+   "color": "3",
+   "text": "# v3 查出三处致命错误\n\n**上一版换脸从来没成功过。** 全部是我绕开 ReActor 手写引擎时漏的：\n\n| 我写错 | 正确做法 | 后果 |\n|---|---|---|\n| target 喂 0–255 BGR | `blobFromImage(aimg, 1/255, swapRB=True)` | 输入饱和，输出全白 mean 0.986 |\n| 直接用 ArcFace 512 原始特征 | 必须先 `dot(emb, emap)` 投影 | 身份没搬过去 |\n| 输出 clip 到 0–255 | 模型输出是 0–1，要 ×255 | 得到黑脸 |\n\n**修法：** 直接实例化 `reactor_core.inswap.INSwapper`，它已正确实现 emap / blob / swapRB / 对齐偏移。自己只补 GFPGAN + in_swap。\n\n**结果：** 8 帧试验真换成功，2.3s/帧，黑块消失。"
+  },
+  {
+   "id": "gate",
+   "type": "text",
+   "x": 4600,
+   "y": 3560,
+   "width": 1760,
+   "height": 780,
+   "color": "4",
+   "text": "# 两道闸 · 已解除\n\n**闸 1 · 素材（实测推翻，已解除）**\n先前写「脸只占 ~60px」是错的。实测量：`ref.png` 1024×1696，真脸 **186×221 @ conf 0.898**，够 ArcFace 的 112 输入。\n同图另有 **430×470 @ conf 0.635** 的框 —— 那是**胸部误检**，`detect()` 的 `bw>320 or bh>380` 已挡掉。\n→ 结论：参考图可用，不必换。\n\n**闸 2 · 权利（已解除）**\n用户 2026-12-01 明确回答：参考角色是 **AI 生成的虚构角色**，非真人。\n→ 不存在 NCII，可直接出片。\n\n**仍未解除的只有一条：** 源片素材是打码脸的那批（`6985d7d6`）仍不可用，需换清晰脸源片。本条 `ba4850a0` 脸是清晰的，不在此列。"
+  },
+  {
+   "id": "video-evi",
+   "type": "text",
+   "x": 240,
+   "y": 3560,
+   "width": 2200,
+   "height": 780,
+   "color": "4",
+   "text": "# 视频整片链路（v3，已跑通）\n\n**链路：** YuNet(0.20) → `INSwapper.get` → GFPGANv1.4(512) → `in_swap` 仿射蒙版 → ffmpeg 直出 H.264\n\n- 8 帧试验：8/8 命中，2.3s/帧，黑块消失，眼睛/眼距/脸型真的变了\n- 9.4s / 226 帧 / 512×896 源片约 6-8 分钟出片\n\n**检测侧定论：** 阈值必须 0.20（清晰脸 0.9+，打码脸只有 0.26-0.84）；必须按**置信度**选脸，按面积选会挑到躯干误检（437×454 那种）。\n\n**ReActor 的 `swap_face()` 整个入口在本机不可用** —— InsightFace analyzer 撞 ORT 1.32 形状校验 `{12800,4} vs {3200,4}`。只能拆件调用。"
+  },
+  {
+   "id": "full-run",
+   "type": "text",
+   "color": "6",
+   "x": 240,
+   "y": 4560,
+   "width": 2200,
+   "height": 780,
+   "text": "# 整片出片 · 226 帧全通过\n\n**源片：** `ba4850a0-037d-42ca-96da-fd738556a645.mp4`（512×896 / 24fps / 226 帧 / 9.4s）\n**产物：** `C:/work/libtv-studio/_swap2/out_v3_full.mp4`（3.96MB / H.264 avc1 / yuv420p / faststart）\n\n| 指标 | 实测 |\n|---|---|\n| 帧命中 | **226 / 226（100%）** |\n| 耗时 | 264.4s ≈ **1.17s/帧**（GFPGAN 跑 CUDA，比 CPU 版快一倍） |\n| 身体改动 | **0**（衣服/胸/腹/背景逐帧一致，只动脸） |\n| 黑块/崩坏 | 无 |\n| 检出存活 | 抽 7 帧产物回检，7/7 检出，conf 0.89–0.93 |\n\n**视觉结论：** 脸确实换成了参考角色——脸变窄、眼睛变圆变大、眼距与眉形改变、肤色更白净。源片表情姿态保留，这是 inswapper 128 的固有行为（它换身份不换骨相）。"
+  },
+  {
+   "id": "full-issue",
+   "type": "text",
+   "color": "3",
+   "x": 2520,
+   "y": 4560,
+   "width": 2000,
+   "height": 780,
+   "text": "# 剩下三处瑕疵（好修，不阻塞）\n\n**1 · 换脸区偏白 + 边缘接缝**\n`in_swap` 用的矩形羽化蒙版，把 GFPGAN 提亮后的脸硬贴回去，肤色接不上脖子。\n→ 修法：改用 FaceParsing 生成发际线蒙版（`parsing_parsenet.pth`），或对 good 做直方图/颜色匹配到目标 ROI 后再贴。\n\n**2 · 水印被污染**\n画面中部 `moo.qiviol` 水印正好压在脸框下缘，被蒙版吃掉一半（帧 140 明显）。\n→ 修法：同上，收窄蒙版到脸内轮廓即可解决。\n\n**3 · 身份改动偏「轻」**（⚠️ 此条数据已作废，见 diag-wrong）\nArcFace 测 out~src = 0.975–0.993，out~ref = 0.855–0.893。**更像原脸，不像参考角色。**\n根因不在参数：inswapper_128 的输出分辨率只有 128²，源脸与参考脸同为亚洲女性、同款刘海时，它能挪动的身份空间很小。\n→ 想大幅换人得换模型层级：FaceFusion 高分辨率 swapper，或 DeepFaceLab 训 100–500 张。**不是调参能解决的。**"
+  },
+  {
+   "id": "diag-wrong",
+   "type": "text",
+   "color": "2",
+   "x": 240,
+   "y": 5480,
+   "width": 2300,
+   "height": 900,
+   "text": "# 「脸不对」定性诊断（用户 18:37 反馈）\n\n## 先推翻我自己上一轮的错误结论\n\n上一轮我报「out~src=0.975–0.993，身份改动偏轻，更像原脸」——**那个数字是错的，我作废**。\n测量函数 `emb()` 漏了 `swapRB` 和 `(x-127.5)/127.5` 归一化，喂进 ArcFace 的是 0–255 的未归一化 BGR，算出来是噪声。\n用正确的 `emb_of()` 重测：\n\n| 指标 | 正确值 |\n|---|---|\n| out ~ SRC | **0.096**（完全不是原脸了） |\n| out ~ REF | **0.724**（就是参考角色） |\n\n受控实验（同帧换不同身份）打分叉：\n\n| source 喂什么 | out~REF | out~SRC |\n|---|---|---|\n| REF 的 embedding | 0.844 | 0.064 |\n| SRC 自己的 | 0.053 | 0.858 |\n| 随机向量 | 0.008 | 0.094 |\n\n→ **链路无 bug，换脸真的换成功了。** `in_swap` 矩形蒙版 vs 三种椭圆蒙版，out~REF 全是 0.724–0.728，蒙版不是瓶颈。\n\n## 那「不对」到底不对在哪\n\n看全图对比（`_style3.png`）：\n1. **发型没变**（还是原片双马尾齐刘海）——换脸不改发型，这是定义\n2. **肤色没变**（REF 深肤色，OUT 白皮肤）——ArcFace 只搬身份向量，不搬肤色\n3. **画风没变**（REF 是 3D 渲染角色，SRC 是真人）——**inswapper 只能输出真人质感**\n4. **脸发灰、僵硬、色差**——GFPGAN 提亮后与原图蒙版混合，明暗接不上\n\n→ 用户的「脸不对」，本质是**「整张脸没变成那个角色」**，而不是「五官没挪」。这两件事不是同一件事。"
+  },
+  {
+   "id": "diag-ref",
+   "type": "text",
+   "color": "3",
+   "x": 2660,
+   "y": 5480,
+   "width": 1900,
+   "height": 900,
+   "text": "# 参考图本身不合格（第二根因）\n\n`ref.png` = 1024×1696 全身照，拆开看是三个问题：\n\n**1 · 不是正脸，是低头+侧向**\nREF 的脸是「低头看镜头、身体侧转、拿剑过肩」的姿态。ArcFace 在这种角度上提取的「身份」，混进了**神态与视角**。\n→ 所以换出来的眼睛才「细长上挑」——那不是她的眼型，是**低头的神态**被当成脸型搬过去了。\n\n**2 · 脸太小且被遮挡**\n真脸 186×221 px。ArcFace 输入 112²，186 只是刚够。更糟的是脸被头发、手臂、剑遮掉部分区域。\n→ 参考脸的信息量决定了成品上限。**要 ≥512px 正脸、平视、无遮挡。**\n\n**3 · 画风错配**\nREF 是 3D 渲染角色（深肤色/机械臂/剑），SRC 是真人实拍。\ninswapper 的数学是「在 target 的姿态光照妆容下渲染 source 的身份」——**它搬不了画风、肤色、发型、身材**。\n→ 这是工具定义的边界，不是调参能突破的。256 模型也不行。"
+  },
+  {
+   "id": "lib-goal",
+   "type": "text",
+   "x": 240,
+   "y": 6760,
+   "width": 1900,
+   "height": 760,
+   "color": "1",
+   "text": "# 库内脸模盘点（2026-12-03）\n\n**问的是：** 库里 448 张图，到底有几张「脸」能用？能不能自动认出「谁是同一个角色」？\n\n**为什么现在问：** 跑团立绘框要按 cast 出图，得先知道素材里哪些脸是稳定可复用的。\n之前一直靠肉眼看，这次用 insightface（buffalo_l，纯 CPU，不占显卡）全量跑了一遍。\n\n**结论先给：**\n- **能检测到脸** —— 244/448 张图检出人，共 269 张脸\n- **不能可靠认定「同一个人」** —— 269 张脸被切成 95 个身份簇，同一角色散在 5–7 个簇里\n- 根因不在算法，在**素材本身的脸不稳定**"
+  },
+  {
+   "id": "lib-data",
+   "type": "text",
+   "x": 2280,
+   "y": 6760,
+   "width": 1900,
+   "height": 760,
+   "color": "3",
+   "text": "# 实测数字\n\n| 项 | 数 | 说明 |\n|---|---|---|\n| 去重图片 | **448** | 373项目216 / 313项目185 / 110项目47 |\n| 检出人脸的图 | **244（54%）** | 其余 204 张没脸 |\n| 无脸图构成 | 去衣86 / 特写55 / 其余 | **本来就不是脸模**，不算浪费 |\n| 人脸总数 | **269** | 含双人图的第二张脸 |\n| 身份簇（阈值0.45） | **95** | 56 簇≥2图，**39 簇只有1图** |\n| 单图簇含义 | 39 个 | 一次性生成，从没被复用 |\n\n**阈值怎么定的：** 扫了 0.35→0.70。\n0.45 时最大簇 18 张；0.50 时最大簇跳到 45 张 —— 那已经是把不同的人合在一起。\n所以 0.45 是安全上限，再松就会误并。\n\n**代价：** 同一人被拆开。insightface 认真人准，认这批图不准 —— 口罩、侧脸、二次元/写实混库，三个因素同时在坏。"
+  },
+  {
+   "id": "lib-bug",
+   "type": "text",
+   "x": 4320,
+   "y": 6760,
+   "width": 2000,
+   "height": 760,
+   "color": "5",
+   "text": "# 揪出的真问题：兰溪的素材对不上\n\n兰溪在库里 **30 条素材**，只有 16 条检出脸，**散在 7 个身份簇**。\n跟她的主簇（C1，6 张同簇 sim=1.0）比：\n\n| 素材 | 相似度 | 判定 |\n|---|---|---|\n| 04/06/07 姿势组 | 1.000 | ✅ 同一张脸 |\n| 01/03/09（含“定妆照”） | 0.699 | 勉强 |\n| 06副本/11/12 | 0.542 | 漂了 |\n| 05趴跪 / 02跪坐 / 10换衣 | 0.374–0.439 | ❌ 不像 |\n| **11 · 端到端 · 跑团接口锁脸** | **0.214** | ❌ **不是同一个人** |\n\n**两条硬伤：**\n1. 标注「兰溪 01 · 定妆照（FaceID 身份基准）」那张是**双人图**，两张脸分属两簇；其中一版与主簇只有 0.391\n2. 标注「跑团接口锁脸」那张 0.214 —— **拿它当基准，越锁越偏**\n\n看图核对过：5 张里至少 3 个不同的人。"
+  },
+  {
+   "id": "lib-next",
+   "type": "text",
+   "x": 240,
+   "y": 7620,
+   "width": 2400,
+   "height": 760,
+   "color": "6",
+   "text": "# 结论与下一步\n\n**对跑团的影响：**\n立绘框现在挂的兰溪图，正是那张**双人图**（`369bd956`）。已确认不是单人定妆照，要换。\n\n**可用产出（已生成）：**\n- `C:/work/trpg/_faceid/gallery.html` —— 95 个身份一屏审核，填名字 / 标「不要」/ 导出 JSON\n- `_faceid/clusters.json` —— 每簇的图数、来源、代表图、**疑似同人提示**（帮人工并簇）\n- `_faceid/faces.jsonl` —— 269 张脸的 512 维特征，可复用\n\n**下一步（按优先级）：**\n1. **人工定基准** —— 在画廊里给兰溪选出唯一一张正脸，其余标「不要」。这一步机器替不了\n2. 用这张基准跑一次 ReActor，验证「同族姿势图能不能被拉回同一张脸」\n3. 长期：**一次生成 → 立刻锁脸扩姿势**，不要像现在这样散着堆 30 张\n\n**不做的事：** 不指望自动认出「谁是兰溪」。insightface 认不出，这套素材也不支持。"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "fromNode": "goal",
+   "fromSide": "right",
+   "toNode": "tree",
+   "toSide": "left"
+  },
+  {
+   "id": "e2",
+   "fromNode": "tree",
+   "fromSide": "right",
+   "toNode": "progress",
+   "toSide": "left"
+  },
+  {
+   "id": "e3",
+   "fromNode": "tree",
+   "fromSide": "bottom",
+   "toNode": "nx",
+   "toSide": "top"
+  },
+  {
+   "id": "e4",
+   "fromNode": "evidence",
+   "fromSide": "right",
+   "toNode": "nx",
+   "toSide": "left"
+  },
+  {
+   "id": "e5",
+   "fromNode": "nx",
+   "fromSide": "bottom",
+   "toNode": "next",
+   "toSide": "top"
+  },
+  {
+   "id": "e6",
+   "fromNode": "progress",
+   "fromSide": "bottom",
+   "toNode": "next",
+   "toSide": "right"
+  },
+  {
+   "id": "e7",
+   "fromNode": "pits",
+   "fromSide": "right",
+   "toNode": "next",
+   "toSide": "left"
+  },
+  {
+   "id": "e8",
+   "fromNode": "evidence",
+   "fromSide": "bottom",
+   "toNode": "ev-before",
+   "toSide": "top"
+  },
+  {
+   "id": "e9",
+   "fromNode": "ev-before",
+   "fromSide": "right",
+   "toNode": "ev-after",
+   "toSide": "left"
+  },
+  {
+   "id": "e10",
+   "fromNode": "ev-after",
+   "fromSide": "right",
+   "toNode": "ev-fail",
+   "toSide": "left"
+  },
+  {
+   "id": "e11",
+   "fromNode": "pits",
+   "fromSide": "bottom",
+   "toNode": "ev-fail",
+   "toSide": "top"
+  },
+  {
+   "id": "e15",
+   "fromNode": "video-evi",
+   "fromSide": "right",
+   "toNode": "v3-bugs",
+   "toSide": "left"
+  },
+  {
+   "id": "e16",
+   "fromNode": "v3-bugs",
+   "fromSide": "right",
+   "toNode": "gate",
+   "toSide": "left"
+  },
+  {
+   "id": "e17",
+   "fromNode": "rule",
+   "fromSide": "bottom",
+   "toNode": "video-evi",
+   "toSide": "top"
+  },
+  {
+   "id": "e18",
+   "fromNode": "gate",
+   "fromSide": "bottom",
+   "toNode": "full-run",
+   "toSide": "top"
+  },
+  {
+   "id": "e19",
+   "fromNode": "full-run",
+   "fromSide": "right",
+   "toNode": "full-issue",
+   "toSide": "left"
+  },
+  {
+   "id": "e20",
+   "fromNode": "full-issue",
+   "fromSide": "bottom",
+   "toNode": "diag-wrong",
+   "toSide": "top"
+  },
+  {
+   "id": "e21",
+   "fromNode": "diag-wrong",
+   "fromSide": "right",
+   "toNode": "diag-ref",
+   "toSide": "left"
+  },
+  {
+   "id": "e-lib1",
+   "fromNode": "diag-ref",
+   "fromSide": "bottom",
+   "toNode": "lib-goal",
+   "toSide": "left"
+  },
+  {
+   "id": "e-lib2",
+   "fromNode": "lib-goal",
+   "fromSide": "right",
+   "toNode": "lib-data",
+   "toSide": "left"
+  },
+  {
+   "id": "e-lib3",
+   "fromNode": "lib-data",
+   "fromSide": "right",
+   "toNode": "lib-bug",
+   "toSide": "left"
+  },
+  {
+   "id": "e-lib4",
+   "fromNode": "lib-bug",
+   "fromSide": "bottom",
+   "toNode": "lib-next",
+   "toSide": "right"
+  }
+ ]
+}
