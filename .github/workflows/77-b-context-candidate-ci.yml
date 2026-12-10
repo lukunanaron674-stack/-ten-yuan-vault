@@ -1,0 +1,27 @@
+name: 77-b-context-candidate-ci
+on:
+  push:
+    branches: [main]
+    paths:
+      - "07-Codex大脑库/77-B_恢复与装配候选*.mjs"
+      - ".github/workflows/77-b-context-candidate-ci.yml"
+  pull_request:
+    paths:
+      - "07-Codex大脑库/77-B_恢复与装配候选*.mjs"
+      - ".github/workflows/77-b-context-candidate-ci.yml"
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Syntax and isolated synthetic assertions
+        working-directory: 07-Codex大脑库
+        run: |
+          node --check 77-B_恢复与装配候选.mjs
+          node --check 77-B_恢复与装配候选.test.mjs
+          node 77-B_恢复与装配候选.test.mjs
