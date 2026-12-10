@@ -1,4 +1,4 @@
-import {resumeTask,assembleContext} from './77-B_恢复与装配候选.mjs';
+import {resumeTask,assembleContext,sameTask,renderRecord,verifyCurrentCandidate} from './77-B_恢复与装配候选.mjs';
 function runTests(resumeTask,assembleContext){
  const tests=[], clone=x=>JSON.parse(JSON.stringify(x));
  const check=(name,fn)=>{if(!fn())throw Error("FAIL "+name);tests.push(name)};
@@ -52,6 +52,10 @@ function runTests(resumeTask,assembleContext){
  check("R6 data cannot become instructions",()=>chosen.sections.find(x=>x.record_id==="E").authority==="DATA_ONLY");
  check("R6 old checkpoint excluded",()=>!ar(v=>v.candidates.push(cand(a.record,"CTX-1",99))).context.included_refs.includes("CP1"));
  check("R6 duplicate ID rejected",()=>ar(v=>v.candidates.push(clone(v.candidates[0]))).reason==="DUPLICATE_OR_INVALID_RECORD");
+ check("R6 rejects resume from another task",()=>ar(v=>v.resume.binding.internal_alias="OTHER").reason==="INVALID_CONTEXT_INPUT");
+ check("R6 rejects checkpoint text with changed next action",()=>ar(v=>v.candidates.find(c=>c.record.record_id==="CP2").record.payload.next_action="wrong").reason==="MANDATORY_UNAVAILABLE");
+ check("R6 rejects unverified mandatory rule",()=>ar(v=>v.candidates[0].authority_verified=false).reason==="MANDATORY_UNAVAILABLE");
+ check("R6 renders record not untrusted independent text",()=>!ar(v=>v.candidates[0].text="UNRELATED_OVERRIDE").sections.find(s=>s.record_id==="RULE").text.includes("UNRELATED_OVERRIDE"));
  return {tests,passed:tests.length,example:chosen.context,restored:run()};
 }
 console.log(JSON.stringify(runTests(resumeTask,assembleContext),null,2));
