@@ -18,11 +18,10 @@
         "producer": "USER",
         "source_refs": [
           {
-            "source_type": "chat_turn",
+            "source_type": "user_statement",
             "observed_at": "2026-12-10T00:01:00Z",
             "locator": {
-              "conversation_id": "fixture-knowledge-conversation",
-              "message_id": "fixture-msg-1"
+              "uri": "urn:fixture:user-statement:001"
             }
           }
         ],
