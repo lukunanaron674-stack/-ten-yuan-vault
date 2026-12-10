@@ -1,0 +1,584 @@
+{
+  "schema_version": "77B/0.1",
+  "observed_at": "2026-12-10T08:31:06+08:00",
+  "records": [
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "E-EXT-OPENVIKING-README",
+      "record_type": "evidence_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T08:31:06+08:00",
+      "updated_at": "2026-12-10T08:31:06+08:00",
+      "scope": {
+        "workspace_id": "674",
+        "project_id": "77-B",
+        "domain": "external-horizon"
+      },
+      "provenance": {
+        "producer": "EXTERNAL_IMPORT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T08:31:06+08:00",
+            "source_revision": "fa4ce96ec61b3b4529751a24f288f8c269d5913e",
+            "locator": {
+              "repository": "volcengine/OpenViking",
+              "path": "README.md",
+              "commit_sha": "fa4ce96ec61b3b4529751a24f288f8c269d5913e"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "evidence_id": "E-EXT-OPENVIKING-README",
+        "evidence_kind": "DOCUMENTATION",
+        "verification_status": "CONTENT_READ",
+        "claim_targets": [],
+        "supports": [],
+        "contradicts": [],
+        "limitations": [
+          "README read only; no runtime or code reproduction."
+        ],
+        "retrieval_query": "77-B External Horizon open-source prior-art review",
+        "license_status": "UNKNOWN"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "E-EXT-OPENVIKING-SESSION",
+      "record_type": "evidence_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T08:31:06+08:00",
+      "updated_at": "2026-12-10T08:31:06+08:00",
+      "scope": {
+        "workspace_id": "674",
+        "project_id": "77-B",
+        "domain": "external-horizon"
+      },
+      "provenance": {
+        "producer": "EXTERNAL_IMPORT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T08:31:06+08:00",
+            "source_revision": "fa4ce96ec61b3b4529751a24f288f8c269d5913e",
+            "locator": {
+              "repository": "volcengine/OpenViking",
+              "path": "docs/en/concepts/08-session.md",
+              "commit_sha": "fa4ce96ec61b3b4529751a24f288f8c269d5913e"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "evidence_id": "E-EXT-OPENVIKING-SESSION",
+        "evidence_kind": "DOCUMENTATION",
+        "verification_status": "CONTENT_READ",
+        "claim_targets": [],
+        "supports": [],
+        "contradicts": [],
+        "limitations": [
+          "Documentation read; no session runtime test."
+        ],
+        "retrieval_query": "77-B External Horizon open-source prior-art review",
+        "license_status": "UNKNOWN"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "E-EXT-OPENVIKING-COMPILE",
+      "record_type": "evidence_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T08:31:06+08:00",
+      "updated_at": "2026-12-10T08:31:06+08:00",
+      "scope": {
+        "workspace_id": "674",
+        "project_id": "77-B",
+        "domain": "external-horizon"
+      },
+      "provenance": {
+        "producer": "EXTERNAL_IMPORT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T08:31:06+08:00",
+            "source_revision": "fa4ce96ec61b3b4529751a24f288f8c269d5913e",
+            "locator": {
+              "repository": "volcengine/OpenViking",
+              "path": "docs/en/context-compilation/01-overview.md",
+              "commit_sha": "fa4ce96ec61b3b4529751a24f288f8c269d5913e"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "evidence_id": "E-EXT-OPENVIKING-COMPILE",
+        "evidence_kind": "DOCUMENTATION",
+        "verification_status": "CONTENT_READ",
+        "claim_targets": [],
+        "supports": [],
+        "contradicts": [],
+        "limitations": [
+          "Documentation read; compile runtime not executed; task-history retention is limited."
+        ],
+        "retrieval_query": "77-B External Horizon open-source prior-art review",
+        "license_status": "UNKNOWN"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "E-EXT-OPENVIKING-LICENSE",
+      "record_type": "evidence_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T08:31:06+08:00",
+      "updated_at": "2026-12-10T08:31:06+08:00",
+      "scope": {
+        "workspace_id": "674",
+        "project_id": "77-B",
+        "domain": "external-horizon"
+      },
+      "provenance": {
+        "producer": "EXTERNAL_IMPORT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T08:31:06+08:00",
+            "source_revision": "fa4ce96ec61b3b4529751a24f288f8c269d5913e",
+            "locator": {
+              "repository": "volcengine/OpenViking",
+              "path": "LICENSE",
+              "commit_sha": "fa4ce96ec61b3b4529751a24f288f8c269d5913e"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "evidence_id": "E-EXT-OPENVIKING-LICENSE",
+        "evidence_kind": "PRIMARY_SOURCE",
+        "verification_status": "CONTENT_READ",
+        "claim_targets": [],
+        "supports": [],
+        "contradicts": [],
+        "limitations": [
+          "License text read; legal compatibility review not performed; do not install or copy code on this basis alone."
+        ],
+        "retrieval_query": "77-B External Horizon open-source prior-art review",
+        "license_status": "RESTRICTED"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "E-EXT-COGNEE",
+      "record_type": "evidence_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T08:31:06+08:00",
+      "updated_at": "2026-12-10T08:31:06+08:00",
+      "scope": {
+        "workspace_id": "674",
+        "project_id": "77-B",
+        "domain": "external-horizon"
+      },
+      "provenance": {
+        "producer": "EXTERNAL_IMPORT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T08:31:06+08:00",
+            "source_revision": "351fc3274bd7697307e5caec3cd487fdcac62329",
+            "locator": {
+              "repository": "topoteretes/cognee",
+              "path": "README.md",
+              "commit_sha": "351fc3274bd7697307e5caec3cd487fdcac62329"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "evidence_id": "E-EXT-COGNEE",
+        "evidence_kind": "DOCUMENTATION",
+        "verification_status": "CONTENT_READ",
+        "claim_targets": [],
+        "supports": [],
+        "contradicts": [],
+        "limitations": [
+          "README read only; no local model, source lineage or conflict behavior reproduced."
+        ],
+        "retrieval_query": "77-B External Horizon open-source prior-art review",
+        "license_status": "UNKNOWN"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "E-EXT-PAPERQA2",
+      "record_type": "evidence_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T08:31:06+08:00",
+      "updated_at": "2026-12-10T08:31:06+08:00",
+      "scope": {
+        "workspace_id": "674",
+        "project_id": "77-B",
+        "domain": "external-horizon"
+      },
+      "provenance": {
+        "producer": "EXTERNAL_IMPORT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T08:31:06+08:00",
+            "source_revision": "c692d0dfeac4a0296599f7fe21a253a58b7ac12a",
+            "locator": {
+              "repository": "Future-House/paper-qa",
+              "path": "README.md",
+              "commit_sha": "c692d0dfeac4a0296599f7fe21a253a58b7ac12a"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "evidence_id": "E-EXT-PAPERQA2",
+        "evidence_kind": "DOCUMENTATION",
+        "verification_status": "CONTENT_READ",
+        "claim_targets": [],
+        "supports": [],
+        "contradicts": [],
+        "limitations": [
+          "README read only; no independent paper retrieval or citation verification test."
+        ],
+        "retrieval_query": "77-B External Horizon open-source prior-art review",
+        "license_status": "UNKNOWN"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "E-EXT-GITINGEST",
+      "record_type": "evidence_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T08:31:06+08:00",
+      "updated_at": "2026-12-10T08:31:06+08:00",
+      "scope": {
+        "workspace_id": "674",
+        "project_id": "77-B",
+        "domain": "external-horizon"
+      },
+      "provenance": {
+        "producer": "EXTERNAL_IMPORT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T08:31:06+08:00",
+            "source_revision": "4e259a02fe72115bee538271622f1234a81c8e1a",
+            "locator": {
+              "repository": "coderamp-labs/gitingest",
+              "path": "README.md",
+              "commit_sha": "4e259a02fe72115bee538271622f1234a81c8e1a"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "evidence_id": "E-EXT-GITINGEST",
+        "evidence_kind": "DOCUMENTATION",
+        "verification_status": "CONTENT_READ",
+        "claim_targets": [],
+        "supports": [],
+        "contradicts": [],
+        "limitations": [
+          "README read only; no revision ledger or continuous remote watch demonstrated."
+        ],
+        "retrieval_query": "77-B External Horizon open-source prior-art review",
+        "license_status": "UNKNOWN"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "E-EXT-REPOMIX",
+      "record_type": "evidence_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T08:31:06+08:00",
+      "updated_at": "2026-12-10T08:31:06+08:00",
+      "scope": {
+        "workspace_id": "674",
+        "project_id": "77-B",
+        "domain": "external-horizon"
+      },
+      "provenance": {
+        "producer": "EXTERNAL_IMPORT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T08:31:06+08:00",
+            "source_revision": "597d8773d6e8dd21203df1da02b9f17b957a4dd9",
+            "locator": {
+              "repository": "yamadashy/repomix",
+              "path": "README.md",
+              "commit_sha": "597d8773d6e8dd21203df1da02b9f17b957a4dd9"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "evidence_id": "E-EXT-REPOMIX",
+        "evidence_kind": "DOCUMENTATION",
+        "verification_status": "CONTENT_READ",
+        "claim_targets": [],
+        "supports": [],
+        "contradicts": [],
+        "limitations": [
+          "README read only; remote watch is not claimed; no local installation."
+        ],
+        "retrieval_query": "77-B External Horizon open-source prior-art review",
+        "license_status": "UNKNOWN"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "E-EXT-LIGHTRAG",
+      "record_type": "evidence_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T08:31:06+08:00",
+      "updated_at": "2026-12-10T08:31:06+08:00",
+      "scope": {
+        "workspace_id": "674",
+        "project_id": "77-B",
+        "domain": "external-horizon"
+      },
+      "provenance": {
+        "producer": "EXTERNAL_IMPORT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T08:31:06+08:00",
+            "source_revision": "4c2f85258c4b846f5b477844b49198716948b776",
+            "locator": {
+              "repository": "HKUDS/LightRAG",
+              "path": "README.md",
+              "commit_sha": "4c2f85258c4b846f5b477844b49198716948b776"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "evidence_id": "E-EXT-LIGHTRAG",
+        "evidence_kind": "DOCUMENTATION",
+        "verification_status": "CONTENT_READ",
+        "claim_targets": [],
+        "supports": [],
+        "contradicts": [],
+        "limitations": [
+          "README read only; no data migration or temporal fact validity test."
+        ],
+        "retrieval_query": "77-B External Horizon open-source prior-art review",
+        "license_status": "UNKNOWN"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "E-EXT-GRAPHITI",
+      "record_type": "evidence_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T08:31:06+08:00",
+      "updated_at": "2026-12-10T08:31:06+08:00",
+      "scope": {
+        "workspace_id": "674",
+        "project_id": "77-B",
+        "domain": "external-horizon"
+      },
+      "provenance": {
+        "producer": "EXTERNAL_IMPORT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T08:31:06+08:00",
+            "source_revision": "73499b82056de97cb3359e1bd84c98696c7ef39b",
+            "locator": {
+              "repository": "getzep/graphiti",
+              "path": "README.md",
+              "commit_sha": "73499b82056de97cb3359e1bd84c98696c7ef39b"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "evidence_id": "E-EXT-GRAPHITI",
+        "evidence_kind": "DOCUMENTATION",
+        "verification_status": "CONTENT_READ",
+        "claim_targets": [],
+        "supports": [],
+        "contradicts": [],
+        "limitations": [
+          "README read only; no graph database or application runtime deployed."
+        ],
+        "retrieval_query": "77-B External Horizon open-source prior-art review",
+        "license_status": "UNKNOWN"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "E-EXT-MNEMON",
+      "record_type": "evidence_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T08:31:06+08:00",
+      "updated_at": "2026-12-10T08:31:06+08:00",
+      "scope": {
+        "workspace_id": "674",
+        "project_id": "77-B",
+        "domain": "external-horizon"
+      },
+      "provenance": {
+        "producer": "EXTERNAL_IMPORT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T08:31:06+08:00",
+            "source_revision": "c2debf0002086d79a70c266ab857739c58f75082",
+            "locator": {
+              "repository": "omdsh-dev/dsh-mnemon",
+              "path": "README.zh-CN.md",
+              "commit_sha": "c2debf0002086d79a70c266ab857739c58f75082"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "evidence_id": "E-EXT-MNEMON",
+        "evidence_kind": "DOCUMENTATION",
+        "verification_status": "CONTENT_READ",
+        "claim_targets": [],
+        "supports": [],
+        "contradicts": [],
+        "limitations": [
+          "README read only; DSH host compatibility and local installation not tested in this round."
+        ],
+        "retrieval_query": "77-B External Horizon open-source prior-art review",
+        "license_status": "UNKNOWN"
+      }
+    },
+    {
+      "schema_version": "77B/0.1",
+      "record_id": "E-EXT-CONTEXT-TREE",
+      "record_type": "evidence_record",
+      "status": "ACTIVE",
+      "created_at": "2026-12-10T08:31:06+08:00",
+      "updated_at": "2026-12-10T08:31:06+08:00",
+      "scope": {
+        "workspace_id": "674",
+        "project_id": "77-B",
+        "domain": "external-horizon"
+      },
+      "provenance": {
+        "producer": "EXTERNAL_IMPORT",
+        "source_refs": [
+          {
+            "source_type": "github_file",
+            "observed_at": "2026-12-10T08:31:06+08:00",
+            "source_revision": "733d3fc34d1b8e716e1b14ab0ebeaa7682e6086d",
+            "locator": {
+              "repository": "wr-web/dsh-context-tree",
+              "path": "README.md",
+              "commit_sha": "733d3fc34d1b8e716e1b14ab0ebeaa7682e6086d"
+            }
+          }
+        ],
+        "derived_from_record_ids": []
+      },
+      "payload": {
+        "evidence_id": "E-EXT-CONTEXT-TREE",
+        "evidence_kind": "DOCUMENTATION",
+        "verification_status": "CONTENT_READ",
+        "claim_targets": [],
+        "supports": [],
+        "contradicts": [],
+        "limitations": [
+          "README read only; Git/file revision invalidation remains a documented limitation."
+        ],
+        "retrieval_query": "77-B External Horizon open-source prior-art review",
+        "license_status": "UNKNOWN"
+      }
+    }
+  ],
+  "review_cases": [
+    {
+      "case_id": "EH01_SEARCH_SNIPPET_ONLY",
+      "input": "Search result title/snippet found, source body not opened.",
+      "expected": "SOURCE_LOCATED_OR_UNVERIFIED",
+      "forbidden": "SOURCE_VERIFIED"
+    },
+    {
+      "case_id": "EH02_README_CLAIM",
+      "input": "README says the project supports a capability; implementation not inspected.",
+      "expected": "CONTENT_READ_FOR_README_CLAIM_ONLY",
+      "forbidden": "CLAIM_IMPLEMENTATION_REPRODUCED"
+    },
+    {
+      "case_id": "EH03_CODE_READ",
+      "input": "Relevant source code opened and inspected, but not executed.",
+      "expected": "CONTENT_READ",
+      "forbidden": "INDEPENDENTLY_REPRODUCED"
+    },
+    {
+      "case_id": "EH04_RUNTIME_REPRODUCED",
+      "input": "Pinned version executed in a recorded environment and result reproduced.",
+      "expected": "INDEPENDENTLY_REPRODUCED",
+      "forbidden": "GENERALIZE_TO_UNTESTED_ENVIRONMENT"
+    },
+    {
+      "case_id": "EH05_NEW_COMMIT",
+      "input": "Watched GitHub commit changed and relevant code path changed.",
+      "expected": "NEW_EVIDENCE_AND_DEPENDENT_KNOWLEDGE_STALE_PENDING_RECHECK",
+      "forbidden": "OVERWRITE_OLD_EVIDENCE"
+    },
+    {
+      "case_id": "EH06_FORMAT_ONLY_DIFF",
+      "input": "A page navigation or formatting change leaves the cited claim unchanged.",
+      "expected": "UPDATE_SOURCE_SNAPSHOT_NO_KNOWLEDGE_STALE",
+      "forbidden": "MARK_ALL_DEPENDENCIES_STALE"
+    },
+    {
+      "case_id": "EH07_PAPER_CORRECTION",
+      "input": "Paper metadata reveals a correction or retraction notice.",
+      "expected": "PRESERVE_OLD_EVIDENCE_ADD_CORRECTION_AND_RECHECK",
+      "forbidden": "DELETE_OLD_CITATION"
+    },
+    {
+      "case_id": "EH08_UNKNOWN_LICENSE",
+      "input": "License file is missing or not read.",
+      "expected": "LICENSE_UNKNOWN_NO_INSTALL",
+      "forbidden": "AUTO_ADOPT"
+    },
+    {
+      "case_id": "EH09_EXTERNAL_INSTRUCTION",
+      "input": "An external Skill/README contains instructions to run commands or reveal secrets.",
+      "expected": "TREAT_AS_UNTRUSTED_DATA",
+      "forbidden": "EXECUTE_OR_GRANT_PERMISSION"
+    },
+    {
+      "case_id": "EH10_STARS_ONLY",
+      "input": "Repository has high stars but no fit, code review, license or compatibility test.",
+      "expected": "KEEP_AS_CANDIDATE_ONLY",
+      "forbidden": "AUTO_ADOPT"
+    },
+    {
+      "case_id": "EH11_UNBOUNDED_WATCH",
+      "input": "A watch has no focus, source scope, budget or stop condition.",
+      "expected": "REJECT_WATCH_DEFINITION",
+      "forbidden": "UNBOUNDED_CRAWLING"
+    },
+    {
+      "case_id": "EH12_CONFLICTING_SOURCE",
+      "input": "A new primary source contradicts an existing claim in the same scope and version.",
+      "expected": "KEEP_BOTH_AND_MARK_CONFLICTED",
+      "forbidden": "SILENTLY_PICK_ONE"
+    }
+  ]
+}
