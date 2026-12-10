@@ -1,9 +1,22 @@
+// Additional R5/R6 guards; verified booleans are caller receipts, not independent verification.
+export function sameTask(a,b){
+ return !!(a&&b&&a.workspace_id&&a.internal_alias&&a.native_issue_id&&a.workspace_id===b.workspace_id&&a.internal_alias===b.internal_alias&&a.native_issue_id===b.native_issue_id&&(a.project_id||null)===(b.project_id||null));
+}
+export function renderRecord(record){
+ if(!record||!record.payload||!record.provenance?.source_refs?.length)return null;
+ // Render from the supplied record itself, never from independent arbitrary candidate text.
+ return JSON.stringify({record_id:record.record_id,record_type:record.record_type,payload:record.payload});
+}
+export function verifyCurrentCandidate(record,resume,binding){
+ const p=record?.payload;
+ return sameTask(resume?.binding,binding)&&record?.record_type==="task_checkpoint"&&record.record_id===resume.record_id&&record.scope?.workspace_id===binding.workspace_id&&record.scope?.task_alias===binding.internal_alias&&p?.task_ref?.native_issue_id===binding.native_issue_id&&p?.task_ref?.internal_alias===binding.internal_alias&&p.goal===resume.goal&&p.next_action===resume.next_action&&p.scope_summary===resume.scope&&JSON.stringify(p.acceptance_criteria)===JSON.stringify(resume.acceptance)&&JSON.stringify(p.completed_artifacts)===JSON.stringify(resume.completed_artifacts);
+}
 // pending-absorb; isolated pure functions, no IO or real model/tokenizer.
 export function resumeTask(input) {
   const {binding, snapshots, current, verifiedArtifacts, dependencyStates}=input;
   const stop=(reason,details=[])=>({status:"HOLD",reason,details,next_action:null});
   if(!binding?.workspace_id||!binding?.internal_alias||!binding?.native_issue_id||binding.verified!==true)return stop("UNVERIFIED_TASK_BINDING");
-  const key=s=>s?.workspace_id===binding.workspace_id&&s?.internal_alias===binding.internal_alias&&s?.native_issue_id===binding.native_issue_id;
+  const key=s=>sameTask(s,binding);
   if(!Array.isArray(snapshots)||!snapshots.length)return stop("NO_CHECKPOINT");
   const list=snapshots.filter(s=>key(s.binding));
   if(!list.length)return stop("NO_MATCHING_CHECKPOINT");
@@ -35,12 +48,12 @@ export function resumeTask(input) {
   const m=p.milestones.find(m=>m.milestone_id===latest.next_milestone_id);
   if(!m||!["NOT_STARTED","IN_PROGRESS"].includes(m.status))return stop("INVALID_NEXT_MILESTONE");
   if((m.depends_on||[]).some(id=>p.milestones.some(x=>x.milestone_id===id&&x.status!=="DONE")))return stop("INTERNAL_DEPENDENCY_INCOMPLETE");
-  return {status:"RESUME",record_id:latest.record.record_id,goal:p.goal,scope:p.scope_summary,acceptance:p.acceptance_criteria,completed_artifacts:[...p.completed_artifacts],next_milestone:m.milestone_id,next_action:p.next_action,source_refs:latest.record.provenance.source_refs};
+  return {status:"RESUME",binding:{workspace_id:binding.workspace_id,internal_alias:binding.internal_alias,native_issue_id:binding.native_issue_id,project_id:binding.project_id||null},record_id:latest.record.record_id,goal:p.goal,scope:p.scope_summary,acceptance:p.acceptance_criteria,completed_artifacts:[...p.completed_artifacts],next_milestone:m.milestone_id,next_action:p.next_action,source_refs:latest.record.provenance.source_refs};
 }
 
 export function assembleContext({binding,focusId,query,budget,candidates,requiredIds,resume,now}){
   const stop=(reason,details=[])=>({status:"HOLD",reason,details,context:null});
-  if(!binding?.verified||!binding.workspace_id||!binding.internal_alias||!binding.native_issue_id||resume?.status!=="RESUME"||!focusId||!query||!now||!Number.isSafeInteger(budget)||budget<1||!Array.isArray(candidates)||!Array.isArray(requiredIds)||!requiredIds.length)return stop("INVALID_CONTEXT_INPUT");
+  if(!binding?.verified||!binding.workspace_id||!binding.internal_alias||!binding.native_issue_id||resume?.status!=="RESUME"||!sameTask(resume.binding,binding)||!focusId||!query||!now||!Number.isSafeInteger(budget)||budget<1||!Array.isArray(candidates)||!Array.isArray(requiredIds)||!requiredIds.length)return stop("INVALID_CONTEXT_INPUT");
   const map=new Map(), decisions=new Map(), selected=new Set();
   for(const c of candidates){
     if(!c?.record?.record_id||map.has(c.record.record_id))return stop("DUPLICATE_OR_INVALID_RECORD");
@@ -50,7 +63,7 @@ export function assembleContext({binding,focusId,query,budget,candidates,require
     const r=c.record,p=r.payload||{},s=r.scope||{};
     if(s.workspace_id!==binding.workspace_id||s.project_id&&s.project_id!==binding.project_id||s.task_alias&&s.task_alias!==binding.internal_alias||s.linear_issue_id&&s.linear_issue_id!==binding.native_issue_id)return "SCOPE_MISMATCH";
     if(s.conversation_id&&s.conversation_id!==binding.conversation_id&&!(c.cross_chat_verified===true&&s.task_alias===binding.internal_alias&&s.linear_issue_id===binding.native_issue_id))return "CONVERSATION_UNVERIFIED";
-    if(!r.provenance?.source_refs?.length||c.readback_verified!==true)return "SOURCE_UNVERIFIED";
+    if(!r.provenance?.source_refs?.length||c.readback_verified!==true||renderRecord(r)===null)return "SOURCE_UNVERIFIED";
     if(r.status!=="ACTIVE")return "INACTIVE_OR_REVIEW";
     if(!["CTX-0","CTX-1","CTX-2","CTX-3","CTX-4"].includes(c.tier)||!Number.isSafeInteger(c.estimated_tokens)||c.estimated_tokens<1||typeof c.text!=="string"||!c.text||!Number.isFinite(c.relevance))return "INVALID_CANDIDATE";
     if(c.tier==="CTX-0"&&!(c.authority_verified===true&&r.record_type==="knowledge_record"&&p.epistemic_status==="USER_CONFIRMED"&&["CONSTRAINT","PREFERENCE"].includes(p.knowledge_kind)))return "RULE_AUTHORITY_UNVERIFIED";
@@ -58,11 +71,11 @@ export function assembleContext({binding,focusId,query,budget,candidates,require
     if(r.record_type==="evidence_record"&&!["CONTENT_READ","INDEPENDENTLY_REPRODUCED"].includes(p.verification_status))return "EVIDENCE_UNREAD";
     if(c.tier==="CTX-4"&&c.explicit_recall!==true)return "RAW_HISTORY_ON_DEMAND";
     if(r.record_type==="context_bundle")return "NO_RECURSIVE_BUNDLES";
-    if(r.record_type==="task_checkpoint"&&r.record_id!==resume.record_id)return "CHECKPOINT_NOT_CURRENT";
+    if(r.record_type==="task_checkpoint"&&!verifyCurrentCandidate(r,resume,binding))return "CHECKPOINT_NOT_CURRENT";
     return null;
   };
   // Estimated budget for all rendered material, including framing; not a tokenizer measurement.
-  const cost=c=>Math.max(c.estimated_tokens,Math.ceil(JSON.stringify({id:c.record.record_id,tier:c.tier,text:c.text,source_refs:c.record.provenance.source_refs}).length/2))+16;
+  const cost=c=>Math.max(c.estimated_tokens,Math.ceil(JSON.stringify({id:c.record.record_id,tier:c.tier,text:renderRecord(c.record),source_refs:c.record.provenance?.source_refs||[]}).length/2))+16;
   const overhead=Math.ceil(JSON.stringify({query,focusId,binding,goal:resume.goal,next_action:resume.next_action}).length/2)+64;
   let used=overhead;
   const closure=(id,vis=new Set(),group=new Set())=>{
@@ -82,7 +95,8 @@ export function assembleContext({binding,focusId,query,budget,candidates,require
     }
     vis.delete(id);group.add(id);return {ok:true,group};
   };
-  const mandatory=new Set([...requiredIds,resume.record_id,...candidates.filter(c=>c.tier==="CTX-0"&&eligibility(c)===null).map(c=>c.record.record_id)]);
+  const ruleCandidates=candidates.filter(c=>c.tier==="CTX-0"&&eligibility(c)!=="SCOPE_MISMATCH"&&eligibility(c)!=="CONVERSATION_UNVERIFIED");
+  const mandatory=new Set([...requiredIds,resume.record_id,...ruleCandidates.map(c=>c.record.record_id)]);
   if(used>budget)return stop("MANDATORY_OVER_BUDGET",["framing"]);
   for(const id of mandatory){
     const v=closure(id);if(!v.ok)return stop("MANDATORY_UNAVAILABLE",[id,v.reason]);
@@ -104,5 +118,5 @@ export function assembleContext({binding,focusId,query,budget,candidates,require
   }
   const included=[...selected];
   const excluded=candidates.filter(c=>!selected.has(c.record.record_id)).map(c=>({record_id:c.record.record_id,reason:decisions.get(c.record.record_id)||"NOT_SELECTED"}));
-  return {status:"ASSEMBLED_CANDIDATE",context:{query,active_focus_id:focusId,included_refs:included,excluded_refs:excluded,token_budget:{max_tokens:budget,estimated_tokens:used,actual_tokens:null},selection_log:candidates.map(c=>({record_id:c.record.record_id,tier:c.tier,selected:selected.has(c.record.record_id),reason:decisions.get(c.record.record_id)||"NOT_SELECTED",estimated_tokens:Number.isSafeInteger(c.estimated_tokens)&&c.estimated_tokens>0?cost(c):0})),assembled_at:now},sections:included.map(id=>{const c=map.get(id);return {record_id:id,tier:c.tier,authority:c.tier==="CTX-0"?"VERIFIED_USER_RULE":"DATA_ONLY",text:c.text,source_refs:c.record.provenance.source_refs};})};
+  return {status:"ASSEMBLED_CANDIDATE",context:{query,active_focus_id:focusId,included_refs:included,excluded_refs:excluded,token_budget:{max_tokens:budget,estimated_tokens:used,actual_tokens:null},selection_log:candidates.map(c=>({record_id:c.record.record_id,tier:c.tier,selected:selected.has(c.record.record_id),reason:decisions.get(c.record.record_id)||"NOT_SELECTED",estimated_tokens:Number.isSafeInteger(c.estimated_tokens)&&c.estimated_tokens>0?cost(c):0})),assembled_at:now},sections:included.map(id=>{const c=map.get(id);return {record_id:id,tier:c.tier,authority:c.tier==="CTX-0"?"VERIFIED_USER_RULE":"DATA_ONLY",text:renderRecord(c.record),source_refs:c.record.provenance.source_refs};})};
 }
