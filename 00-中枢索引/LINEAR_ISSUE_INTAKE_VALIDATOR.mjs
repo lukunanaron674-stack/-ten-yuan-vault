@@ -100,6 +100,7 @@ export function validateIntakeRecord(record) {
       return canCreate(record, 'SUBPROBLEM_PARENT_AND_ACCEPTANCE_VALID');
     }
     case 'EXECUTION_TASK': {
+      if (record.problem_status !== null) return hold('EXECUTION_TASK_HAS_NO_PROBLEM_STATUS');
       if (!text(record.primary_problem_id)) return hold('PRIMARY_PROBLEM_ID_REQUIRED');
       if (!EXECUTION_STATES.has(record.execution_state)) return hold('EXECUTION_STATE_INVALID');
       if (!text(record.goal) || !list(record.acceptance)) return hold('EXECUTION_GOAL_AND_ACCEPTANCE_REQUIRED');
