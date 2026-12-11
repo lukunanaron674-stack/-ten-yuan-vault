@@ -153,6 +153,7 @@ export function selfTest() {
     ['subproblem without parent is held', {...validFormal, intake_id:'draft:sub', record_type:'SUBPROBLEM', primary_problem_id:'Q-1', parent_issue:null}, 'HOLD'],
     ['execution task without run id after start is held', {...validFormal, intake_id:'draft:exec', record_type:'EXECUTION_TASK', problem_status:null, execution_state:'PROGRESS', ready_gate:'PASS', primary_problem_id:'Q-1', acceptance:['output'], run_id:null}, 'HOLD'],
     ['formal problem without duplicate check is held', {...validFormal, intake_id:'draft:no-dup', duplicate_check:'NOT_RUN'}, 'HOLD'],
+    ['execution task cannot carry problem status', {...validFormal, intake_id:'draft:exec-state', record_type:'EXECUTION_TASK', problem_status:'OPEN', execution_state:'READY', ready_gate:'PASS', primary_problem_id:'Q-1', acceptance:['output']}, 'HOLD'],
     ['invalid problem status is held', {...validFormal, intake_id:'draft:bad-state', problem_status:'In Progress'}, 'HOLD']
   ];
   return cases.map(([name, input, expected]) => {
