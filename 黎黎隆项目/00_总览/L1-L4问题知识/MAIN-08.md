@@ -75,3 +75,15 @@ Canvas 入口：[[黎黎隆问题系统]]
 
 从 BLOCKER 中选择一个有真实输入、可观察 DONE 条件的 SUB，完成一轮有限验证后回写 Canvas。
 
+
+
+## 277-R8｜大轮次答案差量｜2026-12-11
+
+R8 答案范围11项，原MAIN业务状态不升级。
+- 01–05、08/09/11：候选解法。线面、比例/世界坐标、色彩主次、光源状态、接触/遮挡、环境真实变化、剪影可读性、可见十元变量分别检查；相同色板或可见信息不等于双向作用。
+- 06/07：B4设计层证据，人物与异常倒影同框、耳先转与小侧移主动复测；不证明实拍画面。
+- 10：WAIT_IMAGE；跨角色×场景视觉一致性尚缺真实交叉验证。
+- NEXT：消费真实独立角色与场景绑定；相同场景不同角色/相同角色不同场景的最小交叉，带同色异风负例；不新增未经证据的桥、码头、树根。
+证据：[B4](https://github.com/lukunanaron674-stack/-ten-yuan-vault/blob/main/黎黎隆项目/角色魅力实验/B端/results/quality_reviews/B4_20260924_0735_MOUSE-EAR-MUTANT-001_SCENE-02.md)、[连续性正本](https://github.com/lukunanaron674-stack/-ten-yuan-vault/blob/main/黎黎隆项目/20_Agent系统/02_共享状态/CONTINUITY_STATE_SCHEMA.md)、[216](https://linear.app/674/issue/674-216#comment-bc58e6c6-7b27-4cbc-8e2b-e84f371438ba)。
+
+本次只追加证据与答案导航；逐项详情见V8目录及277-R8回执。原Canonical状态、历史体量、STOP、授权保持不变。结构测试为隔离合成夹具，0真实渲染/独立评审，未关闭业务验收门。
