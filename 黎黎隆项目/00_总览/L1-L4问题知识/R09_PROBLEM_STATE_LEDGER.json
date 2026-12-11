@@ -1,0 +1,218 @@
+{
+  "schema_version": "problem-state-ledger/1.0",
+  "round": "R09",
+  "as_of": "2026-12-12",
+  "authority": "derived_state_registry_not_linear_native_status",
+  "status_domain": [
+    "CANDIDATE",
+    "OPEN",
+    "VERIFY",
+    "BLOCKED",
+    "DONE",
+    "REJECTED"
+  ],
+  "rules": {
+    "FP": {
+      "default": "OPEN",
+      "basis": "D2 confirmed formal problem; R5 acceptance closedGates=0",
+      "exceptions": {
+        "FP-31": {
+          "status": "REJECTED",
+          "resolution_type": "MERGED_ALIAS",
+          "canonical_target": "674-278",
+          "reason": "Historical FP-31 merged into 674-278; old Linear ID 674-208 has been reused and is not FP-31."
+        }
+      }
+    },
+    "PC": {
+      "default": "OPEN",
+      "basis": "92/92 candidates reviewed; no independent PC-level business closure evidence."
+    },
+    "SUB": {
+      "default": "OPEN",
+      "basis": "227 mapped SUB reviewed; partial evidence, METHOD, FIXTURE, or UNKNOWN is not business DONE.",
+      "exceptions": {
+        "SUB-03-09": {
+          "status": "CANDIDATE",
+          "reason": "Pending formal merge; do not dispatch duplicate work before parent mapping."
+        },
+        "SUB-10-14": {
+          "status": "CANDIDATE",
+          "reason": "Formal merge pending; retain evidence, await D1.2/D2/D3 approval."
+        },
+        "SUB-15-14": {
+          "status": "CANDIDATE",
+          "reason": "Pending formal merge; do not dispatch duplicate work before parent mapping."
+        },
+        "SUB-15-11": {
+          "status": "REJECTED",
+          "resolution_type": "SUPERSEDED_HISTORICAL",
+          "reason": "Retired historical daily-task limit; preserve history, do not restore or dispatch."
+        }
+      }
+    }
+  },
+  "counts": {
+    "problem_nodes": 357,
+    "formal_problems": 34,
+    "problem_candidates": 92,
+    "sub_records": 231,
+    "sub_mapped": 227,
+    "sub_pending_merge": 3,
+    "sub_superseded": 1,
+    "status": {
+      "OPEN": 352,
+      "CANDIDATE": 3,
+      "REJECTED": 2,
+      "VERIFY": 0,
+      "BLOCKED": 0,
+      "DONE": 0
+    }
+  },
+  "queue_classes": {
+    "CORE": 20,
+    "CORE_FAST": 1,
+    "SECONDARY": 8,
+    "SECONDARY_FAST": 1,
+    "DEFERRED_RESEARCH": 1,
+    "DEFER_TRIGGER": 1,
+    "TRIGGER_ONLY": 1,
+    "SUPPORT": 1,
+    "active_queue": 30,
+    "deferred_or_trigger_queue": 4
+  },
+  "live_routes": [
+    {
+      "issue": "674-116",
+      "title": "LOOP-L1-L4",
+      "status": "In Progress",
+      "parent": "674-276",
+      "formal": [
+        "FP-01",
+        "FP-02",
+        "FP-03",
+        "FP-04",
+        "FP-05",
+        "FP-07",
+        "FP-08",
+        "FP-09",
+        "FP-10",
+        "FP-11",
+        "FP-15",
+        "FP-16",
+        "FP-24"
+      ]
+    },
+    {
+      "issue": "674-293",
+      "title": "POCKET",
+      "status": "In Progress",
+      "parent": null,
+      "formal": [
+        "FP-06",
+        "FP-20",
+        "FP-21"
+      ]
+    },
+    {
+      "issue": "674-216",
+      "title": "H3-BATCH-ALL-VIDEO-TEST",
+      "status": "In Progress",
+      "parent": "674-341",
+      "formal": [
+        "FP-12",
+        "FP-13",
+        "FP-14"
+      ]
+    },
+    {
+      "issue": "674-106",
+      "title": "三元Lina03",
+      "status": "In Progress",
+      "parent": "674-93",
+      "formal": [
+        "FP-17",
+        "FP-18"
+      ]
+    },
+    {
+      "issue": "674-105",
+      "title": "三元Lina02",
+      "status": "In Progress",
+      "parent": "674-93",
+      "formal": [
+        "FP-19"
+      ]
+    },
+    {
+      "issue": "674-76",
+      "title": "PIPELINE",
+      "status": "In Progress",
+      "parent": null,
+      "formal": [
+        "FP-22",
+        "FP-23",
+        "FP-29",
+        "FP-30"
+      ]
+    },
+    {
+      "issue": "674-77",
+      "title": "SYSTEM",
+      "status": "In Progress",
+      "parent": null,
+      "formal": [
+        "FP-25",
+        "FP-26"
+      ]
+    },
+    {
+      "issue": "674-278",
+      "title": "USER→SOCIETY",
+      "status": "In Progress",
+      "parent": null,
+      "formal": [
+        "FP-27",
+        "FP-28",
+        "FP-31",
+        "FP-32"
+      ]
+    },
+    {
+      "issue": "674-270",
+      "title": "新电脑转接包",
+      "status": "In Progress",
+      "parent": null,
+      "formal": [
+        "FP-33",
+        "FP-34"
+      ]
+    }
+  ],
+  "evidence": {
+    "acceptance_gates": 116,
+    "partial_evidence_gates": 36,
+    "no_direct_evidence_gates": 80,
+    "closed_gates": 0,
+    "pc_reviewed": 92,
+    "sub_mapped_reviewed": 227,
+    "sub_partial_evidence": 21,
+    "sub_unknown": 206,
+    "z1000_scored": 0,
+    "w_measured_or_estimated": 0,
+    "d_measured_or_estimated": 0,
+    "legacy_d2_volume": "Preserve 1-10; never convert to Z/W/D."
+  },
+  "non_equivalences": [
+    "Problem status is not Linear issue status.",
+    "An active route being In Progress does not mean every child problem is in execution PROGRESS.",
+    "Partial evidence, METHOD, FIXTURE, and UNKNOWN do not imply VERIFY or DONE.",
+    "Acceptance gate count is scope, not work hours, compute, or W."
+  ],
+  "sources": {
+    "d2": "黎黎隆项目/00_总览/L1-L4问题知识/D2_正式问题定界_34FormalProblems.md",
+    "d3": "黎黎隆项目/00_总览/L1-L4问题知识/D3_34FormalProblem分发映射.md",
+    "r5": "V9 R5 summary embedded in 277_已有项目问题_四层目录_V9_状态体量管理.html",
+    "template": "黎黎隆项目/00_总览/问题卡模板.md"
+  }
+}
