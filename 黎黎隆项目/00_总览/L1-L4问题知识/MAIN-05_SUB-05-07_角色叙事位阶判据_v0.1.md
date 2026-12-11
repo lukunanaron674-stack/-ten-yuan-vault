@@ -148,3 +148,15 @@ created: 2026-10-05
 ### 下一最小动作
 
 先提出并审核 CHARACTER_RESULT_SCHEMA v1.2 的兼容迁移：旧 `narrative_level` 历史值保留为 `legacy_narrative_level`，新字段分开记录主角位置、事件杠杆、复现必要性和事件级功能；只有 schema 迁移通过旧样本回放，才更新 AG-11 的输出协议。与此同时只读寻找已有低杠杆/一次性角色的真实事件，不造角色补空。
+
+
+### R6 补充｜协议迁移与回归验证
+
+已完成并读回以下正本更新：
+- `CHARACTER_RESULT_SCHEMA.md` 升至 v1.2，blob `d2601eff4902484b4f03025d34f0db978ff456b5`；保留 v1.1 `narrative_level` 历史字段，新结果使用 `character_position / narrative_leverage / recurrence_status / story_function_events / world_bearing`。
+- `AG-11_角色Agent.md` 已同步相同字段和最小结果模板，blob `8ac95c40ef66fdf10f328a0a277e9daa87561cfd`。
+- 兼容迁移不做猜测：旧 NPC 只映射角色位置；旧 PROTAGONIST 只映射主角位置；旧 KEY 只映射事件杠杆；旧 RECURRING 只映射复现必要性；其余维度一律 UNKNOWN。
+- 机器回归 11/11 PASS：schema字段、AG-11对齐、事件功能字段、旧字段保留、四种旧值迁移、NPC+KEY+RECURRING并存、FUNCTIONAL不进入位阶枚举。
+- 此测试只证明协议与兼容映射，不证明任何角色的业务等级已全部验证。
+
+因此 SUB-05-07 继续保持 PARTIAL PASS；剩余证据缺口收窄为：从现有角色库/故事材料中找到一个低杠杆或一次性角色的真实事件正例，并由实际调用方回放 v1.2 结果。没有样本时保持 UNKNOWN，不造角色。
