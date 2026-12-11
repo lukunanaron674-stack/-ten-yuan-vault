@@ -4,7 +4,7 @@ import { selfTest, validateIntakeRecord } from './LINEAR_ISSUE_INTAKE_VALIDATOR.
 
 test('R12 intake gate regression cases', () => {
   const results = selfTest();
-  assert.equal(results.length, 10);
+  assert.equal(results.length, 11);
   assert.deepEqual(results.filter(x => !x.pass), []);
 });
 
