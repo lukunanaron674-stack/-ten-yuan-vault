@@ -73,3 +73,71 @@ batch_issue: 674-177
 ## D3 STOP
 
 D3 只完成“正式分发和专员绑定”，不等于34个问题已经解决。后续进入 D4 总验收，或直接按价值/依赖从 Formal Problem 工单开始并行解决。
+
+
+---
+
+## R09｜当前真实路由与问题状态归一（2026-12-12）
+
+> 本节是当前回读，覆盖“当前路由/当前状态”的解释；上方原始分发表保留为 D3 历史快照，不删除历史编号。原始 Linear 状态、问题状态、队列优先级、执行状态分域管理。
+
+### 1. 34 个正式问题身份 → 9 个当前承接入口
+
+| 当前承接工单 | 当前 Linear 状态 | 父级 | 承接的 Formal Problem |
+|---|---|---|---|
+| [674-116](https://linear.app/674/issue/674-116) LOOP-L1-L4 | In Progress | 674-276 | FP-01–05、FP-07–11、FP-15–16、FP-24 |
+| [674-293](https://linear.app/674/issue/674-293) POCKET | In Progress | 无 | FP-06、FP-20、FP-21 |
+| [674-216](https://linear.app/674/issue/674-216) H3-BATCH-ALL-VIDEO-TEST | In Progress | 674-341 | FP-12–14 |
+| [674-106](https://linear.app/674/issue/674-106) 三元Lina03 | In Progress | 674-93 | FP-17–18 |
+| [674-105](https://linear.app/674/issue/674-105) 三元Lina02 | In Progress | 674-93 | FP-19 |
+| [674-76](https://linear.app/674/issue/674-76) PIPELINE | In Progress | 无 | FP-22–23、FP-29–30 |
+| [674-77](https://linear.app/674/issue/674-77) SYSTEM | In Progress | 无 | FP-25–26 |
+| [674-278](https://linear.app/674/issue/674-278) USER→SOCIETY | In Progress | 无 | FP-27–28、FP-31（历史内容已并入）、FP-32 |
+| [674-270](https://linear.app/674/issue/674-270) 新电脑转接包 | In Progress | 无 | FP-33–34 |
+
+**实时回读结论：** 9/9 当前承接工单存在，9/9 Linear 状态为 In Progress。该状态只表示承接入口仍在推进，不代表其下每个 FP/PC/SUB 正在执行或已解决。
+
+**身份纠错：**
+- 原 34 个 Formal Problem Linear 编号不再等于 34 个当前独立活动工单。
+- 33 个旧记录已转为 Duplicate 历史入口。
+- FP-31 的旧 Linear ID 674-208 已被复用为“个人变现主线”；FP-31 历史内容并入 674-278。不得将当前 674-208 当作 FP-31，也不得改写当前 674-208。
+- 上方 34 行 D3 分发表保留原始分发历史；本节路由才是本轮当前承接映射。
+
+### 2. R09 问题状态归一（派生登记，不改 Linear 原生状态）
+
+状态按正式身份、当前归属、验收门和独立证据推导；原始 `state` 保留为证据/来源标签，不被覆盖。
+
+| 节点类型 | OPEN | CANDIDATE | REJECTED | VERIFY / BLOCKED / DONE |
+|---|---:|---:|---:|---:|
+| Formal Problem | 33 | 0 | 1（FP-31，MERGED） | 0 |
+| Problem Candidate | 92 | 0 | 0 | 0 |
+| 已映射 SUB | 227 | 0 | 0 | 0 |
+| 待正式归并 SUB | 0 | 3 | 0 | 0 |
+| 历史废止 SUB | 0 | 0 | 1 | 0 |
+| **合计** | **352** | **3** | **2** | **0** |
+
+归一规则：
+1. D2 已正式确认的问题，未满足完整 done_condition 的保持 OPEN；CORE/SECONDARY/DEFERRED/TRIGGER/SUPPORT 是队列优先级，不是问题状态。
+2. 92 个 PC 已完成答案状态核对；但 PC 证据状态仍保留原值。
+3. 227 个已映射 SUB 已完成答案状态核对；21 个有局部证据、206 个 UNKNOWN，均未满足完整业务关闭，保持 OPEN。
+4. 3 个待正式归并 SUB 为 CANDIDATE；1 个已废止历史 SUB 为 REJECTED。
+5. FP-31 独立身份已合并至 674-278，故旧独立身份标 REJECTED/MERGED_ALIAS；其历史内容不删除。
+6. 本轮没有足够证据把任何问题升为 VERIFY、BLOCKED 或 DONE。局部证据、METHOD、FIXTURE、UNKNOWN 不等于业务完成；WAIT 子项也不自动把整个父问题标 BLOCKED。
+
+### 3. 体量与验收范围
+
+- 34 个 FP 的历史 D2 体量 1–10 原样保留。
+- Z1000：0 个有评分；W/D：0 个有实测或估值。
+- 116 个验收门：36 个有局部证据、80 个无直接证据、0 个完整关闭。
+- 门数只表示验收范围，不等于 W、工时、算力或轮次。
+- 每个节点仍需独立记录 Z/W/D/M 的量尺版本、数值、理由和证据；未测必须写 UNKNOWN/UNSCORED。
+
+### 4. 权威边界
+
+- 277：问题状态、答案、父子树与 done_condition 的正本。
+- 294：正式编号、Recover Before Create、去重与当前承接映射。
+- 276：执行任务状态、run_id、真实执行回执。
+- 128：Z/W/D/M 量尺与实测记录。
+- 77：对话来源、身份和断点。
+- 本 R09 是可读状态登记与路由快照；不把承接工单 In Progress 自动写成子问题执行 PROGRESS，不修改任何原始 Linear 工单状态。
+
