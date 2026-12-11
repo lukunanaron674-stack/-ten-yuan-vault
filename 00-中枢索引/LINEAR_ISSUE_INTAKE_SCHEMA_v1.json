@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/lukunanaron674-stack/-ten-yuan-vault/blob/main/00-%E4%B8%AD%E6%9E%A2%E7%B4%A2%E5%BC%95/LINEAR_ISSUE_INTAKE_SCHEMA_v1.json",
-  "title": "674 Linear Issue Intake Contract v1.1",
-  "description": "Pre-create and post-create record contract. issue_id is optional before Linear creates an issue; intake_id is the stable idempotency key. Record type, problem state, Linear native state, intake state, execution state and volume remain separate.",
+  "title": "674 Linear Issue Intake Contract v1.2",
+  "description": "Pre-create and post-create record contract. issue_id is optional before Linear creates an issue; intake_id is the stable idempotency key. Candidate subproblems stay outside formal Linear issue creation until parent mapping is confirmed.",
   "type": "object",
   "required": [
     "schema_version",
@@ -14,7 +14,7 @@
   ],
   "properties": {
     "schema_version": {
-      "const": "linear-issue-intake/1.1"
+      "const": "linear-issue-intake/1.2"
     },
     "intake_id": {
       "type": "string",
@@ -30,6 +30,7 @@
     "record_type": {
       "enum": [
         "CANDIDATE_ROOT",
+        "CANDIDATE_SUBPROBLEM",
         "FORMAL_PROBLEM",
         "SUBPROBLEM",
         "EXECUTION_TASK",
@@ -358,6 +359,13 @@
         "null"
       ],
       "format": "date-time"
+    },
+    "candidate_parent_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
     }
   },
   "allOf": [
@@ -401,6 +409,40 @@
       "if": {
         "properties": {
           "record_type": {
+            "const": "CANDIDATE_SUBPROBLEM"
+          }
+        },
+        "required": [
+          "record_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "problem_id",
+          "problem_status",
+          "goal",
+          "problem_statement"
+        ],
+        "properties": {
+          "problem_status": {
+            "const": "CANDIDATE"
+          },
+          "dispatch_allowed": {
+            "const": false
+          },
+          "intake_state": {
+            "enum": [
+              "PENDING_TRIAGE",
+              "PENDING_USER_DECISION"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
             "const": "FORMAL_PROBLEM"
           }
         },
@@ -420,10 +462,7 @@
         ],
         "properties": {
           "problem_status": {
-            "enum": [
-              "OPEN",
-              "CANDIDATE"
-            ]
+            "const": "OPEN"
           }
         },
         "anyOf": [
@@ -467,7 +506,12 @@
           "done_condition",
           "recover_before_create",
           "duplicate_check"
-        ]
+        ],
+        "properties": {
+          "problem_status": {
+            "const": "OPEN"
+          }
+        }
       }
     },
     {
@@ -579,7 +623,7 @@
   "additionalProperties": true,
   "examples": [
     {
-      "schema_version": "linear-issue-intake/1.1",
+      "schema_version": "linear-issue-intake/1.2",
       "intake_id": "linear:674-389",
       "issue_id": "674-389",
       "record_type": "CANDIDATE_ROOT",
@@ -603,7 +647,7 @@
       "dispatch_allowed": false
     },
     {
-      "schema_version": "linear-issue-intake/1.1",
+      "schema_version": "linear-issue-intake/1.2",
       "intake_id": "linear:674-390",
       "issue_id": "674-390",
       "record_type": "SESSION_SNAPSHOT",
@@ -619,7 +663,7 @@
       "dispatch_allowed": false
     },
     {
-      "schema_version": "linear-issue-intake/1.1",
+      "schema_version": "linear-issue-intake/1.2",
       "intake_id": "linear:674-391",
       "issue_id": "674-391",
       "record_type": "DUPLICATE_ALIAS",
@@ -634,6 +678,23 @@
         "https://linear.app/674/issue/674-4"
       ],
       "dispatch_allowed": false
+    },
+    {
+      "schema_version": "linear-issue-intake/1.2",
+      "intake_id": "candidate-sub:SUB-03-09",
+      "issue_id": null,
+      "record_type": "CANDIDATE_SUBPROBLEM",
+      "problem_id": "SUB-03-09",
+      "problem_status": "CANDIDATE",
+      "intake_state": "PENDING_TRIAGE",
+      "dispatch_allowed": false,
+      "parent_issue": null,
+      "candidate_parent_ids": [],
+      "goal": "补齐待归并子问题",
+      "problem_statement": "已有候选答案但正式父级尚未核定。",
+      "source_refs": [
+        "source:SUB-03-09"
+      ]
     }
   ]
 }
