@@ -1,0 +1,586 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/lukunanaron674-stack/-ten-yuan-vault/blob/main/00-%E4%B8%AD%E6%9E%A2%E7%B4%A2%E5%BC%95/LINEAR_ISSUE_INTAKE_SCHEMA_v1.json",
+  "title": "674 Linear Issue Intake Contract v1",
+  "description": "Separate record type, problem status, Linear status, execution state, routing state and volume. This schema is an intake contract, not a replacement task database.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "issue_id",
+    "record_type",
+    "intake_state",
+    "dispatch_allowed"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "linear-issue-intake/1.0"
+    },
+    "issue_id": {
+      "type": "string",
+      "pattern": "^674-[0-9]+$"
+    },
+    "record_type": {
+      "enum": [
+        "CANDIDATE_ROOT",
+        "FORMAL_PROBLEM",
+        "SUBPROBLEM",
+        "EXECUTION_TASK",
+        "SESSION_SNAPSHOT",
+        "DUPLICATE_ALIAS",
+        "EVIDENCE_ARTIFACT"
+      ]
+    },
+    "problem_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "problem_status": {
+      "enum": [
+        "CANDIDATE",
+        "OPEN",
+        "VERIFY",
+        "BLOCKED",
+        "DONE",
+        "REJECTED",
+        null
+      ]
+    },
+    "linear_status": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Native Linear status; never inferred from problem_status."
+    },
+    "intake_state": {
+      "enum": [
+        "PENDING_TRIAGE",
+        "PENDING_USER_DECISION",
+        "LINKED",
+        "READY",
+        "START",
+        "PROGRESS",
+        "VERIFY",
+        "WAIT",
+        "ARCHIVE_PENDING",
+        "ARCHIVED",
+        "DUPLICATE_RESOLVED"
+      ]
+    },
+    "execution_state": {
+      "enum": [
+        "READY",
+        "START",
+        "PROGRESS",
+        "VERIFY",
+        "WAIT",
+        null
+      ]
+    },
+    "parent_issue": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^674-[0-9]+$"
+    },
+    "primary_problem_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "canonical_target": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^674-[0-9]+$"
+    },
+    "source_problem_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "related_to": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^674-[0-9]+$"
+      },
+      "uniqueItems": true
+    },
+    "independent_root_reason": {
+      "type": "string",
+      "minLength": 12
+    },
+    "goal": {
+      "type": "string",
+      "minLength": 8
+    },
+    "problem_statement": {
+      "type": "string",
+      "minLength": 8
+    },
+    "done_condition": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 3
+      }
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 3
+      },
+      "minItems": 1
+    },
+    "input_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "acceptance": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "dispatch_allowed": {
+      "type": "boolean"
+    },
+    "run_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "actor": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "priority_class": {
+      "enum": [
+        "CORE",
+        "CORE_FAST",
+        "SECONDARY",
+        "SECONDARY_FAST",
+        "DEFERRED_RESEARCH",
+        "DEFER_TRIGGER",
+        "TRIGGER_ONLY",
+        "SUPPORT",
+        null
+      ]
+    },
+    "volume_records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "dimension",
+          "scale_version",
+          "value_state"
+        ],
+        "properties": {
+          "dimension": {
+            "enum": [
+              "Z",
+              "W",
+              "D",
+              "M"
+            ]
+          },
+          "scale_version": {
+            "type": "string"
+          },
+          "value_state": {
+            "enum": [
+              "MEASURED",
+              "ESTIMATED",
+              "UNSCORED",
+              "UNKNOWN"
+            ]
+          },
+          "value": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "unit": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "rationale": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "state_events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "from_state",
+          "to_state",
+          "reason",
+          "timestamp"
+        ],
+        "properties": {
+          "from_state": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "to_state": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 3
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "actor": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "timestamp": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "run_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "created_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "CANDIDATE_ROOT"
+          }
+        },
+        "required": [
+          "record_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "problem_status",
+          "independent_root_reason",
+          "goal",
+          "problem_statement",
+          "source_refs"
+        ],
+        "properties": {
+          "problem_status": {
+            "const": "CANDIDATE"
+          },
+          "dispatch_allowed": {
+            "const": false
+          },
+          "intake_state": {
+            "enum": [
+              "PENDING_TRIAGE",
+              "PENDING_USER_DECISION"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "FORMAL_PROBLEM"
+          }
+        },
+        "required": [
+          "record_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "problem_id",
+          "problem_status",
+          "goal",
+          "problem_statement",
+          "done_condition",
+          "source_refs"
+        ],
+        "anyOf": [
+          {
+            "properties": {
+              "parent_issue": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "parent_issue"
+            ]
+          },
+          {
+            "required": [
+              "independent_root_reason"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "SUBPROBLEM"
+          }
+        },
+        "required": [
+          "record_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "problem_id",
+          "problem_status",
+          "primary_problem_id",
+          "parent_issue",
+          "goal",
+          "problem_statement",
+          "done_condition",
+          "source_refs"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "EXECUTION_TASK"
+          }
+        },
+        "required": [
+          "record_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "primary_problem_id",
+          "execution_state",
+          "goal",
+          "acceptance",
+          "source_refs"
+        ],
+        "properties": {
+          "problem_status": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "SESSION_SNAPSHOT"
+          }
+        },
+        "required": [
+          "record_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "source_refs"
+        ],
+        "properties": {
+          "problem_status": {
+            "type": "null"
+          },
+          "dispatch_allowed": {
+            "const": false
+          },
+          "intake_state": {
+            "enum": [
+              "ARCHIVE_PENDING",
+              "ARCHIVED"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "DUPLICATE_ALIAS"
+          }
+        },
+        "required": [
+          "record_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "canonical_target",
+          "source_refs"
+        ],
+        "properties": {
+          "problem_status": {
+            "type": "null"
+          },
+          "dispatch_allowed": {
+            "const": false
+          },
+          "intake_state": {
+            "const": "DUPLICATE_RESOLVED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "EVIDENCE_ARTIFACT"
+          }
+        },
+        "required": [
+          "record_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "source_problem_id",
+          "evidence_refs",
+          "source_refs"
+        ],
+        "properties": {
+          "problem_status": {
+            "type": "null"
+          },
+          "dispatch_allowed": {
+            "const": false
+          }
+        }
+      }
+    }
+  ],
+  "additionalProperties": true,
+  "examples": [
+    {
+      "schema_version": "linear-issue-intake/1.0",
+      "issue_id": "674-389",
+      "record_type": "CANDIDATE_ROOT",
+      "problem_status": "CANDIDATE",
+      "linear_status": "Backlog",
+      "intake_state": "PENDING_USER_DECISION",
+      "execution_state": null,
+      "parent_issue": null,
+      "related_to": [
+        "674-77",
+        "674-276"
+      ],
+      "independent_root_reason": "四端上下文独立，当前没有一个父问题能完整包含跨端消息总线的独立目标；77/276仅作为相关系统。",
+      "goal": "建立异步消息总线，让四端只传摘要与引用指针，不共享全量上下文。",
+      "problem_statement": "跨端消息依赖人工复制粘贴，缺少可审计的任务交接和结果回传。",
+      "done_condition": [
+        "四端消息可按thread投递和读取",
+        "task/ack/result闭环可回查",
+        "离线端恢复后按时间补收",
+        "Linear可审计"
+      ],
+      "source_refs": [
+        "https://linear.app/674/issue/674-389"
+      ],
+      "dispatch_allowed": false
+    },
+    {
+      "schema_version": "linear-issue-intake/1.0",
+      "issue_id": "674-390",
+      "record_type": "SESSION_SNAPSHOT",
+      "problem_status": null,
+      "linear_status": "Backlog",
+      "intake_state": "ARCHIVE_PENDING",
+      "execution_state": null,
+      "parent_issue": null,
+      "related_to": [],
+      "source_refs": [
+        "https://linear.app/674/issue/674-390"
+      ],
+      "dispatch_allowed": false
+    },
+    {
+      "schema_version": "linear-issue-intake/1.0",
+      "issue_id": "674-391",
+      "record_type": "DUPLICATE_ALIAS",
+      "problem_status": null,
+      "linear_status": "Duplicate",
+      "intake_state": "DUPLICATE_RESOLVED",
+      "execution_state": null,
+      "parent_issue": "674-4",
+      "canonical_target": "674-4",
+      "source_refs": [
+        "https://linear.app/674/issue/674-391",
+        "https://linear.app/674/issue/674-4"
+      ],
+      "dispatch_allowed": false
+    }
+  ]
+}
