@@ -1,6 +1,6 @@
 ---
 name: conversation-linear-ledger
-version: 1.0.0
+version: 1.1.0
 status: active-draft
 scope: ChatGPT web conversations, Linear routing, local conversation archive
 authority: 674-77 / 674-294 / 674-276
@@ -125,3 +125,19 @@ conversation-link 只写本地映射；它不会创建或验证 Linear 工单。
 ## 9. 当前边界
 
 本版本建立了浏览器 DOM 增量捕获、本地稳定归档和 Linear 待路由/回链接口。它尚未证明用户电脑上的 Edge 扩展已重新加载、17312 桥已运行，也尚未证明存在持续运行的 Linear 队列消费者。因此跨端自动 Linear 路由必须保持待验收，不能仅凭本 Skill 或 GitHub 代码宣称上线。
+
+
+## 10. New Linear issue intake gate
+
+任何需要创建新的 Linear issue 的路由，必须先区分记录类型，不能只检查标题或 parentId：
+
+1. 读取 [LINEAR_ISSUE_INTAKE_SCHEMA_v1.json](../../00-中枢索引/LINEAR_ISSUE_INTAKE_SCHEMA_v1.json)。
+2. 为待创建记录构造 intake record。创建前 `issue_id` 可为 null，但必须有稳定 `intake_id`、来源、目标、记录类型和正确状态域。
+3. 在仓库根目录运行：`node 00-中枢索引/LINEAR_ISSUE_INTAKE_VALIDATOR.mjs <intake-record.json>`。只允许 `ALLOW_CREATE` 进入 Linear 创建；`HOLD` 必须停止并补证；`NO_ISSUE_*` 不创建 Linear issue。
+4. 创建后必须真实读回 issue ID、标题、Linear status、parentId、relations、duplicateOf，并把生成的 `issue_id`、`linear_status` 与读回证据追加到同一 intake record。创建成功但读回失败时记 `CREATED_READBACK_FAIL`，不得派工。
+5. `CANDIDATE_ROOT` 可以作为候选记录登记，但不能派工；`CANDIDATE_SUBPROBLEM` 在父级正式映射前不创建独立 Linear issue。
+6. `SESSION_SNAPSHOT`、`DUPLICATE_ALIAS`、`EVIDENCE_ARTIFACT` 不进入问题状态六值，不派工。
+7. `SUBPROBLEM` 必须有 `primary_problem_id` 与真实 parent；`EXECUTION_TASK` 必须有 `primary_problem_id`，START/PROGRESS/VERIFY 必须有真实 `run_id`。
+8. `problem_status`、Linear 原生状态、`intake_state`、`execution_state` 互不推导；承接工单 In Progress 不得让所有子问题自动变 PROGRESS。
+
+纯函数回归：`node --test 00-中枢索引/LINEAR_ISSUE_INTAKE_VALIDATOR.test.mjs`。该验证器是创建前门禁参考实现，不会自行调用 Linear API；若 worker 未实际调用验证器、未读回 Linear，不能声称自动门禁已部署。
