@@ -131,7 +131,7 @@ conversation-link 只写本地映射；它不会创建或验证 Linear 工单。
 
 任何需要创建新的 Linear issue 的路由，必须先区分记录类型，不能只检查标题或 parentId：
 
-1. 读取 [LINEAR_ISSUE_INTAKE_SCHEMA_v1.json](../../00-中枢索引/LINEAR_ISSUE_INTAKE_SCHEMA_v1.json)。
+1. 读取 [LINEAR_ISSUE_INTAKE_SCHEMA_v1.json](../../../00-中枢索引/LINEAR_ISSUE_INTAKE_SCHEMA_v1.json)。
 2. 为待创建记录构造 intake record。创建前 `issue_id` 可为 null，但必须有稳定 `intake_id`、来源、目标、记录类型和正确状态域。
 3. 在仓库根目录运行：`node 00-中枢索引/LINEAR_ISSUE_INTAKE_VALIDATOR.mjs <intake-record.json>`。只允许 `ALLOW_CREATE` 进入 Linear 创建；`HOLD` 必须停止并补证；`NO_ISSUE_*` 不创建 Linear issue。
 4. 创建后必须真实读回 issue ID、标题、Linear status、parentId、relations、duplicateOf，并把生成的 `issue_id`、`linear_status` 与读回证据追加到同一 intake record。创建成功但读回失败时记 `CREATED_READBACK_FAIL`，不得派工。
