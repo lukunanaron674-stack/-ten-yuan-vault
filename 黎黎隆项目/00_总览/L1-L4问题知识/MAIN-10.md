@@ -220,3 +220,16 @@ L4 是当前 R2 的实验入口；实验结束后要么进入 PROVEN / PARTIAL /
 
 从 BLOCKER 中选择一个有真实输入、可观察 DONE 条件的 SUB，完成一轮有限验证后回写 Canvas。
 
+
+
+## 277-R8｜大轮次答案差量｜2026-12-11
+
+R8 答案范围14项（SUB-10-14仍待正式归并）。原MAIN R2/R3门不替换。
+- 01 WAIT_RUNTIME：10s历史运行/11s历史成功不构成4080当前稳定边界，304仍缺workflow-specific MAX。
+- 02/06/08/11/12/14：已有局部证据或合同。76四镜42文件、16秒音频与API payload报告；216侧车8/8；296 S01/S03局部PASS、S02 FAIL/STOP；341真实CPU语义FAIL_CLOSED；历史T01技术成功不等于角色/相机适配，头图不得承担身体，禁止拉伸。
+- 03/05/07/10/13：候选解法，关键帧角色与时间窗、多seed全分母、真实executor_receipt、共同运动约束、失败分类及预算；TRANSIENT按既有最多2次执行级重试，INPUT/ENV不盲烧。
+- 04/09：借鉴OpenTimelineIO（剪辑区间和媒体引用分账，不是媒体容器），3×10s合成块接缝与6镜时间线/音频范围测试覆盖；不是视觉无缝。
+- NEXT：76原装配优先，真实工作流/租约/资产授权与296角色场景用途全部满足才提交实际渲染；不重复运行旧H3，不解开S02。
+证据：[OTIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO)、[RENDER](https://github.com/lukunanaron674-stack/-ten-yuan-vault/blob/main/黎黎隆项目/20_Agent系统/04_协议/RENDER_TASK_SCHEMA.md)、[304](https://linear.app/674/issue/674-304#comment-6a4b0776-d549-445e-a945-e29c3e5ff9b1)、[76](https://linear.app/674/issue/674-76#comment-2d88c2d1-c15c-465b-aebd-2cceff8c1135)。
+
+本次只追加证据与答案导航；逐项详情见V8目录及277-R8回执。原Canonical状态、历史体量、STOP、授权保持不变。结构测试为隔离合成夹具，0真实渲染/独立评审，未关闭业务验收门。
