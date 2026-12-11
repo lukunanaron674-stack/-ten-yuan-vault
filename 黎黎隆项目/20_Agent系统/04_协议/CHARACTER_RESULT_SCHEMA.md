@@ -1,4 +1,4 @@
-# CHARACTER_RESULT_SCHEMA｜角色 Agent 结果协议 v1.1
+# CHARACTER_RESULT_SCHEMA｜角色 Agent 结果协议 v1.2
 
 ## 用途
 规范 AG-11 角色 Agent 的新建、更新、审核与视觉任务输出。
@@ -27,9 +27,24 @@ character:
   aliases: []
   canon: STAGING|LOCKED
   region: cyan|red|pink|cross_region|unassigned
+  # Legacy only: preserve inherited values; do not use as a new combined classification.
   narrative_level: NPC|RECURRING|KEY|PROTAGONIST
-  identity_core:
+  character_position: PROTAGONIST|NPC|UNKNOWN
+  narrative_leverage: KEY|NON_KEY|UNKNOWN
+  recurrence_status: RECURRING|EPISODIC|ONE_SHOT|UNKNOWN
+  # Legacy free-text display; new evidence belongs in story_function_events.
   story_function:
+  story_function_events:
+    - scope_id:
+      goal:
+      function:
+      action:
+      state_before:
+      state_after:
+      substitution_cost:
+      evidence_refs: []
+  world_bearing: [] # MECHANISM|LIFE|PROBLEM; independent from story_function
+  identity_core:
   organization:
     value:
     status: CONFIRMED|CANDIDATE|NONE
@@ -124,6 +139,23 @@ writeback:
 
 next_route: NONE|TENYUAN_REVIEW|WORLD_CHECK|ASSET_CHECK|LOCAL_CODEX_RENDER|IMAGE_GENERATE|STYLE_REVIEW|CHARACTER_WRITEBACK|DIRECTOR
 ```
+
+## v1.2｜角色叙事维度分轴与兼容迁移
+
+`narrative_level` 是 v1.1 的混合枚举，只为读取历史结果保留；新结果不得用它同时表达 NPC、KEY、RECURRING 与 PROTAGONIST。
+
+- `character_position`：角色相对主角的位置，PROTAGONIST / NPC / UNKNOWN。
+- `narrative_leverage`：对主事件条件的杠杆，KEY / NON_KEY / UNKNOWN。KEY 必须有具体选择改变路径、资源、关系、信息条件或结果的证据。
+- `recurrence_status`：再次登场必要性，RECURRING / EPISODIC / ONE_SHOT / UNKNOWN。重复出现不自动等于 KEY。
+- `story_function_events`：事件级功能，必须绑定 scope_id、goal、function、action、state_before/state_after、substitution_cost 和 evidence_refs；可多项、可随场景变化。
+- `world_bearing`：MECHANISM / LIFE / PROBLEM，可多选；说明角色承担的世界接口，不替代事件功能或叙事杠杆。
+- 旧值迁移：旧 `NPC` 只映射 character_position；旧 `PROTAGONIST` 只映射 character_position；旧 `KEY` 只映射 narrative_leverage；旧 `RECURRING` 只映射 recurrence_status。其余维度保持 UNKNOWN，不做推断。旧值原样保留在 `narrative_level`，不删除历史。
+
+硬门：
+1. 不把 FUNCTIONAL 当作角色等级；功能必须按具体事件/目标记录。
+2. 同一角色可同时是 NPC + KEY + RECURRING，并可在不同事件承担不同功能。
+3. 缺少 event_id/目标/状态变化/证据时，story_function_events 不得写成已验证。
+4. 没有反例与替代性检查时，不因“出场多、职业特殊、视觉完成度高”升级 KEY。
 
 ## 硬门
 1. 新角色默认 `canon: STAGING`。
