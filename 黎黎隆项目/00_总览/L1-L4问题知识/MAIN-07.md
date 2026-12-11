@@ -76,3 +76,15 @@ Canvas 入口：[[黎黎隆问题系统]]
 
 从 BLOCKER 中选择一个有真实输入、可观察 DONE 条件的 SUB，完成一轮有限验证后回写 Canvas。
 
+
+
+## 277-R8｜大轮次答案差量｜2026-12-11
+
+R8 答案范围12项，原MAIN保持PARTIAL。
+- 01/03/07：B4原文与296回执支持引用、适用冷暖、场景用途，不证明正式风格PASS。R2只允许S01/S03，S02 STOP，S04不引用。
+- 02/05/06/08/09/10/12：候选解法。沿AG06将线面、概括形、色层、空间层级、材质与场景内容分轴；照片仅作空间光线事实，限制色不代替线面；天气只改变环境变量。审核加入同色异风、异色同风负例；背景不直接继承角色80分门。
+- 04/11：WAIT_IMAGE，缺作者认可云图与跨地点/轮次实图。
+- NEXT：293/296原图与用途、173裁决；不重新生成已候选资产，不因目录更新解开S02。
+证据：[AG-06](https://github.com/lukunanaron674-stack/-ten-yuan-vault/blob/main/07-Codex大脑库/Agent系统/01_Agent库/AG-06_风格审核Agent.md)；[B4原质量记录](https://github.com/lukunanaron674-stack/-ten-yuan-vault/blob/main/黎黎隆项目/角色魅力实验/B端/results/quality_reviews/B4_20260924_0735_MOUSE-EAR-MUTANT-001_SCENE-02.md)；[296](https://linear.app/674/issue/674-296#comment-027be0ee-79ef-421a-abe3-8858f788eb9c)。
+
+本次只追加证据与答案导航；逐项详情见V8目录及277-R8回执。原Canonical状态、历史体量、STOP、授权保持不变。结构测试为隔离合成夹具，0真实渲染/独立评审，未关闭业务验收门。
