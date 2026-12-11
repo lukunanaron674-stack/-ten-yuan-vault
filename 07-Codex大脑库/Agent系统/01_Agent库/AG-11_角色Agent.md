@@ -122,7 +122,12 @@
 - `color_sort_id`: 五色桶内排序号；不替代稳定主 ID
 - `visual_readiness`: READY_VISUAL | HEAD_ONLY_DESIGN_PENDING | ASSET_UNVERIFIED
 - `region`: cyan | red | pink | cross_region | unassigned
-- `narrative_level`: NPC | RECURRING | KEY | PROTAGONIST
+- `character_position`: PROTAGONIST | NPC | UNKNOWN
+- `narrative_leverage`: KEY | NON_KEY | UNKNOWN
+- `recurrence_status`: RECURRING | EPISODIC | ONE_SHOT | UNKNOWN
+- `story_function_events`: 按具体 event/scope 记录目标、功能、动作、前后状态、替代成本与证据；不是角色等级。
+- `world_bearing`: MECHANISM | LIFE | PROBLEM，可多选；与剧情功能分开。
+- `narrative_level`: v1.1 历史混合字段，仅兼容读取；新结果不得用它做合并分类。
 - `organization`: CONFIRMED / CANDIDATE / NONE
 - `world_mechanism_refs`: 角色依赖的具体世界机制
 - `geography`: 角色实际生活/工作位置及其环境压力
@@ -259,7 +264,12 @@ character_id: ""
 name: ""
 status: STAGING
 region: ""
-narrative_level: ""
+character_position: UNKNOWN
+narrative_leverage: UNKNOWN
+recurrence_status: UNKNOWN
+story_function_events: []
+world_bearing: []
+narrative_level: "" # legacy read-only
 identity_core: ""
 story_function: ""
 world_refs: []
