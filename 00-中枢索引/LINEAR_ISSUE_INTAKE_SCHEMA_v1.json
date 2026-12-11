@@ -421,7 +421,9 @@
           "problem_id",
           "problem_status",
           "goal",
-          "problem_statement"
+          "problem_statement",
+          "intake_state",
+          "dispatch_allowed"
         ],
         "properties": {
           "problem_status": {
@@ -533,8 +535,14 @@
           "acceptance",
           "ready_gate",
           "recover_before_create",
-          "duplicate_check"
-        ]
+          "duplicate_check",
+          "problem_status"
+        ],
+        "properties": {
+          "problem_status": {
+            "type": "null"
+          }
+        }
       }
     },
     {
@@ -562,7 +570,12 @@
               "ARCHIVED"
             ]
           }
-        }
+        },
+        "required": [
+          "problem_status",
+          "dispatch_allowed",
+          "intake_state"
+        ]
       }
     },
     {
@@ -578,7 +591,10 @@
       },
       "then": {
         "required": [
-          "canonical_target"
+          "canonical_target",
+          "problem_status",
+          "dispatch_allowed",
+          "intake_state"
         ],
         "properties": {
           "problem_status": {
@@ -607,7 +623,9 @@
       "then": {
         "required": [
           "source_problem_id",
-          "evidence_refs"
+          "evidence_refs",
+          "problem_status",
+          "dispatch_allowed"
         ],
         "properties": {
           "problem_status": {
@@ -615,6 +633,37 @@
           },
           "dispatch_allowed": {
             "const": false
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "EXECUTION_TASK"
+          },
+          "execution_state": {
+            "enum": [
+              "START",
+              "PROGRESS",
+              "VERIFY"
+            ]
+          }
+        },
+        "required": [
+          "record_type",
+          "execution_state"
+        ]
+      },
+      "then": {
+        "required": [
+          "run_id"
+        ],
+        "properties": {
+          "run_id": {
+            "type": "string",
+            "minLength": 1
           }
         }
       }
