@@ -148,3 +148,10 @@ R11：真实远端HTML脚本在受控模拟DOM执行，15/15断言通过（根�
 ## 674-27｜R17–R19 全仓真实静态审计与可重复投影｜2026-12-12
 
 真实CI [48915440582](https://github.com/lukunanaron674-stack/-ten-yuan-vault/actions/runs/48915440582) 成功；实际下载ZIP并解析 JSON（artifact 16590876432，sha256 1dec548749ad41b8c6a661a451d2c64ebfcfb3f135dbde0df92d4e34597d6bd1）。审计基准 ca7a11d1c5ee1da460239f0abb0ce62d38efde93，7904跟踪文件、7521独立blob实读、7814文本路径、86非UTF8/二进制、4派生排除、Canvas解析错误0。148组527路径：68精确Canvas引用（214条记录）、406可能文本提及、53无静态命中不安全；按组51有精确引用、80只有可能提及、17无静态命中。现有HTML已原位更新组分类，保留上一轮22路径真实节点；全量逐路径原始证据见CI报告。新投影器从同一固定Git树和报告输出完整机器索引与逐路径引用HTML，工作树外写入，CI只读；本轮新投影尚待实际运行。当前main较审计基准多1个业务文件修改，不能将旧证据冒充新快照。所有路径 delete_allowed=false。未删除、迁移、写业务Canvas或改其他任务。
+
+
+## 674-27｜R20–R23 真实投影与浏览器验收｜2026-12-12
+
+当前远端审计快照 96568567c5786deec5c734f5dce1f585abb66718 / tree 053dd7ff756c60681aeaa3a2d3a4d89441b853e1，8,930节点、1,026目录、7,904文件、最大L8。真实 [CI run 48917392776](https://github.com/lukunanaron674-stack/-ten-yuan-vault/actions/runs/48917392776) 完成成功，artifact 16592225533 下载校验 SHA256 d8c44131bbcb8445a6270908dd24c90b12ee09cfc6a55b60a38918cb4aee12de。三件产物 audit.json、directory.html、index.json 基准和计数一致。独立blob实读7521、文本7814、二进制/非UTF8 86、派生排除4、Canvas解析错误0；重复组148、路径527、额外379；214条精确Canvas节点引用，68路径精确、406可能提及、53无静态命中。组级51精确/80可能/17无静态。真实Chromium内存载入CI生成HTML、执行13/13交互断言PASS（统计、根目录、搜索、聚焦、上钻、同层、层数约束、分页、重复分类及展开、JS无异常）；不是Windows Obsidian宿主验收。HTML artifact SHA256 4e593a6c0327f63d1cd6d8947d78720c35bc315e725fd6b439c57abd407b5f63，JSON index f03171fcce92f6f01d08df3aeed96bdb5bdd5f74265f96608d4482380b196d89。无静态命中17组含12组素材元数据、3组Canvas历史备份、1组发型SVG、1组Excalidraw，共43路径/26额外/163302逻辑字节；不能据此认定可删。全部148组均有明确审计状态，保持delete_allowed=false，保护业务引用及历史证据。
+
+现有机器索引及总目录表原位刷新到上述固定快照；仓库内HTML组级证据与CI逐路径产物明确区分，完整逐路径证据保留在CI artifact（14天，可手动重新生成）；现有只读workflow支持显式触发，非每小时任务。用户明确不创建每小时任务，本轮无新增调度。云端结构、索引、静态审计、三件产物生成、真实浏览器验收已完成。本机Windows/Obsidian的真实反向引用、同步与小奶接入不可从此端验证；物理合并/删除需明确范围授权，不宣称母单完成。无删除/移动/业务Canvas修改。
