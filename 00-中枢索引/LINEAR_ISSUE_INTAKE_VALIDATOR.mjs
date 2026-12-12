@@ -43,6 +43,7 @@ function common(record) {
   if (!issueRef(record.issue_id)) errors.push('INVALID_ISSUE_ID');
   if (record.problem_status !== null && record.problem_status !== undefined && !PROBLEM_STATES.has(record.problem_status)) errors.push('INVALID_PROBLEM_STATUS');
   if (!text(record.intake_state)) errors.push('INTAKE_STATE_REQUIRED');
+  else if (!["PENDING_TRIAGE","PENDING_USER_DECISION","LINKED","READY","START","PROGRESS","VERIFY","WAIT","ARCHIVE_PENDING","ARCHIVED","DUPLICATE_RESOLVED"].includes(record.intake_state)) errors.push('INVALID_INTAKE_STATE');
   if (typeof record.dispatch_allowed !== 'boolean') errors.push('DISPATCH_FLAG_REQUIRED');
   if (!list(record.source_refs) || !record.source_refs.every(text)) errors.push('SOURCE_REFS_REQUIRED');
   if (record.parent_issue !== null && record.parent_issue !== undefined && !ISSUE_ID.test(String(record.parent_issue))) errors.push('INVALID_PARENT_ISSUE');
@@ -103,7 +104,7 @@ export function validateIntakeRecord(record) {
       if (record.problem_status !== null) return hold('EXECUTION_TASK_HAS_NO_PROBLEM_STATUS');
       if (!text(record.primary_problem_id)) return hold('PRIMARY_PROBLEM_ID_REQUIRED');
       if (!EXECUTION_STATES.has(record.execution_state)) return hold('EXECUTION_STATE_INVALID');
-      if (!text(record.goal) || !list(record.acceptance)) return hold('EXECUTION_GOAL_AND_ACCEPTANCE_REQUIRED');
+      if (!text(record.goal) || (!list(record.acceptance) || !record.acceptance.every(text))) return hold('EXECUTION_GOAL_AND_ACCEPTANCE_REQUIRED');
       if (['START', 'PROGRESS', 'VERIFY'].includes(record.execution_state) && !text(record.run_id)) return hold('RUN_ID_REQUIRED_FOR_STARTED_EXECUTION');
       if (record.execution_state === 'WAIT') return hold('EXECUTION_WAIT_NO_DISPATCH');
       if (record.ready_gate !== 'PASS') return hold('READY_GATE_NOT_PASS');
