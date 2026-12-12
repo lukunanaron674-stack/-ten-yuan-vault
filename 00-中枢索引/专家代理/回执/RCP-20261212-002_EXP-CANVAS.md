@@ -23,7 +23,7 @@ status: STRUCTURE_PASS / WAIT_LOCAL_UI
 3. 尺寸：按 `per=(w-44)/17.5`、`h=行数×24+40` 逐卡计算，同段左右顶部齐平。
 4. 脚本生成（`_build_277ctx_canvas.py`），内置 id 规范化 + 色值白名单 + 重叠 + 孤立 + 边端点五项校验。
 5. 跑 `layout.py --audit-only`。
-6. 事实修正后重跑两次（见 RCP-003）：第一轮改 3 处数字，第二轮统一 canvas 内剩余 3 处口径。
+6. 事实修正后重跑三次（见 RCP-003）：①改 3 处数字 ②统一 canvas 内剩余口径 ③BB3 由「建议」改为「已定稿」并修正保留数 6→8。
 
 ## 输出
 
@@ -32,8 +32,8 @@ status: STRUCTURE_PASS / WAIT_LOCAL_UI
 | 节点 | 17 |
 | 边 | 20 |
 | 画布范围 | (-40,-700) – (2000,2708) |
-| 文件大小 | 17,495 bytes |
-| SHA-256（修正后） | `14cfa749f1c018b977c52d86ece24adb1ecb2468f199d6d1f092ba9f912bcd43` |
+| 文件大小 | 17,614 bytes |
+| SHA-256（修正后） | `d199f40caefd8350c0e6a3ef8c70acac87cfd524326f79322d59cde6bef74c3d` |
 
 ## 结构验收
 
