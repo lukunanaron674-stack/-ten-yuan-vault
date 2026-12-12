@@ -19,3 +19,8 @@ test('candidate root does not become dispatchable', () => {
   assert.equal(result.verdict, 'ALLOW_CREATE');
   assert.equal(result.dispatchAllowed, false);
 });
+
+const baseExecution={schema_version:'linear-issue-intake/1.2',intake_id:'isolated:294',record_type:'EXECUTION_TASK',problem_status:null,intake_state:'READY',execution_state:'READY',primary_problem_id:'Q-294',parent_issue:'674-294',goal:'run test',source_refs:['fixture:294'],acceptance:['readback'],ready_gate:'PASS',recover_before_create:'PASS',duplicate_check:'CLEAR',dispatch_allowed:true};
+const cases=[['ready',{},'ALLOW_CREATE'],['wait',{execution_state:'WAIT'},'HOLD'],['no-run',{execution_state:'START'},'HOLD'],['duplicate',{duplicate_check:'MATCH'},'HOLD'],['existing',{issue_id:'674-294'},'EXISTING_EXECUTION_TASK'],['verified',{execution_state:'VERIFY',run_id:'run:test'},'ALLOW_CREATE'],['bad-state',{intake_state:'NONSENSE'},'HOLD'],['blank',{acceptance:[' ']},'HOLD']];
+
+for (const [id,delta,expected] of cases) test(`intake gate: ${id}`,()=>{ const got=validateIntakeRecord({...baseExecution,...delta});assert.equal(got.verdict,expected);assert.equal(got.dispatchAllowed,expected==='ALLOW_CREATE');});
