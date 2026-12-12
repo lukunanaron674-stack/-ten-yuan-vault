@@ -1,0 +1,30 @@
+name: 674-27 pinned repository reference audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "07-Codex大脑库/skills/vision-scale/github-reference-audit.py"
+      - ".github/workflows/674-27-reference-audit.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reference-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify audit logic
+        run: python "07-Codex大脑库/skills/vision-scale/github-reference-audit.py" --selftest
+      - name: Audit pinned snapshot
+        run: python "07-Codex大脑库/skills/vision-scale/github-reference-audit.py" --ref "$GITHUB_SHA" --out "$RUNNER_TEMP/674-27-audit.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: 674-27-reference-audit
+          path: ${{ runner.temp }}/674-27-audit.json
+          retention-days: 14
