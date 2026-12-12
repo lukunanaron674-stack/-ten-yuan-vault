@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "id": "294-B-R03-STORY-03",
+  "title": "故事线不是章节摘要，而是对象变化账",
+  "source": {
+    "issue": "674-359",
+    "artifact": "359-GOD-P-V8",
+    "world_id": "B",
+    "event_cards_total": 24,
+    "object_effects_total": 42,
+    "chapter_excerpt_index": 120,
+    "full_text_verified": false,
+    "production_gm_consumption_verified": false
+  },
+  "statuses": {
+    "observed": "已发生",
+    "proposed": "提议/条件",
+    "analysis": "分析/风险判断",
+    "unknown": "未知/null"
+  },
+  "events": [
+    {
+      "id": "B16",
+      "chapter": 16,
+      "status": "observed",
+      "title": "清洁团队分工",
+      "objects": [
+        "B:group:cleaning-team",
+        "B:character:yoshio"
+      ],
+      "gain": "四人分工形成工作分担，减轻其他人的负担。",
+      "cost": "良夫劳动约两小时后休息。",
+      "unknown": "机会成本未量化；四人不是本章新增四人。",
+      "source": "https://ncode.syosetu.com/n1119fh/16/"
+    },
+    {
+      "id": "B37",
+      "chapter": 37,
+      "status": "observed",
+      "title": "工匠夫妻迁入",
+      "objects": [
+        "B:character:ran",
+        "B:character:kan",
+        "B:place:cave"
+      ],
+      "gain": "兰、カン夫妻迁入据点空房并带来加工技能。",
+      "cost": "分配一间空房。",
+      "unknown": "其他资源成本未知；夜间守望只是候选分工。",
+      "source": "https://ncode.syosetu.com/n1119fh/37/"
+    },
+    {
+      "id": "B43",
+      "chapter": 43,
+      "status": "proposed",
+      "title": "收益换取放弃防御的提议",
+      "objects": [
+        "B:character:yoshio",
+        "B:character:yamamoto",
+        "B:group:village"
+      ],
+      "gain": "潜在收益分成。",
+      "cost": "可能放弃村庄防御行动。",
+      "unknown": "未证实成交、到账或放弃防御。",
+      "source": "https://ncode.syosetu.com/n1119fh/43/"
+    },
+    {
+      "id": "B61",
+      "chapter": 61,
+      "status": "observed",
+      "title": "狩猎与建设分工",
+      "objects": [
+        "B:group:hunting-team",
+        "B:group:construction-team",
+        "B:character:yoshio"
+      ],
+      "gain": "形成五人狩猎兼食物采集组及建筑组。",
+      "cost": "良夫承担洞窟搬土劳动。",
+      "unknown": "五人是当前小组人数，不是净增；搬土耗时未知。",
+      "source": "https://ncode.syosetu.com/n1119fh/61/"
+    },
+    {
+      "id": "B79",
+      "chapter": 79,
+      "status": "observed",
+      "title": "村民登记扩展可视范围",
+      "objects": [
+        "B:group:village",
+        "B:character:sudeeru"
+      ],
+      "gain": "斯迪尔进入村民名册，地图可视范围扩大。",
+      "cost": "没有已证损失。",
+      "unknown": "净人口变化未知。",
+      "source": "https://ncode.syosetu.com/n1119fh/79/"
+    },
+    {
+      "id": "B103",
+      "chapter": 103,
+      "status": "observed",
+      "title": "联合探索废村",
+      "objects": [
+        "B:group:hunters-guild",
+        "B:group:clerics",
+        "B:character:chem"
+      ],
+      "gain": "六名猎人和两名圣职者参与探索，获得废村线索。",
+      "cost": "未证实已发生伤亡或资源损耗。",
+      "unknown": "危险属于风险判断；六名猎人不等于所有参与者都属于猎人公会。",
+      "risk_status": "analysis",
+      "source": "https://ncode.syosetu.com/n1119fh/103/"
+    },
+    {
+      "id": "B119",
+      "chapter": 119,
+      "status": "proposed",
+      "title": "退出条件与记忆清除",
+      "objects": [
+        "B:character:yoshio"
+      ],
+      "gain": "可能获得补偿，尚未领取。",
+      "cost": "可能失去记忆，尚未执行。",
+      "unknown": "提出条件不等于接受或完成；资金未记为到账。",
+      "source": "https://ncode.syosetu.com/n1119fh/119/"
+    }
+  ],
+  "learning_checks": [
+    {
+      "q": "B43提出收益分成，能否记为已获得？",
+      "a": "不能，proposed不等于成交或到账。"
+    },
+    {
+      "q": "B61五人是否为本章净增？",
+      "a": "不能，这是小组当前人数。"
+    },
+    {
+      "q": "B37先于B61，是否构成因果？",
+      "a": "不构成，时间先后不是因果。"
+    },
+    {
+      "q": "未提供成本时应该填什么？",
+      "a": "null/unknown，不填0。"
+    }
+  ],
+  "guardrails": [
+    "A/B世界隔离",
+    "359原始数据只读",
+    "proposed不写入实际状态",
+    "analysis不冒充原文事实",
+    "unknown不补零",
+    "时间先后不自动构成因果",
+    "不接管356 GM",
+    "不触碰8848/8851正式团存档"
+  ]
+}
