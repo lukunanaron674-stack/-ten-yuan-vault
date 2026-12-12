@@ -143,3 +143,8 @@ R9 真实引用：实读 `10-创作/二手书店的时间信封/信封发散树.
 R10 现有`check_links.js`仅MD basename→单路径，覆盖不了Canvas file、歧义同名、相对路径或运行时引用；复用Obsidian官方 `MetadataCache.getFirstLinkpathDest(linkpath,sourcePath)` / resolvedLinks 方向，实际解析须在本机Obsidian和完整固定快照做，不能借GitHub搜索无命中判无引用。源：https://github.com/obsidianmd/obsidian-api/blob/master/obsidian.d.ts 。
 
 R11：真实远端HTML脚本在受控模拟DOM执行，15/15断言通过（根、聚焦、上钻、同层、全仓搜索、分页、148全组、真实引用筛选、23节点、返回、层级预算、分类分账、稳定分支色、用途范围）。不等于真实浏览器/Windows视觉验收。初次测试一层误把全部子项当可见数，已修正断言考虑180项分页预算，并检查真实显示深度。R12：更新原HTML与本记录，不改业务Canvas、不删/移/合并任何路径，不接C盘或新建调度。真实全库反向引用/本机浏览器仍待执行；没有可安全删除的已验收路径。
+
+
+## 674-27｜R17–R19 全仓真实静态审计与可重复投影｜2026-12-12
+
+真实CI [48915440582](https://github.com/lukunanaron674-stack/-ten-yuan-vault/actions/runs/48915440582) 成功；实际下载ZIP并解析 JSON（artifact 16590876432，sha256 1dec548749ad41b8c6a661a451d2c64ebfcfb3f135dbde0df92d4e34597d6bd1）。审计基准 ca7a11d1c5ee1da460239f0abb0ce62d38efde93，7904跟踪文件、7521独立blob实读、7814文本路径、86非UTF8/二进制、4派生排除、Canvas解析错误0。148组527路径：68精确Canvas引用（214条记录）、406可能文本提及、53无静态命中不安全；按组51有精确引用、80只有可能提及、17无静态命中。现有HTML已原位更新组分类，保留上一轮22路径真实节点；全量逐路径原始证据见CI报告。新投影器从同一固定Git树和报告输出完整机器索引与逐路径引用HTML，工作树外写入，CI只读；本轮新投影尚待实际运行。当前main较审计基准多1个业务文件修改，不能将旧证据冒充新快照。所有路径 delete_allowed=false。未删除、迁移、写业务Canvas或改其他任务。

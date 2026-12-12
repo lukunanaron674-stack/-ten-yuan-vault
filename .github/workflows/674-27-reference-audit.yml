@@ -22,9 +22,12 @@ jobs:
       - name: Verify audit logic
         run: python "07-Codex大脑库/skills/vision-scale/github-reference-audit.py" --selftest
       - name: Audit pinned snapshot
-        run: python "07-Codex大脑库/skills/vision-scale/github-reference-audit.py" --ref "$GITHUB_SHA" --out "$RUNNER_TEMP/674-27-audit.json"
+        run: python "07-Codex大脑库/skills/vision-scale/github-reference-audit.py" --ref "$GITHUB_SHA" --out "$RUNNER_TEMP/674-27-audit.json" --html-out "$RUNNER_TEMP/674-27-directory.html" --index-out "$RUNNER_TEMP/674-27-index.json"
       - uses: actions/upload-artifact@v4
         with:
           name: 674-27-reference-audit
-          path: ${{ runner.temp }}/674-27-audit.json
+          path: |
+            ${{ runner.temp }}/674-27-audit.json
+            ${{ runner.temp }}/674-27-directory.html
+            ${{ runner.temp }}/674-27-index.json
           retention-days: 14
