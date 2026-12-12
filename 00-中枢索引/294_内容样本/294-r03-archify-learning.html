@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>294 B-R03｜Archify逐层学习样本</title>
+<style>
+:root{--bg:#0b1220;--panel:#121d30;--panel2:#192840;--line:#30415c;--text:#edf2fb;--muted:#b1bfd2;--accent:#8bd0c9;--gold:#e7c987;--good:#a5d6b0;--bad:#e8a6a6}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 20% 0%,#1b2d43 0,#0b1220 50%);color:var(--text);font:16px/1.75 system-ui,"Microsoft YaHei",sans-serif}.wrap{max-width:1000px;margin:auto;padding:24px}.hero,.panel{background:rgba(18,29,48,.95);border:1px solid var(--line);border-radius:16px;padding:22px;margin:14px 0}.tag{color:var(--accent);font-size:12px;letter-spacing:.1em}.hero h1{font-size:clamp(28px,5vw,42px);line-height:1.2;margin:8px 0}.muted{color:var(--muted)}.layers{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0}.layer{border:1px solid var(--line);background:#0d1728;color:var(--muted);border-radius:10px;padding:12px;text-align:left}.layer.active{border-color:var(--accent);background:#18333a;color:var(--text)}.layer b{display:block;color:var(--accent);font-size:12px}.content{min-height:290px}.content h2{margin-top:0}.content h3{font-size:17px;color:#d6e5f5}.callout{border-left:3px solid var(--gold);background:#252115;color:#e8d9b7;padding:12px 15px;border-radius:0 10px 10px 0;margin:14px 0}.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0}.node{padding:10px 12px;border:1px solid var(--line);background:#0e1a2d;border-radius:9px}.arrow{color:var(--accent)}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.card{background:#0e1a2d;border:1px solid var(--line);border-radius:12px;padding:14px}.card h3{margin:0 0 6px}.btn{background:#1b3942;color:var(--text);border:1px solid #477d7d;border-radius:9px;padding:9px 13px;cursor:pointer;font:inherit}.btn.secondary{background:#17243a;border-color:var(--line)}.actions{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.quiz{border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0;background:#0d1728}.quiz button{display:block;width:100%;text-align:left;margin:7px 0;background:#17243a;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:10px;cursor:pointer}.quiz button:hover{border-color:var(--accent)}.answer{display:none;margin-top:10px;padding:12px;background:#172b2a;border-radius:9px;color:#c9eadf}.answer.show{display:block}.steps{counter-reset:s}.step{position:relative;padding:0 0 14px 42px}.step:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#24484a;color:#b9e8e2;font-weight:700}.source a{color:var(--accent);margin-right:12px}.foot{font-size:12px;color:#8596ae;margin:20px 0}@media(max-width:700px){.wrap{padding:12px}.layers{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body><div class="wrap">
+<header class="hero">
+ <div class="tag">674-294 · B-R03 · 真实内容逐层深化</div>
+ <h1>Archify 到底做了什么？<br>它能解决什么，又不能解决什么？</h1>
+ <p class="muted">这不是“介绍一个工具”的词条，而是一篇按74学习协议组织的真实知识样本。目标是让读者能解释机制、识别适用条件，并在陌生场景中选对工具。</p>
+ <div class="callout"><b>先给结论：</b>Archify是“结构表达与页面生成器”，不是知识事实库、问题管理器或多关系数据库。它把已经整理好的结构转成可探索的HTML/SVG，但不负责证明输入结构是真的。</div>
+</header>
+<div class="layers" id="layers">
+ <button class="layer active" data-i="0"><b>L1｜全貌</b>它在整套系统里负责什么</button>
+ <button class="layer" data-i="1"><b>L2｜领域</b>知识正本与表达器分工</button>
+ <button class="layer" data-i="2"><b>L3｜对象</b>Archify的真实工作机制</button>
+ <button class="layer" data-i="3"><b>L4｜证据</b>实例、限制、反例与复用</button>
+</div>
+<section class="panel content" id="content"></section>
+<div class="actions"><button class="btn secondary" id="prev">← 上一层</button><button class="btn" id="next">下一层 →</button><button class="btn secondary" id="all">展开四层摘要</button></div>
+<section class="panel" id="learning">
+ <div class="tag">275｜74学习协议 · 学习验收</div><h2>从“看懂”走到“会用”</h2>
+ <div class="grid">
+  <div class="card"><h3>L1 知道</h3><p>Archify能把结构化候选内容生成可探索的HTML/SVG图。</p></div>
+  <div class="card"><h3>L2 理解</h3><p>它接收结构，不替你判断结构中的父子关系、因果或事实是否正确。</p></div>
+  <div class="card"><h3>L3 识别</h3><p>真实包含关系用Tree；步骤/泳道用Workflow；消息时序用Sequence；多中心关系不要硬塞进Tree。</p></div>
+  <div class="card"><h3>L4 解释</h3><p>Tree通常是单父层级。共享节点和跨层关系需要另一种关系视图或单独的数据模型。</p></div>
+  <div class="card"><h3>L5 应用</h3><p>342 V2.1用可逆ID适配器把116个真实节点交给Archify；正本ID与父子边保持不变。</p></div>
+  <div class="card"><h3>L6 迁移</h3><p>换成小说人物关系、游戏组织或科研证据图时，先判断“包含”还是“关联”，再选择渲染器。</p></div>
+ </div>
+</section>
+<section class="panel">
+ <div class="tag">主动回忆与陌生案例迁移</div><h2>自己判断，不看答案</h2>
+ <div class="quiz"><b>题1｜有20个节点、19条真实父子边，另有3条跨层关联。你会怎么画？</b>
+  <button data-a="0">A. 全部塞进一棵Archify Tree</button><button data-a="1">B. Tree只画19条包含边；跨层关联另用关系视图</button><button data-a="2">C. 把3条关联改成虚拟父子边</button>
+  <div class="answer" id="ans0">正确方向：B。Tree表达包含，不要把关联伪造成父子。可以让Archify负责层级树，再由342/xyflow等视图显示跨层关系，稳定ID保持一致。</div>
+ </div>
+ <div class="quiz"><b>题2｜页面看起来很漂亮，是否说明里面的知识正确？</b>
+  <button data-a="3">A. 是，图已经生成并通过HTML检查</button><button data-a="4">B. 不是，渲染通过只证明结构/文件符合检查规则</button>
+  <div class="answer" id="ans1">正确方向：B。渲染器不会替你验证事实。需要回到原始来源、父子边定义、证据状态和业务验收。</div>
+ </div>
+ <div class="quiz"><b>题3｜如果读者要比较四种工具的适用条件，哪种结构更合适？</b>
+  <button data-a="5">A. 继续增加树的层数</button><button data-a="6">B. 用同一字段矩阵对照，再链接各自机制页</button>
+  <div class="answer" id="ans2">正确方向：B。树表达归属，矩阵表达同字段比较。目录UI应该让不同视图共享同一稳定ID数据，而不是用树承担所有阅读任务。</div>
+ </div>
+</section>
+<section class="panel source">
+ <h2>证据与前人来源</h2>
+ <p><a href="https://github.com/tt-a1i/archify" target="_blank">Archify上游仓库</a><a href="https://github.com/B3DDD/archify-diagram-playbook" target="_blank">Diagram Playbook</a></p>
+ <p><a href="https://linear.app/674/issue/674-148#comment-0fa94993-5152-4184-b0fd-26b1c9028b39" target="_blank">148-RAE原版CLI实跑与边界</a><a href="https://linear.app/674/issue/674-342#comment-397bebec-0c79-498b-bbe5-6e307438b962" target="_blank">342 V2.1联合运行回执</a></p>
+ <p><a href="https://github.com/lukunanaron674-stack/-ten-yuan-vault/blob/main/AI问题解决Canvas/275_我要学习的知识/74学习协议_v1.md" target="_blank">74学习协议v1</a></p>
+ <div class="callout"><b>证据边界：</b>原版CLI的静态校验与HTML/SVG生成有实跑记录；浏览器点击、视觉效果、Canvas嵌入和保存重开仍未通过。不能把“生成成功”说成“产品部署完成”。</div>
+</section>
+<div class="foot">294 B-R03首个真实教学样本｜L1-L4为内容层级；275 L1-L6为学习深度，两套层级不可混用。</div>
+</div>
+<script>
+const pages=[
+{title:'L1｜全貌：Archify在整套系统里负责什么',html:`<h2>它是表达器，不是知识库。</h2><p>想象你已经有一份准确的工程目录：每个模块有稳定编号，父子关系已经确认，接口和证据也有来源。Archify接过这份结构，把它排成一张可以点开的图或页面。</p><p>它不负责替你决定模块之间是不是真有依赖，也不负责判断某条因果关系是否成立。它主要负责把输入结构变成可读的视觉表达。</p><div class="flow"><div class="node">真实内容与稳定ID</div><span class="arrow">→</span><div class="node">已确认的结构</div><span class="arrow">→</span><div class="node">Archify候选JSON</div><span class="arrow">→</span><div class="node">HTML / SVG</div></div><h3>为什么这对294重要？</h3><p>294要做的是统一阅读入口。它不应该自己重写每一种图形引擎，而是判断当前内容要用目录、流程、关系网还是信息图，再调用合适的表达器。</p><p>因此Archify是能力库中的一个渲染工具，不是294的总数据库，也不取代277的问题正本或342的交互底座。</p>`},
+{title:'L2｜领域：知识正本与表达器必须分开',html:`<h2>一份内容，多种视图；视图不能反过来篡改内容。</h2><p>在我们的系统里，至少要区分四种东西：</p><div class="grid"><div class="card"><h3>内容正本</h3><p>正文、稳定ID、来源、版本、问题答案和证据。各自归属原工单或文件。</p></div><div class="card"><h3>关系结构</h3><p>父子包含、普通关联、因果候选、执行依赖等必须有明确类型，不能只看画面上的线。</p></div><div class="card"><h3>表达器</h3><p>Archify、Markmap、AntV、xyflow等根据内容语义输出不同视觉。</p></div><div class="card"><h3>阅读宿主</h3><p>HTML、Obsidian Canvas或其他页面负责打开、导航、保存和恢复。</p></div></div><h3>为什么不能混成一个系统？</h3><p>如果渲染器自己生成了一个“总览根”，这个根可能只是排版辅助，不是新知识。若把普通关联线画成父子线，读者就会误以为某个对象属于另一个对象。</p><div class="callout">规则：包含关系才进入Tree；普通关系保留为关系边；执行顺序进入Workflow；消息时序进入Sequence。不同语义不能为了画面整齐而互相替代。</div>`},
+{title:'L3｜对象：Archify如何从候选变成页面',html:`<h2>核心链路：写候选 → 验证 → 交付 → 导出。</h2><div class="steps"><div class="step"><b>先选图型。</b><p>根据真实任务选择architecture、workflow、sequence、dataflow、lifecycle、ERD、class、tree、timeline或waterfall。</p></div><div class="step"><b>生成候选结构。</b><p>候选JSON记录节点、边、标题、标签和输出位置。输入应来自已经核实的内容，而不是让图形工具猜关系。</p></div><div class="step"><b>执行finalize。</b><p>CLI按对应图型验证schema，完成HTML交付，并按需要导出SVG。</p></div><div class="step"><b>检查产物。</b><p>自动检查能证明文件和结构符合规则；浏览器点击、视觉、重开和宿主接入需要独立验收。</p></div></div><h3>真实例子：342 V2.1联合运行</h3><p>已有V2.1原件内的ArchifyAdapter，把四类真实资产映射给原版CLI：Liberty 70节点、342问题目录20节点、148-RAF 22节点、Camera D/W 4节点，共116个业务节点。映射可逆，真实父子边守恒。</p><p>随后生成四份Tree HTML、四份SVG和一份Workflow HTML。静态校验通过，但Chrome导航被当前隔离环境策略阻止，因此没有浏览器视觉和点击通过。</p>`},
+{title:'L4｜证据：适用边界、反例和迁移方法',html:`<h2>最关键的限制：Tree不是关系网。</h2><p>Archify的Tree适合单父层级。比如：世界 → 组织 → 部门 → 成员，或者课程 → 章节 → 知识点。这些关系是“包含/归属”。</p><p>但一个人物同时参与多个事件、一个知识点被多个章节引用、一个模块依赖两个服务，这些是共享关系或多对多关系，不能伪装成单父树。</p><h3>反例</h3><p>假设有20个节点、19条真实父子边，另有3条跨层关联。错误做法是把3条关联挂到一个虚拟父节点下面，让树看起来完整。正确做法是：Tree只画19条真实包含边，另外3条关联留在关系视图中，并用同一稳定ID跳转。</p><h3>工具选择迁移</h3><ul><li>Markdown文字树快速折叠：先试Markmap。</li><li>需要十类原生架构/流程/时序图与独立HTML：考虑Archify。</li><li>需要约200种模板化知识信息图：评估AntV Infographic。</li><li>需要共享节点、多中心和可编辑关系边：评估xyflow或342现有关系视图。</li></ul><div class="callout"><b>最后记住：</b>Archify能让结构更容易看懂，但不能让错误结构变正确。事实与关系先核实，图形后生成。</div>`}
+];let index=0;const content=document.getElementById('content');function draw(){content.innerHTML=pages[index].html;document.querySelectorAll('.layer').forEach((b,i)=>b.classList.toggle('active',i===index));document.getElementById('prev').disabled=index===0;document.getElementById('next').disabled=index===3;document.getElementById('prev').style.opacity=index===0?.45:1;document.getElementById('next').style.opacity=index===3?.45:1;}document.querySelectorAll('.layer').forEach(b=>b.addEventListener('click',()=>{index=Number(b.dataset.i);draw()}));document.getElementById('prev').onclick=()=>{index=Math.max(0,index-1);draw()};document.getElementById('next').onclick=()=>{index=Math.min(3,index+1);draw()};document.getElementById('all').onclick=()=>{content.innerHTML=pages.map(p=>'<div class="panel"><h2>'+p.title+'</h2>'+p.html+'</div>').join('');};document.querySelectorAll('.quiz button').forEach(b=>b.addEventListener('click',()=>{const n=Number(b.dataset.a);const target=n<=2?'ans0':n<=4?'ans1':'ans2';document.getElementById(target).classList.add('show')}));draw();
+</script></body></html>
