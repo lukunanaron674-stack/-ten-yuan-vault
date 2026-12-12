@@ -47,7 +47,7 @@ def pattern_index(dups):
     return aliases_to_paths,patt
 def candidates(text, alias_map, patt):
     # Conservative possible inbound mention, not proof of a resolved Obsidian link.
-    # Lookahead allows overlapping aliases and preserves same-basename ambiguity.
+    # Longest-first matching is conservative, and basename aliases preserve same-name ambiguity; overlapping mentions may be missed.
     if not patt: return set()
     result=set()
     for m in patt.finditer(text.casefold()):
@@ -110,14 +110,14 @@ def audit(ref):
     assert text_count+binary+excluded==len(rows)
     return {"schema":"674-27-duplicate-audit/v1","commit":commit,"tree":git("rev-parse",commit+"^{tree}").decode().strip(),"tracked_files":len(rows),"unique_blobs_read":read,"text_paths":text_count,"non_utf8_or_binary_paths":binary,"derived_excluded":excluded,"parse_errors":errors,"unreadable_examples":skipped[:30],"groups":out,"summary":dict(collections.Counter(m["status"] for g in out for m in g["members"])),"coverage":"Pinned tracked Git blobs only; exact Canvas file path + conservative static UTF8 alias mentions. Non-UTF8/binary, dynamic links, local untracked paths, and actual Obsidian resolution remain unknown. No automatic deletion."}
 def selftest():
-    rs=[("a/x.md","1",4,"100644"),("b/x.md","1",4,"100644"),("a/图.png","2",3,"100644"),("b/图.png","2",3,"100644"),("unique.md","3",2,"100644")]
+    rs=[("a/alpha.md","1",4,"100644"),("b/alpha.md","1",4,"100644"),("a/图.png","2",3,"100644"),("b/图.png","2",3,"100644"),("unique.md","3",2,"100644")]
     g=groups(rs); assert len(g)==2
     a,p=pattern_index(g)
-    assert candidates("[[x]]",a,p)=={"a/x.md","b/x.md"}
+    assert candidates("[[alpha]]",a,p)=={"a/alpha.md","b/alpha.md"}
     assert {"a/图.png","b/图.png"}<=candidates("图.png",a,p)
     assert candidates("different",a,p)==set()
-    assert canvas_refs('{"nodes":[{"type":"file","id":"n1","file":"a/x.md"}]}')==[("a/x.md","n1")]
-    assert "b/x.md" in a["x.md"]
+    assert canvas_refs('{"nodes":[{"type":"file","id":"n1","file":"a/alpha.md"}]}')==[("a/alpha.md","n1")]
+    assert "b/alpha.md" in a["alpha.md"]
     try: canvas_refs('{"nodes":{}}')
     except ValueError: pass
     else: raise AssertionError("bad canvas")
