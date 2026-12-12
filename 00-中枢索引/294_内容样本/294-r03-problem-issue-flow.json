@@ -1,0 +1,86 @@
+{
+  "id": "294-B-R03-PROBLEM-FLOW-05",
+  "title": "问题、工单、轮次、流程不是同一个东西",
+  "source": {
+    "problem_issue": "https://linear.app/674/issue/674-277",
+    "example_problem": "Z-298-AVATAR16",
+    "parent_issue_status": "In Progress",
+    "problem_state": "PAUSED_GENERATION / RECOVER_SOURCE_CHAIN",
+    "execution_example": "277-DA-R06",
+    "upstream": "opf/openproject"
+  },
+  "concepts": [
+    {
+      "type": "problem_node",
+      "identity": "Z stable ID",
+      "purpose": "目标、范围、状态、XN/NX/PATH、验收条件",
+      "lifetime": "跨多个执行轮次"
+    },
+    {
+      "type": "linear_issue",
+      "identity": "674-277",
+      "purpose": "正式记录、归属、责任、评论与协作",
+      "lifetime": "原生工单持续存在"
+    },
+    {
+      "type": "execution_round",
+      "identity": "execution_key + run_id",
+      "purpose": "一次具体输入、动作、产物、SHA、测试和回执",
+      "lifetime": "每轮独立"
+    },
+    {
+      "type": "workflow",
+      "identity": "allowed transitions",
+      "purpose": "前置条件、角色权限、状态迁移、失败出口",
+      "lifetime": "由规则控制"
+    }
+  ],
+  "problem_structure": {
+    "Z": "真实问题与目标",
+    "XN": "已有方案、前人研究、已验证证据",
+    "NX": "未解决缺口、反例、阻塞",
+    "PATH": "责任人、下一动作、依赖、停止条件"
+  },
+  "actual_case": {
+    "id": "Z-298-AVATAR16",
+    "title": "复原旧成功画法→新角色",
+    "state": "PAUSED_GENERATION / RECOVER_SOURCE_CHAIN",
+    "xn": [
+      "旧头像出图页负责画法语法、色样图负责颜色、手绘原稿负责绘画方式",
+      "282实验候选：色块与头脸颈比例主导、线条辅助",
+      "298局部编辑蒙版外0像素变化，只证明局部保护技术"
+    ],
+    "nx": [
+      "三张原始参考字节/SHA/附件ID未全部找齐",
+      "DreamO三参考本项目实测未做",
+      "固定色值与色块语义控制未通过",
+      "16个新角色身份差异未证"
+    ],
+    "path": "只读恢复原始输入链；通过后由298原合同解除暂停，先做单样本隔离对照；禁止来源恢复前批量生成"
+  },
+  "relations": [
+    "parent_child",
+    "blocks",
+    "predecessor_successor",
+    "related_to",
+    "duplicates",
+    "requires",
+    "includes_part_of"
+  ],
+  "guardrails": [
+    "工单状态不覆盖子问题状态",
+    "每轮run_id独立，问题ID稳定",
+    "轮次完成不自动关闭问题",
+    "父子不表示时间先后",
+    "相关不表示因果",
+    "体量估值不自动新建工单",
+    "状态迁移必须符合角色/类型权限与验收门槛"
+  ],
+  "learning_checks": [
+    "一个问题跑10轮不新建10个问题",
+    "母单In Progress可与子问题Paused并存",
+    "A先于B不代表B是A的子问题",
+    "单轮通过不自动让问题DONE",
+    "体量分数高不自动创建Linear issue"
+  ]
+}
