@@ -130,3 +130,16 @@ R1旧资料核对→R2单角色闭环→R3有限增量循环→R4扩量：298只
 - R6：小奶沿27/276现有入口维护：每次以main SHA取完整树；未变化不重写；截断失败关闭；忽略自身派生输出的内容变化触发循环，但保留其真实路径；同源生成索引、目录与证据；非强制CAS更新；提交后逐字回读，失败不标DONE。本机同步、调度、Canvas挂接待现有宿主验收，不新建调度器。
 
 前人：Git Trees https://docs.github.com/en/rest/git/trees；Markmap https://github.com/markmap/markmap（折叠交互参考，未安装）；jdupes https://github.com/gspu/jdupes（内容重复分组，Git已有blob身份，不另扫本地）。
+
+
+## 674-27｜R7–R12 治理增量｜2026-12-12
+
+基准 main 2574ee3393a04afb059a70339a0de12f749e50ac；现有148组相同blob复核未漂移。R7 全组分类：Canvas 64/146路径/82额外；JSON 28组；MD 27组；PNG 11组；TXT 10组；其他8组。风险分层：{"REFERENCED":11,"UNREVIEWED":109,"HISTORY_CANDIDATE":27,"RUN_RECORD":1}。历史/运行记录仅为路径形态候选，不是删除判断。
+
+R8 目录身份实读：09_单份历史镜像早由[原决议](../../../09-给674（我）用的库/概念库/环境概念设计总库/06_社会结构/QS_F_路径去重决议_20261114.md)保留，09-为主库；01_青山是原始关系设定源；青山库_十元版是独立衍生插件/API/运行器；02_跑团战役是运行数据。保留职责分离，不合并。
+
+R9 真实引用：实读 `10-创作/二手书店的时间信封/信封发散树.canvas`（blob e7770656b19893f26547d5df557f6ea8d99ee17c，119节点51边），11组22个图片路径均被引用，合计23个文件节点。直接删除任一路径会破坏已知引用。HTML重复组已加入每组blob、实际引用计数及筛选。全仓其他入边未核验，不得把未见引用当零引用。
+
+R10 现有`check_links.js`仅MD basename→单路径，覆盖不了Canvas file、歧义同名、相对路径或运行时引用；复用Obsidian官方 `MetadataCache.getFirstLinkpathDest(linkpath,sourcePath)` / resolvedLinks 方向，实际解析须在本机Obsidian和完整固定快照做，不能借GitHub搜索无命中判无引用。源：https://github.com/obsidianmd/obsidian-api/blob/master/obsidian.d.ts 。
+
+R11：真实远端HTML脚本在受控模拟DOM执行，15/15断言通过（根、聚焦、上钻、同层、全仓搜索、分页、148全组、真实引用筛选、23节点、返回、层级预算、分类分账、稳定分支色、用途范围）。不等于真实浏览器/Windows视觉验收。初次测试一层误把全部子项当可见数，已修正断言考虑180项分页预算，并检查真实显示深度。R12：更新原HTML与本记录，不改业务Canvas、不删/移/合并任何路径，不接C盘或新建调度。真实全库反向引用/本机浏览器仍待执行；没有可安全删除的已验收路径。
