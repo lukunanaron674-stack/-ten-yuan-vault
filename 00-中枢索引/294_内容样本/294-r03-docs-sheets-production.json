@@ -1,0 +1,182 @@
+{
+  "id": "294-B-R03-DOC-DATA-04",
+  "title": "Docs写长内容，Sheets管可计算数据",
+  "source": {
+    "issue": "674-276",
+    "docs_url": "[private Google Doc link omitted from public repository]",
+    "docs_title": "276-DC｜文字与数据生产合同 V0.1（隔离试点）",
+    "docs_revision": "[private revision id omitted]",
+    "sheet_url": "[private Google Sheet link omitted from public repository]",
+    "sheet_title": "276-DC｜数据生产 API 隔离试点 V0.1",
+    "read_only_snapshot": true
+  },
+  "division": {
+    "docs": "连续正文、研究卡、理论稿、世界观、剧本、角色档、证据解释；按revision追加与读回。",
+    "sheets": "量尺、强度、体量、D/W实验和轮次；按稳定ID、字段和行读取/计算。",
+    "linear": "问题状态、责任、验收。",
+    "directory": "统一阅读入口，不复制正文或计算正本。"
+  },
+  "sheets": [
+    {
+      "name": "DW量尺",
+      "rows": 3,
+      "fields": [
+        "样本ID",
+        "D景别",
+        "W线重",
+        "镜头mm",
+        "人高m",
+        "输出高度px"
+      ],
+      "data": [
+        [
+          "DW-001",
+          2,
+          8,
+          50,
+          1.65,
+          1080
+        ],
+        [
+          "DW-002",
+          8,
+          12,
+          50,
+          1.65,
+          1080
+        ],
+        [
+          "DW-003",
+          14,
+          16,
+          50,
+          1.65,
+          1080
+        ]
+      ]
+    },
+    {
+      "name": "质量换算",
+      "rows": 2,
+      "fields": [
+        "样本ID",
+        "人物质量kg",
+        "本体:代理比值",
+        "代理质量g",
+        "W档位",
+        "状态"
+      ],
+      "data": [
+        [
+          "MASS-001",
+          10,
+          1000,
+          10,
+          null,
+          "理论换算"
+        ],
+        [
+          "MASS-002",
+          100,
+          1000,
+          100,
+          null,
+          "理论换算"
+        ]
+      ]
+    },
+    {
+      "name": "生产轮次",
+      "rows": 8,
+      "fields": [
+        "轮次",
+        "目标",
+        "状态",
+        "验收",
+        "来源"
+      ],
+      "data": [
+        [
+          "R01",
+          "成熟接口",
+          "已研究",
+          "官方接口文档",
+          "n8n"
+        ],
+        [
+          "R02",
+          "Docs文字生产",
+          "创建追加回读通过",
+          "创建、追加、读回、冲突保护",
+          "Docs"
+        ],
+        [
+          "R03",
+          "Sheets量尺",
+          "固定行重复写入通过",
+          "公式、唯一键、读回",
+          "148"
+        ],
+        [
+          "R04",
+          "资产互链",
+          "双向链接通过",
+          "同ID连接文档与数据",
+          "276-DC"
+        ],
+        [
+          "R05",
+          "跨AI",
+          "接口已核/本机待验",
+          "各端真实读写",
+          "77"
+        ],
+        [
+          "R06",
+          "后台自动化",
+          "接口已核/实例待验",
+          "隔离触发及幂等",
+          "276"
+        ],
+        [
+          "R07",
+          "多代理",
+          "版本冲突+按ID更新通过；并发待验",
+          "并发冲突负控",
+          "277"
+        ],
+        [
+          "R08",
+          "归档",
+          "静态归档通过；本地宿主待验",
+          "Canvas及HTML恢复",
+          "342"
+        ]
+      ]
+    }
+  ],
+  "tests": {
+    "docs_stale_revision": {
+      "result": "API 400 revision mismatch",
+      "proves": "旧revision不能覆盖当前版本",
+      "does_not_prove": "多代理并发写入安全"
+    },
+    "sheets_fixed_row_repeat": {
+      "result": "MASS-001重复定位更新后仍为2条数据记录，10g/100g公式不变",
+      "proves": "固定行顺序重入",
+      "does_not_prove": "动态upsert、并发锁、故障恢复"
+    },
+    "canvas_archive": {
+      "result": "隔离Canvas 31节点/30边，静态结构及HTML快照通过",
+      "does_not_prove": "Obsidian本地打开、下钻、返回、关闭重开"
+    }
+  },
+  "guardrails": [
+    "理论解释不与数值行混写",
+    "D/W理论锚点不等于像素实测",
+    "W档位空值不自动推导",
+    "未知留空而非0",
+    "只读投影不替代源资产",
+    "Orca/n8n不是当前前置"
+  ]
+}
